@@ -1,0 +1,518 @@
+{
+  "id": "401873070",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 11,
+  "data_utc": "2026-11-22T18:00Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Highmark Stadium",
+    "cidade": "Orchard Park",
+    "estado": "NY",
+    "publico": 60590
+  },
+  "casa": {
+    "id": "2",
+    "abrev": "BUF",
+    "nome": "Buffalo Bills",
+    "nome_curto": "Bills",
+    "cor": "#00338d",
+    "cor_alt": "#d50a0a",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
+    "placar": 26,
+    "vencedor": true,
+    "parciais": [
+      6,
+      14,
+      0,
+      6
+    ],
+    "recorde": "9-1"
+  },
+  "visitante": {
+    "id": "15",
+    "abrev": "MIA",
+    "nome": "Miami Dolphins",
+    "nome_curto": "Dolphins",
+    "cor": "#008e97",
+    "cor_alt": "#fc4c02",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
+    "placar": 9,
+    "vencedor": false,
+    "parciais": [
+      0,
+      6,
+      3,
+      0
+    ],
+    "recorde": "1-9"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "11:04",
+      "time": "BUF",
+      "tipo": "FG",
+      "texto": "Tyler Bass 43 Yd Field Goal",
+      "placar_casa": 3,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 1,
+      "relogio": "5:27",
+      "time": "BUF",
+      "tipo": "FG",
+      "texto": "Tyler Bass 54 Yd Field Goal",
+      "placar_casa": 6,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 2,
+      "relogio": "13:23",
+      "time": "BUF",
+      "tipo": "TD",
+      "texto": "DJ Moore 4 Yd pass from Josh Allen (Tyler Bass Kick)",
+      "placar_casa": 13,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 2,
+      "relogio": "9:44",
+      "time": "MIA",
+      "tipo": "FG",
+      "texto": "Daniel Carlson 52 Yd Field Goal",
+      "placar_casa": 13,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 2,
+      "relogio": "3:48",
+      "time": "BUF",
+      "tipo": "TD",
+      "texto": "James Cook III 1 Yd Rush (Tyler Bass Kick)",
+      "placar_casa": 20,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 2,
+      "relogio": "1:14",
+      "time": "MIA",
+      "tipo": "FG",
+      "texto": "Daniel Carlson 52 Yd Field Goal",
+      "placar_casa": 20,
+      "placar_visitante": 6
+    },
+    {
+      "quarto": 3,
+      "relogio": "11:42",
+      "time": "MIA",
+      "tipo": "FG",
+      "texto": "Daniel Carlson 27 Yd Field Goal",
+      "placar_casa": 20,
+      "placar_visitante": 9
+    },
+    {
+      "quarto": 4,
+      "relogio": "14:56",
+      "time": "BUF",
+      "tipo": "FG",
+      "texto": "Tyler Bass 40 Yd Field Goal",
+      "placar_casa": 23,
+      "placar_visitante": 9
+    },
+    {
+      "quarto": 4,
+      "relogio": "1:57",
+      "time": "BUF",
+      "tipo": "FG",
+      "texto": "Tyler Bass 28 Yd Field Goal",
+      "placar_casa": 26,
+      "placar_visitante": 9
+    }
+  ],
+  "jogadores": {
+    "MIA": {
+      "passe": [
+        {
+          "nome": "Kyle McCord",
+          "camisa": "14",
+          "stats": {
+            "C/ATT": "12/33",
+            "YDS": "102",
+            "AVG": "3.1",
+            "TD": "0",
+            "INT": "1",
+            "SACKS": "2-16",
+            "QBR": "24.3",
+            "RTG": "32.6"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Ollie Gordon II",
+          "camisa": "0",
+          "stats": {
+            "CAR": "11",
+            "YDS": "69",
+            "AVG": "6.3",
+            "TD": "0",
+            "LONG": "24"
+          }
+        },
+        {
+          "nome": "Malik Washington",
+          "camisa": "6",
+          "stats": {
+            "CAR": "2",
+            "YDS": "11",
+            "AVG": "5.5",
+            "TD": "0",
+            "LONG": "15"
+          }
+        },
+        {
+          "nome": "Jaylen Wright",
+          "camisa": "5",
+          "stats": {
+            "CAR": "5",
+            "YDS": "10",
+            "AVG": "2.0",
+            "TD": "0",
+            "LONG": "4"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Caleb Douglas",
+          "camisa": "7",
+          "stats": {
+            "REC": "2",
+            "YDS": "30",
+            "AVG": "15.0",
+            "TD": "0",
+            "LONG": "16",
+            "TGTS": "10"
+          }
+        },
+        {
+          "nome": "Malik Washington",
+          "camisa": "6",
+          "stats": {
+            "REC": "3",
+            "YDS": "30",
+            "AVG": "10.0",
+            "TD": "0",
+            "LONG": "21",
+            "TGTS": "6"
+          }
+        },
+        {
+          "nome": "Jalen Tolbert",
+          "camisa": "1",
+          "stats": {
+            "REC": "1",
+            "YDS": "17",
+            "AVG": "17.0",
+            "TD": "0",
+            "LONG": "17",
+            "TGTS": "1"
+          }
+        },
+        {
+          "nome": "Greg Dulcich",
+          "camisa": "85",
+          "stats": {
+            "REC": "2",
+            "YDS": "12",
+            "AVG": "6.0",
+            "TD": "0",
+            "LONG": "7",
+            "TGTS": "7"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Jacob Rodriguez",
+          "camisa": "10",
+          "stats": {
+            "TOT": "13",
+            "SOLO": "8",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Zayne Anderson",
+          "camisa": "23",
+          "stats": {
+            "TOT": "12",
+            "SOLO": "8",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "3",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Chris Johnson",
+          "camisa": "3",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Jacob Rodriguez",
+          "camisa": "10",
+          "stats": {
+            "INT": "1",
+            "YDS": "26",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Zayne Anderson",
+          "camisa": "23",
+          "stats": {
+            "INT": "1",
+            "YDS": "4",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Daniel Carlson",
+          "camisa": "38",
+          "stats": {
+            "FG": "3/3",
+            "PCT": "100.0",
+            "LONG": "52",
+            "XP": "0/0",
+            "PTS": "9"
+          }
+        }
+      ]
+    },
+    "BUF": {
+      "passe": [
+        {
+          "nome": "Josh Allen",
+          "camisa": "17",
+          "stats": {
+            "C/ATT": "27/45",
+            "YDS": "304",
+            "AVG": "6.8",
+            "TD": "1",
+            "INT": "2",
+            "SACKS": "3-24",
+            "QBR": "31.5",
+            "RTG": "69.1"
+          }
+        },
+        {
+          "nome": "Tommy Doman Jr.",
+          "camisa": "39",
+          "stats": {
+            "C/ATT": "1/1",
+            "YDS": "30",
+            "AVG": "30.0",
+            "TD": "0",
+            "INT": "0",
+            "SACKS": "0-0",
+            "QBR": "--",
+            "RTG": "118.8"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "James Cook III",
+          "camisa": "4",
+          "stats": {
+            "CAR": "22",
+            "YDS": "89",
+            "AVG": "4.0",
+            "TD": "1",
+            "LONG": "13"
+          }
+        },
+        {
+          "nome": "Ray Davis",
+          "camisa": "7",
+          "stats": {
+            "CAR": "1",
+            "YDS": "3",
+            "AVG": "3.0",
+            "TD": "0",
+            "LONG": "3"
+          }
+        },
+        {
+          "nome": "Ty Johnson",
+          "camisa": "26",
+          "stats": {
+            "CAR": "1",
+            "YDS": "2",
+            "AVG": "2.0",
+            "TD": "0",
+            "LONG": "2"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Khalil Shakir",
+          "camisa": "10",
+          "stats": {
+            "REC": "5",
+            "YDS": "101",
+            "AVG": "20.2",
+            "TD": "0",
+            "LONG": "38",
+            "TGTS": "9"
+          }
+        },
+        {
+          "nome": "DJ Moore",
+          "camisa": "2",
+          "stats": {
+            "REC": "8",
+            "YDS": "91",
+            "AVG": "11.4",
+            "TD": "1",
+            "LONG": "20",
+            "TGTS": "10"
+          }
+        },
+        {
+          "nome": "Ty Johnson",
+          "camisa": "26",
+          "stats": {
+            "REC": "7",
+            "YDS": "55",
+            "AVG": "7.9",
+            "TD": "0",
+            "LONG": "17",
+            "TGTS": "8"
+          }
+        },
+        {
+          "nome": "Dawson Knox",
+          "camisa": "88",
+          "stats": {
+            "REC": "2",
+            "YDS": "31",
+            "AVG": "15.5",
+            "TD": "0",
+            "LONG": "23",
+            "TGTS": "3"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Davison Igbinosun",
+          "camisa": "21",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "2",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Cole Bishop",
+          "camisa": "24",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Jalon Kilgore",
+          "camisa": "29",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Damar Hamlin",
+          "camisa": "3",
+          "stats": {
+            "INT": "1",
+            "YDS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Tyler Bass",
+          "camisa": "16",
+          "stats": {
+            "FG": "4/5",
+            "PCT": "80.0",
+            "LONG": "54",
+            "XP": "2/2",
+            "PTS": "14"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "MIA": {
+      "firstDowns": "10",
+      "thirdDownEff": "2-14",
+      "totalYards": "185",
+      "netPassingYards": "86",
+      "rushingYards": "99",
+      "turnovers": "1",
+      "possessionTime": "23:15"
+    },
+    "BUF": {
+      "firstDowns": "25",
+      "thirdDownEff": "9-17",
+      "totalYards": "405",
+      "netPassingYards": "310",
+      "rushingYards": "95",
+      "turnovers": "2",
+      "possessionTime": "36:45"
+    }
+  }
+}

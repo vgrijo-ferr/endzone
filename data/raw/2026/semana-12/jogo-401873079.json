@@ -1,0 +1,504 @@
+{
+  "id": "401873079",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 12,
+  "data_utc": "2026-11-26T01:00Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "SoFi Stadium",
+    "cidade": "Inglewood",
+    "estado": "CA",
+    "publico": 75211
+  },
+  "casa": {
+    "id": "14",
+    "abrev": "LAR",
+    "nome": "Los Angeles Rams",
+    "nome_curto": "Rams",
+    "cor": "#003594",
+    "cor_alt": "#ffd100",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+    "placar": 26,
+    "vencedor": true,
+    "parciais": [
+      6,
+      7,
+      7,
+      6
+    ],
+    "recorde": "7-4"
+  },
+  "visitante": {
+    "id": "9",
+    "abrev": "GB",
+    "nome": "Green Bay Packers",
+    "nome_curto": "Packers",
+    "cor": "#204e32",
+    "cor_alt": "#ffb612",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+    "placar": 13,
+    "vencedor": false,
+    "parciais": [
+      3,
+      10,
+      0,
+      0
+    ],
+    "recorde": "6-5"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "9:55",
+      "time": "LAR",
+      "tipo": "FG",
+      "texto": "Brandon McManus 43 Yd Field Goal",
+      "placar_casa": 3,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 1,
+      "relogio": "3:12",
+      "time": "LAR",
+      "tipo": "FG",
+      "texto": "Brandon McManus 41 Yd Field Goal",
+      "placar_casa": 6,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 1,
+      "relogio": "1:28",
+      "time": "GB",
+      "tipo": "FG",
+      "texto": "Trey Smack 54 Yd Field Goal",
+      "placar_casa": 6,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 2,
+      "relogio": "11:29",
+      "time": "LAR",
+      "tipo": "TD",
+      "texto": "Kyren Williams 7 Yd Rush (Brandon McManus Kick)",
+      "placar_casa": 13,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 2,
+      "relogio": "8:06",
+      "time": "GB",
+      "tipo": "TD",
+      "texto": "Christian Watson 6 Yd pass from Jordan Love (Trey Smack Kick)",
+      "placar_casa": 13,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 2,
+      "relogio": "1:50",
+      "time": "GB",
+      "tipo": "FG",
+      "texto": "Trey Smack 48 Yd Field Goal",
+      "placar_casa": 13,
+      "placar_visitante": 13
+    },
+    {
+      "quarto": 3,
+      "relogio": "6:58",
+      "time": "LAR",
+      "tipo": "TD",
+      "texto": "Blake Corum 1 Yd Rush (Brandon McManus Kick)",
+      "placar_casa": 20,
+      "placar_visitante": 13
+    },
+    {
+      "quarto": 4,
+      "relogio": "6:13",
+      "time": "LAR",
+      "tipo": "FG",
+      "texto": "Brandon McManus 40 Yd Field Goal",
+      "placar_casa": 23,
+      "placar_visitante": 13
+    },
+    {
+      "quarto": 4,
+      "relogio": "0:27",
+      "time": "LAR",
+      "tipo": "FG",
+      "texto": "Brandon McManus 30 Yd Field Goal ",
+      "placar_casa": 26,
+      "placar_visitante": 13
+    }
+  ],
+  "jogadores": {
+    "GB": {
+      "passe": [
+        {
+          "nome": "Jordan Love",
+          "camisa": "10",
+          "stats": {
+            "C/ATT": "17/29",
+            "YDS": "198",
+            "AVG": "6.8",
+            "TD": "1",
+            "INT": "2",
+            "SACKS": "1-9",
+            "QBR": "39.7",
+            "RTG": "62.1"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Savion Williams",
+          "camisa": "83",
+          "stats": {
+            "CAR": "2",
+            "YDS": "18",
+            "AVG": "9.0",
+            "TD": "0",
+            "LONG": "13"
+          }
+        },
+        {
+          "nome": "Kaleb Johnson",
+          "camisa": "26",
+          "stats": {
+            "CAR": "8",
+            "YDS": "13",
+            "AVG": "1.6",
+            "TD": "0",
+            "LONG": "6"
+          }
+        },
+        {
+          "nome": "MarShawn Lloyd",
+          "camisa": "32",
+          "stats": {
+            "CAR": "1",
+            "YDS": "10",
+            "AVG": "10.0",
+            "TD": "0",
+            "LONG": "10"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Christian Watson",
+          "camisa": "9",
+          "stats": {
+            "REC": "4",
+            "YDS": "65",
+            "AVG": "16.3",
+            "TD": "1",
+            "LONG": "32",
+            "TGTS": "4"
+          }
+        },
+        {
+          "nome": "Matthew Golden",
+          "camisa": "0",
+          "stats": {
+            "REC": "1",
+            "YDS": "39",
+            "AVG": "39.0",
+            "TD": "0",
+            "LONG": "39",
+            "TGTS": "5"
+          }
+        },
+        {
+          "nome": "Tucker Kraft",
+          "camisa": "85",
+          "stats": {
+            "REC": "3",
+            "YDS": "24",
+            "AVG": "8.0",
+            "TD": "0",
+            "LONG": "10",
+            "TGTS": "5"
+          }
+        },
+        {
+          "nome": "Chris Brooks",
+          "camisa": "30",
+          "stats": {
+            "REC": "4",
+            "YDS": "22",
+            "AVG": "5.5",
+            "TD": "0",
+            "LONG": "11",
+            "TGTS": "5"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Keisean Nixon",
+          "camisa": "25",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "8",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Evan Williams",
+          "camisa": "33",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "8",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Isaiah McDuffie",
+          "camisa": "58",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Ty'Ron Hopper",
+          "camisa": "59",
+          "stats": {
+            "INT": "1",
+            "YDS": "21",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Trey Smack",
+          "camisa": "28",
+          "stats": {
+            "FG": "2/2",
+            "PCT": "100.0",
+            "LONG": "54",
+            "XP": "1/1",
+            "PTS": "7"
+          }
+        }
+      ]
+    },
+    "LAR": {
+      "passe": [
+        {
+          "nome": "Matthew Stafford",
+          "camisa": "9",
+          "stats": {
+            "C/ATT": "16/23",
+            "YDS": "140",
+            "AVG": "6.1",
+            "TD": "0",
+            "INT": "1",
+            "SACKS": "1-8",
+            "QBR": "54.3",
+            "RTG": "67.3"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Blake Corum",
+          "camisa": "24",
+          "stats": {
+            "CAR": "32",
+            "YDS": "184",
+            "AVG": "5.8",
+            "TD": "1",
+            "LONG": "35"
+          }
+        },
+        {
+          "nome": "Kyren Williams",
+          "camisa": "23",
+          "stats": {
+            "CAR": "12",
+            "YDS": "46",
+            "AVG": "3.8",
+            "TD": "1",
+            "LONG": "10"
+          }
+        },
+        {
+          "nome": "Xavier Smith",
+          "camisa": "14",
+          "stats": {
+            "CAR": "2",
+            "YDS": "11",
+            "AVG": "5.5",
+            "TD": "0",
+            "LONG": "6"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Konata Mumpfield",
+          "camisa": "4",
+          "stats": {
+            "REC": "4",
+            "YDS": "69",
+            "AVG": "17.3",
+            "TD": "0",
+            "LONG": "24",
+            "TGTS": "5"
+          }
+        },
+        {
+          "nome": "Blake Corum",
+          "camisa": "24",
+          "stats": {
+            "REC": "2",
+            "YDS": "21",
+            "AVG": "10.5",
+            "TD": "0",
+            "LONG": "14",
+            "TGTS": "3"
+          }
+        },
+        {
+          "nome": "Kyren Williams",
+          "camisa": "23",
+          "stats": {
+            "REC": "4",
+            "YDS": "19",
+            "AVG": "4.8",
+            "TD": "0",
+            "LONG": "9",
+            "TGTS": "5"
+          }
+        },
+        {
+          "nome": "Tyler Higbee",
+          "camisa": "89",
+          "stats": {
+            "REC": "1",
+            "YDS": "14",
+            "AVG": "14.0",
+            "TD": "0",
+            "LONG": "14",
+            "TGTS": "3"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Omar Speights",
+          "camisa": "48",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Nate Landman",
+          "camisa": "53",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Quentin Lake",
+          "camisa": "37",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "1",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "2",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Jaylen McCollough",
+          "camisa": "2",
+          "stats": {
+            "INT": "1",
+            "YDS": "14",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Emmanuel Forbes Jr.",
+          "camisa": "1",
+          "stats": {
+            "INT": "1",
+            "YDS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Brandon McManus",
+          "camisa": "19",
+          "stats": {
+            "FG": "4/4",
+            "PCT": "100.0",
+            "LONG": "43",
+            "XP": "2/2",
+            "PTS": "14"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "GB": {
+      "firstDowns": "11",
+      "thirdDownEff": "2-8",
+      "totalYards": "244",
+      "netPassingYards": "189",
+      "rushingYards": "55",
+      "turnovers": "3",
+      "possessionTime": "19:20"
+    },
+    "LAR": {
+      "firstDowns": "23",
+      "thirdDownEff": "8-15",
+      "totalYards": "373",
+      "netPassingYards": "132",
+      "rushingYards": "241",
+      "turnovers": "1",
+      "possessionTime": "40:40"
+    }
+  }
+}

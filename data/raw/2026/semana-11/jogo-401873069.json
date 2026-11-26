@@ -1,0 +1,517 @@
+{
+  "id": "401873069",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 11,
+  "data_utc": "2026-11-22T21:25Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "MetLife Stadium",
+    "cidade": "East Rutherford",
+    "estado": "NJ",
+    "publico": 82649
+  },
+  "casa": {
+    "id": "19",
+    "abrev": "NYG",
+    "nome": "New York Giants",
+    "nome_curto": "Giants",
+    "cor": "#003c7f",
+    "cor_alt": "#c9243f",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
+    "placar": 23,
+    "vencedor": true,
+    "parciais": [
+      10,
+      10,
+      0,
+      3
+    ],
+    "recorde": "6-3-1"
+  },
+  "visitante": {
+    "id": "30",
+    "abrev": "JAX",
+    "nome": "Jacksonville Jaguars",
+    "nome_curto": "Jaguars",
+    "cor": "#007487",
+    "cor_alt": "#d7a22a",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
+    "placar": 18,
+    "vencedor": false,
+    "parciais": [
+      3,
+      3,
+      0,
+      12
+    ],
+    "recorde": "7-3"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "11:58",
+      "time": "JAX",
+      "tipo": "FG",
+      "texto": "Cam Little 42 Yd Field Goal",
+      "placar_casa": 0,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 1,
+      "relogio": "6:06",
+      "time": "NYG",
+      "tipo": "FG",
+      "texto": "Dominic Zvada 53 Yd Field Goal",
+      "placar_casa": 3,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 1,
+      "relogio": "2:07",
+      "time": "NYG",
+      "tipo": "TD",
+      "texto": "Jameis Winston 1 Yd Rush (Dominic Zvada Kick)",
+      "placar_casa": 10,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 2,
+      "relogio": "11:23",
+      "time": "JAX",
+      "tipo": "FG",
+      "texto": "Cam Little 35 Yd Field Goal",
+      "placar_casa": 10,
+      "placar_visitante": 6
+    },
+    {
+      "quarto": 2,
+      "relogio": "6:04",
+      "time": "NYG",
+      "tipo": "TD",
+      "texto": "Malik Nabers 8 Yd pass from J.J. McCarthy (Dominic Zvada Kick)",
+      "placar_casa": 17,
+      "placar_visitante": 6
+    },
+    {
+      "quarto": 2,
+      "relogio": "0:11",
+      "time": "NYG",
+      "tipo": "FG",
+      "texto": "Dominic Zvada 54 Yd Field Goal",
+      "placar_casa": 20,
+      "placar_visitante": 6
+    },
+    {
+      "quarto": 4,
+      "relogio": "12:17",
+      "time": "JAX",
+      "tipo": "FG",
+      "texto": "Cam Little 31 Yd Field Goal",
+      "placar_casa": 20,
+      "placar_visitante": 9
+    },
+    {
+      "quarto": 4,
+      "relogio": "10:03",
+      "time": "NYG",
+      "tipo": "FG",
+      "texto": "Dominic Zvada 43 Yd Field Goal",
+      "placar_casa": 23,
+      "placar_visitante": 9
+    },
+    {
+      "quarto": 4,
+      "relogio": "6:39",
+      "time": "JAX",
+      "tipo": "TD",
+      "texto": "Brian Thomas Jr. 18 Yd pass from Trevor Lawrence (Two-Point Pass Conversion Failed)",
+      "placar_casa": 23,
+      "placar_visitante": 15
+    },
+    {
+      "quarto": 4,
+      "relogio": "3:40",
+      "time": "JAX",
+      "tipo": "FG",
+      "texto": "Cam Little 26 Yd Field Goal",
+      "placar_casa": 23,
+      "placar_visitante": 18
+    }
+  ],
+  "jogadores": {
+    "JAX": {
+      "passe": [
+        {
+          "nome": "Trevor Lawrence",
+          "camisa": "16",
+          "stats": {
+            "C/ATT": "25/47",
+            "YDS": "301",
+            "AVG": "6.4",
+            "TD": "1",
+            "INT": "2",
+            "SACKS": "3-24",
+            "QBR": "29.0",
+            "RTG": "62.5"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Bhayshul Tuten",
+          "camisa": "33",
+          "stats": {
+            "CAR": "10",
+            "YDS": "33",
+            "AVG": "3.3",
+            "TD": "0",
+            "LONG": "11"
+          }
+        },
+        {
+          "nome": "Chris Rodriguez Jr.",
+          "camisa": "24",
+          "stats": {
+            "CAR": "4",
+            "YDS": "28",
+            "AVG": "7.0",
+            "TD": "0",
+            "LONG": "21"
+          }
+        },
+        {
+          "nome": "Travis Hunter",
+          "camisa": "12",
+          "stats": {
+            "CAR": "1",
+            "YDS": "9",
+            "AVG": "9.0",
+            "TD": "0",
+            "LONG": "9"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Parker Washington",
+          "camisa": "11",
+          "stats": {
+            "REC": "8",
+            "YDS": "103",
+            "AVG": "12.9",
+            "TD": "0",
+            "LONG": "21",
+            "TGTS": "17"
+          }
+        },
+        {
+          "nome": "Jakobi Meyers",
+          "camisa": "3",
+          "stats": {
+            "REC": "4",
+            "YDS": "85",
+            "AVG": "21.3",
+            "TD": "0",
+            "LONG": "26",
+            "TGTS": "10"
+          }
+        },
+        {
+          "nome": "Josh Cameron",
+          "camisa": "19",
+          "stats": {
+            "REC": "3",
+            "YDS": "44",
+            "AVG": "14.7",
+            "TD": "0",
+            "LONG": "16",
+            "TGTS": "7"
+          }
+        },
+        {
+          "nome": "Bhayshul Tuten",
+          "camisa": "33",
+          "stats": {
+            "REC": "3",
+            "YDS": "20",
+            "AVG": "6.7",
+            "TD": "0",
+            "LONG": "11",
+            "TGTS": "3"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Foyesade Oluokun",
+          "camisa": "23",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Ventrell Miller",
+          "camisa": "51",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "2",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Antonio Johnson",
+          "camisa": "6",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "2",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [],
+      "chutes": [
+        {
+          "nome": "Cam Little",
+          "camisa": "39",
+          "stats": {
+            "FG": "4/4",
+            "PCT": "100.0",
+            "LONG": "42",
+            "XP": "0/0",
+            "PTS": "12"
+          }
+        }
+      ]
+    },
+    "NYG": {
+      "passe": [
+        {
+          "nome": "J.J. McCarthy",
+          "camisa": "18",
+          "stats": {
+            "C/ATT": "18/38",
+            "YDS": "173",
+            "AVG": "4.6",
+            "TD": "1",
+            "INT": "0",
+            "SACKS": "1-12",
+            "QBR": "74.1",
+            "RTG": "69.3"
+          }
+        },
+        {
+          "nome": "Jameis Winston",
+          "camisa": "19",
+          "stats": {
+            "C/ATT": "0/1",
+            "YDS": "0",
+            "AVG": "0.0",
+            "TD": "0",
+            "INT": "0",
+            "SACKS": "0-0",
+            "QBR": "93.2",
+            "RTG": "39.6"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Cam Skattebo",
+          "camisa": "44",
+          "stats": {
+            "CAR": "14",
+            "YDS": "34",
+            "AVG": "2.4",
+            "TD": "0",
+            "LONG": "10"
+          }
+        },
+        {
+          "nome": "J.J. McCarthy",
+          "camisa": "18",
+          "stats": {
+            "CAR": "7",
+            "YDS": "33",
+            "AVG": "4.7",
+            "TD": "0",
+            "LONG": "22"
+          }
+        },
+        {
+          "nome": "Jameis Winston",
+          "camisa": "19",
+          "stats": {
+            "CAR": "3",
+            "YDS": "5",
+            "AVG": "1.7",
+            "TD": "1",
+            "LONG": "3"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Malik Nabers",
+          "camisa": "1",
+          "stats": {
+            "REC": "7",
+            "YDS": "55",
+            "AVG": "7.9",
+            "TD": "1",
+            "LONG": "11",
+            "TGTS": "12"
+          }
+        },
+        {
+          "nome": "Isaiah Likely",
+          "camisa": "9",
+          "stats": {
+            "REC": "1",
+            "YDS": "35",
+            "AVG": "35.0",
+            "TD": "0",
+            "LONG": "35",
+            "TGTS": "3"
+          }
+        },
+        {
+          "nome": "Malachi Fields",
+          "camisa": "88",
+          "stats": {
+            "REC": "2",
+            "YDS": "25",
+            "AVG": "12.5",
+            "TD": "0",
+            "LONG": "19",
+            "TGTS": "6"
+          }
+        },
+        {
+          "nome": "Theo Johnson",
+          "camisa": "84",
+          "stats": {
+            "REC": "1",
+            "YDS": "15",
+            "AVG": "15.0",
+            "TD": "0",
+            "LONG": "15",
+            "TGTS": "1"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Jevon Holland",
+          "camisa": "8",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "6",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Dru Phillips",
+          "camisa": "22",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "3",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Arvell Reese",
+          "camisa": "52",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Deonte Banks",
+          "camisa": "2",
+          "stats": {
+            "INT": "1",
+            "YDS": "19",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Paulson Adebo",
+          "camisa": "21",
+          "stats": {
+            "INT": "1",
+            "YDS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Dominic Zvada",
+          "camisa": "34",
+          "stats": {
+            "FG": "3/4",
+            "PCT": "75.0",
+            "LONG": "54",
+            "XP": "2/2",
+            "PTS": "11"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "JAX": {
+      "firstDowns": "18",
+      "thirdDownEff": "5-15",
+      "totalYards": "354",
+      "netPassingYards": "277",
+      "rushingYards": "77",
+      "turnovers": "2",
+      "possessionTime": "29:41"
+    },
+    "NYG": {
+      "firstDowns": "18",
+      "thirdDownEff": "4-15",
+      "totalYards": "238",
+      "netPassingYards": "161",
+      "rushingYards": "77",
+      "turnovers": "1",
+      "possessionTime": "30:19"
+    }
+  }
+}

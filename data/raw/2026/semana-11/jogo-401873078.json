@@ -1,0 +1,484 @@
+{
+  "id": "401873078",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 11,
+  "data_utc": "2026-11-24T01:15Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Northwest Stadium",
+    "cidade": "Landover",
+    "estado": "MD",
+    "publico": 64101
+  },
+  "casa": {
+    "id": "28",
+    "abrev": "WSH",
+    "nome": "Washington Commanders",
+    "nome_curto": "Commanders",
+    "cor": "#5a1414",
+    "cor_alt": "#ffb612",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
+    "placar": 22,
+    "vencedor": true,
+    "parciais": [
+      0,
+      7,
+      6,
+      9
+    ],
+    "recorde": "4-5-1"
+  },
+  "visitante": {
+    "id": "4",
+    "abrev": "CIN",
+    "nome": "Cincinnati Bengals",
+    "nome_curto": "Bengals",
+    "cor": "#fb4f14",
+    "cor_alt": "#000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+    "placar": 20,
+    "vencedor": false,
+    "parciais": [
+      0,
+      10,
+      7,
+      3
+    ],
+    "recorde": "7-3"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 2,
+      "relogio": "6:17",
+      "time": "CIN",
+      "tipo": "FG",
+      "texto": "Evan McPherson 38 Yd Field Goal",
+      "placar_casa": 0,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 2,
+      "relogio": "1:55",
+      "time": "CIN",
+      "tipo": "TD",
+      "texto": "Tee Higgins 31 Yd pass from Joe Burrow (Evan McPherson Kick)",
+      "placar_casa": 0,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 2,
+      "relogio": "0:12",
+      "time": "WSH",
+      "tipo": "TD",
+      "texto": "Jacory Croskey-Merritt 1 Yd Rush (Drew Stevens Kick)",
+      "placar_casa": 7,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 3,
+      "relogio": "11:47",
+      "time": "WSH",
+      "tipo": "FG",
+      "texto": "Drew Stevens 36 Yd Field Goal",
+      "placar_casa": 10,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 3,
+      "relogio": "7:04",
+      "time": "CIN",
+      "tipo": "TD",
+      "texto": "Colbie Young 4 Yd pass from Joe Burrow (Evan McPherson Kick)",
+      "placar_casa": 10,
+      "placar_visitante": 17
+    },
+    {
+      "quarto": 3,
+      "relogio": "2:36",
+      "time": "WSH",
+      "tipo": "FG",
+      "texto": "Drew Stevens 40 Yd Field Goal ",
+      "placar_casa": 13,
+      "placar_visitante": 17
+    },
+    {
+      "quarto": 4,
+      "relogio": "10:32",
+      "time": "WSH",
+      "tipo": "FG",
+      "texto": "Drew Stevens 25 Yd Field Goal",
+      "placar_casa": 16,
+      "placar_visitante": 17
+    },
+    {
+      "quarto": 4,
+      "relogio": "2:26",
+      "time": "WSH",
+      "tipo": "FG",
+      "texto": "Drew Stevens 41 Yd Field Goal",
+      "placar_casa": 19,
+      "placar_visitante": 17
+    },
+    {
+      "quarto": 4,
+      "relogio": "0:46",
+      "time": "CIN",
+      "tipo": "FG",
+      "texto": "Evan McPherson 56 Yd Field Goal",
+      "placar_casa": 19,
+      "placar_visitante": 20
+    },
+    {
+      "quarto": 4,
+      "relogio": "0:00",
+      "time": "WSH",
+      "tipo": "FG",
+      "texto": "Drew Stevens 26 Yd Field Goal ",
+      "placar_casa": 22,
+      "placar_visitante": 20
+    }
+  ],
+  "jogadores": {
+    "CIN": {
+      "passe": [
+        {
+          "nome": "Joe Burrow",
+          "camisa": "9",
+          "stats": {
+            "C/ATT": "28/40",
+            "YDS": "300",
+            "AVG": "7.5",
+            "TD": "2",
+            "INT": "0",
+            "SACKS": "3-19",
+            "QBR": "56.8",
+            "RTG": "108.3"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Samaje Perine",
+          "camisa": "34",
+          "stats": {
+            "CAR": "6",
+            "YDS": "26",
+            "AVG": "4.3",
+            "TD": "0",
+            "LONG": "11"
+          }
+        },
+        {
+          "nome": "Chase Brown",
+          "camisa": "30",
+          "stats": {
+            "CAR": "6",
+            "YDS": "6",
+            "AVG": "1.0",
+            "TD": "0",
+            "LONG": "3"
+          }
+        },
+        {
+          "nome": "Joe Burrow",
+          "camisa": "9",
+          "stats": {
+            "CAR": "2",
+            "YDS": "-1",
+            "AVG": "-0.5",
+            "TD": "0",
+            "LONG": "0"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Mike Gesicki",
+          "camisa": "88",
+          "stats": {
+            "REC": "5",
+            "YDS": "77",
+            "AVG": "15.4",
+            "TD": "0",
+            "LONG": "32",
+            "TGTS": "6"
+          }
+        },
+        {
+          "nome": "Samaje Perine",
+          "camisa": "34",
+          "stats": {
+            "REC": "4",
+            "YDS": "71",
+            "AVG": "17.8",
+            "TD": "0",
+            "LONG": "44",
+            "TGTS": "4"
+          }
+        },
+        {
+          "nome": "Tee Higgins",
+          "camisa": "5",
+          "stats": {
+            "REC": "2",
+            "YDS": "43",
+            "AVG": "21.5",
+            "TD": "1",
+            "LONG": "31",
+            "TGTS": "3"
+          }
+        },
+        {
+          "nome": "Jack Endries",
+          "camisa": "84",
+          "stats": {
+            "REC": "4",
+            "YDS": "33",
+            "AVG": "8.3",
+            "TD": "0",
+            "LONG": "12",
+            "TGTS": "5"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Barrett Carter",
+          "camisa": "49",
+          "stats": {
+            "TOT": "10",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Demetrius Knight Jr.",
+          "camisa": "44",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Myles Murphy",
+          "camisa": "99",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [],
+      "chutes": [
+        {
+          "nome": "Evan McPherson",
+          "camisa": "2",
+          "stats": {
+            "FG": "2/2",
+            "PCT": "100.0",
+            "LONG": "56",
+            "XP": "2/2",
+            "PTS": "8"
+          }
+        }
+      ]
+    },
+    "WSH": {
+      "passe": [
+        {
+          "nome": "Jayden Daniels",
+          "camisa": "5",
+          "stats": {
+            "C/ATT": "23/35",
+            "YDS": "289",
+            "AVG": "8.3",
+            "TD": "0",
+            "INT": "0",
+            "SACKS": "3-11",
+            "QBR": "58.6",
+            "RTG": "91.2"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Jayden Daniels",
+          "camisa": "5",
+          "stats": {
+            "CAR": "6",
+            "YDS": "55",
+            "AVG": "9.2",
+            "TD": "0",
+            "LONG": "47"
+          }
+        },
+        {
+          "nome": "Jacory Croskey-Merritt",
+          "camisa": "22",
+          "stats": {
+            "CAR": "13",
+            "YDS": "54",
+            "AVG": "4.2",
+            "TD": "1",
+            "LONG": "9"
+          }
+        },
+        {
+          "nome": "Austin Ekeler",
+          "camisa": "30",
+          "stats": {
+            "CAR": "7",
+            "YDS": "41",
+            "AVG": "5.9",
+            "TD": "0",
+            "LONG": "17"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Antonio Williams",
+          "camisa": "14",
+          "stats": {
+            "REC": "9",
+            "YDS": "122",
+            "AVG": "13.6",
+            "TD": "0",
+            "LONG": "42",
+            "TGTS": "11"
+          }
+        },
+        {
+          "nome": "Chig Okonkwo",
+          "camisa": "85",
+          "stats": {
+            "REC": "4",
+            "YDS": "66",
+            "AVG": "16.5",
+            "TD": "0",
+            "LONG": "32",
+            "TGTS": "5"
+          }
+        },
+        {
+          "nome": "Stefon Diggs",
+          "camisa": "3",
+          "stats": {
+            "REC": "4",
+            "YDS": "45",
+            "AVG": "11.3",
+            "TD": "0",
+            "LONG": "29",
+            "TGTS": "6"
+          }
+        },
+        {
+          "nome": "Treylon Burks",
+          "camisa": "13",
+          "stats": {
+            "REC": "2",
+            "YDS": "30",
+            "AVG": "15.0",
+            "TD": "0",
+            "LONG": "17",
+            "TGTS": "3"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Frankie Luvu",
+          "camisa": "4",
+          "stats": {
+            "TOT": "12",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Jeremy Reaves",
+          "camisa": "39",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Trey Amos",
+          "camisa": "23",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [],
+      "chutes": [
+        {
+          "nome": "Drew Stevens",
+          "camisa": "19",
+          "stats": {
+            "FG": "5/5",
+            "PCT": "100.0",
+            "LONG": "41",
+            "XP": "1/1",
+            "PTS": "16"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "CIN": {
+      "firstDowns": "17",
+      "thirdDownEff": "4-12",
+      "totalYards": "312",
+      "netPassingYards": "281",
+      "rushingYards": "31",
+      "turnovers": "0",
+      "possessionTime": "28:29"
+    },
+    "WSH": {
+      "firstDowns": "23",
+      "thirdDownEff": "2-10",
+      "totalYards": "428",
+      "netPassingYards": "278",
+      "rushingYards": "150",
+      "turnovers": "0",
+      "possessionTime": "31:31"
+    }
+  }
+}

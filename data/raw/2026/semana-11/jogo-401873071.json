@@ -1,0 +1,500 @@
+{
+  "id": "401873071",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 11,
+  "data_utc": "2026-11-22T18:00Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Soldier Field",
+    "cidade": "Chicago",
+    "estado": "IL",
+    "publico": 59911
+  },
+  "casa": {
+    "id": "3",
+    "abrev": "CHI",
+    "nome": "Chicago Bears",
+    "nome_curto": "Bears",
+    "cor": "#0b1c3a",
+    "cor_alt": "#e64100",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+    "placar": 21,
+    "vencedor": true,
+    "parciais": [
+      3,
+      13,
+      3,
+      2
+    ],
+    "recorde": "8-2"
+  },
+  "visitante": {
+    "id": "18",
+    "abrev": "NO",
+    "nome": "New Orleans Saints",
+    "nome_curto": "Saints",
+    "cor": "#d3bc8d",
+    "cor_alt": "#000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
+    "placar": 13,
+    "vencedor": false,
+    "parciais": [
+      0,
+      10,
+      0,
+      3
+    ],
+    "recorde": "3-7"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "10:43",
+      "time": "CHI",
+      "tipo": "FG",
+      "texto": "Cairo Santos 41 Yd Field Goal",
+      "placar_casa": 3,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 2,
+      "relogio": "11:34",
+      "time": "CHI",
+      "tipo": "TD",
+      "texto": "D'Andre Swift 3 Yd pass from Caleb Williams (Cairo Santos Kick)",
+      "placar_casa": 10,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 2,
+      "relogio": "7:21",
+      "time": "CHI",
+      "tipo": "TD",
+      "texto": "Colston Loveland 15 Yd pass from Caleb Williams (Cairo Santos PAT Failed)",
+      "placar_casa": 16,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 2,
+      "relogio": "3:34",
+      "time": "NO",
+      "tipo": "TD",
+      "texto": "Alvin Kamara 1 Yd pass from Tyler Shough (Charlie Smyth Kick)",
+      "placar_casa": 16,
+      "placar_visitante": 7
+    },
+    {
+      "quarto": 2,
+      "relogio": "0:00",
+      "time": "NO",
+      "tipo": "FG",
+      "texto": "Charlie Smyth 56 Yd Field Goal ",
+      "placar_casa": 16,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 3,
+      "relogio": "7:16",
+      "time": "CHI",
+      "tipo": "FG",
+      "texto": "Cairo Santos 35 Yd Field Goal ",
+      "placar_casa": 19,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 4,
+      "relogio": "12:55",
+      "time": "CHI",
+      "tipo": "SF",
+      "texto": "Tyler Shough Sacked by Montez Sweat For 7 Yd Loss for Safety",
+      "placar_casa": 21,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 4,
+      "relogio": "1:10",
+      "time": "NO",
+      "tipo": "FG",
+      "texto": "Charlie Smyth 51 Yd Field Goal",
+      "placar_casa": 21,
+      "placar_visitante": 13
+    }
+  ],
+  "jogadores": {
+    "NO": {
+      "passe": [
+        {
+          "nome": "Tyler Shough",
+          "camisa": "6",
+          "stats": {
+            "C/ATT": "25/42",
+            "YDS": "222",
+            "AVG": "5.3",
+            "TD": "1",
+            "INT": "1",
+            "SACKS": "6-35",
+            "QBR": "64.5",
+            "RTG": "71.7"
+          }
+        },
+        {
+          "nome": "Jordyn Tyson",
+          "camisa": "0",
+          "stats": {
+            "C/ATT": "0/1",
+            "YDS": "0",
+            "AVG": "0.0",
+            "TD": "0",
+            "INT": "0",
+            "SACKS": "0-0",
+            "QBR": "15.8",
+            "RTG": "39.6"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Travis Etienne Jr.",
+          "camisa": "3",
+          "stats": {
+            "CAR": "14",
+            "YDS": "76",
+            "AVG": "5.4",
+            "TD": "0",
+            "LONG": "46"
+          }
+        },
+        {
+          "nome": "Tyler Shough",
+          "camisa": "6",
+          "stats": {
+            "CAR": "3",
+            "YDS": "34",
+            "AVG": "11.3",
+            "TD": "0",
+            "LONG": "30"
+          }
+        },
+        {
+          "nome": "CJ Donaldson",
+          "camisa": "43",
+          "stats": {
+            "CAR": "1",
+            "YDS": "5",
+            "AVG": "5.0",
+            "TD": "0",
+            "LONG": "5"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Chris Olave",
+          "camisa": "12",
+          "stats": {
+            "REC": "9",
+            "YDS": "102",
+            "AVG": "11.3",
+            "TD": "0",
+            "LONG": "24",
+            "TGTS": "15"
+          }
+        },
+        {
+          "nome": "Devaughn Vele",
+          "camisa": "14",
+          "stats": {
+            "REC": "7",
+            "YDS": "76",
+            "AVG": "10.9",
+            "TD": "0",
+            "LONG": "19",
+            "TGTS": "7"
+          }
+        },
+        {
+          "nome": "Noah Fant",
+          "camisa": "87",
+          "stats": {
+            "REC": "2",
+            "YDS": "19",
+            "AVG": "9.5",
+            "TD": "0",
+            "LONG": "14",
+            "TGTS": "5"
+          }
+        },
+        {
+          "nome": "CJ Donaldson",
+          "camisa": "43",
+          "stats": {
+            "REC": "4",
+            "YDS": "12",
+            "AVG": "3.0",
+            "TD": "0",
+            "LONG": "5",
+            "TGTS": "4"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Danny Stutsman",
+          "camisa": "28",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Jonas Sanker",
+          "camisa": "7",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "4",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Kool-Aid McKinstry",
+          "camisa": "1",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Danny Stutsman",
+          "camisa": "28",
+          "stats": {
+            "INT": "1",
+            "YDS": "1",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Charlie Smyth",
+          "camisa": "39",
+          "stats": {
+            "FG": "2/3",
+            "PCT": "66.7",
+            "LONG": "56",
+            "XP": "1/1",
+            "PTS": "7"
+          }
+        }
+      ]
+    },
+    "CHI": {
+      "passe": [
+        {
+          "nome": "Caleb Williams",
+          "camisa": "18",
+          "stats": {
+            "C/ATT": "15/23",
+            "YDS": "181",
+            "AVG": "7.9",
+            "TD": "2",
+            "INT": "1",
+            "SACKS": "2-16",
+            "QBR": "40.9",
+            "RTG": "100.1"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "D'Andre Swift",
+          "camisa": "4",
+          "stats": {
+            "CAR": "13",
+            "YDS": "51",
+            "AVG": "3.9",
+            "TD": "0",
+            "LONG": "13"
+          }
+        },
+        {
+          "nome": "Salvon Ahmed",
+          "camisa": "36",
+          "stats": {
+            "CAR": "6",
+            "YDS": "33",
+            "AVG": "5.5",
+            "TD": "0",
+            "LONG": "19"
+          }
+        },
+        {
+          "nome": "Zavion Thomas",
+          "camisa": "13",
+          "stats": {
+            "CAR": "1",
+            "YDS": "30",
+            "AVG": "30.0",
+            "TD": "0",
+            "LONG": "30"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Zavion Thomas",
+          "camisa": "13",
+          "stats": {
+            "REC": "2",
+            "YDS": "56",
+            "AVG": "28.0",
+            "TD": "0",
+            "LONG": "40",
+            "TGTS": "3"
+          }
+        },
+        {
+          "nome": "Rome Odunze",
+          "camisa": "15",
+          "stats": {
+            "REC": "4",
+            "YDS": "45",
+            "AVG": "11.3",
+            "TD": "0",
+            "LONG": "19",
+            "TGTS": "4"
+          }
+        },
+        {
+          "nome": "Colston Loveland",
+          "camisa": "84",
+          "stats": {
+            "REC": "3",
+            "YDS": "29",
+            "AVG": "9.7",
+            "TD": "1",
+            "LONG": "15",
+            "TGTS": "3"
+          }
+        },
+        {
+          "nome": "Sam Roush",
+          "camisa": "87",
+          "stats": {
+            "REC": "1",
+            "YDS": "19",
+            "AVG": "19.0",
+            "TD": "0",
+            "LONG": "19",
+            "TGTS": "1"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Devin Bush",
+          "camisa": "12",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Jaylon Johnson",
+          "camisa": "1",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "7",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Cam Lewis",
+          "camisa": "21",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "5",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Dillon Thieneman",
+          "camisa": "31",
+          "stats": {
+            "INT": "1",
+            "YDS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Cairo Santos",
+          "camisa": "8",
+          "stats": {
+            "FG": "2/2",
+            "PCT": "100.0",
+            "LONG": "41",
+            "XP": "1/2",
+            "PTS": "7"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "NO": {
+      "firstDowns": "17",
+      "thirdDownEff": "8-17",
+      "totalYards": "307",
+      "netPassingYards": "187",
+      "rushingYards": "120",
+      "turnovers": "2",
+      "possessionTime": "29:32"
+    },
+    "CHI": {
+      "firstDowns": "18",
+      "thirdDownEff": "5-12",
+      "totalYards": "311",
+      "netPassingYards": "165",
+      "rushingYards": "146",
+      "turnovers": "2",
+      "possessionTime": "30:28"
+    }
+  }
+}

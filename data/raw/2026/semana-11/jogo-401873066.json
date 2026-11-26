@@ -1,0 +1,482 @@
+{
+  "id": "401873066",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 11,
+  "data_utc": "2026-11-20T01:15Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Reliant Stadium",
+    "cidade": "Houston",
+    "estado": "TX",
+    "publico": 70942
+  },
+  "casa": {
+    "id": "34",
+    "abrev": "HOU",
+    "nome": "Houston Texans",
+    "nome_curto": "Texans",
+    "cor": "#021018",
+    "cor_alt": "#eb0028",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+    "placar": 26,
+    "vencedor": true,
+    "parciais": [
+      7,
+      10,
+      9,
+      0
+    ],
+    "recorde": "4-6"
+  },
+  "visitante": {
+    "id": "11",
+    "abrev": "IND",
+    "nome": "Indianapolis Colts",
+    "nome_curto": "Colts",
+    "cor": "#003b75",
+    "cor_alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
+    "placar": 3,
+    "vencedor": false,
+    "parciais": [
+      3,
+      0,
+      0,
+      0
+    ],
+    "recorde": "3-8"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "10:43",
+      "time": "IND",
+      "tipo": "FG",
+      "texto": "Spencer Shrader 34 Yd Field Goal ",
+      "placar_casa": 0,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 1,
+      "relogio": "2:14",
+      "time": "HOU",
+      "tipo": "TD",
+      "texto": "Nico Collins 42 Yd pass from C.J. Stroud (Ka'imi Fairbairn Kick)",
+      "placar_casa": 7,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 2,
+      "relogio": "7:38",
+      "time": "HOU",
+      "tipo": "TD",
+      "texto": "Kayshon Boutte 24 Yd pass from C.J. Stroud (Ka'imi Fairbairn Kick)",
+      "placar_casa": 14,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 2,
+      "relogio": "0:15",
+      "time": "HOU",
+      "tipo": "FG",
+      "texto": "Ka'imi Fairbairn 27 Yd Field Goal",
+      "placar_casa": 17,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 3,
+      "relogio": "10:22",
+      "time": "HOU",
+      "tipo": "SF",
+      "texto": "Daniel Jones Sacked by Will Anderson Jr. For 7 Yd Loss for Safety",
+      "placar_casa": 19,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 3,
+      "relogio": "4:19",
+      "time": "HOU",
+      "tipo": "TD",
+      "texto": "Marlin Klein 13 Yd pass from C.J. Stroud (Ka'imi Fairbairn Kick)",
+      "placar_casa": 26,
+      "placar_visitante": 3
+    }
+  ],
+  "jogadores": {
+    "IND": {
+      "passe": [
+        {
+          "nome": "Daniel Jones",
+          "camisa": "17",
+          "stats": {
+            "C/ATT": "12/27",
+            "YDS": "144",
+            "AVG": "5.3",
+            "TD": "0",
+            "INT": "1",
+            "SACKS": "2-15",
+            "QBR": "14.0",
+            "RTG": "45.9"
+          }
+        },
+        {
+          "nome": "Anthony Richardson Sr.",
+          "camisa": "5",
+          "stats": {
+            "C/ATT": "0/2",
+            "YDS": "0",
+            "AVG": "0.0",
+            "TD": "0",
+            "INT": "0",
+            "SACKS": "0-0",
+            "QBR": "4.3",
+            "RTG": "39.6"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Jonathan Taylor",
+          "camisa": "28",
+          "stats": {
+            "CAR": "11",
+            "YDS": "21",
+            "AVG": "1.9",
+            "TD": "0",
+            "LONG": "6"
+          }
+        },
+        {
+          "nome": "Seth McGowan",
+          "camisa": "20",
+          "stats": {
+            "CAR": "3",
+            "YDS": "7",
+            "AVG": "2.3",
+            "TD": "0",
+            "LONG": "8"
+          }
+        },
+        {
+          "nome": "DJ Giddens",
+          "camisa": "21",
+          "stats": {
+            "CAR": "1",
+            "YDS": "5",
+            "AVG": "5.0",
+            "TD": "0",
+            "LONG": "5"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Anthony Gould",
+          "camisa": "6",
+          "stats": {
+            "REC": "2",
+            "YDS": "48",
+            "AVG": "24.0",
+            "TD": "0",
+            "LONG": "31",
+            "TGTS": "3"
+          }
+        },
+        {
+          "nome": "Ashton Dulin",
+          "camisa": "16",
+          "stats": {
+            "REC": "2",
+            "YDS": "30",
+            "AVG": "15.0",
+            "TD": "0",
+            "LONG": "25",
+            "TGTS": "4"
+          }
+        },
+        {
+          "nome": "Quez Watkins",
+          "camisa": "9",
+          "stats": {
+            "REC": "1",
+            "YDS": "26",
+            "AVG": "26.0",
+            "TD": "0",
+            "LONG": "26",
+            "TGTS": "3"
+          }
+        },
+        {
+          "nome": "Tyler Warren",
+          "camisa": "84",
+          "stats": {
+            "REC": "1",
+            "YDS": "22",
+            "AVG": "22.0",
+            "TD": "0",
+            "LONG": "22",
+            "TGTS": "5"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "CJ Allen",
+          "camisa": "53",
+          "stats": {
+            "TOT": "16",
+            "SOLO": "7",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "A.J. Haulcy",
+          "camisa": "25",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Adetomiwa Adebawore",
+          "camisa": "95",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "4",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "A.J. Haulcy",
+          "camisa": "25",
+          "stats": {
+            "INT": "1",
+            "YDS": "2",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Spencer Shrader",
+          "camisa": "3",
+          "stats": {
+            "FG": "1/3",
+            "PCT": "33.3",
+            "LONG": "34",
+            "XP": "0/0",
+            "PTS": "3"
+          }
+        }
+      ]
+    },
+    "HOU": {
+      "passe": [
+        {
+          "nome": "C.J. Stroud",
+          "camisa": "7",
+          "stats": {
+            "C/ATT": "21/27",
+            "YDS": "194",
+            "AVG": "7.2",
+            "TD": "3",
+            "INT": "1",
+            "SACKS": "1-7",
+            "QBR": "79.8",
+            "RTG": "118.2"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "David Montgomery",
+          "camisa": "32",
+          "stats": {
+            "CAR": "26",
+            "YDS": "107",
+            "AVG": "4.1",
+            "TD": "0",
+            "LONG": "15"
+          }
+        },
+        {
+          "nome": "Emari Demercado",
+          "camisa": "21",
+          "stats": {
+            "CAR": "5",
+            "YDS": "33",
+            "AVG": "6.6",
+            "TD": "0",
+            "LONG": "10"
+          }
+        },
+        {
+          "nome": "C.J. Stroud",
+          "camisa": "7",
+          "stats": {
+            "CAR": "6",
+            "YDS": "27",
+            "AVG": "4.5",
+            "TD": "0",
+            "LONG": "26"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Nico Collins",
+          "camisa": "12",
+          "stats": {
+            "REC": "3",
+            "YDS": "58",
+            "AVG": "19.3",
+            "TD": "1",
+            "LONG": "42",
+            "TGTS": "5"
+          }
+        },
+        {
+          "nome": "Kayshon Boutte",
+          "camisa": "14",
+          "stats": {
+            "REC": "2",
+            "YDS": "40",
+            "AVG": "20.0",
+            "TD": "1",
+            "LONG": "24",
+            "TGTS": "2"
+          }
+        },
+        {
+          "nome": "Tank Dell",
+          "camisa": "1",
+          "stats": {
+            "REC": "3",
+            "YDS": "27",
+            "AVG": "9.0",
+            "TD": "0",
+            "LONG": "10",
+            "TGTS": "4"
+          }
+        },
+        {
+          "nome": "Marlin Klein",
+          "camisa": "83",
+          "stats": {
+            "REC": "4",
+            "YDS": "24",
+            "AVG": "6.0",
+            "TD": "1",
+            "LONG": "13",
+            "TGTS": "4"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Henry To'oTo'o",
+          "camisa": "39",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Tommy Togiai",
+          "camisa": "72",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "1",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Will Anderson Jr.",
+          "camisa": "51",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "2",
+            "SACKS": "1",
+            "TFL": "2",
+            "PD": "0",
+            "QB HTS": "4",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Kamari Lassiter",
+          "camisa": "3",
+          "stats": {
+            "INT": "1",
+            "YDS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Ka'imi Fairbairn",
+          "camisa": "15",
+          "stats": {
+            "FG": "1/1",
+            "PCT": "100.0",
+            "LONG": "27",
+            "XP": "3/3",
+            "PTS": "6"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "IND": {
+      "firstDowns": "8",
+      "thirdDownEff": "1-11",
+      "totalYards": "167",
+      "netPassingYards": "129",
+      "rushingYards": "38",
+      "turnovers": "1",
+      "possessionTime": "22:14"
+    },
+    "HOU": {
+      "firstDowns": "21",
+      "thirdDownEff": "8-14",
+      "totalYards": "354",
+      "netPassingYards": "187",
+      "rushingYards": "167",
+      "turnovers": "1",
+      "possessionTime": "37:46"
+    }
+  }
+}

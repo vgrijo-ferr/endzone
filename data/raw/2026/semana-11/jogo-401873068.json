@@ -1,0 +1,522 @@
+{
+  "id": "401873068",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 11,
+  "data_utc": "2026-11-22T18:00Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Bank of America Stadium",
+    "cidade": "Charlotte",
+    "estado": "NC",
+    "publico": 72778
+  },
+  "casa": {
+    "id": "29",
+    "abrev": "CAR",
+    "nome": "Carolina Panthers",
+    "nome_curto": "Panthers",
+    "cor": "#0085ca",
+    "cor_alt": "#000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
+    "placar": 35,
+    "vencedor": true,
+    "parciais": [
+      7,
+      15,
+      10,
+      3
+    ],
+    "recorde": "5-5"
+  },
+  "visitante": {
+    "id": "33",
+    "abrev": "BAL",
+    "nome": "Baltimore Ravens",
+    "nome_curto": "Ravens",
+    "cor": "#29126f",
+    "cor_alt": "#000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
+    "placar": 33,
+    "vencedor": false,
+    "parciais": [
+      12,
+      14,
+      0,
+      7
+    ],
+    "recorde": "4-7"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "12:22",
+      "time": "BAL",
+      "tipo": "SF",
+      "texto": "Bryce Young Sacked by Mike Green For 8 Yd Loss for Safety",
+      "placar_casa": 0,
+      "placar_visitante": 2
+    },
+    {
+      "quarto": 1,
+      "relogio": "11:21",
+      "time": "BAL",
+      "tipo": "TD",
+      "texto": "Rashod Bateman 52 Yd pass from Jacoby Brissett (Riley Patterson Kick)",
+      "placar_casa": 0,
+      "placar_visitante": 9
+    },
+    {
+      "quarto": 1,
+      "relogio": "2:48",
+      "time": "BAL",
+      "tipo": "FG",
+      "texto": "Riley Patterson 28 Yd Field Goal",
+      "placar_casa": 0,
+      "placar_visitante": 12
+    },
+    {
+      "quarto": 1,
+      "relogio": "0:01",
+      "time": "CAR",
+      "tipo": "TD",
+      "texto": "Mitchell Evans 23 Yd pass from Bryce Young (Ryan Fitzgerald Kick)",
+      "placar_casa": 7,
+      "placar_visitante": 12
+    },
+    {
+      "quarto": 2,
+      "relogio": "10:01",
+      "time": "CAR",
+      "tipo": "TD",
+      "texto": "Chuba Hubbard 18 Yd Rush (Ryan Fitzgerald Kick)",
+      "placar_casa": 14,
+      "placar_visitante": 12
+    },
+    {
+      "quarto": 2,
+      "relogio": "9:49",
+      "time": "BAL",
+      "tipo": "TD",
+      "texto": "Devontez Walker 86 Yd Kickoff Return (Riley Patterson Kick)",
+      "placar_casa": 14,
+      "placar_visitante": 19
+    },
+    {
+      "quarto": 2,
+      "relogio": "5:06",
+      "time": "CAR",
+      "tipo": "TD",
+      "texto": "Tetairoa McMillan 7 Yd pass from Bryce Young (Chuba Hubbard Run for Two-Point Conversion)",
+      "placar_casa": 22,
+      "placar_visitante": 19
+    },
+    {
+      "quarto": 2,
+      "relogio": "2:22",
+      "time": "BAL",
+      "tipo": "TD",
+      "texto": "Justice Hill 19 Yd Rush (Riley Patterson Kick)",
+      "placar_casa": 22,
+      "placar_visitante": 26
+    },
+    {
+      "quarto": 3,
+      "relogio": "11:01",
+      "time": "CAR",
+      "tipo": "TD",
+      "texto": "Chuba Hubbard 1 Yd Rush (Ryan Fitzgerald Kick)",
+      "placar_casa": 29,
+      "placar_visitante": 26
+    },
+    {
+      "quarto": 3,
+      "relogio": "0:31",
+      "time": "CAR",
+      "tipo": "FG",
+      "texto": "Ryan Fitzgerald 33 Yd Field Goal",
+      "placar_casa": 32,
+      "placar_visitante": 26
+    },
+    {
+      "quarto": 4,
+      "relogio": "6:32",
+      "time": "BAL",
+      "tipo": "TD",
+      "texto": "Derrick Henry 15 Yd Rush (Riley Patterson Kick)",
+      "placar_casa": 32,
+      "placar_visitante": 33
+    },
+    {
+      "quarto": 4,
+      "relogio": "1:44",
+      "time": "CAR",
+      "tipo": "FG",
+      "texto": "Ryan Fitzgerald 37 Yd Field Goal",
+      "placar_casa": 35,
+      "placar_visitante": 33
+    }
+  ],
+  "jogadores": {
+    "BAL": {
+      "passe": [
+        {
+          "nome": "Jacoby Brissett",
+          "camisa": "11",
+          "stats": {
+            "C/ATT": "24/37",
+            "YDS": "276",
+            "AVG": "7.5",
+            "TD": "1",
+            "INT": "1",
+            "SACKS": "2-12",
+            "QBR": "62.4",
+            "RTG": "85.0"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Derrick Henry",
+          "camisa": "22",
+          "stats": {
+            "CAR": "13",
+            "YDS": "94",
+            "AVG": "7.2",
+            "TD": "1",
+            "LONG": "19"
+          }
+        },
+        {
+          "nome": "Justice Hill",
+          "camisa": "43",
+          "stats": {
+            "CAR": "6",
+            "YDS": "69",
+            "AVG": "11.5",
+            "TD": "1",
+            "LONG": "36"
+          }
+        },
+        {
+          "nome": "Jacoby Brissett",
+          "camisa": "11",
+          "stats": {
+            "CAR": "2",
+            "YDS": "7",
+            "AVG": "3.5",
+            "TD": "0",
+            "LONG": "6"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Zay Flowers",
+          "camisa": "4",
+          "stats": {
+            "REC": "8",
+            "YDS": "97",
+            "AVG": "12.1",
+            "TD": "0",
+            "LONG": "26",
+            "TGTS": "11"
+          }
+        },
+        {
+          "nome": "Rashod Bateman",
+          "camisa": "7",
+          "stats": {
+            "REC": "2",
+            "YDS": "67",
+            "AVG": "33.5",
+            "TD": "1",
+            "LONG": "52",
+            "TGTS": "6"
+          }
+        },
+        {
+          "nome": "Devontez Walker",
+          "camisa": "81",
+          "stats": {
+            "REC": "1",
+            "YDS": "34",
+            "AVG": "34.0",
+            "TD": "0",
+            "LONG": "34",
+            "TGTS": "1"
+          }
+        },
+        {
+          "nome": "Justice Hill",
+          "camisa": "43",
+          "stats": {
+            "REC": "4",
+            "YDS": "27",
+            "AVG": "6.8",
+            "TD": "0",
+            "LONG": "9",
+            "TGTS": "5"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Trenton Simpson",
+          "camisa": "32",
+          "stats": {
+            "TOT": "10",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Roquan Smith",
+          "camisa": "0",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Travis Jones",
+          "camisa": "98",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "5",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "T.J. Tampa",
+          "camisa": "27",
+          "stats": {
+            "INT": "1",
+            "YDS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Riley Patterson",
+          "camisa": "35",
+          "stats": {
+            "FG": "1/1",
+            "PCT": "100.0",
+            "LONG": "28",
+            "XP": "4/4",
+            "PTS": "6"
+          }
+        }
+      ]
+    },
+    "CAR": {
+      "passe": [
+        {
+          "nome": "Bryce Young",
+          "camisa": "9",
+          "stats": {
+            "C/ATT": "22/30",
+            "YDS": "254",
+            "AVG": "8.5",
+            "TD": "2",
+            "INT": "1",
+            "SACKS": "3-23",
+            "QBR": "58.6",
+            "RTG": "106.8"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Chuba Hubbard",
+          "camisa": "30",
+          "stats": {
+            "CAR": "27",
+            "YDS": "120",
+            "AVG": "4.4",
+            "TD": "2",
+            "LONG": "26"
+          }
+        },
+        {
+          "nome": "Trevor Etienne",
+          "camisa": "23",
+          "stats": {
+            "CAR": "6",
+            "YDS": "29",
+            "AVG": "4.8",
+            "TD": "0",
+            "LONG": "19"
+          }
+        },
+        {
+          "nome": "Bryce Young",
+          "camisa": "9",
+          "stats": {
+            "CAR": "2",
+            "YDS": "-2",
+            "AVG": "-1.0",
+            "TD": "0",
+            "LONG": "-1"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Tetairoa McMillan",
+          "camisa": "4",
+          "stats": {
+            "REC": "6",
+            "YDS": "71",
+            "AVG": "11.8",
+            "TD": "1",
+            "LONG": "29",
+            "TGTS": "9"
+          }
+        },
+        {
+          "nome": "Jalen Coker",
+          "camisa": "18",
+          "stats": {
+            "REC": "4",
+            "YDS": "47",
+            "AVG": "11.8",
+            "TD": "0",
+            "LONG": "35",
+            "TGTS": "7"
+          }
+        },
+        {
+          "nome": "Mitchell Evans",
+          "camisa": "84",
+          "stats": {
+            "REC": "5",
+            "YDS": "44",
+            "AVG": "8.8",
+            "TD": "1",
+            "LONG": "23",
+            "TGTS": "5"
+          }
+        },
+        {
+          "nome": "Darren Waller",
+          "camisa": "88",
+          "stats": {
+            "REC": "3",
+            "YDS": "42",
+            "AVG": "14.0",
+            "TD": "0",
+            "LONG": "27",
+            "TGTS": "3"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Tyrel Dodson",
+          "camisa": "33",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Zakee Wheatley",
+          "camisa": "20",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Tre'von Moehrig",
+          "camisa": "7",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Tyrel Dodson",
+          "camisa": "33",
+          "stats": {
+            "INT": "1",
+            "YDS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Ryan Fitzgerald",
+          "camisa": "10",
+          "stats": {
+            "FG": "2/2",
+            "PCT": "100.0",
+            "LONG": "37",
+            "XP": "3/3",
+            "PTS": "10"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "BAL": {
+      "firstDowns": "23",
+      "thirdDownEff": "4-10",
+      "totalYards": "421",
+      "netPassingYards": "264",
+      "rushingYards": "157",
+      "turnovers": "4",
+      "possessionTime": "28:08"
+    },
+    "CAR": {
+      "firstDowns": "23",
+      "thirdDownEff": "5-13",
+      "totalYards": "378",
+      "netPassingYards": "231",
+      "rushingYards": "147",
+      "turnovers": "1",
+      "possessionTime": "31:52"
+    }
+  }
+}

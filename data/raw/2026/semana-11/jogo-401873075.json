@@ -1,0 +1,504 @@
+{
+  "id": "401873075",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 11,
+  "data_utc": "2026-11-22T21:25Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Empower Field at Mile High",
+    "cidade": "Denver",
+    "estado": "CO",
+    "publico": 76827
+  },
+  "casa": {
+    "id": "7",
+    "abrev": "DEN",
+    "nome": "Denver Broncos",
+    "nome_curto": "Broncos",
+    "cor": "#0a2343",
+    "cor_alt": "#fc4c02",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
+    "placar": 38,
+    "vencedor": true,
+    "parciais": [
+      3,
+      14,
+      7,
+      14
+    ],
+    "recorde": "8-2"
+  },
+  "visitante": {
+    "id": "13",
+    "abrev": "LV",
+    "nome": "Las Vegas Raiders",
+    "nome_curto": "Raiders",
+    "cor": "#000000",
+    "cor_alt": "#a5acaf",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
+    "placar": 24,
+    "vencedor": false,
+    "parciais": [
+      0,
+      10,
+      7,
+      7
+    ],
+    "recorde": "4-7"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "8:43",
+      "time": "DEN",
+      "tipo": "FG",
+      "texto": "Wil Lutz 38 Yd Field Goal",
+      "placar_casa": 3,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 2,
+      "relogio": "14:50",
+      "time": "DEN",
+      "tipo": "TD",
+      "texto": "Adam Trautman 1 Yd pass from Bo Nix (Wil Lutz Kick)",
+      "placar_casa": 10,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 2,
+      "relogio": "10:35",
+      "time": "DEN",
+      "tipo": "TD",
+      "texto": "Jonah Coleman 1 Yd Rush (Wil Lutz Kick)",
+      "placar_casa": 17,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 2,
+      "relogio": "6:43",
+      "time": "LV",
+      "tipo": "FG",
+      "texto": "Matt Gay 28 Yd Field Goal ",
+      "placar_casa": 17,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 2,
+      "relogio": "2:45",
+      "time": "LV",
+      "tipo": "TD",
+      "texto": "Ashton Jeanty 68 Yd pass from Fernando Mendoza (Matt Gay Kick)",
+      "placar_casa": 17,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 3,
+      "relogio": "5:13",
+      "time": "LV",
+      "tipo": "TD",
+      "texto": "Ian Thomas 19 Yd pass from Fernando Mendoza (Matt Gay Kick)",
+      "placar_casa": 17,
+      "placar_visitante": 17
+    },
+    {
+      "quarto": 3,
+      "relogio": "0:20",
+      "time": "DEN",
+      "tipo": "TD",
+      "texto": "Jonah Coleman 4 Yd Rush (Wil Lutz Kick)",
+      "placar_casa": 24,
+      "placar_visitante": 17
+    },
+    {
+      "quarto": 4,
+      "relogio": "9:21",
+      "time": "DEN",
+      "tipo": "TD",
+      "texto": "Jonah Coleman 7 Yd Rush (Wil Lutz Kick)",
+      "placar_casa": 31,
+      "placar_visitante": 17
+    },
+    {
+      "quarto": 4,
+      "relogio": "4:29",
+      "time": "LV",
+      "tipo": "TD",
+      "texto": "Jack Bech 7 Yd pass from Fernando Mendoza (Matt Gay Kick)",
+      "placar_casa": 31,
+      "placar_visitante": 24
+    },
+    {
+      "quarto": 4,
+      "relogio": "1:52",
+      "time": "DEN",
+      "tipo": "TD",
+      "texto": "Ja'Quan McMillian 35 Yd Interception Return (Wil Lutz Kick)",
+      "placar_casa": 38,
+      "placar_visitante": 24
+    }
+  ],
+  "jogadores": {
+    "LV": {
+      "passe": [
+        {
+          "nome": "Fernando Mendoza",
+          "camisa": "15",
+          "stats": {
+            "C/ATT": "18/37",
+            "YDS": "267",
+            "AVG": "7.2",
+            "TD": "3",
+            "INT": "1",
+            "SACKS": "5-40",
+            "QBR": "43.2",
+            "RTG": "88.5"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Ashton Jeanty",
+          "camisa": "2",
+          "stats": {
+            "CAR": "11",
+            "YDS": "79",
+            "AVG": "7.2",
+            "TD": "0",
+            "LONG": "46"
+          }
+        },
+        {
+          "nome": "Mike Washington Jr.",
+          "camisa": "4",
+          "stats": {
+            "CAR": "9",
+            "YDS": "42",
+            "AVG": "4.7",
+            "TD": "0",
+            "LONG": "9"
+          }
+        },
+        {
+          "nome": "Fernando Mendoza",
+          "camisa": "15",
+          "stats": {
+            "CAR": "4",
+            "YDS": "22",
+            "AVG": "5.5",
+            "TD": "0",
+            "LONG": "11"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Ashton Jeanty",
+          "camisa": "2",
+          "stats": {
+            "REC": "5",
+            "YDS": "90",
+            "AVG": "18.0",
+            "TD": "1",
+            "LONG": "68",
+            "TGTS": "8"
+          }
+        },
+        {
+          "nome": "Jack Bech",
+          "camisa": "18",
+          "stats": {
+            "REC": "8",
+            "YDS": "88",
+            "AVG": "11.0",
+            "TD": "1",
+            "LONG": "19",
+            "TGTS": "9"
+          }
+        },
+        {
+          "nome": "Tre Tucker",
+          "camisa": "1",
+          "stats": {
+            "REC": "2",
+            "YDS": "50",
+            "AVG": "25.0",
+            "TD": "0",
+            "LONG": "39",
+            "TGTS": "10"
+          }
+        },
+        {
+          "nome": "Ian Thomas",
+          "camisa": "80",
+          "stats": {
+            "REC": "1",
+            "YDS": "19",
+            "AVG": "19.0",
+            "TD": "1",
+            "LONG": "19",
+            "TGTS": "1"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Nakobe Dean",
+          "camisa": "17",
+          "stats": {
+            "TOT": "12",
+            "SOLO": "6",
+            "SACKS": "1",
+            "TFL": "2",
+            "PD": "1",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Quay Walker",
+          "camisa": "7",
+          "stats": {
+            "TOT": "11",
+            "SOLO": "7",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Jeremy Chinn",
+          "camisa": "11",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Isaiah Pola-Mao",
+          "camisa": "20",
+          "stats": {
+            "INT": "1",
+            "YDS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Matt Gay",
+          "camisa": "14",
+          "stats": {
+            "FG": "1/1",
+            "PCT": "100.0",
+            "LONG": "28",
+            "XP": "3/3",
+            "PTS": "6"
+          }
+        }
+      ]
+    },
+    "DEN": {
+      "passe": [
+        {
+          "nome": "Bo Nix",
+          "camisa": "10",
+          "stats": {
+            "C/ATT": "19/35",
+            "YDS": "225",
+            "AVG": "6.4",
+            "TD": "1",
+            "INT": "1",
+            "SACKS": "1-7",
+            "QBR": "40.9",
+            "RTG": "71.7"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Jonah Coleman",
+          "camisa": "20",
+          "stats": {
+            "CAR": "24",
+            "YDS": "111",
+            "AVG": "4.6",
+            "TD": "3",
+            "LONG": "14"
+          }
+        },
+        {
+          "nome": "Marvin Mims Jr.",
+          "camisa": "19",
+          "stats": {
+            "CAR": "1",
+            "YDS": "11",
+            "AVG": "11.0",
+            "TD": "0",
+            "LONG": "11"
+          }
+        },
+        {
+          "nome": "Bo Nix",
+          "camisa": "10",
+          "stats": {
+            "CAR": "6",
+            "YDS": "5",
+            "AVG": "0.8",
+            "TD": "0",
+            "LONG": "4"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Evan Engram",
+          "camisa": "1",
+          "stats": {
+            "REC": "6",
+            "YDS": "74",
+            "AVG": "12.3",
+            "TD": "0",
+            "LONG": "21",
+            "TGTS": "8"
+          }
+        },
+        {
+          "nome": "Jaylen Waddle",
+          "camisa": "17",
+          "stats": {
+            "REC": "3",
+            "YDS": "61",
+            "AVG": "20.3",
+            "TD": "0",
+            "LONG": "24",
+            "TGTS": "6"
+          }
+        },
+        {
+          "nome": "Marvin Mims Jr.",
+          "camisa": "19",
+          "stats": {
+            "REC": "1",
+            "YDS": "36",
+            "AVG": "36.0",
+            "TD": "0",
+            "LONG": "36",
+            "TGTS": "2"
+          }
+        },
+        {
+          "nome": "Pat Bryant",
+          "camisa": "13",
+          "stats": {
+            "REC": "3",
+            "YDS": "32",
+            "AVG": "10.7",
+            "TD": "0",
+            "LONG": "20",
+            "TGTS": "4"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Alex Singleton",
+          "camisa": "49",
+          "stats": {
+            "TOT": "11",
+            "SOLO": "3",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "1",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Ja'Quan McMillian",
+          "camisa": "29",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "1"
+          }
+        },
+        {
+          "nome": "Justin Strnad",
+          "camisa": "40",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Ja'Quan McMillian",
+          "camisa": "29",
+          "stats": {
+            "INT": "1",
+            "YDS": "35",
+            "TD": "1"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Wil Lutz",
+          "camisa": "3",
+          "stats": {
+            "FG": "1/1",
+            "PCT": "100.0",
+            "LONG": "38",
+            "XP": "5/5",
+            "PTS": "8"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "LV": {
+      "firstDowns": "14",
+      "thirdDownEff": "8-18",
+      "totalYards": "370",
+      "netPassingYards": "227",
+      "rushingYards": "143",
+      "turnovers": "1",
+      "possessionTime": "26:16"
+    },
+    "DEN": {
+      "firstDowns": "25",
+      "thirdDownEff": "6-13",
+      "totalYards": "351",
+      "netPassingYards": "218",
+      "rushingYards": "133",
+      "turnovers": "1",
+      "possessionTime": "33:44"
+    }
+  }
+}

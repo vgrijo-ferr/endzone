@@ -1,0 +1,471 @@
+{
+  "id": "401873067",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 11,
+  "data_utc": "2026-11-22T18:00Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Arrowhead Stadium",
+    "cidade": "Kansas City",
+    "estado": "MO",
+    "publico": 73511
+  },
+  "casa": {
+    "id": "12",
+    "abrev": "KC",
+    "nome": "Kansas City Chiefs",
+    "nome_curto": "Chiefs",
+    "cor": "#e31837",
+    "cor_alt": "#ffb612",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+    "placar": 34,
+    "vencedor": true,
+    "parciais": [
+      14,
+      13,
+      0,
+      7
+    ],
+    "recorde": "8-2"
+  },
+  "visitante": {
+    "id": "22",
+    "abrev": "ARI",
+    "nome": "Arizona Cardinals",
+    "nome_curto": "Cardinals",
+    "cor": "#a40227",
+    "cor_alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
+    "placar": 7,
+    "vencedor": false,
+    "parciais": [
+      0,
+      7,
+      0,
+      0
+    ],
+    "recorde": "3-8"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "9:46",
+      "time": "KC",
+      "tipo": "TD",
+      "texto": "Travis Kelce 8 Yd pass from Patrick Mahomes (Harrison Butker Kick)",
+      "placar_casa": 7,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 1,
+      "relogio": "0:48",
+      "time": "KC",
+      "tipo": "TD",
+      "texto": "Emmett Johnson 3 Yd Rush (Harrison Butker Kick)",
+      "placar_casa": 14,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 2,
+      "relogio": "9:48",
+      "time": "ARI",
+      "tipo": "TD",
+      "texto": "Simi Fehoko 2 Yd pass from Josh Johnson (Chad Ryland Kick)",
+      "placar_casa": 14,
+      "placar_visitante": 7
+    },
+    {
+      "quarto": 2,
+      "relogio": "4:32",
+      "time": "KC",
+      "tipo": "FG",
+      "texto": "Harrison Butker 40 Yd Field Goal",
+      "placar_casa": 17,
+      "placar_visitante": 7
+    },
+    {
+      "quarto": 2,
+      "relogio": "1:54",
+      "time": "KC",
+      "tipo": "TD",
+      "texto": "Travis Kelce 22 Yd pass from Patrick Mahomes (Harrison Butker Kick)",
+      "placar_casa": 24,
+      "placar_visitante": 7
+    },
+    {
+      "quarto": 2,
+      "relogio": "0:00",
+      "time": "KC",
+      "tipo": "FG",
+      "texto": "Harrison Butker 44 Yd Field Goal",
+      "placar_casa": 27,
+      "placar_visitante": 7
+    },
+    {
+      "quarto": 4,
+      "relogio": "14:54",
+      "time": "KC",
+      "tipo": "TD",
+      "texto": "Xavier Worthy 18 Yd pass from Patrick Mahomes (Harrison Butker Kick)",
+      "placar_casa": 34,
+      "placar_visitante": 7
+    }
+  ],
+  "jogadores": {
+    "ARI": {
+      "passe": [
+        {
+          "nome": "Josh Johnson",
+          "camisa": "9",
+          "stats": {
+            "C/ATT": "18/31",
+            "YDS": "155",
+            "AVG": "5.0",
+            "TD": "1",
+            "INT": "0",
+            "SACKS": "3-25",
+            "QBR": "37.9",
+            "RTG": "82.1"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Bam Knight",
+          "camisa": "20",
+          "stats": {
+            "CAR": "7",
+            "YDS": "35",
+            "AVG": "5.0",
+            "TD": "0",
+            "LONG": "13"
+          }
+        },
+        {
+          "nome": "Tyler Allgeier",
+          "camisa": "22",
+          "stats": {
+            "CAR": "7",
+            "YDS": "23",
+            "AVG": "3.3",
+            "TD": "0",
+            "LONG": "6"
+          }
+        },
+        {
+          "nome": "Simi Fehoko",
+          "camisa": "80",
+          "stats": {
+            "CAR": "3",
+            "YDS": "7",
+            "AVG": "2.3",
+            "TD": "0",
+            "LONG": "8"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Harrison Wallace III",
+          "camisa": "83",
+          "stats": {
+            "REC": "4",
+            "YDS": "57",
+            "AVG": "14.3",
+            "TD": "0",
+            "LONG": "25",
+            "TGTS": "7"
+          }
+        },
+        {
+          "nome": "Trey McBride",
+          "camisa": "85",
+          "stats": {
+            "REC": "9",
+            "YDS": "54",
+            "AVG": "6.0",
+            "TD": "0",
+            "LONG": "9",
+            "TGTS": "14"
+          }
+        },
+        {
+          "nome": "Zay Jones",
+          "camisa": "7",
+          "stats": {
+            "REC": "1",
+            "YDS": "17",
+            "AVG": "17.0",
+            "TD": "0",
+            "LONG": "17",
+            "TGTS": "2"
+          }
+        },
+        {
+          "nome": "Hunter Long",
+          "camisa": "89",
+          "stats": {
+            "REC": "1",
+            "YDS": "11",
+            "AVG": "11.0",
+            "TD": "0",
+            "LONG": "11",
+            "TGTS": "1"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Jack Gibbens",
+          "camisa": "50",
+          "stats": {
+            "TOT": "10",
+            "SOLO": "6",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Mack Wilson Sr.",
+          "camisa": "1",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Budda Baker",
+          "camisa": "3",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [],
+      "chutes": [
+        {
+          "nome": "Chad Ryland",
+          "camisa": "38",
+          "stats": {
+            "FG": "0/0",
+            "PCT": "0.0",
+            "LONG": "0",
+            "XP": "1/1",
+            "PTS": "1"
+          }
+        }
+      ]
+    },
+    "KC": {
+      "passe": [
+        {
+          "nome": "Patrick Mahomes",
+          "camisa": "15",
+          "stats": {
+            "C/ATT": "27/39",
+            "YDS": "324",
+            "AVG": "8.3",
+            "TD": "3",
+            "INT": "0",
+            "SACKS": "1-7",
+            "QBR": "64.7",
+            "RTG": "120.0"
+          }
+        },
+        {
+          "nome": "Justin Fields",
+          "camisa": "6",
+          "stats": {
+            "C/ATT": "0/1",
+            "YDS": "0",
+            "AVG": "0.0",
+            "TD": "0",
+            "INT": "0",
+            "SACKS": "0-0",
+            "QBR": "0.0",
+            "RTG": "39.6"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Emmett Johnson",
+          "camisa": "10",
+          "stats": {
+            "CAR": "23",
+            "YDS": "105",
+            "AVG": "4.6",
+            "TD": "1",
+            "LONG": "16"
+          }
+        },
+        {
+          "nome": "Jaydn Ott",
+          "camisa": "34",
+          "stats": {
+            "CAR": "5",
+            "YDS": "12",
+            "AVG": "2.4",
+            "TD": "0",
+            "LONG": "3"
+          }
+        },
+        {
+          "nome": "Nate Carter",
+          "camisa": "35",
+          "stats": {
+            "CAR": "1",
+            "YDS": "3",
+            "AVG": "3.0",
+            "TD": "0",
+            "LONG": "3"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Travis Kelce",
+          "camisa": "87",
+          "stats": {
+            "REC": "6",
+            "YDS": "74",
+            "AVG": "12.3",
+            "TD": "2",
+            "LONG": "22",
+            "TGTS": "7"
+          }
+        },
+        {
+          "nome": "Josh Downs",
+          "camisa": "12",
+          "stats": {
+            "REC": "4",
+            "YDS": "59",
+            "AVG": "14.8",
+            "TD": "0",
+            "LONG": "26",
+            "TGTS": "5"
+          }
+        },
+        {
+          "nome": "Rashee Rice",
+          "camisa": "4",
+          "stats": {
+            "REC": "6",
+            "YDS": "53",
+            "AVG": "8.8",
+            "TD": "0",
+            "LONG": "15",
+            "TGTS": "6"
+          }
+        },
+        {
+          "nome": "Cyrus Allen",
+          "camisa": "13",
+          "stats": {
+            "REC": "2",
+            "YDS": "41",
+            "AVG": "20.5",
+            "TD": "0",
+            "LONG": "26",
+            "TGTS": "4"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Drue Tranquill",
+          "camisa": "23",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Jack Cochrane",
+          "camisa": "43",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Nick Bolton",
+          "camisa": "32",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [],
+      "chutes": [
+        {
+          "nome": "Harrison Butker",
+          "camisa": "7",
+          "stats": {
+            "FG": "2/2",
+            "PCT": "100.0",
+            "LONG": "44",
+            "XP": "4/4",
+            "PTS": "10"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "ARI": {
+      "firstDowns": "14",
+      "thirdDownEff": "5-13",
+      "totalYards": "205",
+      "netPassingYards": "130",
+      "rushingYards": "75",
+      "turnovers": "0",
+      "possessionTime": "27:34"
+    },
+    "KC": {
+      "firstDowns": "27",
+      "thirdDownEff": "7-13",
+      "totalYards": "435",
+      "netPassingYards": "317",
+      "rushingYards": "118",
+      "turnovers": "0",
+      "possessionTime": "32:26"
+    }
+  }
+}
