@@ -1,0 +1,250 @@
+{% extends "base.html" %}
+{% import "macros.html" as m %}
+
+{% macro titulo_secao(icone, texto, sub='') -%}
+<div class="tit-sec"><span class="tit-ico"><svg viewBox="0 0 24 24" aria-hidden="true">{{ icone|safe }}</svg></span><h2>{{ texto }}</h2>{% if sub %}<small>{{ sub }}</small>{% endif %}</div>
+{%- endmacro %}
+{% set I_RAIO = '<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>' %}
+{% set I_RELOGIO = '<circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/>' %}
+{% set I_COROA = '<path d="M3 8l4 4 5-7 5 7 4-4-2 11H5z"/>' %}
+{% set I_FOGO = '<path d="M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-4 2-7 2 1 3 3 3 5 2-2 1-6 1-9z"/>' %}
+{% set I_CAFE = '<path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 10h2a2 2 0 0 1 0 4h-2M8 3v3M12 3v3"/>' %}
+{% set I_BOLA = '<path d="M4 12c3-6 13-6 16 0-3 6-13 6-16 0z"/><path d="M9 12h6M10.5 10.5v3M13.5 10.5v3"/>' %}
+{% set I_GRAF = '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>' %}
+{% set I_CAL = '<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>' %}
+
+{% block conteudo %}
+{% if not hub %}
+<section class="vazio"><h1>Aquecendo os motores</h1><p>Assim que a primeira coleta rodar, os jogos aparecem aqui.</p></section>
+{% else %}
+
+{# ---------- Monte o seu Endzone ---------- #}
+<section class="meu-time" id="meu-time" hidden>
+  <div class="mt-escolher">
+    <div><span class="estrela">★</span> <b class="mt-tit">Monte o seu Endzone</b>
+      <p>Escolha seu time e a página inicial passa a começar por ele.</p></div>
+    <label class="mt-sel"><span class="sr">Seu time</span>
+      <select id="mt-select"><option value="">Escolher time</option>{% for t in hub.times_lista %}<option value="{{ t.abrev }}">{{ t.nome }}</option>{% endfor %}</select></label>
+  </div>
+  <div class="mt-card" hidden></div>
+</section>
+<script type="application/json" id="dados-times">{{ hub.times_json|safe }}</script>
+
+{# ---------- O que movimentou a NFL ---------- #}
+<section class="hub-hero">
+  <span class="kicker-sec">🏈 Na Endzone</span>
+  <h1 class="hub-h1">O que movimentou a NFL</h1>
+  {% if hub.slides %}
+  <div class="carrossel" aria-roledescription="carrossel" aria-label="Destaques da rodada">
+    <div class="trilho" tabindex="0">
+      {% for s in hub.slides %}
+      <a class="slide" href="{{ raiz }}{{ s.href }}" style="--c1: {{ s.cor1 }}; --c2: {{ s.cor2 }}">
+        {% if s.jogo %}{% set j = s.jogo %}
+        <div class="slide-arte" aria-hidden="true">
+          <img src="{{ j.visitante.logo_escuro }}" alt="" loading="lazy"><img src="{{ j.casa.logo_escuro }}" alt="" loading="lazy">
+        </div>
+        {% endif %}
+        <span class="pilula">{{ s.kicker }}</span>
+        <h2>{{ s.titulo }}</h2>
+        {% if s.sub %}<p>{{ s.sub }}</p>{% endif %}
+        <div class="slide-rodape">
+          {% if s.jogo %}{% set j = s.jogo %}<span class="mini-placar">{{ m.escudo(j.visitante, 'p') }} {{ j.visitante.abrev }} {{ j.visitante.placar }} × {{ j.casa.placar }} {{ j.casa.abrev }} {{ m.escudo(j.casa, 'p') }}</span>{% else %}<span></span>{% endif %}
+          <span class="botao-ler">Ler matéria ↗</span>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+    <button class="seta ant" type="button" aria-label="Anterior">‹</button>
+    <button class="seta prox" type="button" aria-label="Próximo">›</button>
+    <div class="pontos">{% for s in hub.slides %}<button type="button" aria-label="Ir para o destaque {{ loop.index }}"></button>{% endfor %}</div>
+  </div>
+  {% endif %}
+</section>
+
+{# ---------- Em 30 segundos ---------- #}
+{% if hub.em30 %}
+<section class="em-30">
+  <span class="kicker-sec">⏱ Em 30 segundos</span>
+  <ul>{% for x in hub.em30 %}<li><a href="{{ raiz }}{{ x.href }}">{{ x.titulo }}</a></li>{% endfor %}</ul>
+  {% if hub.destaque %}{% set p = hub.destaque %}
+  <p class="em30-dest">Destaque: <b>{{ p.nome }}</b>, {{ p.time }}: {% for v, r in p.linha if v not in (none, '') %}{{ v }} {{ r|lower }}{{ ', ' if not loop.last }}{% endfor %}</p>
+  {% endif %}
+</section>
+{% endif %}
+
+{# ---------- Próxima rodada ---------- #}
+{% if hub.proxima %}{% set px = hub.proxima %}
+<section class="proxima">
+  {{ titulo_secao(I_CAL, 'Vem aí', px.nome ~ ' · ' ~ px.restantes ~ ' jogos · horário de Brasília') }}
+  <div class="prox-lista">
+    {% for c in px.jogos %}
+    <a class="prox-jogo" href="{{ raiz }}agenda.html">
+      <span class="pq">{{ c.quando }}</span>
+      <span class="pt pv">{{ c.vis.nome_curto }}{{ m.escudo(c.vis, 'p') }}</span>
+      <span class="px">×</span>
+      <span class="pt">{{ m.escudo(c.casa, 'p') }}{{ c.casa.nome_curto }}</span>
+    </a>
+    {% endfor %}
+  </div>
+  <a class="link-mais" href="{{ raiz }}agenda.html">Ver a agenda completa →</a>
+</section>
+{% endif %}
+
+{# ---------- Os decisivos ---------- #}
+{% if hub.decisivos %}
+<section>
+  {{ titulo_secao(I_COROA, 'Os decisivos da ' ~ hub.foco.nome, 'as maiores atuações pelo Índice Endzone') }}
+  <div class="decisivos">
+    {% for p in hub.decisivos %}
+    <a class="dec-card" href="{{ raiz }}jogo/{{ p.jogo_id }}.html" style="--cor: {{ p.cor }}; --alt: {{ p.cor_alt }}">
+      <span class="dec-rank">#{{ loop.index }}</span>
+      <span class="dec-ie"><b>{{ '%.1f'|format(p.ie) }}</b><small>ÍNDICE</small></span>
+      <div class="dec-retrato">{{ p.retrato|safe }}</div>
+      <b class="dec-nome">{{ p.nome }}</b>
+      <span class="dec-time">{{ p.time }}</span>
+      <div class="dec-stats">{% for v, r in p.linha %}<span><b>{{ v }}</b><small>{{ r }}</small></span>{% endfor %}</div>
+    </a>
+    {% endfor %}
+  </div>
+  <p class="nota-formula">{{ hub.formula }}</p>
+</section>
+{% endif %}
+
+{# ---------- Jogos épicos ---------- #}
+{% if hub.epicos %}
+<section>
+  {{ titulo_secao(I_FOGO, 'Jogos épicos', 'prorrogação, virada, decisão no detalhe') }}
+  <div class="epicos">
+    {% for e in hub.epicos %}{% set j = e.jogo %}
+    <a class="epico" href="{{ raiz }}jogo/{{ j.id }}.html" style="--c1: {{ j.casa.cor if j.casa.vencedor else j.visitante.cor }}">
+      <div class="ep-selos">{% for s in e.selos %}<span>{{ s }}</span>{% endfor %}</div>
+      <div class="ep-placar">{{ m.escudo(j.visitante, 'p') }}<b>{{ j.visitante.placar }}</b><i>×</i><b>{{ j.casa.placar }}</b>{{ m.escudo(j.casa, 'p') }}</div>
+      <p>{{ e.titulo }}</p>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{# ---------- Acordei e perdi ---------- #}
+{% if hub.resumo %}
+<section class="acordei">
+  {{ titulo_secao(I_CAFE, 'Acordei e perdi', 'o resumo da ' ~ hub.resumo_semana.nome) }}
+  <article class="destaque">
+    <div class="meta">{{ m.selo(hub.resumo.status) }} {{ m.importancia(hub.resumo.importancia) }}</div>
+    <h3>{{ hub.resumo.titulo }}</h3>
+    {% if hub.resumo.subtitulo %}<p class="sub">{{ hub.resumo.subtitulo }}</p>{% endif %}
+    <div class="corpo recolhe">{{ hub.resumo.corpo_html|safe }}</div>
+    <a class="botao sec ler-tudo" href="{{ raiz }}semana/{{ hub.resumo_semana.chave }}.html">Ler o resumo completo →</a>
+  </article>
+</section>
+{% endif %}
+
+{# ---------- Todos os jogos ---------- #}
+<section>
+  {{ titulo_secao(I_BOLA, 'Todos os jogos', hub.foco.nome ~ ' · ' ~ hub.foco.finalizados ~ ' de ' ~ hub.foco.cards|length ~ ' encerrados') }}
+  <div class="jogos-grade">
+    {% for c in hub.jogos %}{% set j = c.jogo %}{% set a = c.agenda %}
+    {% if j %}<a class="jogo-card" href="{{ raiz }}jogo/{{ j.id }}.html">{% else %}<div class="jogo-card agendado">{% endif %}
+      {% if c.destaque %}{% set p = c.destaque %}
+      <div class="jc-topo" style="--cor: {{ p.cor }}">
+        <div class="jc-ret">{{ p.retrato|safe }}</div>
+        <span class="jc-dest">EM DESTAQUE · {{ p.nome }}</span>
+        {% if j.local.estadio %}<span class="jc-local">{{ j.local.estadio }}</span>{% endif %}
+      </div>
+      {% endif %}
+      <div class="jc-corpo">
+        <div class="jc-status"><span>{{ 'FINAL' if a.finalizado else 'AGENDADO' }} · {{ c.quando|upper }}</span>
+          {% for s in c.selos %}<span class="selo-ep">{{ s }}</span>{% endfor %}</div>
+        {% for lado in [(j.visitante if j else a.visitante), (j.casa if j else a.casa)] %}
+        <div class="jc-time {{ 'venceu' if j and lado.vencedor else '' }}">
+          {{ m.escudo(lado, 'p') }}
+          <span class="jc-nome">{{ lado.nome_curto }}{% if lado.recorde %}<small>{{ lado.recorde }}</small>{% endif %}</span>
+          {% if a.finalizado %}<b class="jc-pts">{{ lado.placar }}</b>{% if j and lado.vencedor %}<i class="seta-v">◀</i>{% endif %}{% endif %}
+        </div>
+        {% endfor %}
+        {% if c.texto %}<p class="jc-tit">{{ c.texto.titulo }}</p>{% elif j %}<p class="jc-tit sem">Resenha a caminho</p>{% endif %}
+      </div>
+    {% if j %}</a>{% else %}</div>{% endif %}
+    {% endfor %}
+  </div>
+</section>
+
+{# ---------- Líderes ---------- #}
+{% if hub.lideres %}
+<section>
+  {{ titulo_secao(I_GRAF, 'Líderes da ' ~ hub.foco.nome) }}
+  <div class="lideres-rodada">
+    {% for l in hub.lideres %}{% set p = l.p %}
+    <a class="lr" href="{{ raiz }}jogo/{{ p.jogo_id }}.html" style="--cor: {{ p.cor }}">
+      <span class="lr-cat">{{ l.rotulo }}</span>
+      <b class="lr-num">{{ l.valor }}</b>
+      <span class="lr-nome">{{ p.nome }} <small>{{ p.time }}</small></span>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{# ---------- Rodadas anteriores ---------- #}
+{% if hub.anteriores %}
+<section>
+  {{ titulo_secao(I_RELOGIO, 'Rodadas anteriores') }}
+  <ul class="rodadas">{% for s in hub.anteriores %}<li><a href="{{ raiz }}semana/{{ s.chave }}.html">{{ s.nome }} · {{ s.temporada }}</a></li>{% endfor %}</ul>
+</section>
+{% endif %}
+
+<script>
+(function () {
+  /* carrossel */
+  var c = document.querySelector('.carrossel');
+  if (c) {
+    var t = c.querySelector('.trilho'), s = t.children, d = c.querySelectorAll('.pontos button');
+    var i = 0, pausa = false, reduz = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var vai = function (n) { i = (n + s.length) % s.length; t.scrollTo({ left: s[i].offsetLeft - t.offsetLeft, behavior: reduz ? 'auto' : 'smooth' }); };
+    var marca = function () { i = Math.round(t.scrollLeft / t.clientWidth); for (var k = 0; k < d.length; k++) d[k].classList.toggle('on', k === i); };
+    t.addEventListener('scroll', function () { window.requestAnimationFrame(marca); }, { passive: true });
+    c.querySelector('.ant').onclick = function () { vai(i - 1); };
+    c.querySelector('.prox').onclick = function () { vai(i + 1); };
+    for (var k = 0; k < d.length; k++) (function (k) { d[k].onclick = function () { vai(k); }; })(k);
+    ['mouseenter', 'focusin', 'touchstart'].forEach(function (e) { c.addEventListener(e, function () { pausa = true; }, { passive: true }); });
+    ['mouseleave', 'focusout'].forEach(function (e) { c.addEventListener(e, function () { pausa = false; }); });
+    marca();
+    if (!reduz) setInterval(function () { if (!pausa && !document.hidden) vai(i + 1); }, 6000);
+  }
+
+  /* Monte o seu Endzone (fica salvo só neste navegador) */
+  var box = document.getElementById('meu-time'), dados = {};
+  try { dados = JSON.parse(document.getElementById('dados-times').textContent); } catch (e) {}
+  var sel = document.getElementById('mt-select'), card = box.querySelector('.mt-card'), esc = box.querySelector('.mt-escolher');
+  var raiz = '{{ raiz }}';
+  function ler() { try { return localStorage.getItem('endzone_time'); } catch (e) { return null; } }
+  function grava(v) { try { v ? localStorage.setItem('endzone_time', v) : localStorage.removeItem('endzone_time'); } catch (e) {} }
+  function el(tag, cls, txt) { var x = document.createElement(tag); if (cls) x.className = cls; if (txt != null) x.textContent = txt; return x; }
+  function mostra() {
+    var ab = ler(), t = ab && dados[ab];
+    box.hidden = false;
+    if (!t) { esc.hidden = false; card.hidden = true; box.style.removeProperty('--cor'); return; }
+    esc.hidden = true; card.hidden = false; card.textContent = '';
+    box.style.setProperty('--cor', t.cor || '#013369');
+    var topo = el('div', 'mt-topo');
+    var img = el('img'); img.src = t.logo; img.alt = ''; img.width = 48; img.height = 48; topo.appendChild(img);
+    var nm = el('div'); nm.appendChild(el('span', 'mt-rot', 'Seu time')); nm.appendChild(el('b', 'mt-nome', t.nome));
+    if (t.campanha) nm.appendChild(el('span', 'mt-camp', t.campanha));
+    topo.appendChild(nm); card.appendChild(topo);
+    var g = el('div', 'mt-grade');
+    if (t.ultimo) { var u = el(t.ultimo.href ? 'a' : 'div', 'mt-bloco'); if (t.ultimo.href) u.href = raiz + t.ultimo.href;
+      u.appendChild(el('small', null, 'Último jogo')); u.appendChild(el('b', 'res-' + t.ultimo.res, t.ultimo.texto)); g.appendChild(u); }
+    if (t.proximo) { var p = el('div', 'mt-bloco'); p.appendChild(el('small', null, 'Próximo jogo')); p.appendChild(el('b', null, t.proximo.texto)); p.appendChild(el('span', null, t.proximo.quando)); g.appendChild(p); }
+    card.appendChild(g);
+    var acoes = el('div', 'mt-acoes');
+    var ver = el('a', 'botao', 'Página do time'); ver.href = raiz + 'time/' + ab.toLowerCase() + '.html'; acoes.appendChild(ver);
+    var tr = el('button', 'botao sec', 'Trocar time'); tr.type = 'button'; tr.onclick = function () { grava(null); mostra(); sel.value = ''; sel.focus(); }; acoes.appendChild(tr);
+    card.appendChild(acoes);
+  }
+  sel.onchange = function () { if (sel.value) { grava(sel.value); mostra(); } };
+  mostra();
+})();
+</script>
+{% endif %}
+{% endblock %}

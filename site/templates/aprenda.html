@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block conteudo %}
+<nav class="rodada">
+  <span class="rotulo">Me explica essa NFL</span>
+  <h1>Aprenda</h1>
+  <span class="progresso">{{ termos|length }} termos para ver o jogo sem ficar perdido.</span>
+</nav>
+
+<div class="busca">
+  <input id="busca" type="search" placeholder="Buscar termo: sack, red zone, wild card…" aria-label="Buscar no glossário" autocomplete="off">
+</div>
+<div class="filtros" role="group" aria-label="Categorias">
+  <button type="button" class="on" data-cat="">Todos</button>
+  {% for cat in termos|map(attribute='cat')|unique %}<button type="button" data-cat="{{ cat }}">{{ cat }}</button>{% endfor %}
+</div>
+
+{% set vistos = [] %}
+{% for t in termos %}
+  {% if t.cat not in vistos %}{% if vistos %}</div>{% endif %}{% set _ = vistos.append(t.cat) %}
+  <h2 class="secao cat-tit" data-cat="{{ t.cat }}">{{ t.cat }}</h2>
+  <div class="glossario" data-cat="{{ t.cat }}">
+  {% endif %}
+  <details class="termo" data-cat="{{ t.cat }}" data-busca="{{ (t.termo ~ ' ' ~ t.def)|lower }}">
+    <summary>{{ t.termo }}</summary>
+    <p>{{ t.def }}</p>
+  </details>
+  {% if loop.last %}</div>{% endif %}
+{% endfor %}
+<p class="aviso" id="nada" hidden>Nenhum termo encontrado.</p>
+
+<script>
+(function () {
+  var busca = document.getElementById('busca'), botoes = document.querySelectorAll('.filtros button'), cat = '';
+  var termos = document.querySelectorAll('.termo'), titulos = document.querySelectorAll('.cat-tit'), nada = document.getElementById('nada');
+  function sem(s) { return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
+  function filtra() {
+    var q = sem(busca.value.trim()), vis = {}, total = 0;
+    termos.forEach(function (t) {
+      var ok = (!cat || t.dataset.cat === cat) && (!q || sem(t.dataset.busca).indexOf(q) >= 0);
+      t.hidden = !ok; if (ok) { vis[t.dataset.cat] = 1; total++; }
+      if (q && ok) t.open = true;
+    });
+    titulos.forEach(function (h) { h.hidden = !vis[h.dataset.cat]; });
+    nada.hidden = total > 0;
+  }
+  busca.addEventListener('input', filtra);
+  botoes.forEach(function (b) { b.onclick = function () { cat = b.dataset.cat; botoes.forEach(function (x) { x.classList.toggle('on', x === b); }); filtra(); }; });
+})();
+</script>
+{% endblock %}

@@ -16,7 +16,7 @@ USER_AGENT = (
 )
 
 # Quantos jogadores guardar por categoria (a ESPN já ordena do melhor para o pior).
-LIMITES = {"passing": 9, "rushing": 3, "receiving": 4, "defensive": 3,
+LIMITES = {"passing": 9, "rushing": 3, "receiving": 4, "defensive": 6,
            "interceptions": 9, "kicking": 9}
 CATEGORIAS = {"passing": "passe", "rushing": "corrida", "receiving": "recepcao",
               "defensive": "defesa", "interceptions": "interceptacoes",

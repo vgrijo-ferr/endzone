@@ -7,6 +7,7 @@ Rede de segurança: antes de publicar, cada texto passa de novo pela
 checagem de números. Se falhar, ele NÃO entra no site (e o log avisa).
 """
 import html
+import json
 import re
 import shutil
 import sys
@@ -18,6 +19,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape  # noqa: E40
 
 from scripts.comum import (CONTENT, FUSO, RAIZ, RAW, chave_semana, ler_json,  # noqa: E402
                            para_brasilia)
+from scripts import analise  # noqa: E402
 from scripts.finalizar import contexto_para  # noqa: E402
 from scripts.verificacao import verificar  # noqa: E402
 
@@ -68,13 +70,15 @@ def corpo_html(texto):
 def retrato(camisa, cor, cor_alt):
     """Retrato padrão: silhueta com o número da camisa nas cores do time (sem fotos)."""
     n = html.escape(str(camisa or ""))
+    cor, cor_alt = cor or "#333333", cor_alt or "#ffffff"
     return (
         f'<svg class="retrato" viewBox="0 0 64 64" role="img" aria-label="Camisa {n}">'
-        f'<circle cx="32" cy="32" r="32" fill="{cor}"/>'
-        f'<circle cx="32" cy="22" r="10" fill="rgba(0,0,0,.35)"/>'
-        f'<path d="M12 60c2-14 10-22 20-22s18 8 20 22z" fill="rgba(0,0,0,.35)"/>'
-        f'<text x="32" y="56" text-anchor="middle" font-size="14" font-weight="800" '
-        f'fill="{cor_alt}" font-family="system-ui,sans-serif">{n}</text></svg>')
+        f'<circle cx="32" cy="32" r="30" fill="{cor}" stroke="{cor_alt}" stroke-width="3"/>'
+        f'<circle cx="32" cy="22" r="10" fill="rgba(255,255,255,.22)"/>'
+        f'<path d="M13 58c2-13 10-21 19-21s17 8 19 21" fill="rgba(255,255,255,.22)"/>'
+        f'<text x="32" y="55" text-anchor="middle" font-size="14" font-weight="800" '
+        f'fill="{cor_alt}" stroke="rgba(0,0,0,.35)" stroke-width=".6" '
+        f'font-family="Anton,Impact,system-ui,sans-serif">{n}</text></svg>')
 
 
 def logo_escuro(url):
@@ -286,6 +290,104 @@ def montar_carrossel(semanas, ultimo_resumo, times):
     return slides
 
 
+def montar_hub(semanas, atual, times, dados_times, confs):
+    foco = analise.semana_foco(semanas)
+    if not foco:
+        return None
+    jogos_foco = [c["jogo"] for c in foco["cards"] if c["jogo"] and c["jogo"].get("finalizado")]
+
+    def com_retrato(p):
+        if p:
+            p["retrato"] = retrato(p.get("camisa"), p.get("cor") or "#333", p.get("cor_alt") or "#fff")
+        return p
+
+    # cards de todos os jogos da rodada em foco
+    jogos = []
+    for c in foco["cards"]:
+        j = c["jogo"]
+        jogos.append({**c, "selos": analise.epico(j) if j else [],
+                      "destaque": com_retrato(analise.destaque_do_jogo(j)) if j and j.get("finalizado") else None})
+
+    epicos = [{"jogo": c["jogo"], "selos": c["selos"],
+               "titulo": (c["texto"] or {}).get("titulo") or
+               f"{c['jogo']['visitante']['nome_curto']} × {c['jogo']['casa']['nome_curto']}"}
+              for c in jogos if c["selos"] and c["jogo"]]
+    epicos.sort(key=lambda e: -len(e["selos"]))
+
+    ultimo_resumo = next((x for x in semanas if x["resumo"]), None)
+    slides = montar_carrossel([foco] + [x for x in semanas if x is not foco], ultimo_resumo, times)
+
+    com_texto = sorted([c for c in foco["cards"] if c["texto"]],
+                       key=lambda c: (-c["texto"].get("importancia", 0), c["agenda"]["data_utc"]))
+    em30 = [{"titulo": c["texto"]["titulo"], "href": f"jogo/{c['jogo']['id']}.html"} for c in com_texto[:3]]
+
+    decisivos = [com_retrato(p) for p in analise.decisivos(jogos_foco)]
+
+    # próxima rodada: jogos ainda por acontecer (na rodada atual ou na seguinte)
+    proxima = None
+    futuros = [(s, c) for s in reversed(semanas) for c in s["cards"] if not c["agenda"]["finalizado"]]
+    if futuros:
+        futuros.sort(key=lambda x: x[1]["agenda"]["data_utc"])
+        sem = futuros[0][0]
+        lista = [c for s, c in futuros if s is sem]
+        proxima = {"nome": sem["nome"], "restantes": len(lista),
+                   "jogos": [{"quando": c["quando"], "vis": c["agenda"]["visitante"], "casa": c["agenda"]["casa"]}
+                             for c in lista[:4]]}
+
+    # Monte o seu Endzone: resumo de cada time (vai embutido na página)
+    resumo_times = {}
+    for ab, t in sorted(dados_times.items(), key=lambda x: x[1].get("nome") or x[0]):
+        cl = posicao_na_divisao(confs, ab)
+        camp = ""
+        if cl:
+            l = cl["linha"]
+            camp = f"{l['wins']}-{l['losses']}" + (f"-{l['ties']}" if l.get("ties") not in ("0", 0, None) else "") \
+                   + f" · {cl['pos']}º na {cl['div']}"
+        cal = t.get("calendario") or []
+        fim = [j for j in cal if j["finalizado"]]
+        fut = [j for j in cal if not j["finalizado"]]
+        nome_adv = lambda a: (times.get(a) or {}).get("nome_curto") or a
+        ult = None
+        if fim:
+            j = fim[-1]
+            ult = {"res": j["resultado"], "href": f"jogo/{j['id']}.html" if j["id"] in {x["id"] for x in jogos_todos_global} else None,
+                   "texto": f"{j['resultado']} {j['placar_time']}-{j['placar_adv']} {'vs' if j['em_casa'] else '@'} {nome_adv(j['adversario'])}"}
+        prox = None
+        if fut:
+            j = fut[0]
+            prox = {"texto": f"{'vs' if j['em_casa'] else '@'} {nome_adv(j['adversario'])}", "quando": quando(j["data_utc"])}
+        resumo_times[ab] = {"nome": t.get("nome"), "logo": logo_escuro(t.get("logo")), "cor": t.get("cor"),
+                            "campanha": camp, "ultimo": ult, "proximo": prox}
+
+    return {
+        "foco": foco, "slides": slides, "em30": em30,
+        "destaque": decisivos[0] if decisivos else None, "proxima": proxima,
+        "decisivos": decisivos, "formula": analise.FORMULA, "epicos": epicos[:6],
+        "resumo": ultimo_resumo["resumo"] if ultimo_resumo else None, "resumo_semana": ultimo_resumo,
+        "jogos": jogos, "lideres": analise.lideres(jogos_foco),
+        "anteriores": [x for x in semanas if x is not foco and x["finalizados"]],
+        "times_lista": [{"abrev": ab, "nome": v["nome"]} for ab, v in resumo_times.items()],
+        "times_json": json.dumps(resumo_times, ensure_ascii=False).replace("</", "<\\/"),
+    }
+
+
+jogos_todos_global = []
+
+
+def montar_faixa(semana):
+    if not semana:
+        return []
+    faixa = []
+    for c in sorted(semana["cards"], key=lambda c: c["agenda"]["data_utc"]):
+        a, j = c["agenda"], c["jogo"]
+        vis, casa = (j["visitante"], j["casa"]) if j else (a["visitante"], a["casa"])
+        d = para_brasilia(a["data_utc"])
+        faixa.append({"vis": vis, "casa": casa, "fim": a["finalizado"],
+                      "status": "FINAL" if a["finalizado"] else f"{DIAS[d.weekday()]} {d.hour}h{d:%M}",
+                      "href": f"jogo/{j['id']}.html" if j else "agenda.html"})
+    return faixa
+
+
 # ---------- build ----------
 
 def escrever(caminho, html_txt):
@@ -337,6 +439,8 @@ def main():
         s["dias"] = agenda_por_dia(s)
 
     atual = semana_atual(semanas)
+    jogos_todos_global[:] = jogos_todos
+    env.globals["faixa"] = montar_faixa(atual)
     ordem = list(reversed(semanas))  # da mais antiga para a mais nova
     for i, s in enumerate(ordem):
         s["anterior"] = ordem[i - 1] if i > 0 else None
@@ -379,11 +483,12 @@ def main():
     escrever(SAIDA / "times.html", env.get_template("times.html").render(
         raiz="", aba="times", confs=confs, times=times, titulo="Times"))
 
-    ultimo_resumo = next((x for x in semanas if x["resumo"]), None)
-    escrever(SAIDA / "index.html", env.get_template("semana.html").render(
-        raiz="", aba="inicio", semana=atual, semanas=semanas, titulo="NFL para brasileiros",
-        home=True, ultimo_resumo=ultimo_resumo,
-        slides=montar_carrossel(semanas, ultimo_resumo, times)))
+    escrever(SAIDA / "index.html", env.get_template("home.html").render(
+        raiz="", aba="inicio", titulo="NFL para brasileiros",
+        hub=montar_hub(semanas, atual, times, dados_times, confs)))
+    escrever(SAIDA / "aprenda.html", env.get_template("aprenda.html").render(
+        raiz="", aba="aprenda", titulo="Aprenda: o glossário da NFL",
+        termos=ler_json(SITE / "glossario.json", [])))
     (SAIDA / ".nojekyll").write_text("")
     print(f"Site gerado em _site/: {len(semanas)} semanas, {total} páginas de jogo")
 
