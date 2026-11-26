@@ -1,0 +1,68 @@
+# Coleta de dados (sem IA). Grátis no GitHub Actions.
+# Horários em UTC: 08:00 UTC = 05:00 em Brasília.
+#   sexta  → jogo de quinta à noite
+#   segunda → jogos de sábado e domingo
+#   terça  → jogo de segunda à noite (fecha a rodada)
+# Depois de coletar, salva em data/raw/ e publica o site.
+name: Coleta
+
+on:
+  schedule:
+    - cron: "0 8 * * 5"
+    - cron: "0 8 * * 1"
+    - cron: "0 8 * * 2"
+  workflow_dispatch:
+    inputs:
+      semana:
+        description: "Semana específica (deixe vazio para a semana atual + a anterior)"
+        required: false
+      tipo:
+        description: "2 = temporada regular, 3 = playoffs"
+        required: false
+        default: "2"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: coleta
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Coletar
+        run: |
+          if [ -n "${{ inputs.semana }}" ]; then
+            python scripts/coletar.py --semana "${{ inputs.semana }}" --tipo "${{ inputs.tipo }}"
+          else
+            python scripts/coletar.py
+          fi
+      - name: Salvar no repositório
+        run: |
+          git config user.name "endzone-coleta"
+          git config user.email "endzone-coleta@users.noreply.github.com"
+          git add data/raw
+          if git diff --cached --quiet; then
+            echo "Nada novo."
+            exit 0
+          fi
+          git commit -m "Coleta: dados novos $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1
+      - name: Pendências para a rotina
+        run: python scripts/pendentes.py
+
+  publicar:
+    needs: coletar
+    uses: ./.github/workflows/publicar.yml
