@@ -131,7 +131,167 @@ def montar_jogo(jogo, texto):
     return jogo
 
 
+# ---------- times e classificação ----------
+
+def logo_padrao(abrev):
+    return f"https://a.espncdn.com/i/teamlogos/nfl/500/{abrev.lower()}.png"
+
+
+def mapa_times(semanas, jogos):
+    """abrev -> dados do time (nome curto, escudo, cores), juntando tudo que foi coletado."""
+    times = {}
+    for s in semanas:
+        for ag in s["jogos"]:
+            for lado in ("casa", "visitante"):
+                t = ag.get(lado) or {}
+                if t.get("abrev"):
+                    times.setdefault(t["abrev"], {"abrev": t["abrev"], "nome_curto": t.get("nome_curto"),
+                                                  "logo": t.get("logo")})
+    for j in jogos:
+        for lado in ("casa", "visitante"):
+            t = j[lado]
+            d = times.setdefault(t["abrev"], {"abrev": t["abrev"]})
+            d.update({"nome": t.get("nome"), "nome_curto": t.get("nome_curto"),
+                      "cor": t.get("cor"), "cor_alt": t.get("cor_alt"), "logo": t.get("logo")})
+    for d in times.values():
+        d.setdefault("logo", logo_padrao(d["abrev"]))
+        d["logo"] = d["logo"] or logo_padrao(d["abrev"])
+        d["logo_escuro"] = logo_escuro(d["logo"])
+        d.setdefault("cor", "#333333")
+        d.setdefault("cor_alt", "#ffffff")
+    return times
+
+
+CLINCHER = {"z": "Garantiu a divisão", "y": "Garantiu a divisão", "x": "Garantiu vaga",
+            "*": "Garantiu a folga na 1ª rodada", "e": "Eliminado"}
+
+
+def montar_classificacao(times):
+    from scripts.comum import RAW
+    arqs = sorted(RAW.glob("*/classificacao.json"))
+    if not arqs:
+        return None
+    dados = ler_json(arqs[-1])
+    confs = []
+    for conf, divisoes in dados.items():
+        todos = []
+        divs = []
+        for nome_div, linhas in divisoes.items():
+            linhas_fmt = []
+            for l in sorted(linhas, key=lambda x: -float(x.get("winPercent") or 0)):
+                t = times.get(l["abrev"]) or {"abrev": l["abrev"], "nome_curto": l.get("nome"),
+                                              "logo": logo_padrao(l["abrev"]),
+                                              "logo_escuro": logo_escuro(logo_padrao(l["abrev"]))}
+                seq = (l.get("streak") or "").replace("W", "V").replace("L", "D").replace("T", "E")
+                item = {**l, "time": t, "seq": seq,
+                        "clinch": CLINCHER.get((l.get("clincher") or "").strip()),
+                        "seed": int(l["playoffSeed"]) if str(l.get("playoffSeed") or "").isdigit() else 99}
+                linhas_fmt.append(item)
+                todos.append(item)
+            divs.append({"nome": nome_div.replace(conf + " ", ""), "linhas": linhas_fmt})
+        todos.sort(key=lambda x: x["seed"])
+        confs.append({"nome": conf, "divisoes": divs,
+                      "dentro": [x for x in todos if x["seed"] <= 7],
+                      "fora": [x for x in todos if x["seed"] > 7]})
+    return confs
+
+
+def semana_atual(semanas):
+    """A rodada em andamento: a mais antiga que ainda tem jogo por acontecer."""
+    pendentes = [s for s in semanas if any(not j["finalizado"] for j in s["jogos"])]
+    return pendentes[-1] if pendentes else (semanas[0] if semanas else None)
+
+
+DIAS_LONGOS = ["Segunda", "Terça", "Quarta", "Quinta", "Sexta", "Sábado", "Domingo"]
+
+
+def agenda_por_dia(s):
+    dias = {}
+    for c in sorted(s["cards"], key=lambda c: c["agenda"]["data_utc"]):
+        d = para_brasilia(c["agenda"]["data_utc"])
+        chave = d.date()
+        dias.setdefault(chave, {"titulo": f"{DIAS_LONGOS[d.weekday()]}, {d:%d/%m}", "jogos": []})
+        c["hora"] = f"{d.hour}h{d:%M}"
+        dias[chave]["jogos"].append(c)
+    return [dias[k] for k in sorted(dias)]
+
+
+def carregar_times():
+    anos = sorted(RAW.glob("*/times"))
+    if not anos:
+        return {}
+    return {p.stem: ler_json(p) for p in sorted(anos[-1].glob("*.json"))}
+
+
+def posicao_na_divisao(confs, abrev):
+    for conf in confs or []:
+        for d in conf["divisoes"]:
+            for i, l in enumerate(d["linhas"], 1):
+                if l["abrev"] == abrev:
+                    return {"conf": conf["nome"], "div": f"{conf['nome']} {d['nome']}", "pos": i, "linha": l}
+    return None
+
+
+LESOES = {"injured reserve": "Lista de lesionados (IR)", "out": "Fora", "questionable": "Dúvida",
+          "doubtful": "Improvável", "day-to-day": "Dia a dia", "suspension": "Suspenso",
+          "physically unable to perform": "PUP (sem condição física)", "probable": "Provável"}
+
+
+def lesao_pt(s):
+    return LESOES.get((s or "").strip().lower(), s) if s else s
+
+
+def montar_time(t, confs, ids_com_pagina, textos_por_time, times):
+    t["logo_escuro"] = logo_escuro(t.get("logo"))
+    t["classif"] = posicao_na_divisao(confs, t["abrev"])
+    for j in t.get("calendario") or []:
+        d = para_brasilia(j["data_utc"]) if j.get("data_utc") else None
+        j["quando"] = quando(j["data_utc"]) if d else ""
+        j["adv"] = times.get(j["adversario"]) or {"abrev": j["adversario"], "nome_curto": j["adversario"],
+                                                  "logo": logo_padrao(j["adversario"]),
+                                                  "logo_escuro": logo_escuro(logo_padrao(j["adversario"]))}
+        j["pagina"] = j["id"] in ids_com_pagina
+    for l in t.get("lideres") or []:
+        l["retrato"] = retrato(l.get("camisa"), t["cor"], t["cor_alt"])
+    for grupo in (t.get("elenco") or {}).values():
+        for a in grupo:
+            a["retrato"] = retrato(a.get("camisa"), t["cor"], t["cor_alt"])
+            a["lesao"] = lesao_pt(a.get("lesao"))
+    t["textos"] = textos_por_time.get(t["abrev"], [])
+    return t
+
+
+def montar_carrossel(semanas, ultimo_resumo, times):
+    """Destaques da rodada. Quando a Fase 2 existir, as notícias entram aqui."""
+    slides = []
+    if ultimo_resumo:
+        r = ultimo_resumo["resumo"]
+        slides.append({"kicker": f"Resumo da {ultimo_resumo['nome']}", "titulo": r["titulo"],
+                       "sub": r.get("subtitulo"), "href": f"semana/{ultimo_resumo['chave']}.html",
+                       "cor1": "#0f3d2a", "cor2": "#121922", "status": r["status"]})
+    jogos = []
+    for s in semanas:
+        for c in s["cards"]:
+            if c["texto"] and c["jogo"]:
+                jogos.append((s, c))
+    jogos.sort(key=lambda x: (x[0]["temporada"], x[0]["tipo_temporada"], x[0]["semana"],
+                              x[1]["texto"].get("importancia", 0), x[1]["agenda"]["data_utc"]), reverse=True)
+    for s, c in jogos[:6]:
+        j, t = c["jogo"], c["texto"]
+        venc = j["casa"] if j["casa"]["vencedor"] else j["visitante"]
+        perd = j["visitante"] if venc is j["casa"] else j["casa"]
+        slides.append({"kicker": f"{s['nome']} · Resenha", "titulo": t["titulo"], "sub": t.get("subtitulo"),
+                       "href": f"jogo/{j['id']}.html", "cor1": venc["cor"], "cor2": perd["cor"],
+                       "status": t["status"], "jogo": j})
+    return slides
+
+
 # ---------- build ----------
+
+def escrever(caminho, html_txt):
+    caminho.parent.mkdir(parents=True, exist_ok=True)
+    caminho.write_text(html_txt, encoding="utf-8")
+
 
 def main():
     env = Environment(loader=FileSystemLoader(SITE / "templates"),
@@ -140,11 +300,11 @@ def main():
                        atualizado=datetime.now(FUSO).strftime("%d/%m/%Y às %Hh%M"))
     if SAIDA.exists():
         shutil.rmtree(SAIDA)
-    (SAIDA / "jogo").mkdir(parents=True)
-    (SAIDA / "semana").mkdir()
+    SAIDA.mkdir(parents=True)
     shutil.copytree(SITE / "static", SAIDA / "static")
 
     semanas = carregar_semanas()
+    jogos_todos = []
     total = 0
     for s in semanas:
         cards = []
@@ -153,11 +313,11 @@ def main():
             texto = carregar_texto("jogos", ag["id"]) if jogo else None
             if jogo:
                 montar_jogo(jogo, texto)
-                pagina = env.get_template("jogo.html").render(
-                    raiz="../", jogo=jogo, texto=texto, semana=s,
+                jogos_todos.append(jogo)
+                escrever(SAIDA / "jogo" / f"{jogo['id']}.html", env.get_template("jogo.html").render(
+                    raiz="../", aba="agenda", jogo=jogo, texto=texto, semana=s,
                     titulo=(texto or {}).get("titulo") or
-                    f"{jogo['visitante']['nome_curto']} x {jogo['casa']['nome_curto']}")
-                (SAIDA / "jogo" / f"{jogo['id']}.html").write_text(pagina, encoding="utf-8")
+                    f"{jogo['visitante']['nome_curto']} x {jogo['casa']['nome_curto']}"))
                 total += 1
             cards.append({"agenda": ag, "jogo": jogo, "texto": texto,
                           "quando": quando(ag["data_utc"]),
@@ -167,22 +327,63 @@ def main():
         s["resumo"] = carregar_texto("semanas", s["chave"])
         s["finalizados"] = sum(1 for c in cards if c["agenda"]["finalizado"])
 
-    for s in semanas:
-        pagina = env.get_template("semana.html").render(
-            raiz="../", semana=s, semanas=semanas, titulo=s["nome"], home=False)
-        (SAIDA / "semana" / f"{s['chave']}.html").write_text(pagina, encoding="utf-8")
+    times = mapa_times(semanas, jogos_todos)
+    for s in semanas:  # cards de jogos futuros também ganham escudo escuro
+        for c in s["cards"]:
+            for lado in ("casa", "visitante"):
+                t = c["agenda"].get(lado)
+                if t and t.get("abrev") in times:
+                    t["logo_escuro"] = times[t["abrev"]]["logo_escuro"]
+        s["dias"] = agenda_por_dia(s)
 
-    if semanas:
-        atual = semanas[0]
-        # A rodada atual pode ainda não ter resumo: mostramos o último resumo pronto.
-        ultimo_resumo = next((x for x in semanas if x["resumo"]), None)
-        pagina = env.get_template("semana.html").render(
-            raiz="", semana=atual, semanas=semanas, titulo="NFL para brasileiros",
-            home=True, ultimo_resumo=ultimo_resumo)
-    else:
-        pagina = env.get_template("semana.html").render(
-            raiz="", semana=None, semanas=[], titulo="NFL para brasileiros", home=True)
-    (SAIDA / "index.html").write_text(pagina, encoding="utf-8")
+    atual = semana_atual(semanas)
+    ordem = list(reversed(semanas))  # da mais antiga para a mais nova
+    for i, s in enumerate(ordem):
+        s["anterior"] = ordem[i - 1] if i > 0 else None
+        s["proxima"] = ordem[i + 1] if i + 1 < len(ordem) else None
+
+    for s in semanas:
+        escrever(SAIDA / "semana" / f"{s['chave']}.html", env.get_template("semana.html").render(
+            raiz="../", aba="inicio", semana=s, semanas=semanas, titulo=s["nome"], home=False))
+        escrever(SAIDA / "agenda" / f"{s['chave']}.html", env.get_template("agenda.html").render(
+            raiz="../", aba="agenda", semana=s, atual=atual, titulo=f"Agenda · {s['nome']}"))
+    if atual:
+        escrever(SAIDA / "agenda.html", env.get_template("agenda.html").render(
+            raiz="", aba="agenda", semana=atual, atual=atual, titulo="Agenda"))
+
+    confs = montar_classificacao(times)
+    escrever(SAIDA / "classificacao.html", env.get_template("classificacao.html").render(
+        raiz="", aba="classificacao", confs=confs, titulo="Classificação"))
+
+    # Times: grade e uma página por time (com elenco, calendário e líderes coletados)
+    dados_times = carregar_times()
+    ids_com_pagina = {j["id"] for j in jogos_todos}
+    textos_por_time = {}
+    for s in semanas:
+        for c in s["cards"]:
+            if c["texto"]:
+                for ab in c["texto"].get("times") or []:
+                    textos_por_time.setdefault(ab, []).append({"titulo": c["texto"]["titulo"],
+                                                               "href": f"jogo/{c['jogo']['id']}.html",
+                                                               "semana": s["nome"]})
+    for ab, t in dados_times.items():
+        base_t = times.setdefault(ab, {"abrev": ab})
+        base_t.update({k: t[k] for k in ("nome", "nome_curto", "cor", "cor_alt") if t.get(k)})
+        if t.get("logo"):
+            base_t["logo"], base_t["logo_escuro"] = t["logo"], logo_escuro(t["logo"])
+        base_t["tem_pagina"] = True
+    for ab, t in dados_times.items():
+        montar_time(t, confs, ids_com_pagina, textos_por_time, times)
+        escrever(SAIDA / "time" / f"{ab.lower()}.html", env.get_template("time.html").render(
+            raiz="../", aba="times", t=t, titulo=t.get("nome") or ab))
+    escrever(SAIDA / "times.html", env.get_template("times.html").render(
+        raiz="", aba="times", confs=confs, times=times, titulo="Times"))
+
+    ultimo_resumo = next((x for x in semanas if x["resumo"]), None)
+    escrever(SAIDA / "index.html", env.get_template("semana.html").render(
+        raiz="", aba="inicio", semana=atual, semanas=semanas, titulo="NFL para brasileiros",
+        home=True, ultimo_resumo=ultimo_resumo,
+        slides=montar_carrossel(semanas, ultimo_resumo, times)))
     (SAIDA / ".nojekyll").write_text("")
     print(f"Site gerado em _site/: {len(semanas)} semanas, {total} páginas de jogo")
 

@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% import "macros.html" as m %}
+{% block conteudo %}
+<nav class="rodada">
+  <span class="rotulo">32 franquias</span>
+  <h1>Times</h1>
+  <span class="progresso">Escolha um time para ver elenco, calendário, líderes e lesionados.</span>
+</nav>
+
+{% if confs %}
+{% for conf in confs %}
+<h2 class="secao">{{ conf.nome }}</h2>
+<div class="times-grade">
+  {% for d in conf.divisoes %}
+  <section class="bloco-div">
+    <h3>{{ conf.nome }} {{ d.nome }}</h3>
+    {% for l in d.linhas %}{% set t = times.get(l.abrev, l.time) %}
+    {% if t.tem_pagina %}<a class="time-tile" href="{{ raiz }}time/{{ l.abrev|lower }}.html" style="--cor: {{ t.cor or '#333' }}">{% else %}<div class="time-tile" style="--cor: {{ t.cor or '#333' }}">{% endif %}
+      {{ m.escudo(l.time, 'p') }}
+      <span class="nm">{{ l.time.nome_curto }}</span>
+      <span class="rec">{{ l.wins }}-{{ l.losses }}{% if l.ties != '0' %}-{{ l.ties }}{% endif %}</span>
+    {% if t.tem_pagina %}</a>{% else %}</div>{% endif %}
+    {% endfor %}
+  </section>
+  {% endfor %}
+</div>
+{% endfor %}
+{% else %}
+<p class="aviso">A lista de times aparece depois da próxima coleta.</p>
+{% endif %}
+{% endblock %}

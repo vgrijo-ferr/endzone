@@ -192,3 +192,98 @@ def normalizar_classificacao(st):
             for div in conf.get("children") or []
         }
     return saida
+
+
+# ---------- times: elenco, calendário e líderes ----------
+
+def buscar_times():
+    d = _get(f"{BASE}/site/v2/sports/football/nfl/teams")
+    return [t["team"] for t in d["sports"][0]["leagues"][0]["teams"]]
+
+
+def buscar_elenco(time_id):
+    return _get(f"{BASE}/site/v2/sports/football/nfl/teams/{time_id}/roster")
+
+
+def buscar_calendario(time_id):
+    return _get(f"{BASE}/site/v2/sports/football/nfl/teams/{time_id}/schedule")
+
+
+def buscar_lideres(time_id, temporada, tipo=2):
+    return _get("https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/"
+                f"seasons/{temporada}/types/{tipo}/teams/{time_id}/leaders")
+
+
+GRUPOS = {"offense": "ataque", "defense": "defesa", "specialTeam": "especiais",
+          "injuredReserveOrOut": "lesionados"}  # practice squad e suspensos ficam de fora
+LIDERES = [("passingLeader", "Passe"), ("rushingLeader", "Corrida"),
+           ("receivingLeader", "Recepção"), ("totalTackles", "Tackles"),
+           ("sacks", "Sacks"), ("interceptions", "Interceptações")]
+TRADUZ = [("YDS", "jardas"), ("CAR", "corridas"), ("REC", "recepções")]
+
+
+def _atleta(a):
+    lesoes = a.get("injuries") or []
+    return {
+        "id": str(a.get("id")),
+        "nome": a.get("fullName") or a.get("displayName"),
+        "camisa": a.get("jersey"),
+        "posicao": (a.get("position") or {}).get("abbreviation"),
+        "idade": a.get("age"),
+        "universidade": (a.get("college") or {}).get("name"),
+        "experiencia": (a.get("experience") or {}).get("years"),
+        "lesao": lesoes[0].get("status") if lesoes else None,
+    }
+
+
+def normalizar_time(t, elenco, calendario, lideres):
+    grupos = {v: [] for v in GRUPOS.values()}
+    for g in (elenco or {}).get("athletes") or []:
+        if g.get("position") in GRUPOS:
+            grupos[GRUPOS[g["position"]]] = [_atleta(a) for a in g.get("items") or []]
+    por_id = {a["id"]: a for lista in grupos.values() for a in lista}
+
+    jogos = []
+    for e in (calendario or {}).get("events") or []:
+        comp = (e.get("competitions") or [{}])[0]
+        lados = {c.get("homeAway"): c for c in comp.get("competitors") or []}
+        meu = next((c for c in lados.values() if c["team"].get("abbreviation") == t["abbreviation"]), None)
+        adv = next((c for c in lados.values() if c is not meu), None)
+        if not meu or not adv:
+            continue
+        fim = bool(((comp.get("status") or {}).get("type") or {}).get("completed"))
+        pt = _int((meu.get("score") or {}).get("value") if isinstance(meu.get("score"), dict) else meu.get("score"))
+        pa = _int((adv.get("score") or {}).get("value") if isinstance(adv.get("score"), dict) else adv.get("score"))
+        jogos.append({
+            "id": e.get("id"), "semana": (e.get("week") or {}).get("number"),
+            "tipo": (e.get("seasonType") or {}).get("type"), "data_utc": e.get("date"),
+            "em_casa": meu.get("homeAway") == "home", "adversario": adv["team"].get("abbreviation"),
+            "finalizado": fim, "placar_time": pt if fim else None, "placar_adv": pa if fim else None,
+            "resultado": ("V" if pt > pa else "D" if pt < pa else "E") if fim else None,
+        })
+
+    lid = []
+    cats = {c.get("name"): c for c in (lideres or {}).get("categories") or []}
+    for chave, rotulo in LIDERES:
+        c = cats.get(chave)
+        top = ((c or {}).get("leaders") or [None])[0]
+        if not top:
+            continue
+        ref = (top.get("athlete") or {}).get("$ref") or ""
+        aid = ref.split("/athletes/")[-1].split("?")[0] if "/athletes/" in ref else ""
+        atleta = por_id.get(aid)
+        if not atleta:
+            continue
+        valor = str(top.get("displayValue") or "")
+        for de, para in TRADUZ:
+            valor = valor.replace(de, para)
+        lid.append({"categoria": rotulo, "nome": atleta["nome"], "camisa": atleta["camisa"],
+                    "posicao": atleta["posicao"], "valor": valor})
+
+    return {
+        "id": t["id"], "abrev": t["abbreviation"], "nome": t.get("displayName"),
+        "nome_curto": t.get("shortDisplayName") or t.get("name"),
+        "cor": "#" + (t.get("color") or "333333"), "cor_alt": "#" + (t.get("alternateColor") or "999999"),
+        "logo": ((t.get("logos") or [{}])[0] or {}).get("href"),
+        "elenco": grupos, "calendario": jogos, "lideres": lid, "fonte": "ESPN",
+    }

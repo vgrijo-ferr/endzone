@@ -7,13 +7,53 @@
 {% set resumo = semana.resumo or (ultimo_resumo.resumo if (home and ultimo_resumo) else none) %}
 {% set resumo_sem = semana if semana.resumo else ultimo_resumo %}
 
+{% if home and slides %}
+<section class="carrossel" aria-roledescription="carrossel" aria-label="Destaques da rodada">
+  <div class="trilho" tabindex="0">
+    {% for s in slides %}
+    <a class="slide" href="{{ raiz }}{{ s.href }}" style="--c1: {{ s.cor1 }}; --c2: {{ s.cor2 }}" aria-label="{{ loop.index }} de {{ slides|length }}: {{ s.titulo }}">
+      {% if s.jogo %}{% set j = s.jogo %}
+      <div class="slide-placar">
+        {{ m.escudo(j.visitante, 'p') }}<b>{{ j.visitante.placar }}</b><i>×</i><b>{{ j.casa.placar }}</b>{{ m.escudo(j.casa, 'p') }}
+      </div>
+      {% endif %}
+      <span class="kicker">{{ s.kicker }}</span>
+      <h2>{{ s.titulo }}</h2>
+      {% if s.sub %}<p>{{ s.sub }}</p>{% endif %}
+      <span class="ler">Ler a resenha →</span>
+    </a>
+    {% endfor %}
+  </div>
+  <button class="seta ant" type="button" aria-label="Anterior">‹</button>
+  <button class="seta prox" type="button" aria-label="Próximo">›</button>
+  <div class="pontos">{% for s in slides %}<button type="button" aria-label="Ir para o destaque {{ loop.index }}"></button>{% endfor %}</div>
+</section>
+<script>
+(function () {
+  var c = document.querySelector('.carrossel'); if (!c) return;
+  var t = c.querySelector('.trilho'), s = t.children, d = c.querySelectorAll('.pontos button');
+  var i = 0, pausa = false, reduz = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function vai(n) { i = (n + s.length) % s.length; t.scrollTo({ left: s[i].offsetLeft - t.offsetLeft, behavior: reduz ? 'auto' : 'smooth' }); }
+  function marca() { i = Math.round(t.scrollLeft / t.clientWidth); for (var k = 0; k < d.length; k++) d[k].classList.toggle('on', k === i); }
+  t.addEventListener('scroll', function () { window.requestAnimationFrame(marca); }, { passive: true });
+  c.querySelector('.ant').onclick = function () { vai(i - 1); };
+  c.querySelector('.prox').onclick = function () { vai(i + 1); };
+  for (var k = 0; k < d.length; k++) (function (k) { d[k].onclick = function () { vai(k); }; })(k);
+  ['mouseenter', 'focusin', 'touchstart'].forEach(function (e) { c.addEventListener(e, function () { pausa = true; }, { passive: true }); });
+  ['mouseleave', 'focusout'].forEach(function (e) { c.addEventListener(e, function () { pausa = false; }); });
+  marca();
+  if (!reduz) setInterval(function () { if (!pausa && !document.hidden) vai(i + 1); }, 6000);
+})();
+</script>
+{% endif %}
+
 <nav class="rodada">
   <span class="rotulo">{{ 'Rodada atual' if home else 'Rodada' }}</span>
   <h1>{{ semana.nome }} <small>{{ semana.temporada }}</small></h1>
   <span class="progresso">{{ semana.finalizados }} de {{ semana.cards|length }} jogos encerrados</span>
 </nav>
 
-{% if resumo %}
+{% if resumo and not (home and slides) %}
 <article class="destaque">
   <div class="meta">
     {{ m.selo(resumo.status) }}
@@ -25,7 +65,7 @@
   <div class="corpo">{{ resumo.corpo_html|safe }}</div>
   {% if resumo.fontes %}<p class="fontes">Fontes: {{ resumo.fontes|join(', ') }}</p>{% endif %}
 </article>
-{% elif home %}
+{% elif home and not slides %}
 <p class="aviso">O resumo da semana sai quando a rodada fechar.</p>
 {% endif %}
 

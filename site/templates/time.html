@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+{% import "macros.html" as m %}
+{% block conteudo %}
+<a class="voltar" href="{{ raiz }}times.html">← Times</a>
+
+<section class="time-topo" style="--cor: {{ t.cor }}; --alt: {{ t.cor_alt }}">
+  {{ m.escudo(t, 'g') }}
+  <div>
+    <h1>{{ t.nome }}</h1>
+    {% if t.classif %}{% set l = t.classif.linha %}
+    <p class="campanha"><b>{{ l.wins }}-{{ l.losses }}{% if l.ties != '0' %}-{{ l.ties }}{% endif %}</b>
+      · {{ t.classif.pos }}º na {{ t.classif.div }}
+      {% if l.playoffSeed and l.playoffSeed|int <= 7 %}· <span class="dentro-tag">dentro dos playoffs (seed {{ l.playoffSeed }})</span>{% else %}· fora da zona de playoffs{% endif %}</p>
+    {% endif %}
+  </div>
+</section>
+
+<div class="duas-colunas">
+<section>
+  {% if t.lideres %}
+  <h2 class="secao">Líderes da temporada</h2>
+  <div class="lideres">
+    {% for l in t.lideres %}
+    <div class="lider">
+      {{ l.retrato|safe }}
+      <div><span class="cat">{{ l.categoria }}</span><b>{{ l.nome }}</b> <small>{{ l.posicao }} #{{ l.camisa }}</small><span class="val">{{ l.valor }}</span></div>
+    </div>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  {% if t.elenco and t.elenco.lesionados %}
+  <h2 class="secao">Lesionados e fora</h2>
+  <ul class="lesoes">
+    {% for a in t.elenco.lesionados %}
+    <li><b>{{ a.nome }}</b> <small>{{ a.posicao }} #{{ a.camisa }}</small><span>{{ a.lesao or 'Fora' }}</span></li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+
+  {% if t.textos %}
+  <h2 class="secao">No Endzone</h2>
+  <ul class="rodadas lista-textos">
+    {% for x in t.textos %}<li><a href="{{ raiz }}{{ x.href }}"><small>{{ x.semana }}</small> {{ x.titulo }}</a></li>{% endfor %}
+  </ul>
+  {% endif %}
+</section>
+
+<section>
+  <h2 class="secao">Calendário</h2>
+  <div class="tabela-wrap"><table class="calendario">
+    <thead><tr><th>Sem.</th><th class="esq">Adversário</th><th>Resultado</th></tr></thead>
+    <tbody>
+    {% for j in t.calendario %}
+    <tr class="{{ 'fim' if j.finalizado else '' }}">
+      <td>{{ j.semana if j.tipo == 2 else 'PO' }}</td>
+      <th class="esq">{{ 'vs' if j.em_casa else '@' }} {{ m.escudo(j.adv, 'p') }} {{ j.adv.nome_curto }}</th>
+      <td>{% if j.finalizado %}
+        {% if j.pagina %}<a href="{{ raiz }}jogo/{{ j.id }}.html">{% endif %}<b class="res-{{ j.resultado }}">{{ j.resultado }}</b> {{ j.placar_time }}-{{ j.placar_adv }}{% if j.pagina %}</a>{% endif %}
+      {% else %}<small>{{ j.quando }}</small>{% endif %}</td>
+    </tr>
+    {% endfor %}
+    </tbody>
+  </table></div>
+</section>
+</div>
+
+{% if t.elenco %}
+<h2 class="secao">Elenco</h2>
+{% for chave, rotulo in [('ataque', 'Ataque'), ('defesa', 'Defesa'), ('especiais', 'Special teams')] %}{% set lista = t.elenco.get(chave) %}
+{% if lista %}
+<details class="box" {{ 'open' if loop.first else '' }}>
+  <summary>{{ rotulo }} <small>({{ lista|length }})</small></summary>
+  <div class="elenco">
+    {% for a in lista|sort(attribute='posicao') %}
+    <div class="atleta">
+      {{ a.retrato|safe }}
+      <div><b>{{ a.nome }}</b>{% if a.lesao %} <span class="lesao-tag">{{ a.lesao }}</span>{% endif %}
+        <small>{{ a.posicao }} · #{{ a.camisa or '–' }}{% if a.idade %} · {{ a.idade }} anos{% endif %}{% if a.universidade %} · {{ a.universidade }}{% endif %}</small></div>
+    </div>
+    {% endfor %}
+  </div>
+</details>
+{% endif %}
+{% endfor %}
+<p class="fontes">Fonte: ESPN. Sem fotos de jogadores: cada um aparece com um retrato padrão nas cores do time.</p>
+{% endif %}
+{% endblock %}

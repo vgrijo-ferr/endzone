@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+{% import "macros.html" as m %}
+{% block conteudo %}
+<nav class="rodada">
+  <span class="rotulo">Temporada regular</span>
+  <h1>Classificação</h1>
+  <span class="progresso">Os 7 primeiros de cada conferência vão aos playoffs: 4 líderes de divisão e 3 wild cards.</span>
+</nav>
+
+{% if not confs %}
+<p class="aviso">A classificação aparece depois da próxima coleta.</p>
+{% else %}
+<div class="duas-colunas">
+{% for conf in confs %}
+<section class="playoffs">
+  <h2 class="secao">Corrida aos playoffs · {{ conf.nome }}</h2>
+  <ol class="seeds">
+    {% for l in conf.dentro %}
+    <li class="{{ 'lider' if l.seed <= 4 else 'wild' }}">
+      <span class="seed">{{ l.seed }}</span>{{ m.escudo(l.time, 'p') }}
+      <span class="nm">{{ l.time.nome_curto }}</span>
+      <span class="rec">{{ l.wins }}-{{ l.losses }}{% if l.ties != '0' %}-{{ l.ties }}{% endif %}</span>
+      <span class="tag-seed">{{ 'Líder de divisão' if l.seed <= 4 else 'Wild card' }}</span>
+    </li>
+    {% endfor %}
+  </ol>
+  <details class="fora">
+    <summary>Fora da zona de playoffs ({{ conf.fora|length }})</summary>
+    <ol class="seeds" start="8">
+      {% for l in conf.fora %}
+      <li><span class="seed">{{ l.seed if l.seed < 99 else '–' }}</span>{{ m.escudo(l.time, 'p') }}
+        <span class="nm">{{ l.time.nome_curto }}</span>
+        <span class="rec">{{ l.wins }}-{{ l.losses }}{% if l.ties != '0' %}-{{ l.ties }}{% endif %}</span>
+        {% if l.clinch %}<span class="tag-seed">{{ l.clinch }}</span>{% endif %}</li>
+      {% endfor %}
+    </ol>
+  </details>
+</section>
+{% endfor %}
+</div>
+
+{% for conf in confs %}
+<h2 class="secao">{{ conf.nome }}</h2>
+<div class="divisoes">
+  {% for d in conf.divisoes %}
+  <div class="tabela-wrap div">
+    <table>
+      <thead><tr><th class="esq">{{ conf.nome }} {{ d.nome }}</th><th>V</th><th>D</th><th>E</th><th>%</th><th class="larga">PF</th><th class="larga">PS</th><th>Saldo</th><th class="larga">Seq.</th></tr></thead>
+      <tbody>
+      {% for l in d.linhas %}
+      <tr class="{{ 'dentro' if l.seed <= 7 else '' }}">
+        <th class="esq">{{ m.escudo(l.time, 'p') }} {{ l.time.nome_curto }}{% if l.clinch %} <small title="{{ l.clinch }}">●</small>{% endif %}</th>
+        <td>{{ l.wins }}</td><td>{{ l.losses }}</td><td>{{ l.ties }}</td><td>{{ l.winPercent }}</td>
+        <td class="larga">{{ l.pointsFor }}</td><td class="larga">{{ l.pointsAgainst }}</td>
+        <td class="{{ 'pos' if (l.differential or '').startswith('+') else 'neg' if (l.differential or '').startswith('-') else '' }}">{{ l.differential }}</td>
+        <td class="larga">{{ l.seq }}</td>
+      </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% endfor %}
+</div>
+{% endfor %}
+<p class="fontes">V vitórias · D derrotas · E empates · PF pontos feitos · PS pontos sofridos · Seq. sequência atual. Fonte: ESPN.</p>
+{% endif %}
+{% endblock %}

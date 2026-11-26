@@ -1,7 +1,7 @@
 """Coleta (sem IA): busca jogos e classificação e salva em data/raw/.
 
 Uso:
-  python scripts/coletar.py                 # semana atual + a anterior
+  python scripts/coletar.py                 # semana atual, a anterior e a próxima
   python scripts/coletar.py --semana 11     # uma semana específica (temporada regular)
   python scripts/coletar.py --semana 2 --tipo 3   # playoffs, rodada 2
 
@@ -60,6 +60,36 @@ def semana_anterior(tipo, semana):
     return None
 
 
+def coletar_times():
+    """Elenco, calendário e líderes dos 32 times (data/raw/<ano>/times/<SIGLA>.json)."""
+    try:
+        temporada = espn.buscar_placar()["season"]["year"]
+        times = espn.buscar_times()
+    except Exception as e:
+        print(f"! times: {e}")
+        return
+    mudaram = 0
+    for t in times:
+        try:
+            dados = espn.normalizar_time(t, espn.buscar_elenco(t["id"]),
+                                         espn.buscar_calendario(t["id"]),
+                                         espn.buscar_lideres(t["id"], temporada))
+        except Exception as e:  # um time com problema não derruba os outros
+            print(f"  ! {t.get('abbreviation')}: {e}")
+            continue
+        if gravar_se_mudou(RAW / str(temporada) / "times" / f"{dados['abrev']}.json", dados):
+            mudaram += 1
+    print(f"Times: {len(times)} consultados, {mudaram} atualizados")
+
+
+def semana_seguinte(tipo, semana):
+    if tipo == 2 and semana < 18:
+        return 2, semana + 1
+    if tipo == 3 and semana < 5:
+        return 3, semana + 1
+    return None
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--semana", type=int)
@@ -77,6 +107,14 @@ def main():
             ant = semana_anterior(tipo, semana)
             if ant:
                 coletar_semana(espn.buscar_placar(ant[1], ant[0]))
+            prox = semana_seguinte(tipo, semana)
+            if prox:  # só a agenda (horários); não há jogos finalizados
+                try:
+                    coletar_semana(espn.buscar_placar(prox[1], prox[0]))
+                except Exception as e:
+                    print(f"! próxima rodada: {e}")
+
+    coletar_times()
 
     try:
         sb = espn.buscar_placar()

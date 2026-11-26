@@ -14,8 +14,14 @@
 </head>
 <body>
 <header class="topo">
-  <a class="marca" href="{{ raiz }}index.html"><span class="bola" aria-hidden="true"></span><span>END<b>ZONE</b></span></a>
-  <span class="slogan">a NFL na resenha</span>
+  <div class="topo-in">
+    <a class="marca" href="{{ raiz }}index.html"><span class="bola" aria-hidden="true"></span><span>END<b>ZONE</b></span></a>
+    <nav class="abas" aria-label="Seções">
+      {% for id, rotulo, href in [('inicio', 'Início', 'index.html'), ('agenda', 'Agenda', 'agenda.html'), ('times', 'Times', 'times.html'), ('classificacao', 'Classificação', 'classificacao.html')] %}
+      <a href="{{ raiz }}{{ href }}" class="{{ 'ativa' if aba == id else '' }}" {% if aba == id %}aria-current="page"{% endif %}>{{ rotulo }}</a>
+      {% endfor %}
+    </nav>
+  </div>
 </header>
 <main>
 {% block conteudo %}{% endblock %}

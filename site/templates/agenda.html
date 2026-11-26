@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% import "macros.html" as m %}
+{% block conteudo %}
+<nav class="rodada">
+  <span class="rotulo">{{ 'Rodada atual' if semana.chave == atual.chave else 'Agenda' }}</span>
+  <h1>{{ semana.nome }} <small>{{ semana.temporada }}</small></h1>
+  <span class="progresso">{{ semana.finalizados }} de {{ semana.cards|length }} jogos encerrados · horários de Brasília</span>
+</nav>
+
+<div class="navega-semanas">
+  {% if semana.anterior %}<a href="{{ raiz }}agenda/{{ semana.anterior.chave }}.html">‹ {{ semana.anterior.nome }}</a>{% else %}<span></span>{% endif %}
+  {% if semana.chave != atual.chave %}<a class="hoje" href="{{ raiz }}agenda.html">Rodada atual</a>{% endif %}
+  {% if semana.proxima %}<a href="{{ raiz }}agenda/{{ semana.proxima.chave }}.html">{{ semana.proxima.nome }} ›</a>{% else %}<span></span>{% endif %}
+</div>
+
+{% for dia in semana.dias %}
+<h2 class="secao">{{ dia.titulo }}</h2>
+<div class="agenda">
+  {% for c in dia.jogos %}
+  {% set a = c.agenda %}{% set j = c.jogo %}
+  {% set vis = j.visitante if j else a.visitante %}{% set casa = j.casa if j else a.casa %}
+  {% if j %}<a class="partida" href="{{ raiz }}jogo/{{ j.id }}.html">{% else %}<div class="partida">{% endif %}
+    <span class="hora">{% if a.finalizado %}Fim{% elif a.status == 'STATUS_IN_PROGRESS' %}<b class="vivo">Ao vivo</b>{% else %}{{ c.hora }}{% endif %}</span>
+    <span class="lado vis {{ 'venceu' if j and vis.vencedor else '' }}"><span class="n">{{ vis.nome_curto }}</span>{{ m.escudo(vis, 'p') }}</span>
+    <span class="meio">{% if a.finalizado or a.status == 'STATUS_IN_PROGRESS' %}{{ vis.placar }}<i>×</i>{{ casa.placar }}{% else %}<i>×</i>{% endif %}</span>
+    <span class="lado casa {{ 'venceu' if j and casa.vencedor else '' }}">{{ m.escudo(casa, 'p') }}<span class="n">{{ casa.nome_curto }}</span></span>
+    {% if c.texto %}<span class="tem-resenha" title="Tem resenha">Resenha</span>{% endif %}
+  {% if j %}</a>{% else %}</div>{% endif %}
+  {% endfor %}
+</div>
+{% endfor %}
+{% if semana.folga %}<p class="folga">De folga: {{ semana.folga|join(', ') }}</p>{% endif %}
+{% endblock %}
