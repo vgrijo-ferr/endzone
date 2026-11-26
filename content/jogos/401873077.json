@@ -1,0 +1,50 @@
+{
+  "titulo": "49ers 35 a 10: show na Cidade do México e recado para a NFC",
+  "subtitulo": "Purdy quase perfeito e um pick-six relâmpago no fim do primeiro tempo",
+  "corpo": "No jogo internacional da semana, os 49ers atropelaram os Vikings por 35 a 10 no Estadio Banorte, na Cidade do México. Estava 7 a 7 no 1º quarto; daí em diante, só deu San Francisco.\n\n**Destaques:** Brock Purdy foi quase perfeito: 21/26, 255 jardas, 3 TD, 0 INT. George Kittle pegou 2 TDs, e Mike Evans teve 6 recepções, 109 jardas e 1 TD. Do outro lado, Kirk Cousins (26/38, 235 jardas, 0 TD, 1 INT) não achou a end zone.\n\n**Momento-chave:** o fim do 2º quarto. Purdy achou Evans para o TD a 2:09 do intervalo e, na posse seguinte, Ji'Ayir Brown interceptou Cousins e voltou 18 jardas para mais um TD. Em dez segundos, 14 a 10 virou 28 a 10.\n\n**E agora?** Os 49ers seguem com a melhor campanha da NFC. Os Vikings sentiram o golpe na briga da NFC North.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "SF",
+    "MIN"
+  ],
+  "jogadores": [
+    "Brock Purdy",
+    "George Kittle",
+    "Mike Evans",
+    "Kirk Cousins",
+    "Ji'Ayir Brown"
+  ],
+  "fontes": [
+    "ESPN"
+  ],
+  "alertas": [],
+  "por_que_importa": "Os 49ers mandaram recado de favoritos ao atropelar um time que também briga no topo da NFC.",
+  "notas": [
+    {
+      "jogador": "Brock Purdy",
+      "time": "SF",
+      "nota": 9.5,
+      "motivo": "21/26, 255 jardas, 3 TD, 0 INT"
+    },
+    {
+      "jogador": "Mike Evans",
+      "time": "SF",
+      "nota": 8.5,
+      "motivo": "6 recepções, 109 jardas, 1 TD"
+    },
+    {
+      "jogador": "Ji'Ayir Brown",
+      "time": "SF",
+      "nota": 8.5,
+      "motivo": "interceptação devolvida para TD"
+    },
+    {
+      "jogador": "Kirk Cousins",
+      "time": "MIN",
+      "nota": 4.5,
+      "motivo": "26/38, 235 jardas, 0 TD, 1 INT"
+    }
+  ]
+}

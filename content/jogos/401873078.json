@@ -1,0 +1,50 @@
+{
+  "titulo": "Commanders 22 a 20: Drew Stevens chuta no último segundo",
+  "subtitulo": "Cinco field goals em cinco tentativas, o último com o tempo zerado",
+  "corpo": "Que segunda-feira! Os Commanders venceram os Bengals por 22 a 20 com um field goal de Drew Stevens no último lance do jogo. Antes disso, Evan McPherson tinha colocado Cincinnati na frente com um chute de 56 jardas a 46 segundos do fim.\n\n**Destaques:** Drew Stevens foi perfeito: 5 de 5 em field goals, 16 pontos. Jayden Daniels não lançou TD, mas somou 289 jardas no ar e 55 no chão. Antonio Williams teve 9 recepções, 122 jardas. Joe Burrow fez a parte dele: 28/40, 300 jardas, 2 TD, 0 INT.\n\n**Momento-chave:** com 20 a 19 no placar e 46 segundos no relógio, Washington chegou à distância de chute, e Stevens acertou de 26 jardas com o tempo zerado.\n\n**E agora?** Os Bengals perdem a chance de abrir vantagem na AFC North. Os Commanders ganham fôlego na NFC East.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "WSH",
+    "CIN"
+  ],
+  "jogadores": [
+    "Drew Stevens",
+    "Evan McPherson",
+    "Jayden Daniels",
+    "Antonio Williams",
+    "Joe Burrow"
+  ],
+  "fontes": [
+    "ESPN"
+  ],
+  "alertas": [],
+  "por_que_importa": "A derrota impede os Bengals de abrir vantagem na AFC North.",
+  "notas": [
+    {
+      "jogador": "Drew Stevens",
+      "time": "WSH",
+      "nota": 9.5,
+      "motivo": "5 de 5 em field goals, 16 pontos, incluindo o da vitória"
+    },
+    {
+      "jogador": "Joe Burrow",
+      "time": "CIN",
+      "nota": 8,
+      "motivo": "28/40, 300 jardas, 2 TD, 0 INT"
+    },
+    {
+      "jogador": "Antonio Williams",
+      "time": "WSH",
+      "nota": 8,
+      "motivo": "9 recepções, 122 jardas"
+    },
+    {
+      "jogador": "Jayden Daniels",
+      "time": "WSH",
+      "nota": 7,
+      "motivo": "23/35, 289 jardas no ar e 55 corridas"
+    }
+  ]
+}

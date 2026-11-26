@@ -1,0 +1,51 @@
+{
+  "titulo": "Panthers 35 a 33: maluquice em Charlotte e field goal no fim",
+  "subtitulo": "Safety, retorno de kickoff para TD, troca de liderança e Ryan Fitzgerald decidindo",
+  "corpo": "Que jogo, minha gente. Panthers e Ravens trocaram a liderança várias vezes até Ryan Fitzgerald acertar um field goal de 37 jardas a 1:44 do fim: vitória de Carolina por 35 a 33.\n\n**Destaques:** Chuba Hubbard foi o motor: 27 corridas, 120 jardas, 2 TD. Bryce Young fechou com 22/30, 254 jardas, 2 TD, 1 INT. Pelos Ravens, Derrick Henry correu 94 jardas e Zay Flowers teve 8 recepções, 97 jardas; Devontez Walker ainda devolveu um kickoff por 86 jardas até a end zone.\n\n**Momento-chave:** Henry virou para 33 a 32 a 6:32 do fim; Young comandou a resposta e Fitzgerald decidiu. Os 4 turnovers dos Ravens pesaram.\n\n**E agora?** Os Panthers seguem firmes na briga pela NFC South. Os Ravens se complicam na AFC North.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "CAR",
+    "BAL"
+  ],
+  "jogadores": [
+    "Ryan Fitzgerald",
+    "Chuba Hubbard",
+    "Bryce Young",
+    "Derrick Henry",
+    "Zay Flowers",
+    "Devontez Walker"
+  ],
+  "fontes": [
+    "ESPN"
+  ],
+  "alertas": [],
+  "por_que_importa": "Os Panthers seguram a disputa da NFC South e os Ravens ficam cada vez mais longe na AFC North.",
+  "notas": [
+    {
+      "jogador": "Chuba Hubbard",
+      "time": "CAR",
+      "nota": 9,
+      "motivo": "27 corridas, 120 jardas, 2 TD"
+    },
+    {
+      "jogador": "Bryce Young",
+      "time": "CAR",
+      "nota": 8,
+      "motivo": "22/30, 254 jardas, 2 TD, 1 INT"
+    },
+    {
+      "jogador": "Ryan Fitzgerald",
+      "time": "CAR",
+      "nota": 8,
+      "motivo": "2 de 2 em field goals, incluindo o da vitória"
+    },
+    {
+      "jogador": "Derrick Henry",
+      "time": "BAL",
+      "nota": 7.5,
+      "motivo": "94 jardas corridas, 1 TD"
+    }
+  ]
+}

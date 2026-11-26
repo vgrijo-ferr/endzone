@@ -1,0 +1,11 @@
+{% macro selo(status) -%}
+<span class="selo selo-{{ status|lower }}">{{ status }}</span>
+{%- endmacro %}
+
+{% macro importancia(n) -%}
+<span class="imp" title="Importância {{ n }} de 5" aria-label="Importância {{ n }} de 5">{% for i in range(5) %}<i class="{{ 'on' if i < n else '' }}"></i>{% endfor %}</span>
+{%- endmacro %}
+
+{% macro escudo(t, cls='') -%}
+<img class="escudo {{ cls }}" src="{{ t.logo_escuro or t.logo }}" onerror="this.onerror=null;this.src='{{ t.logo }}'" alt="{{ t.nome }}" width="40" height="40" loading="lazy">
+{%- endmacro %}

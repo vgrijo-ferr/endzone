@@ -1,0 +1,44 @@
+{
+  "titulo": "Bears 21 a 13: Caleb resolve cedo e a defesa segura os Saints",
+  "subtitulo": "Dois TDs no 2º quarto e seis sacks garantem Chicago na cola dos Lions",
+  "corpo": "Os Bears fizeram o dever de casa no Soldier Field e venceram os Saints por 21 a 13. O placar foi construído no 2º quarto, com dois passes para TD de Caleb Williams, e a defesa cuidou do resto: Tyler Shough foi derrubado 6 vezes.\n\n**Destaques:** Caleb Williams foi eficiente: 15/23, 181 jardas, 2 TD, 1 INT. D'Andre Swift pegou um TD e correu 51 jardas. Do lado dos Saints, Chris Olave brigou sozinho: 9 recepções, 102 jardas.\n\n**Momento-chave:** no 4º quarto, Montez Sweat derrubou Shough na end zone para o safety que abriu 21 a 10. Os Saints só descontaram com um field goal no fim.\n\n**E agora?** Os Bears seguem colados nos Lions na briga pela NFC North.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "CHI",
+    "NO"
+  ],
+  "jogadores": [
+    "Caleb Williams",
+    "D'Andre Swift",
+    "Chris Olave",
+    "Tyler Shough",
+    "Montez Sweat"
+  ],
+  "fontes": [
+    "ESPN"
+  ],
+  "alertas": [],
+  "por_que_importa": "Chicago segue lado a lado com Detroit na disputa da NFC North.",
+  "notas": [
+    {
+      "jogador": "Caleb Williams",
+      "time": "CHI",
+      "nota": 7.5,
+      "motivo": "15/23, 181 jardas, 2 TD, 1 INT"
+    },
+    {
+      "jogador": "Chris Olave",
+      "time": "NO",
+      "nota": 7.5,
+      "motivo": "9 recepções, 102 jardas"
+    },
+    {
+      "jogador": "Tyler Shough",
+      "time": "NO",
+      "nota": 4.5,
+      "motivo": "25/42, 222 jardas, 1 TD, 1 INT e 6 sacks sofridos"
+    }
+  ]
+}

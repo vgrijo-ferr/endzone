@@ -1,0 +1,45 @@
+{
+  "titulo": "Cowboys 51 a 30: Dak em noite de videogame contra os Titans",
+  "subtitulo": "Quatro passes para TD, um TD correndo e quase nenhum passe errado",
+  "corpo": "Choveu ponto em Arlington: os Cowboys passaram por cima dos Titans por 51 a 30. Dallas foi para o intervalo com 27 a 9 e nunca deixou o jogo esquentar.\n\n**Destaques:** Dak Prescott fez praticamente tudo: 28/33, 325 jardas, 4 TD, 0 INT, e ainda um TD correndo. CeeDee Lamb teve 11 recepções, 132 jardas e 1 TD; George Pickens somou 7 recepções, 102 jardas e 1 TD. Pelos Titans, Cam Ward jogou bem (21/30, 248 jardas, 2 TD) e Tony Pollard correu 110 jardas, mas a defesa não acompanhou.\n\n**Momento-chave:** no 3º quarto, os Titans encostaram em 27 a 16, mas Dallas respondeu na hora com o TD de Javonte Williams e retomou o controle.\n\n**E agora?** Com 480 jardas e 33 first downs, o ataque dos Cowboys mostrou serviço. A missão é transformar isso em sequência na NFC East.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "DAL",
+    "TEN"
+  ],
+  "jogadores": [
+    "Dak Prescott",
+    "CeeDee Lamb",
+    "George Pickens",
+    "Cam Ward",
+    "Tony Pollard",
+    "Javonte Williams"
+  ],
+  "fontes": [
+    "ESPN"
+  ],
+  "alertas": [],
+  "por_que_importa": "O ataque dos Cowboys mostrou que pode carregar o time na briga da NFC East.",
+  "notas": [
+    {
+      "jogador": "Dak Prescott",
+      "time": "DAL",
+      "nota": 9.5,
+      "motivo": "28/33, 325 jardas, 4 TD, 0 INT"
+    },
+    {
+      "jogador": "CeeDee Lamb",
+      "time": "DAL",
+      "nota": 8.5,
+      "motivo": "11 recepções, 132 jardas, 1 TD"
+    },
+    {
+      "jogador": "Cam Ward",
+      "time": "TEN",
+      "nota": 7,
+      "motivo": "21/30, 248 jardas, 2 TD e um TD correndo"
+    }
+  ]
+}

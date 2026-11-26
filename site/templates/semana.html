@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+{% import "macros.html" as m %}
+{% block conteudo %}
+{% if not semana %}
+<section class="vazio"><h1>Aquecendo os motores</h1><p>Assim que a primeira coleta rodar, os jogos aparecem aqui.</p></section>
+{% else %}
+{% set resumo = semana.resumo or (ultimo_resumo if home else none) %}
+{% set resumo_sem = semana if semana.resumo else ultimo_resumo %}
+
+<nav class="rodada">
+  <span class="rotulo">{{ 'Rodada atual' if home else 'Rodada' }}</span>
+  <h1>{{ semana.nome }} <small>{{ semana.temporada }}</small></h1>
+  <span class="progresso">{{ semana.finalizados }} de {{ semana.cards|length }} jogos encerrados</span>
+</nav>
+
+{% if resumo %}
+<article class="destaque">
+  <div class="meta">
+    {{ m.selo(resumo.status) }}
+    <span class="tag">Resumo da {{ resumo_sem.nome }}</span>
+    {{ m.importancia(resumo.importancia) }}
+  </div>
+  <h2>{{ resumo.titulo }}</h2>
+  {% if resumo.subtitulo %}<p class="sub">{{ resumo.subtitulo }}</p>{% endif %}
+  <div class="corpo">{{ resumo.corpo_html|safe }}</div>
+  {% if resumo.fontes %}<p class="fontes">Fontes: {{ resumo.fontes|join(', ') }}</p>{% endif %}
+</article>
+{% elif home %}
+<p class="aviso">O resumo da semana sai quando a rodada fechar.</p>
+{% endif %}
+
+<h2 class="secao">Jogos da {{ semana.nome }}</h2>
+{% if semana.folga %}<p class="folga">De folga: {{ semana.folga|join(', ') }}</p>{% endif %}
+<div class="grade">
+{% for c in semana.cards %}
+  {% set a = c.agenda %}{% set j = c.jogo %}{% set t = c.texto %}
+  {% set vis = j.visitante if j else a.visitante %}{% set casa = j.casa if j else a.casa %}
+  {% if j %}<a class="card" href="{{ raiz }}jogo/{{ j.id }}.html">{% else %}<div class="card agendado">{% endif %}
+    <div class="placar-mini">
+      {% for lado in [vis, casa] %}
+      <div class="linha {{ 'venceu' if j and lado.vencedor else '' }}">
+        {{ m.escudo(lado, 'p') }}
+        <span class="sigla">{{ lado.nome_curto }}</span>
+        {% if a.finalizado or a.status == 'STATUS_IN_PROGRESS' %}<span class="pts">{{ lado.placar }}</span>{% endif %}
+      </div>
+      {% endfor %}
+    </div>
+    <div class="card-info">
+      <span class="quando">{{ j.status_pt if j else 'Agendado' }} · {{ c.quando }}</span>
+      {% if t %}
+        <h3>{{ t.titulo }}</h3>
+        <div class="meta">{{ m.selo(t.status) }} {{ m.importancia(t.importancia) }}</div>
+      {% elif j %}
+        <h3 class="sem-texto">Resenha a caminho</h3>
+      {% endif %}
+    </div>
+  {% if j %}</a>{% else %}</div>{% endif %}
+{% endfor %}
+</div>
+
+{% if semanas|length > 1 %}
+<h2 class="secao">Outras rodadas</h2>
+<ul class="rodadas">
+{% for s in semanas %}{% if s.chave != semana.chave %}
+  <li><a href="{{ raiz }}semana/{{ s.chave }}.html">{{ s.nome }} · {{ s.temporada }}</a></li>
+{% endif %}{% endfor %}
+</ul>
+{% endif %}
+{% endif %}
+{% endblock %}

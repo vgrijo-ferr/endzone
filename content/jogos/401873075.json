@@ -1,0 +1,50 @@
+{
+  "titulo": "Broncos 38 a 24: Jonah Coleman atropela e o pick-six fecha a conta",
+  "subtitulo": "Os Raiders empataram no 3º quarto, mas Denver acelerou no segundo tempo",
+  "corpo": "Os Broncos bateram os Raiders por 38 a 24 em Denver, mas não foi passeio: Las Vegas empatou em 17 a 17 no 3º quarto. Aí entrou Jonah Coleman.\n\n**Destaques:** Coleman correu 111 jardas e marcou 3 TDs, dois deles no segundo tempo para desempatar e abrir vantagem. Bo Nix ficou no básico: 19/35, 225 jardas, 1 TD, 1 INT. Pelos Raiders, Fernando Mendoza lançou 3 TDs (18/37, 267 jardas, 1 INT) e Ashton Jeanty fez um TD de recepção de 68 jardas.\n\n**Momento-chave:** Ja'Quan McMillian interceptou Mendoza e voltou 35 jardas até a end zone a 1:52 do fim. Fim de papo.\n\n**E agora?** Os Broncos seguem na liderança da AFC West, empatados em campanha com os Chiefs.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "DEN",
+    "LV"
+  ],
+  "jogadores": [
+    "Jonah Coleman",
+    "Bo Nix",
+    "Fernando Mendoza",
+    "Ashton Jeanty",
+    "Ja'Quan McMillian"
+  ],
+  "fontes": [
+    "ESPN"
+  ],
+  "alertas": [],
+  "por_que_importa": "Denver segura a liderança da AFC West com Kansas City no retrovisor.",
+  "notas": [
+    {
+      "jogador": "Jonah Coleman",
+      "time": "DEN",
+      "nota": 9,
+      "motivo": "24 corridas, 111 jardas, 3 TD"
+    },
+    {
+      "jogador": "Ja'Quan McMillian",
+      "time": "DEN",
+      "nota": 8.5,
+      "motivo": "interceptação devolvida para TD"
+    },
+    {
+      "jogador": "Fernando Mendoza",
+      "time": "LV",
+      "nota": 6.5,
+      "motivo": "18/37, 267 jardas, 3 TD, 1 INT"
+    },
+    {
+      "jogador": "Bo Nix",
+      "time": "DEN",
+      "nota": 6,
+      "motivo": "19/35, 225 jardas, 1 TD, 1 INT"
+    }
+  ]
+}

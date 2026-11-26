@@ -1,0 +1,54 @@
+{
+  "titulo": "Giants 23 a 18: defesa segura Trevor Lawrence e Nova York sorri",
+  "subtitulo": "Duas interceptações e três field goals de Dominic Zvada em East Rutherford",
+  "corpo": "Os Giants venceram os Jaguars por 23 a 18 em East Rutherford, num jogo que começou com cara de passeio e terminou no sufoco. Nova York foi para o intervalo com 20 a 6, mas Jacksonville voltou com tudo no 4º quarto.\n\n**Destaques:** a defesa dos Giants interceptou Trevor Lawrence 2 vezes, com Deonte Banks e Paulson Adebo. J.J. McCarthy jogou para não perder: 18/38, 173 jardas, 1 TD, 0 INT, com o TD para Malik Nabers. Dominic Zvada acertou 3 field goals, um deles de 54 jardas.\n\n**Momento-chave:** a conversão de dois pontos que falhou depois do TD de Brian Thomas Jr. manteve os Giants com 8 pontos de frente. O field goal de Cam Little a 3:40 do fim diminuiu para 5, mas a defesa segurou.\n\n**E agora?** Os Giants seguem no topo da NFC East. Os Jaguars continuam na liderança da AFC South, mas deixaram escapar uma boa chance.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "NYG",
+    "JAX"
+  ],
+  "jogadores": [
+    "Trevor Lawrence",
+    "Deonte Banks",
+    "Paulson Adebo",
+    "J.J. McCarthy",
+    "Malik Nabers",
+    "Dominic Zvada",
+    "Brian Thomas Jr.",
+    "Cam Little",
+    "Parker Washington"
+  ],
+  "fontes": [
+    "ESPN"
+  ],
+  "alertas": [],
+  "por_que_importa": "Os Giants se firmam no topo da NFC East contra um adversário que também briga por playoffs.",
+  "notas": [
+    {
+      "jogador": "Dominic Zvada",
+      "time": "NYG",
+      "nota": 8,
+      "motivo": "3 de 4 em field goals, incluindo um de 54 jardas"
+    },
+    {
+      "jogador": "Parker Washington",
+      "time": "JAX",
+      "nota": 7.5,
+      "motivo": "8 recepções, 103 jardas"
+    },
+    {
+      "jogador": "J.J. McCarthy",
+      "time": "NYG",
+      "nota": 6,
+      "motivo": "18/38, 173 jardas, 1 TD, 0 INT"
+    },
+    {
+      "jogador": "Trevor Lawrence",
+      "time": "JAX",
+      "nota": 5,
+      "motivo": "25/47, 301 jardas, 1 TD, 2 INT"
+    }
+  ]
+}

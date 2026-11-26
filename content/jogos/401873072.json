@@ -1,0 +1,49 @@
+{
+  "titulo": "Lions 31 a 21: Gibbs fecha a conta no 4º quarto",
+  "subtitulo": "Detroit segura os Bucs com Goff preciso e dois TDs terrestres no fim",
+  "corpo": "Jogo pegado em Detroit até o último quarto, mas os Lions venceram os Bucs por 31 a 21. Tampa Bay terminou o 3º quarto perdendo só por 17 a 14, e aí Jahmyr Gibbs decidiu: dois TDs terrestres no 4º quarto.\n\n**Destaques:** Jared Goff foi preciso: 20/28, 279 jardas, 2 TD, 0 INT. Gibbs terminou com 98 jardas corridas e 2 TD. Jameson Williams fez só 4 recepções, mas uma delas virou TD de 57 jardas.\n\n**Momento-chave:** o TD de Gibbs a 5:24 do fim abriu 24 a 14 e tirou o ar dos Bucs. Ted Hurst III ainda marcou 2 TDs por Tampa Bay, o último já sem tempo para reação.\n\n**E agora?** Os Lions seguem no topo da NFC North, empatados em campanha com os Bears.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "DET",
+    "TB"
+  ],
+  "jogadores": [
+    "Jared Goff",
+    "Jahmyr Gibbs",
+    "Jameson Williams",
+    "Ted Hurst III"
+  ],
+  "fontes": [
+    "ESPN"
+  ],
+  "alertas": [],
+  "por_que_importa": "Os Lions mantêm o pé no acelerador na disputa direta com os Bears.",
+  "notas": [
+    {
+      "jogador": "Jared Goff",
+      "time": "DET",
+      "nota": 8.5,
+      "motivo": "20/28, 279 jardas, 2 TD, 0 INT"
+    },
+    {
+      "jogador": "Jahmyr Gibbs",
+      "time": "DET",
+      "nota": 8.5,
+      "motivo": "98 jardas corridas, 2 TD"
+    },
+    {
+      "jogador": "Jameson Williams",
+      "time": "DET",
+      "nota": 8,
+      "motivo": "4 recepções, 93 jardas, 1 TD"
+    },
+    {
+      "jogador": "Ted Hurst III",
+      "time": "TB",
+      "nota": 7.5,
+      "motivo": "5 recepções, 56 jardas, 2 TD"
+    }
+  ]
+}

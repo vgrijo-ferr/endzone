@@ -1,0 +1,160 @@
+:root {
+  --fundo: #0a0e13;
+  --card: #121922;
+  --card2: #18212c;
+  --linha: #243142;
+  --texto: #e8edf3;
+  --suave: #8b9bb0;
+  --verde: #2ee88a;
+  --ouro: #ffc83d;
+  --vermelho: #ff5c6c;
+  --roxo: #b38cff;
+  --titulo: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--fundo); color: var(--texto);
+  font: 16px/1.6 Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+a { color: inherit; }
+main { max-width: 960px; margin: 0 auto; padding: 0 16px 32px; }
+
+/* topo */
+.topo {
+  position: sticky; top: 0; z-index: 5; display: flex; align-items: baseline; gap: 12px;
+  padding: 12px 16px; background: rgba(10,14,19,.92); backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--linha);
+}
+.marca { font: 800 26px/1 var(--titulo); letter-spacing: 1px; text-decoration: none; display: flex; align-items: center; gap: 8px; }
+.marca b { color: var(--verde); }
+.bola { width: 22px; height: 14px; border-radius: 50%; background: #8a4b22; position: relative; transform: rotate(-25deg); }
+.bola::after { content: ""; position: absolute; left: 6px; right: 6px; top: 6px; height: 2px; background: #fff; }
+.slogan { color: var(--suave); font-size: 13px; }
+
+/* cabeçalho da rodada */
+.rodada { padding: 24px 0 8px; }
+.rotulo { color: var(--verde); font: 800 13px var(--titulo); letter-spacing: 2px; text-transform: uppercase; }
+.rodada h1 { margin: 0; font: 800 44px/1 var(--titulo); text-transform: uppercase; }
+.rodada h1 small { color: var(--suave); font-size: 22px; }
+.progresso { color: var(--suave); font-size: 14px; }
+
+h2.secao {
+  font: 800 24px/1.1 var(--titulo); text-transform: uppercase; letter-spacing: .5px;
+  margin: 32px 0 12px; padding-left: 10px; border-left: 4px solid var(--verde);
+}
+
+/* selos e importância */
+.meta { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.selo { font: 800 12px/1 var(--titulo); letter-spacing: 1.5px; padding: 4px 8px; border-radius: 4px; }
+.selo-confirmado { background: rgba(46,232,138,.15); color: var(--verde); border: 1px solid rgba(46,232,138,.4); }
+.selo-reportado { background: rgba(255,200,61,.12); color: var(--ouro); border: 1px solid rgba(255,200,61,.4); }
+.selo-rumor { background: rgba(179,140,255,.12); color: var(--roxo); border: 1px solid rgba(179,140,255,.4); }
+.tag { color: var(--suave); font-size: 13px; }
+.imp { display: inline-flex; gap: 3px; }
+.imp i { width: 6px; height: 12px; border-radius: 2px; background: var(--linha); transform: skewX(-15deg); }
+.imp i.on { background: var(--ouro); }
+
+/* resumo da semana em destaque */
+.destaque {
+  margin-top: 16px; padding: 20px; border-radius: 16px;
+  background: linear-gradient(160deg, #13261d 0%, var(--card) 55%);
+  border: 1px solid #1f3b2d;
+}
+.destaque h2 { font: 800 34px/1.05 var(--titulo); margin: 12px 0 6px; }
+.sub { color: var(--suave); margin: 0 0 12px; font-size: 17px; }
+.corpo p { margin: 0 0 14px; }
+.corpo ul { padding-left: 18px; margin: 0 0 14px; }
+.corpo li { margin-bottom: 6px; }
+.corpo strong { color: #fff; }
+.fontes { color: var(--suave); font-size: 13px; }
+.aviso { color: var(--suave); background: var(--card); padding: 14px 16px; border-radius: 12px; border: 1px dashed var(--linha); }
+.folga { color: var(--suave); font-size: 14px; margin-top: -6px; }
+
+/* cards dos jogos */
+.grade { display: grid; gap: 12px; grid-template-columns: 1fr; }
+.card {
+  display: flex; flex-direction: column; gap: 10px; text-decoration: none; padding: 14px;
+  background: var(--card); border: 1px solid var(--linha); border-radius: 14px;
+  transition: transform .15s, border-color .15s;
+}
+a.card:hover { transform: translateY(-2px); border-color: var(--verde); }
+.card.agendado { opacity: .75; }
+.placar-mini .linha { display: flex; align-items: center; gap: 10px; padding: 3px 0; color: var(--suave); }
+.placar-mini .linha.venceu { color: var(--texto); }
+.placar-mini .sigla { flex: 1; font: 600 20px/1 var(--titulo); text-transform: uppercase; }
+.placar-mini .pts { font: 800 26px/1 var(--titulo); }
+.escudo.p { width: 28px; height: 28px; object-fit: contain; }
+.card-info h3 { margin: 4px 0 8px; font-size: 16px; line-height: 1.3; }
+.card-info h3.sem-texto { color: var(--suave); font-weight: 400; font-style: italic; }
+.quando { color: var(--suave); font-size: 13px; }
+
+.rodadas { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.rodadas a { display: block; padding: 8px 12px; border-radius: 999px; background: var(--card); border: 1px solid var(--linha); text-decoration: none; font-size: 14px; }
+
+/* página do jogo */
+.voltar { display: inline-block; margin: 16px 0 8px; color: var(--suave); text-decoration: none; font-size: 14px; }
+.placar {
+  display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 8px;
+  padding: 20px 12px; border-radius: 16px; border: 1px solid var(--linha);
+  background: linear-gradient(90deg, color-mix(in srgb, var(--cv) 35%, var(--card)) 0%, var(--card) 40%, var(--card) 60%, color-mix(in srgb, var(--cc) 35%, var(--card)) 100%);
+}
+.placar .time { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px; opacity: .7; }
+.placar .time.venceu { opacity: 1; }
+.escudo.g { width: 56px; height: 56px; object-fit: contain; }
+.placar .nome { font: 800 20px/1 var(--titulo); text-transform: uppercase; }
+.placar .recorde { color: var(--suave); font-size: 12px; }
+.numeros { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; justify-content: center; font: 800 48px/1 var(--titulo); color: var(--suave); }
+.numeros .venceu { color: #fff; }
+.numeros .x { font-size: 24px; }
+.numeros small { flex-basis: 100%; text-align: center; font: 600 12px Inter, sans-serif; color: var(--verde); text-transform: uppercase; letter-spacing: 1px; }
+.local { color: var(--suave); font-size: 13px; text-align: center; margin: 8px 0 0; }
+
+.materia { margin-top: 20px; }
+.materia h1 { font: 800 36px/1.05 var(--titulo); margin: 10px 0 8px; }
+.porque { background: var(--card2); border-left: 3px solid var(--ouro); padding: 10px 14px; border-radius: 0 10px 10px 0; }
+
+.notas { display: grid; gap: 10px; }
+.nota { display: grid; grid-template-columns: 52px 1fr auto; gap: 12px; align-items: center; background: var(--card); border: 1px solid var(--linha); border-radius: 12px; padding: 10px 14px; }
+.retrato { width: 52px; height: 52px; }
+.nota p { margin: 2px 0 0; color: var(--suave); font-size: 14px; line-height: 1.4; }
+.time-nota { color: var(--suave); font-size: 12px; margin-left: 6px; }
+.valor { font: 800 30px/1 var(--titulo); color: var(--ouro); }
+
+.tabela-wrap { overflow-x: auto; border: 1px solid var(--linha); border-radius: 12px; background: var(--card); }
+table { width: 100%; border-collapse: collapse; font-size: 14px; white-space: nowrap; }
+th, td { padding: 8px 10px; text-align: center; border-bottom: 1px solid var(--linha); }
+tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
+thead th { color: var(--suave); font-weight: 600; font-size: 12px; text-transform: uppercase; }
+tbody th { text-align: left; font-weight: 600; }
+tbody th small { color: var(--suave); font-weight: 400; }
+td.total { font-weight: 800; color: #fff; }
+.comparar th { color: var(--suave); font-weight: 400; text-align: center; }
+.comparar td { font-weight: 700; }
+
+.linha-tempo { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.linha-tempo li { background: var(--card); border: 1px solid var(--linha); border-radius: 12px; padding: 10px 14px; display: grid; gap: 2px; }
+.linha-tempo .q { color: var(--suave); font-size: 12px; }
+.linha-tempo .tp { color: var(--verde); font: 800 15px var(--titulo); text-transform: uppercase; letter-spacing: .5px; }
+.linha-tempo .tx { font-size: 14px; }
+.linha-tempo .pl { font: 800 16px var(--titulo); }
+
+.box { background: var(--card); border: 1px solid var(--linha); border-radius: 12px; margin-bottom: 10px; padding: 4px 12px 12px; }
+.box summary { cursor: pointer; font: 800 20px var(--titulo); text-transform: uppercase; padding: 8px 0; }
+.box h3 { font: 800 15px var(--titulo); text-transform: uppercase; color: var(--verde); margin: 14px 0 6px; letter-spacing: .5px; }
+.box .tabela-wrap { background: var(--card2); }
+
+.vazio { text-align: center; padding: 80px 0; }
+.rodape { max-width: 960px; margin: 0 auto; padding: 24px 16px 40px; color: var(--suave); font-size: 13px; border-top: 1px solid var(--linha); }
+.rodape p { margin: 4px 0; }
+
+@media (min-width: 700px) {
+  .grade { grid-template-columns: 1fr 1fr; }
+  .rodada h1 { font-size: 56px; }
+  .destaque { padding: 28px 32px; }
+  .destaque h2 { font-size: 44px; }
+  .numeros { font-size: 72px; }
+  .escudo.g { width: 80px; height: 80px; }
+  .notas { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 960px) { .grade { grid-template-columns: 1fr 1fr 1fr; } }

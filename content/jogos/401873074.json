@@ -1,0 +1,50 @@
+{
+  "titulo": "Jets 27 a 24: Geno Smith quase perfeito e os Chargers no buraco",
+  "subtitulo": "Três TDs em 21 passes e a vitória segurada na reta final em Los Angeles",
+  "corpo": "Os Jets foram a Los Angeles e saíram com a vitória por 27 a 24 sobre os Chargers. Nova York chegou a abrir 27 a 17 no 4º quarto e segurou a reação final.\n\n**Destaques:** Geno Smith errou só 4 passes: 17/21, 176 jardas, 3 TD, 0 INT. Breece Hall correu 86 jardas e ainda pegou um TD; Sterling Shepard marcou 2 vezes. Justin Herbert lançou 2 TDs para Ladd McConkey e correu para outro, mas foi derrubado 6 vezes.\n\n**Momento-chave:** o TD de 16 jardas de Shepard, a 9:46 do fim, abriu 10 pontos. O último TD de McConkey veio a 1:58 do fim e não bastou.\n\n**E agora?** São duas campanhas que já não sonham alto, e os Chargers seguem entre os piores da AFC.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "NYJ",
+    "LAC"
+  ],
+  "jogadores": [
+    "Geno Smith",
+    "Breece Hall",
+    "Sterling Shepard",
+    "Justin Herbert",
+    "Ladd McConkey"
+  ],
+  "fontes": [
+    "ESPN"
+  ],
+  "alertas": [],
+  "por_que_importa": "Os Chargers afundam ainda mais na AFC.",
+  "notas": [
+    {
+      "jogador": "Geno Smith",
+      "time": "NYJ",
+      "nota": 9,
+      "motivo": "17/21, 176 jardas, 3 TD, 0 INT"
+    },
+    {
+      "jogador": "Breece Hall",
+      "time": "NYJ",
+      "nota": 7.5,
+      "motivo": "86 jardas corridas e 1 TD de recepção"
+    },
+    {
+      "jogador": "Ladd McConkey",
+      "time": "LAC",
+      "nota": 7,
+      "motivo": "5 recepções, 37 jardas, 2 TD"
+    },
+    {
+      "jogador": "Justin Herbert",
+      "time": "LAC",
+      "nota": 6.5,
+      "motivo": "15/21, 131 jardas, 2 TD e 6 sacks sofridos"
+    }
+  ]
+}

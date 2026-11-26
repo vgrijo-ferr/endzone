@@ -1,0 +1,52 @@
+{
+  "titulo": "Bills 26 a 9: sem brilho, mas com a vitória no bolso",
+  "subtitulo": "Buffalo controla o jogo inteiro e Tyler Bass faz a parte dele com 4 field goals",
+  "corpo": "Os Bills não precisaram de show para despachar os Dolphins por 26 a 9 em Buffalo. Foi jogo de controle: 405 jardas contra 185 e a bola na mão por 36:45.\n\n**Destaques:** Josh Allen fechou com 27/45, 304 jardas, 1 TD, 2 INT, mais volume do que capricho. Khalil Shakir teve 5 recepções, 101 jardas, e Tyler Bass acertou 4 field goals, um deles de 54 jardas. Damar Hamlin fez a interceptação da defesa.\n\n**Momento-chave:** no 2º quarto, Allen achou DJ Moore para o TD que abriu 13 a 0. Os Dolphins só responderam com chutes de Daniel Carlson.\n\n**E agora?** Os Bills seguem com a melhor campanha da AFC. Os Dolphins, com Kyle McCord em 12/33 e 102 jardas, já pensam no draft.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "BUF",
+    "MIA"
+  ],
+  "jogadores": [
+    "Josh Allen",
+    "Khalil Shakir",
+    "Tyler Bass",
+    "Damar Hamlin",
+    "DJ Moore",
+    "Daniel Carlson",
+    "Kyle McCord"
+  ],
+  "fontes": [
+    "ESPN"
+  ],
+  "alertas": [],
+  "por_que_importa": "Os Bills mantêm a melhor campanha da AFC sem precisar forçar.",
+  "notas": [
+    {
+      "jogador": "Khalil Shakir",
+      "time": "BUF",
+      "nota": 8,
+      "motivo": "5 recepções, 101 jardas"
+    },
+    {
+      "jogador": "Tyler Bass",
+      "time": "BUF",
+      "nota": 8,
+      "motivo": "4 de 5 em field goals, 14 pontos"
+    },
+    {
+      "jogador": "Josh Allen",
+      "time": "BUF",
+      "nota": 6.5,
+      "motivo": "27/45, 304 jardas, 1 TD, 2 INT"
+    },
+    {
+      "jogador": "Kyle McCord",
+      "time": "MIA",
+      "nota": 3,
+      "motivo": "12/33, 102 jardas, 0 TD, 1 INT"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "jogos": {
+    "401873066": {
+      "estado": "publicado",
+      "em": "2026-11-26T16:32:14+00:00",
+      "arquivo": "content/jogos/401873066.json"
+    },
+    "401873067": {
+      "estado": "publicado",
+      "em": "2026-11-26T16:32:14+00:00",
+      "arquivo": "content/jogos/401873067.json"
+    },
+    "401873068": {
+      "estado": "publicado",
+      "em": "2026-11-26T16:32:14+00:00",
+      "arquivo": "content/jogos/401873068.json"
+    },
+    "401873069": {
+      "estado": "publicado",
+      "em": "2026-11-26T16:32:14+00:00",
+      "arquivo": "content/jogos/401873069.json"
+    },
+    "401873070": {
+      "estado": "publicado",
+      "em": "2026-11-26T16:32:14+00:00",
+      "arquivo": "content/jogos/401873070.json"
+    },
+    "401873071": {
+      "estado": "publicado",
+      "em": "2026-11-26T16:32:14+00:00",
+      "arquivo": "content/jogos/401873071.json"
+    },
+    "401873072": {
+      "estado": "publicado",
+      "em": "2026-11-26T16:32:14+00:00",
+      "arquivo": "content/jogos/401873072.json"
+    },
+    "401873073": {
+      "estado": "publicado",
+      "em": "2026-11-26T16:32:14+00:00",
+      "arquivo": "content/jogos/401873073.json"
+    },
+    "401873074": {
+      "estado": "publicado",
+      "em": "2026-11-26T16:32:14+00:00",
+      "arquivo": "content/jogos/401873074.json"
+    },
+    "401873075": {
+      "estado": "publicado",
+      "em": "2026-11-26T16:32:14+00:00",
+      "arquivo": "content/jogos/401873075.json"
+    },
+    "401873076": {
+      "estado": "publicado",
+      "em": "2026-11-26T16:32:14+00:00",
+      "arquivo": "content/jogos/401873076.json"
+    },
+    "401873077": {
+      "estado": "publicado",
+      "em": "2026-11-26T16:32:14+00:00",
+      "arquivo": "content/jogos/401873077.json"
+    },
+    "401873078": {
+      "estado": "publicado",
+      "em": "2026-11-26T16:32:14+00:00",
+      "arquivo": "content/jogos/401873078.json"
+    }
+  },
+  "semanas": {
+    "2026-s11": {
+      "estado": "publicado",
+      "em": "2026-11-26T16:32:14+00:00",
+      "arquivo": "content/semanas/2026-s11.json"
+    }
+  },
+  "noticias": {}
+}

@@ -1,0 +1,102 @@
+{% extends "base.html" %}
+{% import "macros.html" as m %}
+{% block conteudo %}
+{% set v = jogo.visitante %}{% set c = jogo.casa %}
+<a class="voltar" href="{{ raiz }}semana/{{ semana.chave }}.html">← {{ semana.nome }}</a>
+
+<section class="placar" style="--cv: {{ v.cor }}; --cc: {{ c.cor }}">
+  <div class="time {{ 'venceu' if v.vencedor else '' }}">
+    {{ m.escudo(v, 'g') }}
+    <span class="nome">{{ v.nome_curto }}</span>
+    <span class="recorde">{{ v.recorde or '' }}</span>
+  </div>
+  <div class="numeros">
+    <span class="{{ 'venceu' if v.vencedor else '' }}">{{ v.placar }}</span>
+    <span class="x">×</span>
+    <span class="{{ 'venceu' if c.vencedor else '' }}">{{ c.placar }}</span>
+    <small>{{ jogo.status_pt }}</small>
+  </div>
+  <div class="time {{ 'venceu' if c.vencedor else '' }}">
+    {{ m.escudo(c, 'g') }}
+    <span class="nome">{{ c.nome_curto }}</span>
+    <span class="recorde">{{ c.recorde or '' }}</span>
+  </div>
+</section>
+<p class="local">{{ jogo.quando }} · {{ jogo.local.estadio or '' }}{% if jogo.local.cidade %}, {{ jogo.local.cidade }}{% endif %}{% if jogo.campo_neutro %} · campo neutro{% endif %}</p>
+
+{% if texto %}
+<article class="materia">
+  <div class="meta">{{ m.selo(texto.status) }} {{ m.importancia(texto.importancia) }}</div>
+  <h1>{{ texto.titulo }}</h1>
+  {% if texto.subtitulo %}<p class="sub">{{ texto.subtitulo }}</p>{% endif %}
+  {% if texto.por_que_importa %}<p class="porque"><b>Por que importa:</b> {{ texto.por_que_importa }}</p>{% endif %}
+  <div class="corpo">{{ texto.corpo_html|safe }}</div>
+  {% if texto.fontes %}<p class="fontes">Fontes: {{ texto.fontes|join(', ') }}</p>{% endif %}
+</article>
+
+{% if texto.notas %}
+<h2 class="secao">As notas do Endzone</h2>
+<div class="notas">
+{% for n in texto.notas %}
+  <div class="nota">
+    {{ n.retrato|safe }}
+    <div><b>{{ n.jogador }}</b><span class="time-nota">{{ n.time }}</span>
+    {% if n.motivo %}<p>{{ n.motivo }}</p>{% endif %}</div>
+    <span class="valor">{{ '%g'|format(n.nota) }}</span>
+  </div>
+{% endfor %}
+</div>
+{% endif %}
+{% else %}
+<p class="aviso">A resenha deste jogo ainda está sendo escrita. Os números abaixo já são oficiais.</p>
+{% endif %}
+
+{% if c.parciais %}
+<h2 class="secao">Placar por quarto</h2>
+<div class="tabela-wrap"><table class="quartos">
+  <thead><tr><th></th>{% for q in c.parciais %}<th>{{ loop.index if loop.index <= 4 else 'OT' }}</th>{% endfor %}<th>Total</th></tr></thead>
+  <tbody>
+  {% for t in [v, c] %}<tr><th>{{ t.abrev }}</th>{% for q in t.parciais %}<td>{{ q }}</td>{% endfor %}<td class="total">{{ t.placar }}</td></tr>{% endfor %}
+  </tbody>
+</table></div>
+{% endif %}
+
+{% if jogo.pontuacoes %}
+<h2 class="secao">Como saíram os pontos</h2>
+<ol class="linha-tempo">
+{% for p in jogo.pontuacoes %}
+  <li><span class="q">{{ p.quarto if p.quarto <= 4 else 'OT' }}º Q · {{ p.relogio }}</span>
+      <span class="tp">{{ p.tipo_pt }} · {{ p.time }}</span>
+      <span class="tx">{{ p.texto }}</span>
+      <span class="pl">{{ v.abrev }} {{ p.placar_visitante }} × {{ p.placar_casa }} {{ c.abrev }}</span></li>
+{% endfor %}
+</ol>
+{% endif %}
+
+{% if jogo.estatisticas_time %}
+<h2 class="secao">Times</h2>
+<div class="tabela-wrap"><table class="comparar">
+  <thead><tr><th>{{ v.abrev }}</th><th></th><th>{{ c.abrev }}</th></tr></thead>
+  <tbody>{% for chave, rotulo in STATS_TIME %}
+  <tr><td>{{ jogo.estatisticas_time.get(v.abrev, {}).get(chave, '–') }}</td><th>{{ rotulo }}</th><td>{{ jogo.estatisticas_time.get(c.abrev, {}).get(chave, '–') }}</td></tr>
+  {% endfor %}</tbody>
+</table></div>
+{% endif %}
+
+{% if jogo.jogadores %}
+<h2 class="secao">Box score</h2>
+{% for t in [v, c] %}{% set blocos = jogo.jogadores.get(t.abrev, {}) %}
+<details class="box" {{ 'open' if loop.first else '' }}>
+  <summary>{{ t.nome }}</summary>
+  {% for chave, rotulo in CATS %}{% set lista = blocos.get(chave) %}{% if lista %}
+  <h3>{{ rotulo }}</h3>
+  <div class="tabela-wrap"><table>
+    <thead><tr><th>Jogador</th>{% for k in lista[0].stats.keys() %}<th>{{ ROTULOS.get(k, k) }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for a in lista %}<tr><th>{{ a.nome }} <small>#{{ a.camisa }}</small></th>{% for val in a.stats.values() %}<td>{{ val }}</td>{% endfor %}</tr>{% endfor %}</tbody>
+  </table></div>
+  {% endif %}{% endfor %}
+</details>
+{% endfor %}
+<p class="fontes">Fonte dos números: {{ jogo.fonte }}.</p>
+{% endif %}
+{% endblock %}

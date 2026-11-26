@@ -1,0 +1,49 @@
+{
+  "titulo": "Chiefs 34 a 7: Mahomes e Kelce no modo nostalgia",
+  "subtitulo": "Kansas City resolve tudo no primeiro tempo contra os Cardinals",
+  "corpo": "Sem sustos em Arrowhead: os Chiefs massacraram os Cardinals por 34 a 7. Kansas City foi para o intervalo com 27 a 7 e só administrou depois.\n\n**Destaques:** Patrick Mahomes fechou com 27/39, 324 jardas, 3 TD, 0 INT. Travis Kelce pegou 2 TDs (6 recepções, 74 jardas), e Emmett Johnson correu 105 jardas com 1 TD.\n\n**Momento-chave:** o segundo TD de Kelce, de 22 jardas, saiu a menos de dois minutos do intervalo e abriu 24 a 7.\n\n**E agora?** Os Chiefs seguem na cola dos Broncos na AFC West, com a mesma campanha. Os Cardinals ficaram em 205 jardas totais e seguem sem rumo.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "KC",
+    "ARI"
+  ],
+  "jogadores": [
+    "Patrick Mahomes",
+    "Travis Kelce",
+    "Emmett Johnson",
+    "Josh Johnson"
+  ],
+  "fontes": [
+    "ESPN"
+  ],
+  "alertas": [],
+  "por_que_importa": "Kansas City segue empatado em campanha com Denver na AFC West.",
+  "notas": [
+    {
+      "jogador": "Patrick Mahomes",
+      "time": "KC",
+      "nota": 9,
+      "motivo": "27/39, 324 jardas, 3 TD, 0 INT"
+    },
+    {
+      "jogador": "Travis Kelce",
+      "time": "KC",
+      "nota": 8.5,
+      "motivo": "6 recepções, 74 jardas, 2 TD"
+    },
+    {
+      "jogador": "Emmett Johnson",
+      "time": "KC",
+      "nota": 8,
+      "motivo": "105 jardas corridas, 1 TD"
+    },
+    {
+      "jogador": "Josh Johnson",
+      "time": "ARI",
+      "nota": 4,
+      "motivo": "18/31, 155 jardas, 1 TD"
+    }
+  ]
+}

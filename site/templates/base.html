@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a0e13">
+<title>{{ titulo }} · Endzone</title>
+<meta name="description" content="A NFL para brasileiros: resumos de cada jogo e da semana, com resenha e números certos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ raiz }}static/estilo.css">
+<link rel="icon" href="{{ raiz }}static/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="{{ raiz }}index.html"><span class="bola" aria-hidden="true"></span><span>END<b>ZONE</b></span></a>
+  <span class="slogan">a NFL na resenha</span>
+</header>
+<main>
+{% block conteudo %}{% endblock %}
+</main>
+<footer class="rodape">
+  <p>Placares e estatísticas: ESPN. Textos: Endzone, com checagem automática de cada número.</p>
+  <p>Horários de Brasília · atualizado em {{ atualizado }}</p>
+</footer>
+</body>
+</html>

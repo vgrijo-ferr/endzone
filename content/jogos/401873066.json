@@ -1,0 +1,51 @@
+{
+  "titulo": "Texans 26 a 3: Stroud comanda e a defesa sufoca os Colts",
+  "subtitulo": "Três passes para TD de Stroud e um adversário que só fez um field goal",
+  "corpo": "Quinta à noite de domínio em Houston: os Texans atropelaram os Colts por 26 a 3. Os únicos pontos de Indianapolis saíram num field goal no 1º quarto. Depois disso, a defesa fechou a porta: os Colts terminaram com 167 jardas totais e converteram só 1 de 11 terceiras descidas.\n\n**Destaques:** C.J. Stroud foi cirúrgico: 21/27, 194 jardas, 3 TD, 1 INT. David Montgomery carregou o jogo no chão com 107 jardas corridas em 26 tentativas. Will Anderson Jr. fez o safety com um sack no 3º quarto e somou 4 hits no quarterback.\n\n**Momento-chave:** no fim do 1º quarto, Stroud achou Nico Collins para um TD de 42 jardas e virou para 7 a 3. Não teve volta.\n\n**E agora?** Os Texans ganham fôlego na AFC South; os Colts afundam, com Jonathan Taylor travado em 21 jardas.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "HOU",
+    "IND"
+  ],
+  "jogadores": [
+    "C.J. Stroud",
+    "David Montgomery",
+    "Will Anderson Jr.",
+    "Nico Collins",
+    "Jonathan Taylor",
+    "Daniel Jones"
+  ],
+  "fontes": [
+    "ESPN"
+  ],
+  "alertas": [],
+  "por_que_importa": "Os Texans ganharam fôlego na AFC South, enquanto os Colts seguem ladeira abaixo.",
+  "notas": [
+    {
+      "jogador": "C.J. Stroud",
+      "time": "HOU",
+      "nota": 8.5,
+      "motivo": "21/27, 194 jardas, 3 TD, 1 INT"
+    },
+    {
+      "jogador": "David Montgomery",
+      "time": "HOU",
+      "nota": 8,
+      "motivo": "107 jardas corridas em 26 tentativas"
+    },
+    {
+      "jogador": "Will Anderson Jr.",
+      "time": "HOU",
+      "nota": 8,
+      "motivo": "1 sack que virou safety e 4 hits no quarterback"
+    },
+    {
+      "jogador": "Daniel Jones",
+      "time": "IND",
+      "nota": 3,
+      "motivo": "12/27, 144 jardas, 0 TD, 1 INT"
+    }
+  ]
+}
