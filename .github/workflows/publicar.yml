@@ -1,0 +1,60 @@
+# Gera o site e publica no GitHub Pages.
+# Roda sozinho quando chega conteúdo novo na main (ex.: a rotina do Endzone
+# enviou textos) ou quando a coleta termina. Também dá para rodar à mão
+# em Actions → Publicar site → Run workflow.
+name: Publicar site
+
+on:
+  push:
+    branches: [main]
+    paths: ["content/**", "data/**", "site/**", "scripts/**", "fontes/**"]
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main   # pega a versão mais nova, inclusive o que a coleta acabou de salvar
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install jinja2
+      - run: python scripts/build_site.py
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.t3.outputs.page_url || steps.t2.outputs.page_url || steps.t1.outputs.page_url }}
+    steps:
+      # O deploy do Pages às vezes falha por instabilidade: até 3 tentativas.
+      - id: t1
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.t1.outcome == 'failure'
+        run: sleep 30
+      - id: t2
+        if: steps.t1.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.t1.outcome == 'failure' && steps.t2.outcome == 'failure'
+        run: sleep 60
+      - id: t3
+        if: steps.t1.outcome == 'failure' && steps.t2.outcome == 'failure'
+        uses: actions/deploy-pages@v4
