@@ -1,0 +1,870 @@
+{
+  "id": "2",
+  "abrev": "BUF",
+  "nome": "Buffalo Bills",
+  "nome_curto": "Bills",
+  "cor": "#00338d",
+  "cor_alt": "#d50a0a",
+  "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
+  "elenco": {
+    "ataque": [
+      {
+        "id": "3918298",
+        "nome": "Josh Allen",
+        "camisa": "17",
+        "posicao": "QB",
+        "idade": 30,
+        "universidade": "Wyoming",
+        "experiencia": 9,
+        "lesao": null
+      },
+      {
+        "id": "3115293",
+        "nome": "Kyle Allen",
+        "camisa": "11",
+        "posicao": "QB",
+        "idade": 30,
+        "universidade": "Houston",
+        "experiencia": 8,
+        "lesao": null
+      },
+      {
+        "id": "4367203",
+        "nome": "Alec Anderson",
+        "camisa": "70",
+        "posicao": "OT",
+        "idade": 27,
+        "universidade": "UCLA",
+        "experiencia": 4,
+        "lesao": null
+      },
+      {
+        "id": "4683153",
+        "nome": "Skyler Bell",
+        "camisa": "13",
+        "posicao": "WR",
+        "idade": 24,
+        "universidade": "UConn",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "4869533",
+        "nome": "Jude Bowry",
+        "camisa": "74",
+        "posicao": "OT",
+        "idade": 23,
+        "universidade": "Boston College",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "4030899",
+        "nome": "Spencer Brown",
+        "camisa": "79",
+        "posicao": "OT",
+        "idade": 28,
+        "universidade": "Northern Iowa",
+        "experiencia": 6,
+        "lesao": null
+      },
+      {
+        "id": "4635008",
+        "nome": "Keon Coleman",
+        "camisa": "0",
+        "posicao": "WR",
+        "idade": 23,
+        "universidade": "Florida State",
+        "experiencia": 3,
+        "lesao": null
+      },
+      {
+        "id": "4379399",
+        "nome": "James Cook III",
+        "camisa": "4",
+        "posicao": "RB",
+        "idade": 27,
+        "universidade": "Georgia",
+        "experiencia": 5,
+        "lesao": null
+      },
+      {
+        "id": "3056608",
+        "nome": "Austin Corbett",
+        "camisa": "63",
+        "posicao": "C",
+        "idade": 30,
+        "universidade": "Nevada",
+        "experiencia": 9,
+        "lesao": null
+      },
+      {
+        "id": "4035448",
+        "nome": "Lloyd Cushenberry III",
+        "camisa": "53",
+        "posicao": "C",
+        "idade": 29,
+        "universidade": "LSU",
+        "experiencia": 7,
+        "lesao": null
+      },
+      {
+        "id": "4429501",
+        "nome": "Ray Davis",
+        "camisa": "7",
+        "posicao": "RB",
+        "idade": 27,
+        "universidade": "Kentucky",
+        "experiencia": 3,
+        "lesao": null
+      },
+      {
+        "id": "3051324",
+        "nome": "Dion Dawkins",
+        "camisa": "73",
+        "posicao": "OT",
+        "idade": 32,
+        "universidade": "Temple",
+        "experiencia": 10,
+        "lesao": null
+      },
+      {
+        "id": "4037235",
+        "nome": "Greg Dortch",
+        "camisa": "19",
+        "posicao": "WR",
+        "idade": 28,
+        "universidade": "Wake Forest",
+        "experiencia": 6,
+        "lesao": null
+      },
+      {
+        "id": "4368828",
+        "nome": "Tylan Grable",
+        "camisa": "68",
+        "posicao": "OT",
+        "idade": 27,
+        "universidade": "UCF",
+        "experiencia": 3,
+        "lesao": null
+      },
+      {
+        "id": "4573699",
+        "nome": "Jackson Hawes",
+        "camisa": "85",
+        "posicao": "TE",
+        "idade": 25,
+        "universidade": "Georgia Tech",
+        "experiencia": 2,
+        "lesao": null
+      },
+      {
+        "id": "3915411",
+        "nome": "Ty Johnson",
+        "camisa": "26",
+        "posicao": "RB",
+        "idade": 29,
+        "universidade": "Maryland",
+        "experiencia": 8,
+        "lesao": null
+      },
+      {
+        "id": "4385690",
+        "nome": "Dalton Kincaid",
+        "camisa": "86",
+        "posicao": "TE",
+        "idade": 27,
+        "universidade": "Utah",
+        "experiencia": 4,
+        "lesao": "Questionable"
+      },
+      {
+        "id": "3930086",
+        "nome": "Dawson Knox",
+        "camisa": "88",
+        "posicao": "TE",
+        "idade": 30,
+        "universidade": "Ole Miss",
+        "experiencia": 8,
+        "lesao": null
+      },
+      {
+        "id": "4688552",
+        "nome": "Keleki Latu",
+        "camisa": "83",
+        "posicao": "TE",
+        "idade": 24,
+        "universidade": "Washington",
+        "experiencia": 1,
+        "lesao": null
+      },
+      {
+        "id": "4033748",
+        "nome": "Connor McGovern",
+        "camisa": "66",
+        "posicao": "C",
+        "idade": 29,
+        "universidade": "Penn State",
+        "experiencia": 8,
+        "lesao": null
+      },
+      {
+        "id": "3915416",
+        "nome": "DJ Moore",
+        "camisa": "2",
+        "posicao": "WR",
+        "idade": 29,
+        "universidade": "Maryland",
+        "experiencia": 9,
+        "lesao": null
+      },
+      {
+        "id": "4373678",
+        "nome": "Khalil Shakir",
+        "camisa": "10",
+        "posicao": "WR",
+        "idade": 26,
+        "universidade": "Boise State",
+        "experiencia": 5,
+        "lesao": null
+      },
+      {
+        "id": "4241476",
+        "nome": "Tyrell Shavers",
+        "camisa": "14",
+        "posicao": "WR",
+        "idade": 27,
+        "universidade": "San Diego State",
+        "experiencia": 2,
+        "lesao": null
+      },
+      {
+        "id": "4428696",
+        "nome": "O'Cyrus Torrence",
+        "camisa": "64",
+        "posicao": "G",
+        "idade": 26,
+        "universidade": "Florida",
+        "experiencia": 4,
+        "lesao": "Questionable"
+      }
+    ],
+    "defesa": [
+      {
+        "id": "4401823",
+        "nome": "Dee Alford",
+        "camisa": "23",
+        "posicao": "CB",
+        "idade": 29,
+        "universidade": "Tusculum",
+        "experiencia": 5,
+        "lesao": null
+      },
+      {
+        "id": "4366349",
+        "nome": "Joe Andreessen",
+        "camisa": "44",
+        "posicao": "LB",
+        "idade": 26,
+        "universidade": "Buffalo",
+        "experiencia": 3,
+        "lesao": null
+      },
+      {
+        "id": "4379778",
+        "nome": "Christian Benford",
+        "camisa": "47",
+        "posicao": "CB",
+        "idade": 26,
+        "universidade": "Villanova",
+        "experiencia": 5,
+        "lesao": "Questionable"
+      },
+      {
+        "id": "4259166",
+        "nome": "Terrel Bernard",
+        "camisa": "8",
+        "posicao": "LB",
+        "idade": 27,
+        "universidade": "Baylor",
+        "experiencia": 5,
+        "lesao": null
+      },
+      {
+        "id": "4676004",
+        "nome": "Cole Bishop",
+        "camisa": "24",
+        "posicao": "S",
+        "idade": 24,
+        "universidade": "Utah",
+        "experiencia": 2,
+        "lesao": null
+      },
+      {
+        "id": "4426883",
+        "nome": "DeWayne Carter",
+        "camisa": "90",
+        "posicao": "DT",
+        "idade": 25,
+        "universidade": "Duke",
+        "experiencia": 3,
+        "lesao": null
+      },
+      {
+        "id": "3116733",
+        "nome": "Bradley Chubb",
+        "camisa": "9",
+        "posicao": "LB",
+        "idade": 30,
+        "universidade": "NC State",
+        "experiencia": 9,
+        "lesao": null
+      },
+      {
+        "id": "3915487",
+        "nome": "Mike Danna",
+        "camisa": "51",
+        "posicao": "DE",
+        "idade": 28,
+        "universidade": "Michigan",
+        "experiencia": 6,
+        "lesao": null
+      },
+      {
+        "id": "4594321",
+        "nome": "Kaleb Elarms-Orr",
+        "camisa": "52",
+        "posicao": "LB",
+        "idade": 23,
+        "universidade": "TCU",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "4044133",
+        "nome": "Sam Franklin Jr.",
+        "camisa": "28",
+        "posicao": "S",
+        "idade": 30,
+        "universidade": "Temple",
+        "experiencia": 7,
+        "lesao": null
+      },
+      {
+        "id": "3127294",
+        "nome": "Greg Gaines",
+        "camisa": "97",
+        "posicao": "DT",
+        "idade": 30,
+        "universidade": "Washington",
+        "experiencia": 7,
+        "lesao": null
+      },
+      {
+        "id": "4688931",
+        "nome": "Maxwell Hairston",
+        "camisa": "1",
+        "posicao": "CB",
+        "idade": 23,
+        "universidade": "Kentucky",
+        "experiencia": 2,
+        "lesao": null
+      },
+      {
+        "id": "4036060",
+        "nome": "Damar Hamlin",
+        "camisa": "3",
+        "posicao": "S",
+        "idade": 28,
+        "universidade": "Pittsburgh",
+        "experiencia": 6,
+        "lesao": null
+      },
+      {
+        "id": "4596480",
+        "nome": "Jordan Hancock",
+        "camisa": "37",
+        "posicao": "CB",
+        "idade": 23,
+        "universidade": "Ohio State",
+        "experiencia": 2,
+        "lesao": null
+      },
+      {
+        "id": "4033234",
+        "nome": "Michael Hoecht",
+        "camisa": "55",
+        "posicao": "DE",
+        "idade": 29,
+        "universidade": "Brown",
+        "experiencia": 6,
+        "lesao": null
+      },
+      {
+        "id": "4036134",
+        "nome": "Amani Hooker",
+        "camisa": "22",
+        "posicao": "S",
+        "idade": 28,
+        "universidade": "Iowa",
+        "experiencia": 8,
+        "lesao": null
+      },
+      {
+        "id": "4832035",
+        "nome": "Davison Igbinosun",
+        "camisa": "21",
+        "posicao": "CB",
+        "idade": 22,
+        "universidade": "Ohio State",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "4432715",
+        "nome": "Landon Jackson",
+        "camisa": "94",
+        "posicao": "DE",
+        "idade": 23,
+        "universidade": "Arkansas",
+        "experiencia": 2,
+        "lesao": null
+      },
+      {
+        "id": "5076951",
+        "nome": "Jalon Kilgore",
+        "camisa": "29",
+        "posicao": "S",
+        "idade": 21,
+        "universidade": "South Carolina",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "4039303",
+        "nome": "Ed Oliver",
+        "camisa": "91",
+        "posicao": "DT",
+        "idade": 28,
+        "universidade": "Houston",
+        "experiencia": 8,
+        "lesao": null
+      },
+      {
+        "id": "4870886",
+        "nome": "TJ Parker",
+        "camisa": "99",
+        "posicao": "LB",
+        "idade": 22,
+        "universidade": "Clemson",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "4362506",
+        "nome": "Greg Rousseau",
+        "camisa": "15",
+        "posicao": "LB",
+        "idade": 26,
+        "universidade": "Miami",
+        "experiencia": 6,
+        "lesao": null
+      },
+      {
+        "id": "4684527",
+        "nome": "T.J. Sanders",
+        "camisa": "98",
+        "posicao": "DT",
+        "idade": 23,
+        "universidade": "South Carolina",
+        "experiencia": 2,
+        "lesao": "Questionable"
+      },
+      {
+        "id": "4428548",
+        "nome": "Javon Solomon",
+        "camisa": "56",
+        "posicao": "LB",
+        "idade": 25,
+        "universidade": "Troy",
+        "experiencia": 3,
+        "lesao": null
+      },
+      {
+        "id": "2978313",
+        "nome": "Shaq Thompson",
+        "camisa": "45",
+        "posicao": "LB",
+        "idade": 32,
+        "universidade": "Washington",
+        "experiencia": 11,
+        "lesao": null
+      },
+      {
+        "id": "4831989",
+        "nome": "Deone Walker",
+        "camisa": "96",
+        "posicao": "DT",
+        "idade": 22,
+        "universidade": "Kentucky",
+        "experiencia": 2,
+        "lesao": null
+      },
+      {
+        "id": "4682749",
+        "nome": "Kani Walker",
+        "camisa": "41",
+        "posicao": "CB",
+        "idade": 23,
+        "universidade": "Arkansas",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "3042717",
+        "nome": "Tre'Davious White",
+        "camisa": "27",
+        "posicao": "CB",
+        "idade": 31,
+        "universidade": "LSU",
+        "experiencia": 9,
+        "lesao": null
+      },
+      {
+        "id": "4568624",
+        "nome": "Dorian Williams",
+        "camisa": "42",
+        "posicao": "LB",
+        "idade": 25,
+        "universidade": "Tulane",
+        "experiencia": 4,
+        "lesao": "Questionable"
+      }
+    ],
+    "especiais": [
+      {
+        "id": "3917232",
+        "nome": "Tyler Bass",
+        "camisa": "16",
+        "posicao": "PK",
+        "idade": 29,
+        "universidade": "Georgia Southern",
+        "experiencia": 7,
+        "lesao": null
+      },
+      {
+        "id": "4682758",
+        "nome": "Tommy Doman Jr.",
+        "camisa": "39",
+        "posicao": "P",
+        "idade": 24,
+        "universidade": "Florida",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "2976549",
+        "nome": "Reid Ferguson",
+        "camisa": "69",
+        "posicao": "LS",
+        "idade": 32,
+        "universidade": "LSU",
+        "experiencia": 10,
+        "lesao": null
+      }
+    ],
+    "lesionados": [
+      {
+        "id": "4685347",
+        "nome": "Zane Durant",
+        "camisa": "92",
+        "posicao": "DT",
+        "idade": 22,
+        "universidade": "Penn State",
+        "experiencia": 0,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4242433",
+        "nome": "Joshua Palmer",
+        "camisa": "5",
+        "posicao": "WR",
+        "idade": 27,
+        "universidade": "Tennessee",
+        "experiencia": 6,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4606712",
+        "nome": "Ar'maj Reed-Adams",
+        "camisa": "60",
+        "posicao": "G",
+        "idade": 25,
+        "universidade": "Texas A&M",
+        "experiencia": 0,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4568703",
+        "nome": "Dorian Strong",
+        "camisa": "43",
+        "posicao": "CB",
+        "idade": 24,
+        "universidade": "Virginia Tech",
+        "experiencia": 2,
+        "lesao": "Out"
+      }
+    ]
+  },
+  "calendario": [
+    {
+      "id": "401872660",
+      "semana": 1,
+      "tipo": 2,
+      "data_utc": "2026-09-13T17:00Z",
+      "em_casa": false,
+      "adversario": "HOU",
+      "finalizado": true,
+      "placar_time": 36,
+      "placar_adv": 31,
+      "resultado": "V"
+    },
+    {
+      "id": "401872932",
+      "semana": 2,
+      "tipo": 2,
+      "data_utc": "2026-09-18T00:15Z",
+      "em_casa": true,
+      "adversario": "DET",
+      "finalizado": true,
+      "placar_time": 41,
+      "placar_adv": 31,
+      "resultado": "V"
+    },
+    {
+      "id": "401872953",
+      "semana": 3,
+      "tipo": 2,
+      "data_utc": "2026-09-27T17:00Z",
+      "em_casa": true,
+      "adversario": "LAC",
+      "finalizado": true,
+      "placar_time": 24,
+      "placar_adv": 16,
+      "resultado": "V"
+    },
+    {
+      "id": "401872971",
+      "semana": 4,
+      "tipo": 2,
+      "data_utc": "2026-10-04T17:00Z",
+      "em_casa": true,
+      "adversario": "NE",
+      "finalizado": true,
+      "placar_time": 26,
+      "placar_adv": 29,
+      "resultado": "D"
+    },
+    {
+      "id": "401872994",
+      "semana": 5,
+      "tipo": 2,
+      "data_utc": "2026-10-13T00:15Z",
+      "em_casa": false,
+      "adversario": "LAR",
+      "finalizado": true,
+      "placar_time": 37,
+      "placar_adv": 34,
+      "resultado": "V"
+    },
+    {
+      "id": "401873005",
+      "semana": 6,
+      "tipo": 2,
+      "data_utc": "2026-10-18T20:25Z",
+      "em_casa": false,
+      "adversario": "LV",
+      "finalizado": true,
+      "placar_time": 33,
+      "placar_adv": 30,
+      "resultado": "V"
+    },
+    {
+      "id": "401873026",
+      "semana": 8,
+      "tipo": 2,
+      "data_utc": "2026-11-01T18:00Z",
+      "em_casa": true,
+      "adversario": "BAL",
+      "finalizado": true,
+      "placar_time": 36,
+      "placar_adv": 10,
+      "resultado": "V"
+    },
+    {
+      "id": "401873051",
+      "semana": 9,
+      "tipo": 2,
+      "data_utc": "2026-11-10T01:15Z",
+      "em_casa": false,
+      "adversario": "MIN",
+      "finalizado": true,
+      "placar_time": 23,
+      "placar_adv": 6,
+      "resultado": "V"
+    },
+    {
+      "id": "401873054",
+      "semana": 10,
+      "tipo": 2,
+      "data_utc": "2026-11-15T18:00Z",
+      "em_casa": false,
+      "adversario": "NYJ",
+      "finalizado": true,
+      "placar_time": 31,
+      "placar_adv": 12,
+      "resultado": "V"
+    },
+    {
+      "id": "401873070",
+      "semana": 11,
+      "tipo": 2,
+      "data_utc": "2026-11-22T18:00Z",
+      "em_casa": true,
+      "adversario": "MIA",
+      "finalizado": true,
+      "placar_time": 26,
+      "placar_adv": 9,
+      "resultado": "V"
+    },
+    {
+      "id": "401873082",
+      "semana": 12,
+      "tipo": 2,
+      "data_utc": "2026-11-27T01:20Z",
+      "em_casa": true,
+      "adversario": "KC",
+      "finalizado": false,
+      "placar_time": null,
+      "placar_adv": null,
+      "resultado": null
+    },
+    {
+      "id": "401873105",
+      "semana": 13,
+      "tipo": 2,
+      "data_utc": "2026-12-06T21:25Z",
+      "em_casa": false,
+      "adversario": "NE",
+      "finalizado": false,
+      "placar_time": null,
+      "placar_adv": null,
+      "resultado": null
+    },
+    {
+      "id": "401873122",
+      "semana": 14,
+      "tipo": 2,
+      "data_utc": "2026-12-14T01:20Z",
+      "em_casa": false,
+      "adversario": "GB",
+      "finalizado": false,
+      "placar_time": null,
+      "placar_adv": null,
+      "resultado": null
+    },
+    {
+      "id": "401873126",
+      "semana": 15,
+      "tipo": 2,
+      "data_utc": "2026-12-20T01:20Z",
+      "em_casa": true,
+      "adversario": "CHI",
+      "finalizado": false,
+      "placar_time": null,
+      "placar_adv": null,
+      "resultado": null
+    },
+    {
+      "id": "401873142",
+      "semana": 16,
+      "tipo": 2,
+      "data_utc": "2026-12-25T21:30Z",
+      "em_casa": false,
+      "adversario": "DEN",
+      "finalizado": false,
+      "placar_time": null,
+      "placar_adv": null,
+      "resultado": null
+    },
+    {
+      "id": "401873161",
+      "semana": 17,
+      "tipo": 2,
+      "data_utc": "2027-01-03T18:00Z",
+      "em_casa": false,
+      "adversario": "MIA",
+      "finalizado": false,
+      "placar_time": null,
+      "placar_adv": null,
+      "resultado": null
+    },
+    {
+      "id": "401873181",
+      "semana": 18,
+      "tipo": 2,
+      "data_utc": "2027-01-10T05:00Z",
+      "em_casa": true,
+      "adversario": "NYJ",
+      "finalizado": false,
+      "placar_time": null,
+      "placar_adv": null,
+      "resultado": null
+    }
+  ],
+  "lideres": [
+    {
+      "categoria": "Passe",
+      "nome": "Josh Allen",
+      "camisa": "17",
+      "posicao": "QB",
+      "valor": "194/302, 2527 jardas, 14 TD, 9 INT"
+    },
+    {
+      "categoria": "Corrida",
+      "nome": "James Cook III",
+      "camisa": "4",
+      "posicao": "RB",
+      "valor": "209 corridas, 1060 jardas, 10 TD"
+    },
+    {
+      "categoria": "Recepção",
+      "nome": "Khalil Shakir",
+      "camisa": "10",
+      "posicao": "WR",
+      "valor": "38 recepções, 539 jardas, 1 TD"
+    },
+    {
+      "categoria": "Tackles",
+      "nome": "Terrel Bernard",
+      "camisa": "8",
+      "posicao": "LB",
+      "valor": "67"
+    },
+    {
+      "categoria": "Sacks",
+      "nome": "Greg Rousseau",
+      "camisa": "15",
+      "posicao": "LB",
+      "valor": "10"
+    },
+    {
+      "categoria": "Interceptações",
+      "nome": "Dorian Williams",
+      "camisa": "42",
+      "posicao": "LB",
+      "valor": "2"
+    }
+  ],
+  "fonte": "ESPN"
+}
