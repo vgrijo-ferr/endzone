@@ -16,7 +16,7 @@
         "idade": 29,
         "universidade": "Penn State",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "5219831",
@@ -56,7 +56,7 @@
         "idade": 27,
         "universidade": "SMU",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4715355",
@@ -76,7 +76,7 @@
         "idade": 24,
         "universidade": "Oregon",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3926231",
@@ -116,7 +116,7 @@
         "idade": 31,
         "universidade": "South Dakota State",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4567802",
@@ -236,7 +236,7 @@
         "idade": 24,
         "universidade": "North Dakota State",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4360238",
@@ -266,7 +266,7 @@
         "idade": 28,
         "universidade": "Alabama",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4362805",
@@ -338,7 +338,7 @@
         "idade": 23,
         "universidade": "Iowa",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4257591",
@@ -358,7 +358,7 @@
         "idade": 28,
         "universidade": "Iowa",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3139368",
@@ -368,7 +368,7 @@
         "idade": 30,
         "universidade": "Wyoming",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3916409",
@@ -388,7 +388,7 @@
         "idade": 25,
         "universidade": "Baylor",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4571162",
@@ -804,10 +804,10 @@
       "data_utc": "2026-11-26T21:30Z",
       "em_casa": false,
       "adversario": "DAL",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 39,
+      "placar_adv": 38,
+      "resultado": "V"
     },
     {
       "id": "401873104",
@@ -895,21 +895,21 @@
       "nome": "Saquon Barkley",
       "camisa": "26",
       "posicao": "RB",
-      "valor": "86 corridas, 371 jardas, 4 TD"
+      "valor": "91 corridas, 378 jardas, 4 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "DeVonta Smith",
       "camisa": "6",
       "posicao": "WR",
-      "valor": "31 recepções, 351 jardas, 2 TD"
+      "valor": "42 recepções, 551 jardas, 4 TD"
     },
     {
       "categoria": "Tackles",
-      "nome": "Zack Baun",
-      "camisa": "53",
+      "nome": "Jeremiah Trotter Jr.",
+      "camisa": "54",
       "posicao": "LB",
-      "valor": "65"
+      "valor": "76"
     },
     {
       "categoria": "Sacks",
@@ -923,7 +923,7 @@
       "nome": "Andrew Mukuba",
       "camisa": "24",
       "posicao": "S",
-      "valor": "1"
+      "valor": "2"
     }
   ],
   "fonte": "ESPN"

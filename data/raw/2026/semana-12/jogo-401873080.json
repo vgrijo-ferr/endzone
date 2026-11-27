@@ -1,0 +1,609 @@
+{
+  "id": "401873080",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 12,
+  "data_utc": "2026-11-26T21:30Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "AT&T Stadium",
+    "cidade": "Arlington",
+    "estado": "TX",
+    "publico": 93417
+  },
+  "casa": {
+    "id": "6",
+    "abrev": "DAL",
+    "nome": "Dallas Cowboys",
+    "nome_curto": "Cowboys",
+    "cor": "#002a5c",
+    "cor_alt": "#b0b7bc",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+    "placar": 38,
+    "vencedor": false,
+    "parciais": [
+      14,
+      14,
+      3,
+      7
+    ],
+    "recorde": "5-7"
+  },
+  "visitante": {
+    "id": "21",
+    "abrev": "PHI",
+    "nome": "Philadelphia Eagles",
+    "nome_curto": "Eagles",
+    "cor": "#06424d",
+    "cor_alt": "#000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
+    "placar": 39,
+    "vencedor": true,
+    "parciais": [
+      0,
+      10,
+      7,
+      22
+    ],
+    "recorde": "4-7"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "8:50",
+      "time": "DAL",
+      "tipo": "TD",
+      "texto": "Javonte Williams 1 Yd Rush (Brandon Aubrey Kick)",
+      "placar_casa": 7,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 1,
+      "relogio": "0:36",
+      "time": "DAL",
+      "tipo": "TD",
+      "texto": "KaVontae Turpin 31 Yd pass from Dak Prescott (Brandon Aubrey Kick)",
+      "placar_casa": 14,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 2,
+      "relogio": "8:09",
+      "time": "PHI",
+      "tipo": "FG",
+      "texto": "Jake Elliott 48 Yd Field Goal ",
+      "placar_casa": 14,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 2,
+      "relogio": "5:09",
+      "time": "DAL",
+      "tipo": "TD",
+      "texto": "Javonte Williams 12 Yd Rush (Brandon Aubrey Kick)",
+      "placar_casa": 21,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 2,
+      "relogio": "4:06",
+      "time": "PHI",
+      "tipo": "TD",
+      "texto": "DeVonta Smith 50 Yd pass from Joe Milton (Jake Elliott Kick)",
+      "placar_casa": 21,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 2,
+      "relogio": "0:04",
+      "time": "DAL",
+      "tipo": "TD",
+      "texto": "Javonte Williams 12 Yd pass from Dak Prescott (Brandon Aubrey Kick)",
+      "placar_casa": 28,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 3,
+      "relogio": "3:35",
+      "time": "DAL",
+      "tipo": "FG",
+      "texto": "Brandon Aubrey 59 Yd Field Goal ",
+      "placar_casa": 31,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 3,
+      "relogio": "0:15",
+      "time": "PHI",
+      "tipo": "TD",
+      "texto": "DeVonta Smith 45 Yd pass from Joe Milton (Jake Elliott Kick)",
+      "placar_casa": 31,
+      "placar_visitante": 17
+    },
+    {
+      "quarto": 4,
+      "relogio": "13:46",
+      "time": "PHI",
+      "tipo": "TD",
+      "texto": "Kenny Moore II 3 Yd return of blocked punt. (Jake Elliott Kick)",
+      "placar_casa": 31,
+      "placar_visitante": 24
+    },
+    {
+      "quarto": 4,
+      "relogio": "10:11",
+      "time": "DAL",
+      "tipo": "TD",
+      "texto": "Dak Prescott 14 Yd Rush (Brandon Aubrey Kick)",
+      "placar_casa": 38,
+      "placar_visitante": 24
+    },
+    {
+      "quarto": 4,
+      "relogio": "9:09",
+      "time": "PHI",
+      "tipo": "TD",
+      "texto": "Joe Milton 15 Yd Rush (Two-Point Pass Conversion Failed)",
+      "placar_casa": 38,
+      "placar_visitante": 30
+    },
+    {
+      "quarto": 4,
+      "relogio": "2:10",
+      "time": "PHI",
+      "tipo": "TD",
+      "texto": "Makai Lemon 24 Yd pass from Joe Milton (Two-Point Pass Conversion Failed)",
+      "placar_casa": 38,
+      "placar_visitante": 36
+    },
+    {
+      "quarto": 4,
+      "relogio": "0:02",
+      "time": "PHI",
+      "tipo": "FG",
+      "texto": "Jake Elliott 59 Yd Field Goal",
+      "placar_casa": 38,
+      "placar_visitante": 39
+    }
+  ],
+  "jogadores": {
+    "PHI": {
+      "passe": [
+        {
+          "nome": "Joe Milton",
+          "camisa": "14",
+          "stats": {
+            "C/ATT": "21/31",
+            "YDS": "331",
+            "AVG": "10.7",
+            "TD": "3",
+            "INT": "1",
+            "SACKS": "5-30",
+            "QBR": "78.9",
+            "RTG": "121.8"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Will Shipley",
+          "camisa": "28",
+          "stats": {
+            "CAR": "10",
+            "YDS": "46",
+            "AVG": "4.6",
+            "TD": "0",
+            "LONG": "6"
+          }
+        },
+        {
+          "nome": "Joe Milton",
+          "camisa": "14",
+          "stats": {
+            "CAR": "3",
+            "YDS": "15",
+            "AVG": "5.0",
+            "TD": "1",
+            "LONG": "15"
+          }
+        },
+        {
+          "nome": "Saquon Barkley",
+          "camisa": "26",
+          "stats": {
+            "CAR": "5",
+            "YDS": "7",
+            "AVG": "1.4",
+            "TD": "0",
+            "LONG": "4"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "DeVonta Smith",
+          "camisa": "6",
+          "stats": {
+            "REC": "11",
+            "YDS": "200",
+            "AVG": "18.2",
+            "TD": "2",
+            "LONG": "50",
+            "TGTS": "14"
+          }
+        },
+        {
+          "nome": "Elijah Moore",
+          "camisa": "19",
+          "stats": {
+            "REC": "3",
+            "YDS": "57",
+            "AVG": "19.0",
+            "TD": "0",
+            "LONG": "25",
+            "TGTS": "5"
+          }
+        },
+        {
+          "nome": "Makai Lemon",
+          "camisa": "9",
+          "stats": {
+            "REC": "5",
+            "YDS": "51",
+            "AVG": "10.2",
+            "TD": "1",
+            "LONG": "24",
+            "TGTS": "6"
+          }
+        },
+        {
+          "nome": "Darius Cooper",
+          "camisa": "80",
+          "stats": {
+            "REC": "1",
+            "YDS": "14",
+            "AVG": "14.0",
+            "TD": "0",
+            "LONG": "14",
+            "TGTS": "2"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Jeremiah Trotter Jr.",
+          "camisa": "54",
+          "stats": {
+            "TOT": "12",
+            "SOLO": "7",
+            "SACKS": "1",
+            "TFL": "2",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Byron Young",
+          "camisa": "94",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Jihaad Campbell",
+          "camisa": "11",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Jonathan Greenard",
+          "camisa": "52",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Riq Woolen",
+          "camisa": "2",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Marcus Epps",
+          "camisa": "29",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "1",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Andrew Mukuba",
+          "camisa": "24",
+          "stats": {
+            "INT": "1",
+            "YDS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Jake Elliott",
+          "camisa": "4",
+          "stats": {
+            "FG": "2/2",
+            "PCT": "100.0",
+            "LONG": "59",
+            "XP": "3/3",
+            "PTS": "9"
+          }
+        }
+      ]
+    },
+    "DAL": {
+      "passe": [
+        {
+          "nome": "Dak Prescott",
+          "camisa": "4",
+          "stats": {
+            "C/ATT": "19/28",
+            "YDS": "291",
+            "AVG": "10.4",
+            "TD": "2",
+            "INT": "1",
+            "SACKS": "3-26",
+            "QBR": "87.3",
+            "RTG": "110.9"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Javonte Williams",
+          "camisa": "33",
+          "stats": {
+            "CAR": "29",
+            "YDS": "101",
+            "AVG": "3.5",
+            "TD": "2",
+            "LONG": "12"
+          }
+        },
+        {
+          "nome": "Jashaun Corbin",
+          "camisa": "36",
+          "stats": {
+            "CAR": "5",
+            "YDS": "21",
+            "AVG": "4.2",
+            "TD": "0",
+            "LONG": "8"
+          }
+        },
+        {
+          "nome": "Dak Prescott",
+          "camisa": "4",
+          "stats": {
+            "CAR": "2",
+            "YDS": "19",
+            "AVG": "9.5",
+            "TD": "1",
+            "LONG": "14"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "CeeDee Lamb",
+          "camisa": "88",
+          "stats": {
+            "REC": "7",
+            "YDS": "134",
+            "AVG": "19.1",
+            "TD": "0",
+            "LONG": "39",
+            "TGTS": "10"
+          }
+        },
+        {
+          "nome": "George Pickens",
+          "camisa": "3",
+          "stats": {
+            "REC": "5",
+            "YDS": "67",
+            "AVG": "13.4",
+            "TD": "0",
+            "LONG": "36",
+            "TGTS": "9"
+          }
+        },
+        {
+          "nome": "KaVontae Turpin",
+          "camisa": "9",
+          "stats": {
+            "REC": "1",
+            "YDS": "31",
+            "AVG": "31.0",
+            "TD": "1",
+            "LONG": "31",
+            "TGTS": "3"
+          }
+        },
+        {
+          "nome": "Javonte Williams",
+          "camisa": "33",
+          "stats": {
+            "REC": "3",
+            "YDS": "22",
+            "AVG": "7.3",
+            "TD": "1",
+            "LONG": "12",
+            "TGTS": "3"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Jalen Thompson",
+          "camisa": "34",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Cobie Durant",
+          "camisa": "2",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Joey Porter Jr.",
+          "camisa": "25",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Quinnen Williams",
+          "camisa": "92",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "3",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Shemar James",
+          "camisa": "50",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "2",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Dee Winters",
+          "camisa": "53",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Cobie Durant",
+          "camisa": "2",
+          "stats": {
+            "INT": "1",
+            "YDS": "14",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Brandon Aubrey",
+          "camisa": "17",
+          "stats": {
+            "FG": "1/2",
+            "PCT": "50.0",
+            "LONG": "59",
+            "XP": "5/5",
+            "PTS": "8"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "PHI": {
+      "firstDowns": "18",
+      "thirdDownEff": "3-10",
+      "totalYards": "369",
+      "netPassingYards": "301",
+      "rushingYards": "68",
+      "turnovers": "1",
+      "possessionTime": "24:59"
+    },
+    "DAL": {
+      "firstDowns": "24",
+      "thirdDownEff": "7-14",
+      "totalYards": "416",
+      "netPassingYards": "265",
+      "rushingYards": "151",
+      "turnovers": "1",
+      "possessionTime": "35:01"
+    }
+  }
+}

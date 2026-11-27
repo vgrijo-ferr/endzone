@@ -39,6 +39,16 @@
         "lesao": "Injured Reserve"
       },
       {
+        "id": "3886812",
+        "nome": "Jake Browning",
+        "camisa": null,
+        "posicao": "QB",
+        "idade": 30,
+        "universidade": "Washington",
+        "experiencia": 4,
+        "lesao": null
+      },
+      {
         "id": "4876658",
         "nome": "Travis Burke",
         "camisa": "77",
@@ -381,16 +391,6 @@
         "lesao": null
       },
       {
-        "id": "4690171",
-        "nome": "Deane Leonard",
-        "camisa": "33",
-        "posicao": "CB",
-        "idade": 27,
-        "universidade": "Ole Miss",
-        "experiencia": 5,
-        "lesao": "Questionable"
-      },
-      {
         "id": "16710",
         "nome": "Khalil Mack",
         "camisa": "52",
@@ -622,6 +622,16 @@
         "idade": 26,
         "universidade": "North Dakota State",
         "experiencia": 6,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4690171",
+        "nome": "Deane Leonard",
+        "camisa": "33",
+        "posicao": "CB",
+        "idade": 27,
+        "universidade": "Ole Miss",
+        "experiencia": 5,
         "lesao": "Injured Reserve"
       },
       {

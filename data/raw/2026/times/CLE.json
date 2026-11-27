@@ -86,7 +86,7 @@
         "idade": 22,
         "universidade": "Bowling Green",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4870723",
@@ -246,7 +246,7 @@
         "idade": 26,
         "universidade": "Wake Forest",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4430806",

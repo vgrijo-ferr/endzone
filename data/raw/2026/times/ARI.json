@@ -196,7 +196,7 @@
         "idade": 28,
         "universidade": "Boston College",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4361307",
@@ -478,7 +478,7 @@
         "idade": 23,
         "universidade": "Iowa",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4429071",

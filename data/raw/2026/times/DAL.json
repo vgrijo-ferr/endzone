@@ -278,7 +278,7 @@
         "idade": 22,
         "universidade": "Michigan",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4429249",
@@ -308,7 +308,7 @@
         "idade": 33,
         "universidade": "Florida",
         "experiencia": 11,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4595352",
@@ -538,7 +538,7 @@
         "idade": 28,
         "universidade": "Washington State",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4040982",
@@ -548,7 +548,7 @@
         "idade": 28,
         "universidade": "Alabama",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4428914",
@@ -609,7 +609,7 @@
         "nome": "Malik Davis",
         "camisa": "20",
         "posicao": "RB",
-        "idade": 27,
+        "idade": 28,
         "universidade": "Florida",
         "experiencia": 3,
         "lesao": "Injured Reserve"
@@ -816,10 +816,10 @@
       "data_utc": "2026-11-26T21:30Z",
       "em_casa": true,
       "adversario": "PHI",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 38,
+      "placar_adv": 39,
+      "resultado": "D"
     },
     {
       "id": "401873108",
@@ -888,35 +888,35 @@
       "nome": "Dak Prescott",
       "camisa": "4",
       "posicao": "QB",
-      "valor": "276/420, 3049 jardas, 25 TD, 6 INT"
+      "valor": "295/448, 3340 jardas, 27 TD, 7 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Javonte Williams",
       "camisa": "33",
       "posicao": "RB",
-      "valor": "188 corridas, 759 jardas, 10 TD"
+      "valor": "217 corridas, 860 jardas, 12 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "CeeDee Lamb",
       "camisa": "88",
       "posicao": "WR",
-      "valor": "88 recepções, 1108 jardas, 9 TD"
+      "valor": "95 recepções, 1242 jardas, 9 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Caleb Downs",
       "camisa": "13",
       "posicao": "S",
-      "valor": "73"
+      "valor": "77"
     },
     {
       "categoria": "Sacks",
       "nome": "Quinnen Williams",
       "camisa": "92",
       "posicao": "DT",
-      "valor": "8"
+      "valor": "9"
     },
     {
       "categoria": "Interceptações",

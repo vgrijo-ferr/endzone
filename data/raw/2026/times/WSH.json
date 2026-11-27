@@ -106,7 +106,7 @@
         "idade": 32,
         "universidade": "Maryland",
         "experiencia": 12,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3068267",
@@ -126,16 +126,6 @@
         "idade": 24,
         "universidade": "Michigan State",
         "experiencia": 0,
-        "lesao": null
-      },
-      {
-        "id": "4689334",
-        "nome": "Malik Heath",
-        "camisa": null,
-        "posicao": "WR",
-        "idade": 26,
-        "universidade": "Ole Miss",
-        "experiencia": 3,
         "lesao": null
       },
       {

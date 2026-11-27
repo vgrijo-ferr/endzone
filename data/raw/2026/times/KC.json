@@ -106,7 +106,7 @@
         "idade": 27,
         "universidade": "Duke",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4241385",
@@ -186,7 +186,7 @@
         "idade": 24,
         "universidade": "LSU",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4682626",
@@ -216,7 +216,7 @@
         "idade": 23,
         "universidade": "Ole Miss",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4428331",
@@ -236,7 +236,7 @@
         "idade": 23,
         "universidade": "Utah State",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4242459",
@@ -246,7 +246,7 @@
         "idade": 27,
         "universidade": "Tennessee",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4431595",
@@ -408,7 +408,7 @@
         "idade": 26,
         "universidade": "Auburn",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4685232",
@@ -488,7 +488,7 @@
         "idade": 24,
         "universidade": "Southern Arkansas",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "5081927",
@@ -538,7 +538,7 @@
         "idade": 21,
         "universidade": "Clemson",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       }
     ],
     "especiais": [
@@ -814,10 +814,10 @@
       "data_utc": "2026-11-27T01:20Z",
       "em_casa": false,
       "adversario": "BUF",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 10,
+      "placar_adv": 13,
+      "resultado": "D"
     },
     {
       "id": "401873096",
@@ -898,7 +898,7 @@
       "nome": "Patrick Mahomes",
       "camisa": "15",
       "posicao": "QB",
-      "valor": "226/337, 2709 jardas, 22 TD, 4 INT"
+      "valor": "242/366, 2883 jardas, 22 TD, 4 INT"
     },
     {
       "categoria": "Corrida",
@@ -912,14 +912,14 @@
       "nome": "Travis Kelce",
       "camisa": "87",
       "posicao": "TE",
-      "valor": "41 recepções, 586 jardas, 4 TD"
+      "valor": "45 recepções, 657 jardas, 4 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Nick Bolton",
       "camisa": "32",
       "posicao": "LB",
-      "valor": "94"
+      "valor": "108"
     },
     {
       "categoria": "Sacks",
@@ -933,7 +933,7 @@
       "nome": "Nohl Williams",
       "camisa": "20",
       "posicao": "CB",
-      "valor": "2"
+      "valor": "3"
     }
   ],
   "fonte": "ESPN"

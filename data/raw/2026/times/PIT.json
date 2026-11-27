@@ -199,6 +199,16 @@
         "lesao": null
       },
       {
+        "id": "4035687",
+        "nome": "Michael Pittman Jr.",
+        "camisa": "11",
+        "posicao": "WR",
+        "idade": 29,
+        "universidade": "USC",
+        "experiencia": 7,
+        "lesao": null
+      },
+      {
         "id": "3116407",
         "nome": "Mason Rudolph",
         "camisa": "2",
@@ -207,16 +217,6 @@
         "universidade": "Oklahoma State",
         "experiencia": 9,
         "lesao": null
-      },
-      {
-        "id": "4035656",
-        "nome": "Ben Skowronek",
-        "camisa": "15",
-        "posicao": "WR",
-        "idade": 29,
-        "universidade": "Notre Dame",
-        "experiencia": 6,
-        "lesao": "Questionable"
       },
       {
         "id": "2975674",
@@ -338,7 +338,7 @@
         "idade": 29,
         "universidade": "Texas",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4685327",
@@ -378,7 +378,7 @@
         "idade": 25,
         "universidade": "Wisconsin",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "13977",
@@ -398,7 +398,7 @@
         "idade": 29,
         "universidade": "Charlotte",
         "experiencia": 7,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "3116689",
@@ -519,6 +519,16 @@
         "universidade": "NC State",
         "experiencia": 3,
         "lesao": null
+      },
+      {
+        "id": "4428909",
+        "nome": "Jacoby Windmon",
+        "camisa": "53",
+        "posicao": "LB",
+        "idade": 25,
+        "universidade": "Michigan State",
+        "experiencia": 2,
+        "lesao": null
       }
     ],
     "especiais": [
@@ -635,13 +645,13 @@
         "lesao": "Injured Reserve"
       },
       {
-        "id": "4035687",
-        "nome": "Michael Pittman Jr.",
-        "camisa": "11",
+        "id": "4035656",
+        "nome": "Ben Skowronek",
+        "camisa": "15",
         "posicao": "WR",
         "idade": 29,
-        "universidade": "USC",
-        "experiencia": 7,
+        "universidade": "Notre Dame",
+        "experiencia": 6,
         "lesao": "Injured Reserve"
       }
     ]

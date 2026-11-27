@@ -864,10 +864,10 @@
       "data_utc": "2026-11-26T18:00Z",
       "em_casa": true,
       "adversario": "CHI",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 35,
+      "placar_adv": 39,
+      "resultado": "D"
     },
     {
       "id": "401873098",
@@ -948,21 +948,21 @@
       "nome": "Jared Goff",
       "camisa": "16",
       "posicao": "QB",
-      "valor": "225/332, 2716 jardas, 20 TD, 4 INT"
+      "valor": "250/368, 3029 jardas, 21 TD, 5 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Jahmyr Gibbs",
       "camisa": "0",
       "posicao": "RB",
-      "valor": "222 corridas, 1098 jardas, 13 TD"
+      "valor": "243 corridas, 1303 jardas, 16 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Amon-Ra St. Brown",
       "camisa": "14",
       "posicao": "WR",
-      "valor": "70 recepções, 792 jardas, 8 TD"
+      "valor": "77 recepções, 938 jardas, 8 TD"
     },
     {
       "categoria": "Tackles",
@@ -973,10 +973,10 @@
     },
     {
       "categoria": "Sacks",
-      "nome": "DJ Wonnum",
-      "camisa": "98",
-      "posicao": "LB",
-      "valor": "7"
+      "nome": "Alim McNeill",
+      "camisa": "54",
+      "posicao": "DT",
+      "valor": "7.5"
     },
     {
       "categoria": "Interceptações",

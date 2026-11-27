@@ -46,7 +46,7 @@
         "idade": 24,
         "universidade": "UConn",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4869533",
@@ -56,7 +56,7 @@
         "idade": 23,
         "universidade": "Boston College",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4030899",
@@ -176,7 +176,7 @@
         "idade": 27,
         "universidade": "Utah",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3930086",
@@ -246,7 +246,7 @@
         "idade": 26,
         "universidade": "Florida",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       }
     ],
     "defesa": [
@@ -278,7 +278,7 @@
         "idade": 26,
         "universidade": "Villanova",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4259166",
@@ -328,7 +328,7 @@
         "idade": 28,
         "universidade": "Michigan",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4594321",
@@ -358,7 +358,7 @@
         "idade": 30,
         "universidade": "Washington",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4688931",
@@ -438,7 +438,7 @@
         "idade": 21,
         "universidade": "South Carolina",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4039303",
@@ -478,7 +478,7 @@
         "idade": 23,
         "universidade": "South Carolina",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4428548",
@@ -538,7 +538,7 @@
         "idade": 25,
         "universidade": "Tulane",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       }
     ],
     "especiais": [
@@ -744,10 +744,10 @@
       "data_utc": "2026-11-27T01:20Z",
       "em_casa": true,
       "adversario": "KC",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 13,
+      "placar_adv": 10,
+      "resultado": "V"
     },
     {
       "id": "401873105",
@@ -828,35 +828,35 @@
       "nome": "Josh Allen",
       "camisa": "17",
       "posicao": "QB",
-      "valor": "194/302, 2527 jardas, 14 TD, 9 INT"
+      "valor": "204/323, 2608 jardas, 14 TD, 11 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "James Cook III",
       "camisa": "4",
       "posicao": "RB",
-      "valor": "209 corridas, 1060 jardas, 10 TD"
+      "valor": "241 corridas, 1177 jardas, 11 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Khalil Shakir",
       "camisa": "10",
       "posicao": "WR",
-      "valor": "38 recepções, 539 jardas, 1 TD"
+      "valor": "41 recepções, 572 jardas, 1 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Terrel Bernard",
       "camisa": "8",
       "posicao": "LB",
-      "valor": "67"
+      "valor": "73"
     },
     {
       "categoria": "Sacks",
       "nome": "Greg Rousseau",
       "camisa": "15",
       "posicao": "LB",
-      "valor": "10"
+      "valor": "11"
     },
     {
       "categoria": "Interceptações",

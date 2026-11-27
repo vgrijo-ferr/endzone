@@ -19,6 +19,16 @@
         "lesao": null
       },
       {
+        "id": "4362748",
+        "nome": "Tyler Badie",
+        "camisa": "28",
+        "posicao": "RB",
+        "idade": 26,
+        "universidade": "Missouri",
+        "experiencia": 3,
+        "lesao": "Questionable"
+      },
+      {
         "id": "5159802",
         "nome": "Dallen Bentley",
         "camisa": "89",
@@ -401,16 +411,6 @@
         "lesao": null
       },
       {
-        "id": "4603189",
-        "nome": "Sai'vion Jones",
-        "camisa": "95",
-        "posicao": "DE",
-        "idade": 23,
-        "universidade": "LSU",
-        "experiencia": 2,
-        "lesao": "Out"
-      },
-      {
         "id": "4037559",
         "nome": "Devon Key",
         "camisa": "26",
@@ -585,16 +585,6 @@
     ],
     "lesionados": [
       {
-        "id": "4362748",
-        "nome": "Tyler Badie",
-        "camisa": "28",
-        "posicao": "RB",
-        "idade": 26,
-        "universidade": "Missouri",
-        "experiencia": 3,
-        "lesao": "Injured Reserve"
-      },
-      {
         "id": "4428241",
         "nome": "Levelle Bailey",
         "camisa": "56",
@@ -672,6 +662,16 @@
         "idade": 27,
         "universidade": "Wisconsin",
         "experiencia": 4,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4603189",
+        "nome": "Sai'vion Jones",
+        "camisa": "95",
+        "posicao": "DE",
+        "idade": 23,
+        "universidade": "LSU",
+        "experiencia": 2,
         "lesao": "Injured Reserve"
       },
       {

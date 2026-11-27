@@ -36,7 +36,7 @@
         "idade": 26,
         "universidade": "Minnesota",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "2578570",
@@ -86,7 +86,7 @@
         "idade": 26,
         "universidade": "Boston College",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4362845",
@@ -136,7 +136,7 @@
         "idade": 22,
         "universidade": "Penn State",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4685736",
@@ -246,7 +246,7 @@
         "idade": 29,
         "universidade": "Clemson",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "2980153",
@@ -298,7 +298,7 @@
         "idade": 31,
         "universidade": "Colorado",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4698244",
@@ -338,7 +338,7 @@
         "idade": 23,
         "universidade": "Marshall",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4575517",
@@ -468,7 +468,7 @@
         "idade": 25,
         "universidade": "Virginia Tech",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4702918",

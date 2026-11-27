@@ -256,7 +256,7 @@
         "idade": 24,
         "universidade": "Penn State",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "5085024",
@@ -508,7 +508,7 @@
         "idade": 24,
         "universidade": "Minnesota",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3124587",

@@ -213,7 +213,7 @@
         "nome": "Jawaan Taylor",
         "camisa": "71",
         "posicao": "OT",
-        "idade": 28,
+        "idade": 29,
         "universidade": "Florida",
         "experiencia": 8,
         "lesao": null
@@ -298,7 +298,7 @@
         "idade": 23,
         "universidade": "Oklahoma",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4037626",
@@ -408,7 +408,7 @@
         "idade": 23,
         "universidade": "Tennessee",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4685502",
@@ -458,7 +458,7 @@
         "idade": 34,
         "universidade": "Kentucky",
         "experiencia": 11,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4240849",
@@ -498,7 +498,7 @@
         "idade": 26,
         "universidade": "San Diego State",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4685597",

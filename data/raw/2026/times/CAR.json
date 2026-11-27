@@ -56,7 +56,7 @@
         "idade": 23,
         "universidade": "Notre Dame",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4034962",
@@ -86,7 +86,7 @@
         "idade": 28,
         "universidade": "Arkansas",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4870694",
@@ -236,7 +236,7 @@
         "idade": 26,
         "universidade": "Notre Dame",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4709392",
@@ -266,7 +266,7 @@
         "idade": 34,
         "universidade": "Georgia Tech",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4685720",
@@ -388,7 +388,7 @@
         "idade": 28,
         "universidade": "Pittsburgh",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4875592",
@@ -398,7 +398,7 @@
         "idade": 23,
         "universidade": "Miami (OH)",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "5151083",
@@ -468,7 +468,7 @@
         "idade": 27,
         "universidade": "Miami",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4429110",
@@ -639,7 +639,7 @@
         "nome": "Jaycee Horn",
         "camisa": "8",
         "posicao": "CB",
-        "idade": 26,
+        "idade": 27,
         "universidade": "South Carolina",
         "experiencia": 6,
         "lesao": "Injured Reserve"

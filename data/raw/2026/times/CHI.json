@@ -126,7 +126,7 @@
         "idade": 22,
         "universidade": "Michigan",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4360319",
@@ -246,7 +246,7 @@
         "idade": 25,
         "universidade": "USC",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4426358",
@@ -844,10 +844,10 @@
       "data_utc": "2026-11-26T18:00Z",
       "em_casa": false,
       "adversario": "DET",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 39,
+      "placar_adv": 35,
+      "resultado": "V"
     },
     {
       "id": "401873100",
@@ -928,28 +928,28 @@
       "nome": "Caleb Williams",
       "camisa": "18",
       "posicao": "QB",
-      "valor": "149/218, 1727 jardas, 10 TD, 6 INT"
+      "valor": "179/262, 2072 jardas, 12 TD, 6 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "D'Andre Swift",
       "camisa": "4",
       "posicao": "RB",
-      "valor": "168 corridas, 627 jardas, 10 TD"
+      "valor": "177 corridas, 692 jardas, 11 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Luther Burden III",
       "camisa": "10",
       "posicao": "WR",
-      "valor": "51 recepções, 654 jardas, 4 TD"
+      "valor": "54 recepções, 698 jardas, 4 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Dillon Thieneman",
       "camisa": "31",
       "posicao": "S",
-      "valor": "64"
+      "valor": "71"
     },
     {
       "categoria": "Sacks",
@@ -963,7 +963,7 @@
       "nome": "Dillon Thieneman",
       "camisa": "31",
       "posicao": "S",
-      "valor": "2"
+      "valor": "3"
     }
   ],
   "fonte": "ESPN"
