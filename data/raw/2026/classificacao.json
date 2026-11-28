@@ -69,27 +69,27 @@
         "wins": "7"
       },
       {
+        "abrev": "PIT",
+        "nome": "Pittsburgh Steelers",
+        "differential": "+35",
+        "losses": "4",
+        "playoffSeed": "6",
+        "pointsAgainst": "206",
+        "pointsFor": "241",
+        "streak": "W1",
+        "ties": "0",
+        "winPercent": ".636",
+        "wins": "7"
+      },
+      {
         "abrev": "CLE",
         "nome": "Cleveland Browns",
         "differential": "-32",
         "losses": "4",
-        "playoffSeed": "6",
+        "playoffSeed": "7",
         "pointsAgainst": "220",
         "pointsFor": "188",
         "streak": "W1",
-        "ties": "0",
-        "winPercent": ".600",
-        "wins": "6"
-      },
-      {
-        "abrev": "PIT",
-        "nome": "Pittsburgh Steelers",
-        "differential": "+13",
-        "losses": "4",
-        "playoffSeed": "7",
-        "pointsAgainst": "201",
-        "pointsFor": "214",
-        "streak": "L2",
         "ties": "0",
         "winPercent": ".600",
         "wins": "6"
@@ -166,14 +166,14 @@
       {
         "abrev": "DEN",
         "nome": "Denver Broncos",
-        "differential": "+26",
-        "losses": "2",
+        "differential": "+4",
+        "losses": "3",
         "playoffSeed": "2",
-        "pointsAgainst": "210",
-        "pointsFor": "236",
-        "streak": "W6",
+        "pointsAgainst": "237",
+        "pointsFor": "241",
+        "streak": "L1",
         "ties": "0",
-        "winPercent": ".800",
+        "winPercent": ".727",
         "wins": "8"
       },
       {
