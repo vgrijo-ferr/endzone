@@ -1,16 +1,18 @@
 # Coleta de dados (sem IA). Grátis no GitHub Actions.
-# Horários em UTC: 08:00 UTC = 05:00 em Brasília.
-#   sexta  → jogo de quinta à noite
-#   segunda → jogos de sábado e domingo
-#   terça  → jogo de segunda à noite (fecha a rodada)
+# Horários em Brasília (UTC-3). O cron do GitHub só aceita UTC:
+#   05:00 BRT = 08:00 UTC  → times, elencos, calendário e líderes (todo dia)
+#   22:00 BRT = 01:00 UTC  → placares, resumos e classificação (seg a sáb)
+#   19:00 BRT dom = 22:00 UTC dom → placares, resumos e classificação (domingo)
+#   03:00 BRT = 06:00 UTC  → placares, resumos e classificação (todo dia)
 # Depois de coletar, salva em data/raw/ e publica o site.
 name: Coleta
 
 on:
   schedule:
-    - cron: "0 8 * * 5"
-    - cron: "0 8 * * 1"
-    - cron: "0 8 * * 2"
+    - cron: "0 8 * * *"              # 05:00 BRT: times
+    - cron: "0 1 * * 0,2,3,4,5,6"    # 22:00 BRT seg a sáb: jogos
+    - cron: "0 22 * * 0"             # 19:00 BRT domingo: jogos
+    - cron: "0 6 * * *"              # 03:00 BRT: jogos
   workflow_dispatch:
     inputs:
       semana:
@@ -20,6 +22,10 @@ on:
         description: "2 = temporada regular, 3 = playoffs"
         required: false
         default: "2"
+      modo:
+        description: "tudo, times ou jogos (usado só quando não há semana específica)"
+        required: false
+        default: "tudo"
 
 permissions:
   contents: write
@@ -39,11 +45,17 @@ jobs:
         with:
           python-version: "3.12"
       - name: Coletar
+        env:
+          AGENDA: ${{ github.event.schedule }}
         run: |
           if [ -n "${{ inputs.semana }}" ]; then
             python scripts/coletar.py --semana "${{ inputs.semana }}" --tipo "${{ inputs.tipo }}"
+          elif [ "$AGENDA" = "0 8 * * *" ]; then
+            python scripts/coletar.py --modo times
+          elif [ -n "$AGENDA" ]; then
+            python scripts/coletar.py --modo jogos
           else
-            python scripts/coletar.py
+            python scripts/coletar.py --modo "${{ inputs.modo }}"
           fi
       - name: Salvar no repositório
         run: |
