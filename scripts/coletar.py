@@ -4,6 +4,8 @@ Uso:
   python scripts/coletar.py                 # semana atual, a anterior e a próxima
   python scripts/coletar.py --semana 11     # uma semana específica (temporada regular)
   python scripts/coletar.py --semana 2 --tipo 3   # playoffs, rodada 2
+  python scripts/coletar.py --modo times    # só elenco, calendário e líderes (05h)
+  python scripts/coletar.py --modo jogos    # só placares, resumos e classificação (22h/19h e 03h)
 
 Só grava um arquivo quando o conteúdo muda, para não gerar commits à toa.
 """
@@ -94,7 +96,13 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--semana", type=int)
     ap.add_argument("--tipo", type=int, default=2, help="2 = temporada regular, 3 = playoffs")
+    ap.add_argument("--modo", choices=["tudo", "times", "jogos"], default="tudo",
+                    help="tudo (padrão), times (05h) ou jogos (22h/19h e 03h)")
     args = ap.parse_args()
+
+    if args.modo == "times":
+        coletar_times()
+        return
 
     if args.semana:
         coletar_semana(espn.buscar_placar(args.semana, args.tipo))
@@ -114,7 +122,8 @@ def main():
                 except Exception as e:
                     print(f"! próxima rodada: {e}")
 
-    coletar_times()
+    if args.modo == "tudo":
+        coletar_times()
 
     try:
         sb = espn.buscar_placar()
