@@ -1,0 +1,563 @@
+{
+  "id": "401873089",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 12,
+  "data_utc": "2026-11-29T18:00Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Hard Rock Stadium",
+    "cidade": "Miami Gardens",
+    "estado": "FL",
+    "publico": 57877
+  },
+  "casa": {
+    "id": "15",
+    "abrev": "MIA",
+    "nome": "Miami Dolphins",
+    "nome_curto": "Dolphins",
+    "cor": "#008e97",
+    "cor_alt": "#fc4c02",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
+    "placar": 12,
+    "vencedor": false,
+    "parciais": [
+      0,
+      3,
+      3,
+      6
+    ],
+    "recorde": "1-10"
+  },
+  "visitante": {
+    "id": "20",
+    "abrev": "NYJ",
+    "nome": "New York Jets",
+    "nome_curto": "Jets",
+    "cor": "#115740",
+    "cor_alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
+    "placar": 23,
+    "vencedor": true,
+    "parciais": [
+      3,
+      14,
+      0,
+      6
+    ],
+    "recorde": "4-8"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "8:01",
+      "time": "NYJ",
+      "tipo": "FG",
+      "texto": "Jason Sanders 41 Yd Field Goal",
+      "placar_casa": 0,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 2,
+      "relogio": "6:18",
+      "time": "NYJ",
+      "tipo": "TD",
+      "texto": "Adonai Mitchell 54 Yd pass from Geno Smith (Jason Sanders Kick)",
+      "placar_casa": 0,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 2,
+      "relogio": "1:51",
+      "time": "MIA",
+      "tipo": "FG",
+      "texto": "Daniel Carlson 35 Yd Field Goal",
+      "placar_casa": 3,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 2,
+      "relogio": "1:26",
+      "time": "NYJ",
+      "tipo": "TD",
+      "texto": "Andrew Beck 1 Yd Rush (Jason Sanders Kick)",
+      "placar_casa": 3,
+      "placar_visitante": 17
+    },
+    {
+      "quarto": 3,
+      "relogio": "7:50",
+      "time": "MIA",
+      "tipo": "FG",
+      "texto": "Daniel Carlson 39 Yd Field Goal",
+      "placar_casa": 6,
+      "placar_visitante": 17
+    },
+    {
+      "quarto": 4,
+      "relogio": "14:08",
+      "time": "NYJ",
+      "tipo": "FG",
+      "texto": "Jason Sanders 30 Yd Field Goal",
+      "placar_casa": 6,
+      "placar_visitante": 20
+    },
+    {
+      "quarto": 4,
+      "relogio": "6:10",
+      "time": "NYJ",
+      "tipo": "FG",
+      "texto": "Jason Sanders 28 Yd Field Goal",
+      "placar_casa": 6,
+      "placar_visitante": 23
+    },
+    {
+      "quarto": 4,
+      "relogio": "1:45",
+      "time": "MIA",
+      "tipo": "TD",
+      "texto": "Greg Dulcich 1 Yd pass from Kyle McCord (Two-Point Pass Conversion Failed)",
+      "placar_casa": 12,
+      "placar_visitante": 23
+    }
+  ],
+  "jogadores": {
+    "NYJ": {
+      "passe": [
+        {
+          "nome": "Geno Smith",
+          "camisa": "7",
+          "stats": {
+            "C/ATT": "14/22",
+            "YDS": "243",
+            "AVG": "11.0",
+            "TD": "1",
+            "INT": "0",
+            "SACKS": "2-13",
+            "QBR": "82.2",
+            "RTG": "116.3"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Braelon Allen",
+          "camisa": "0",
+          "stats": {
+            "CAR": "13",
+            "YDS": "54",
+            "AVG": "4.2",
+            "TD": "0",
+            "LONG": "18"
+          }
+        },
+        {
+          "nome": "Breece Hall",
+          "camisa": "20",
+          "stats": {
+            "CAR": "11",
+            "YDS": "23",
+            "AVG": "2.1",
+            "TD": "0",
+            "LONG": "9"
+          }
+        },
+        {
+          "nome": "Andrew Beck",
+          "camisa": "47",
+          "stats": {
+            "CAR": "2",
+            "YDS": "3",
+            "AVG": "1.5",
+            "TD": "1",
+            "LONG": "2"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Garrett Wilson",
+          "camisa": "5",
+          "stats": {
+            "REC": "4",
+            "YDS": "94",
+            "AVG": "23.5",
+            "TD": "0",
+            "LONG": "38",
+            "TGTS": "5"
+          }
+        },
+        {
+          "nome": "Adonai Mitchell",
+          "camisa": "15",
+          "stats": {
+            "REC": "3",
+            "YDS": "65",
+            "AVG": "21.7",
+            "TD": "1",
+            "LONG": "54",
+            "TGTS": "4"
+          }
+        },
+        {
+          "nome": "Mason Taylor",
+          "camisa": "85",
+          "stats": {
+            "REC": "3",
+            "YDS": "50",
+            "AVG": "16.7",
+            "TD": "0",
+            "LONG": "24",
+            "TGTS": "3"
+          }
+        },
+        {
+          "nome": "Braelon Allen",
+          "camisa": "0",
+          "stats": {
+            "REC": "1",
+            "YDS": "20",
+            "AVG": "20.0",
+            "TD": "0",
+            "LONG": "20",
+            "TGTS": "2"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Minkah Fitzpatrick",
+          "camisa": "29",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "2",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Dane Belton",
+          "camisa": "6",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Brandon Stephens",
+          "camisa": "21",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "2",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Demario Davis",
+          "camisa": "56",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "4",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Azareye'h Thomas",
+          "camisa": "1",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Jamien Sherwood",
+          "camisa": "44",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "1",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Minkah Fitzpatrick",
+          "camisa": "29",
+          "stats": {
+            "INT": "1",
+            "YDS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Brandon Stephens",
+          "camisa": "21",
+          "stats": {
+            "INT": "1",
+            "YDS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Jason Sanders",
+          "camisa": "19",
+          "stats": {
+            "FG": "3/4",
+            "PCT": "75.0",
+            "LONG": "41",
+            "XP": "2/2",
+            "PTS": "11"
+          }
+        }
+      ]
+    },
+    "MIA": {
+      "passe": [
+        {
+          "nome": "Kyle McCord",
+          "camisa": "14",
+          "stats": {
+            "C/ATT": "27/40",
+            "YDS": "218",
+            "AVG": "5.5",
+            "TD": "1",
+            "INT": "2",
+            "SACKS": "5-33",
+            "QBR": "16.4",
+            "RTG": "68.5"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Ollie Gordon II",
+          "camisa": "0",
+          "stats": {
+            "CAR": "16",
+            "YDS": "65",
+            "AVG": "4.1",
+            "TD": "0",
+            "LONG": "12"
+          }
+        },
+        {
+          "nome": "Kyle McCord",
+          "camisa": "14",
+          "stats": {
+            "CAR": "1",
+            "YDS": "11",
+            "AVG": "11.0",
+            "TD": "0",
+            "LONG": "11"
+          }
+        },
+        {
+          "nome": "Kevin Coleman Jr.",
+          "camisa": "21",
+          "stats": {
+            "CAR": "2",
+            "YDS": "1",
+            "AVG": "0.5",
+            "TD": "0",
+            "LONG": "5"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Caleb Douglas",
+          "camisa": "7",
+          "stats": {
+            "REC": "3",
+            "YDS": "49",
+            "AVG": "16.3",
+            "TD": "0",
+            "LONG": "20",
+            "TGTS": "9"
+          }
+        },
+        {
+          "nome": "Greg Dulcich",
+          "camisa": "85",
+          "stats": {
+            "REC": "7",
+            "YDS": "48",
+            "AVG": "6.9",
+            "TD": "1",
+            "LONG": "38",
+            "TGTS": "8"
+          }
+        },
+        {
+          "nome": "Ollie Gordon II",
+          "camisa": "0",
+          "stats": {
+            "REC": "7",
+            "YDS": "48",
+            "AVG": "6.9",
+            "TD": "0",
+            "LONG": "10",
+            "TGTS": "7"
+          }
+        },
+        {
+          "nome": "Chris Bell",
+          "camisa": "18",
+          "stats": {
+            "REC": "3",
+            "YDS": "24",
+            "AVG": "8.0",
+            "TD": "0",
+            "LONG": "11",
+            "TGTS": "5"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Jacob Rodriguez",
+          "camisa": "10",
+          "stats": {
+            "TOT": "10",
+            "SOLO": "6",
+            "SACKS": "1",
+            "TFL": "2",
+            "PD": "0",
+            "QB HTS": "2",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Jordyn Brooks",
+          "camisa": "20",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Michael Taaffe",
+          "camisa": "16",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Chris Johnson",
+          "camisa": "3",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Chop Robinson",
+          "camisa": "44",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "2",
+            "PD": "0",
+            "QB HTS": "2",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Josh Uche",
+          "camisa": "9",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "1",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [],
+      "chutes": [
+        {
+          "nome": "Daniel Carlson",
+          "camisa": "38",
+          "stats": {
+            "FG": "2/2",
+            "PCT": "100.0",
+            "LONG": "39",
+            "XP": "0/0",
+            "PTS": "6"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "NYJ": {
+      "firstDowns": "11",
+      "thirdDownEff": "3-14",
+      "totalYards": "305",
+      "netPassingYards": "230",
+      "rushingYards": "75",
+      "turnovers": "1",
+      "possessionTime": "26:44"
+    },
+    "MIA": {
+      "firstDowns": "16",
+      "thirdDownEff": "1-13",
+      "totalYards": "262",
+      "netPassingYards": "185",
+      "rushingYards": "77",
+      "turnovers": "2",
+      "possessionTime": "33:16"
+    }
+  }
+}

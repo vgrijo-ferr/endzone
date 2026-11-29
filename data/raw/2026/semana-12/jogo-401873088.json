@@ -1,0 +1,614 @@
+{
+  "id": "401873088",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 12,
+  "data_utc": "2026-11-29T18:00Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Lucas Oil Stadium",
+    "cidade": "Indianapolis",
+    "estado": "IN",
+    "publico": 65226
+  },
+  "casa": {
+    "id": "11",
+    "abrev": "IND",
+    "nome": "Indianapolis Colts",
+    "nome_curto": "Colts",
+    "cor": "#003b75",
+    "cor_alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
+    "placar": 30,
+    "vencedor": false,
+    "parciais": [
+      7,
+      16,
+      0,
+      7
+    ],
+    "recorde": "3-9"
+  },
+  "visitante": {
+    "id": "19",
+    "abrev": "NYG",
+    "nome": "New York Giants",
+    "nome_curto": "Giants",
+    "cor": "#003c7f",
+    "cor_alt": "#c9243f",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
+    "placar": 34,
+    "vencedor": true,
+    "parciais": [
+      6,
+      14,
+      0,
+      14
+    ],
+    "recorde": "7-3-1"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "11:59",
+      "time": "IND",
+      "tipo": "TD",
+      "texto": "Jonathan Taylor 30 Yd Rush (Spencer Shrader Kick)",
+      "placar_casa": 7,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 1,
+      "relogio": "9:00",
+      "time": "NYG",
+      "tipo": "FG",
+      "texto": "Dominic Zvada 31 Yd Field Goal",
+      "placar_casa": 7,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 1,
+      "relogio": "1:12",
+      "time": "NYG",
+      "tipo": "FG",
+      "texto": "Dominic Zvada 24 Yd Field Goal",
+      "placar_casa": 7,
+      "placar_visitante": 6
+    },
+    {
+      "quarto": 2,
+      "relogio": "14:15",
+      "time": "NYG",
+      "tipo": "TD",
+      "texto": "Malachi Fields 25 Yd pass from J.J. McCarthy (Dominic Zvada Kick)",
+      "placar_casa": 7,
+      "placar_visitante": 13
+    },
+    {
+      "quarto": 2,
+      "relogio": "10:27",
+      "time": "IND",
+      "tipo": "FG",
+      "texto": "Spencer Shrader 49 Yd Field Goal ",
+      "placar_casa": 10,
+      "placar_visitante": 13
+    },
+    {
+      "quarto": 2,
+      "relogio": "8:52",
+      "time": "NYG",
+      "tipo": "TD",
+      "texto": "Xavier Gipson 49 Yd Rush (Dominic Zvada Kick)",
+      "placar_casa": 10,
+      "placar_visitante": 20
+    },
+    {
+      "quarto": 2,
+      "relogio": "4:53",
+      "time": "IND",
+      "tipo": "FG",
+      "texto": "Spencer Shrader 38 Yd Field Goal",
+      "placar_casa": 13,
+      "placar_visitante": 20
+    },
+    {
+      "quarto": 2,
+      "relogio": "2:17",
+      "time": "IND",
+      "tipo": "TD",
+      "texto": "Jonathan Taylor 32 Yd Rush (Spencer Shrader Kick)",
+      "placar_casa": 20,
+      "placar_visitante": 20
+    },
+    {
+      "quarto": 2,
+      "relogio": "0:02",
+      "time": "IND",
+      "tipo": "FG",
+      "texto": "Spencer Shrader 44 Yd Field Goal",
+      "placar_casa": 23,
+      "placar_visitante": 20
+    },
+    {
+      "quarto": 4,
+      "relogio": "13:53",
+      "time": "IND",
+      "tipo": "TD",
+      "texto": "Anthony Richardson Sr. 1 Yd Rush (Spencer Shrader Kick)",
+      "placar_casa": 30,
+      "placar_visitante": 20
+    },
+    {
+      "quarto": 4,
+      "relogio": "10:02",
+      "time": "NYG",
+      "tipo": "TD",
+      "texto": "Jameis Winston 1 Yd Rush (Dominic Zvada Kick)",
+      "placar_casa": 30,
+      "placar_visitante": 27
+    },
+    {
+      "quarto": 4,
+      "relogio": "6:48",
+      "time": "NYG",
+      "tipo": "TD",
+      "texto": "Xavier Gipson 67 Yd Punt Return (Dominic Zvada Kick)",
+      "placar_casa": 30,
+      "placar_visitante": 34
+    }
+  ],
+  "jogadores": {
+    "NYG": {
+      "passe": [
+        {
+          "nome": "J.J. McCarthy",
+          "camisa": "18",
+          "stats": {
+            "C/ATT": "13/22",
+            "YDS": "268",
+            "AVG": "12.2",
+            "TD": "1",
+            "INT": "1",
+            "SACKS": "3-23",
+            "QBR": "21.0",
+            "RTG": "98.3"
+          }
+        },
+        {
+          "nome": "Jameis Winston",
+          "camisa": "19",
+          "stats": {
+            "C/ATT": "0/0",
+            "YDS": "0",
+            "AVG": "0.0",
+            "TD": "0",
+            "INT": "0",
+            "SACKS": "1-0",
+            "QBR": "25.5",
+            "RTG": "0.0"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Cam Skattebo",
+          "camisa": "44",
+          "stats": {
+            "CAR": "13",
+            "YDS": "53",
+            "AVG": "4.1",
+            "TD": "0",
+            "LONG": "13"
+          }
+        },
+        {
+          "nome": "Xavier Gipson",
+          "camisa": "80",
+          "stats": {
+            "CAR": "1",
+            "YDS": "49",
+            "AVG": "49.0",
+            "TD": "1",
+            "LONG": "49"
+          }
+        },
+        {
+          "nome": "Devin Singletary",
+          "camisa": "26",
+          "stats": {
+            "CAR": "8",
+            "YDS": "29",
+            "AVG": "3.6",
+            "TD": "0",
+            "LONG": "6"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Malachi Fields",
+          "camisa": "88",
+          "stats": {
+            "REC": "4",
+            "YDS": "140",
+            "AVG": "35.0",
+            "TD": "1",
+            "LONG": "48",
+            "TGTS": "8"
+          }
+        },
+        {
+          "nome": "Malik Nabers",
+          "camisa": "1",
+          "stats": {
+            "REC": "4",
+            "YDS": "77",
+            "AVG": "19.3",
+            "TD": "0",
+            "LONG": "56",
+            "TGTS": "6"
+          }
+        },
+        {
+          "nome": "Isaiah Likely",
+          "camisa": "9",
+          "stats": {
+            "REC": "1",
+            "YDS": "30",
+            "AVG": "30.0",
+            "TD": "0",
+            "LONG": "30",
+            "TGTS": "2"
+          }
+        },
+        {
+          "nome": "Cam Skattebo",
+          "camisa": "44",
+          "stats": {
+            "REC": "1",
+            "YDS": "10",
+            "AVG": "10.0",
+            "TD": "0",
+            "LONG": "10",
+            "TGTS": "1"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Micah McFadden",
+          "camisa": "41",
+          "stats": {
+            "TOT": "11",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Ar'Darius Washington",
+          "camisa": "24",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "3",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Arvell Reese",
+          "camisa": "52",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "0",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Paulson Adebo",
+          "camisa": "21",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "2",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "DJ Reader",
+          "camisa": "98",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "2",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Jevon Holland",
+          "camisa": "8",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "2",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Jevon Holland",
+          "camisa": "8",
+          "stats": {
+            "INT": "1",
+            "YDS": "6",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Dominic Zvada",
+          "camisa": "34",
+          "stats": {
+            "FG": "2/2",
+            "PCT": "100.0",
+            "LONG": "31",
+            "XP": "4/4",
+            "PTS": "10"
+          }
+        }
+      ]
+    },
+    "IND": {
+      "passe": [
+        {
+          "nome": "Anthony Richardson Sr.",
+          "camisa": "5",
+          "stats": {
+            "C/ATT": "14/25",
+            "YDS": "198",
+            "AVG": "7.9",
+            "TD": "0",
+            "INT": "1",
+            "SACKS": "0-0",
+            "QBR": "20.0",
+            "RTG": "65.1"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Jonathan Taylor",
+          "camisa": "28",
+          "stats": {
+            "CAR": "21",
+            "YDS": "133",
+            "AVG": "6.3",
+            "TD": "2",
+            "LONG": "32"
+          }
+        },
+        {
+          "nome": "Anthony Richardson Sr.",
+          "camisa": "5",
+          "stats": {
+            "CAR": "13",
+            "YDS": "53",
+            "AVG": "4.1",
+            "TD": "1",
+            "LONG": "31"
+          }
+        },
+        {
+          "nome": "DJ Giddens",
+          "camisa": "21",
+          "stats": {
+            "CAR": "1",
+            "YDS": "2",
+            "AVG": "2.0",
+            "TD": "0",
+            "LONG": "2"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Tyler Warren",
+          "camisa": "84",
+          "stats": {
+            "REC": "6",
+            "YDS": "63",
+            "AVG": "10.5",
+            "TD": "0",
+            "LONG": "15",
+            "TGTS": "9"
+          }
+        },
+        {
+          "nome": "Anthony Gould",
+          "camisa": "6",
+          "stats": {
+            "REC": "1",
+            "YDS": "61",
+            "AVG": "61.0",
+            "TD": "0",
+            "LONG": "61",
+            "TGTS": "2"
+          }
+        },
+        {
+          "nome": "Jonathan Taylor",
+          "camisa": "28",
+          "stats": {
+            "REC": "3",
+            "YDS": "46",
+            "AVG": "15.3",
+            "TD": "0",
+            "LONG": "30",
+            "TGTS": "4"
+          }
+        },
+        {
+          "nome": "Deion Burks",
+          "camisa": "80",
+          "stats": {
+            "REC": "1",
+            "YDS": "17",
+            "AVG": "17.0",
+            "TD": "0",
+            "LONG": "17",
+            "TGTS": "1"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Bryce Boettcher",
+          "camisa": "50",
+          "stats": {
+            "TOT": "10",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "CJ Allen",
+          "camisa": "53",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "2",
+            "SACKS": "0.5",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Grover Stewart",
+          "camisa": "90",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "3",
+            "SACKS": "0.5",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Adetomiwa Adebawore",
+          "camisa": "95",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "3",
+            "SACKS": "1",
+            "TFL": "2",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "A.J. Haulcy",
+          "camisa": "25",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Laiatu Latu",
+          "camisa": "97",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "2",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "2",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "A.J. Haulcy",
+          "camisa": "25",
+          "stats": {
+            "INT": "1",
+            "YDS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Spencer Shrader",
+          "camisa": "3",
+          "stats": {
+            "FG": "3/3",
+            "PCT": "100.0",
+            "LONG": "49",
+            "XP": "3/3",
+            "PTS": "12"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "NYG": {
+      "firstDowns": "15",
+      "thirdDownEff": "1-9",
+      "totalYards": "381",
+      "netPassingYards": "245",
+      "rushingYards": "136",
+      "turnovers": "1",
+      "possessionTime": "27:22"
+    },
+    "IND": {
+      "firstDowns": "19",
+      "thirdDownEff": "3-10",
+      "totalYards": "386",
+      "netPassingYards": "198",
+      "rushingYards": "188",
+      "turnovers": "1",
+      "possessionTime": "32:38"
+    }
+  }
+}

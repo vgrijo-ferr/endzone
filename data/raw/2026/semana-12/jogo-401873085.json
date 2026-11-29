@@ -1,0 +1,573 @@
+{
+  "id": "401873085",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 12,
+  "data_utc": "2026-11-29T18:00Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final/OT",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Reliant Stadium",
+    "cidade": "Houston",
+    "estado": "TX",
+    "publico": 70730
+  },
+  "casa": {
+    "id": "34",
+    "abrev": "HOU",
+    "nome": "Houston Texans",
+    "nome_curto": "Texans",
+    "cor": "#021018",
+    "cor_alt": "#eb0028",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+    "placar": 26,
+    "vencedor": true,
+    "parciais": [
+      3,
+      3,
+      7,
+      10,
+      3
+    ],
+    "recorde": "5-6"
+  },
+  "visitante": {
+    "id": "33",
+    "abrev": "BAL",
+    "nome": "Baltimore Ravens",
+    "nome_curto": "Ravens",
+    "cor": "#29126f",
+    "cor_alt": "#000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
+    "placar": 23,
+    "vencedor": false,
+    "parciais": [
+      7,
+      6,
+      7,
+      3,
+      0
+    ],
+    "recorde": "4-8"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "11:30",
+      "time": "HOU",
+      "tipo": "FG",
+      "texto": "Ka'imi Fairbairn 41 Yd Field Goal",
+      "placar_casa": 3,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 1,
+      "relogio": "6:58",
+      "time": "BAL",
+      "tipo": "TD",
+      "texto": "Justice Hill 3 Yd Rush (Riley Patterson Kick)",
+      "placar_casa": 3,
+      "placar_visitante": 7
+    },
+    {
+      "quarto": 2,
+      "relogio": "10:49",
+      "time": "BAL",
+      "tipo": "FG",
+      "texto": "Riley Patterson 22 Yd Field Goal",
+      "placar_casa": 3,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 2,
+      "relogio": "4:39",
+      "time": "HOU",
+      "tipo": "FG",
+      "texto": "Ka'imi Fairbairn 41 Yd Field Goal",
+      "placar_casa": 6,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 2,
+      "relogio": "1:39",
+      "time": "BAL",
+      "tipo": "FG",
+      "texto": "Riley Patterson 27 Yd Field Goal",
+      "placar_casa": 6,
+      "placar_visitante": 13
+    },
+    {
+      "quarto": 3,
+      "relogio": "14:44",
+      "time": "BAL",
+      "tipo": "TD",
+      "texto": "Zay Flowers 75 Yd pass from Jacoby Brissett (Riley Patterson Kick)",
+      "placar_casa": 6,
+      "placar_visitante": 20
+    },
+    {
+      "quarto": 3,
+      "relogio": "3:32",
+      "time": "HOU",
+      "tipo": "TD",
+      "texto": "Dalton Schultz 4 Yd pass from C.J. Stroud (Ka'imi Fairbairn Kick)",
+      "placar_casa": 13,
+      "placar_visitante": 20
+    },
+    {
+      "quarto": 4,
+      "relogio": "13:31",
+      "time": "BAL",
+      "tipo": "FG",
+      "texto": "Riley Patterson 31 Yd Field Goal",
+      "placar_casa": 13,
+      "placar_visitante": 23
+    },
+    {
+      "quarto": 4,
+      "relogio": "9:13",
+      "time": "HOU",
+      "tipo": "FG",
+      "texto": "Ka'imi Fairbairn 32 Yd Field Goal",
+      "placar_casa": 16,
+      "placar_visitante": 23
+    },
+    {
+      "quarto": 4,
+      "relogio": "3:00",
+      "time": "HOU",
+      "tipo": "TD",
+      "texto": "Marvin Harrison Jr. 32 Yd pass from C.J. Stroud (Ka'imi Fairbairn Kick)",
+      "placar_casa": 23,
+      "placar_visitante": 23
+    },
+    {
+      "quarto": 5,
+      "relogio": "4:30",
+      "time": "HOU",
+      "tipo": "FG",
+      "texto": "Ka'imi Fairbairn 57 Yd Field Goal ",
+      "placar_casa": 26,
+      "placar_visitante": 23
+    }
+  ],
+  "jogadores": {
+    "BAL": {
+      "passe": [
+        {
+          "nome": "Jacoby Brissett",
+          "camisa": "11",
+          "stats": {
+            "C/ATT": "13/27",
+            "YDS": "251",
+            "AVG": "9.3",
+            "TD": "1",
+            "INT": "0",
+            "SACKS": "0-0",
+            "QBR": "38.8",
+            "RTG": "93.3"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Derrick Henry",
+          "camisa": "22",
+          "stats": {
+            "CAR": "20",
+            "YDS": "83",
+            "AVG": "4.2",
+            "TD": "0",
+            "LONG": "25"
+          }
+        },
+        {
+          "nome": "Justice Hill",
+          "camisa": "43",
+          "stats": {
+            "CAR": "8",
+            "YDS": "41",
+            "AVG": "5.1",
+            "TD": "1",
+            "LONG": "12"
+          }
+        },
+        {
+          "nome": "Jacoby Brissett",
+          "camisa": "11",
+          "stats": {
+            "CAR": "4",
+            "YDS": "4",
+            "AVG": "1.0",
+            "TD": "0",
+            "LONG": "3"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Zay Flowers",
+          "camisa": "4",
+          "stats": {
+            "REC": "5",
+            "YDS": "110",
+            "AVG": "22.0",
+            "TD": "1",
+            "LONG": "75",
+            "TGTS": "7"
+          }
+        },
+        {
+          "nome": "Devontez Walker",
+          "camisa": "81",
+          "stats": {
+            "REC": "1",
+            "YDS": "57",
+            "AVG": "57.0",
+            "TD": "0",
+            "LONG": "57",
+            "TGTS": "1"
+          }
+        },
+        {
+          "nome": "Matt Hibner",
+          "camisa": "88",
+          "stats": {
+            "REC": "2",
+            "YDS": "37",
+            "AVG": "18.5",
+            "TD": "0",
+            "LONG": "27",
+            "TGTS": "3"
+          }
+        },
+        {
+          "nome": "Justice Hill",
+          "camisa": "43",
+          "stats": {
+            "REC": "2",
+            "YDS": "24",
+            "AVG": "12.0",
+            "TD": "0",
+            "LONG": "19",
+            "TGTS": "3"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "T.J. Tampa",
+          "camisa": "27",
+          "stats": {
+            "TOT": "11",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "2",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Malaki Starks",
+          "camisa": "24",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Roquan Smith",
+          "camisa": "0",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "1",
+            "SACKS": "0.5",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "2",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Mike Green",
+          "camisa": "15",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "3",
+            "SACKS": "2.5",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "3",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Kyle Hamilton",
+          "camisa": "14",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Keyon Martin",
+          "camisa": "38",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [],
+      "chutes": [
+        {
+          "nome": "Riley Patterson",
+          "camisa": "35",
+          "stats": {
+            "FG": "3/4",
+            "PCT": "75.0",
+            "LONG": "31",
+            "XP": "2/2",
+            "PTS": "11"
+          }
+        }
+      ]
+    },
+    "HOU": {
+      "passe": [
+        {
+          "nome": "C.J. Stroud",
+          "camisa": "7",
+          "stats": {
+            "C/ATT": "26/42",
+            "YDS": "346",
+            "AVG": "8.2",
+            "TD": "2",
+            "INT": "0",
+            "SACKS": "8-36",
+            "QBR": "33.2",
+            "RTG": "103.9"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "David Montgomery",
+          "camisa": "32",
+          "stats": {
+            "CAR": "13",
+            "YDS": "35",
+            "AVG": "2.7",
+            "TD": "0",
+            "LONG": "7"
+          }
+        },
+        {
+          "nome": "C.J. Stroud",
+          "camisa": "7",
+          "stats": {
+            "CAR": "5",
+            "YDS": "27",
+            "AVG": "5.4",
+            "TD": "0",
+            "LONG": "11"
+          }
+        },
+        {
+          "nome": "Woody Marks",
+          "camisa": "4",
+          "stats": {
+            "CAR": "7",
+            "YDS": "13",
+            "AVG": "1.9",
+            "TD": "0",
+            "LONG": "4"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Nico Collins",
+          "camisa": "12",
+          "stats": {
+            "REC": "6",
+            "YDS": "102",
+            "AVG": "17.0",
+            "TD": "0",
+            "LONG": "31",
+            "TGTS": "8"
+          }
+        },
+        {
+          "nome": "Tank Dell",
+          "camisa": "1",
+          "stats": {
+            "REC": "4",
+            "YDS": "64",
+            "AVG": "16.0",
+            "TD": "0",
+            "LONG": "37",
+            "TGTS": "6"
+          }
+        },
+        {
+          "nome": "Marvin Harrison Jr.",
+          "camisa": "18",
+          "stats": {
+            "REC": "4",
+            "YDS": "63",
+            "AVG": "15.8",
+            "TD": "1",
+            "LONG": "32",
+            "TGTS": "4"
+          }
+        },
+        {
+          "nome": "Woody Marks",
+          "camisa": "4",
+          "stats": {
+            "REC": "4",
+            "YDS": "35",
+            "AVG": "8.8",
+            "TD": "0",
+            "LONG": "17",
+            "TGTS": "7"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Reed Blankenship",
+          "camisa": "6",
+          "stats": {
+            "TOT": "11",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Calen Bullock",
+          "camisa": "2",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Kamari Lassiter",
+          "camisa": "3",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Jalen Pitre",
+          "camisa": "5",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "1",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Jake Hummel",
+          "camisa": "33",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Derek Stingley Jr.",
+          "camisa": "24",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [],
+      "chutes": [
+        {
+          "nome": "Ka'imi Fairbairn",
+          "camisa": "15",
+          "stats": {
+            "FG": "4/5",
+            "PCT": "80.0",
+            "LONG": "57",
+            "XP": "2/2",
+            "PTS": "14"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "BAL": {
+      "firstDowns": "18",
+      "thirdDownEff": "2-12",
+      "totalYards": "379",
+      "netPassingYards": "251",
+      "rushingYards": "128",
+      "turnovers": "0",
+      "possessionTime": "28:33"
+    },
+    "HOU": {
+      "firstDowns": "23",
+      "thirdDownEff": "8-18",
+      "totalYards": "385",
+      "netPassingYards": "310",
+      "rushingYards": "75",
+      "turnovers": "0",
+      "possessionTime": "36:57"
+    }
+  }
+}
