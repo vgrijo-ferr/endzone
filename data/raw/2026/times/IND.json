@@ -9,6 +9,16 @@
   "elenco": {
     "ataque": [
       {
+        "id": "5153650",
+        "nome": "Davon Booth",
+        "camisa": "36",
+        "posicao": "RB",
+        "idade": 24,
+        "universidade": "Mississippi State",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
         "id": "4430957",
         "nome": "Tanor Bortolini",
         "camisa": "60",
@@ -116,7 +126,7 @@
         "idade": 27,
         "universidade": "Miami",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4686468",
@@ -146,7 +156,7 @@
         "idade": 28,
         "universidade": "Youngstown State",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4362580",
@@ -156,7 +166,7 @@
         "idade": 29,
         "universidade": "Central Michigan",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4429084",
@@ -196,7 +206,7 @@
         "idade": 24,
         "universidade": "Iowa State",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "3051889",
@@ -371,16 +381,6 @@
         "lesao": null
       },
       {
-        "id": "4685970",
-        "nome": "Kenneth Harris",
-        "camisa": "33",
-        "posicao": "CB",
-        "idade": 24,
-        "universidade": "Oklahoma State",
-        "experiencia": 0,
-        "lesao": null
-      },
-      {
         "id": "4905664",
         "nome": "A.J. Haulcy",
         "camisa": "25",
@@ -451,6 +451,16 @@
         "lesao": null
       },
       {
+        "id": "4361196",
+        "nome": "Cam Taylor-Britt",
+        "camisa": "29",
+        "posicao": "CB",
+        "idade": 27,
+        "universidade": "Nebraska",
+        "experiencia": 5,
+        "lesao": "Questionable"
+      },
+      {
         "id": "3863182",
         "nome": "Jerry Tillery",
         "camisa": "94",
@@ -458,7 +468,7 @@
         "idade": 30,
         "universidade": "Notre Dame",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4566154",
@@ -488,7 +498,7 @@
         "idade": 30,
         "universidade": "Middle Tennessee",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4599160",
@@ -631,16 +641,6 @@
         "posicao": "WR",
         "idade": 26,
         "universidade": "Cincinnati",
-        "experiencia": 5,
-        "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4361196",
-        "nome": "Cam Taylor-Britt",
-        "camisa": "29",
-        "posicao": "CB",
-        "idade": 27,
-        "universidade": "Nebraska",
         "experiencia": 5,
         "lesao": "Injured Reserve"
       },

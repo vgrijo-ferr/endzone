@@ -189,16 +189,6 @@
         "lesao": null
       },
       {
-        "id": "4875295",
-        "nome": "Jackson Powers-Johnson",
-        "camisa": "58",
-        "posicao": "G",
-        "idade": 23,
-        "universidade": "Oregon",
-        "experiencia": 3,
-        "lesao": null
-      },
-      {
         "id": "4433889",
         "nome": "Caleb Rogers",
         "camisa": "76",
@@ -269,16 +259,6 @@
         "lesao": null
       },
       {
-        "id": "4241983",
-        "nome": "Cody White",
-        "camisa": "82",
-        "posicao": "WR",
-        "idade": 27,
-        "universidade": "Michigan State",
-        "experiencia": 6,
-        "lesao": null
-      },
-      {
         "id": "4401805",
         "nome": "Dareke Young",
         "camisa": "81",
@@ -318,7 +298,7 @@
         "idade": 32,
         "universidade": "Vanderbilt",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4043169",
@@ -328,6 +308,16 @@
         "idade": 28,
         "universidade": "Southern Illinois",
         "experiencia": 7,
+        "lesao": null
+      },
+      {
+        "id": "4685305",
+        "nome": "Brandon Cleveland",
+        "camisa": "90",
+        "posicao": "DT",
+        "idade": 22,
+        "universidade": "NC State",
+        "experiencia": 0,
         "lesao": null
       },
       {
@@ -371,6 +361,16 @@
         "lesao": null
       },
       {
+        "id": "4372378",
+        "nome": "Anthony Goodlow",
+        "camisa": "96",
+        "posicao": "DE",
+        "idade": 26,
+        "universidade": "Oklahoma State",
+        "experiencia": 1,
+        "lesao": null
+      },
+      {
         "id": "4429109",
         "nome": "Tonka Hemingway",
         "camisa": "97",
@@ -378,7 +378,7 @@
         "idade": 25,
         "universidade": "South Carolina",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4682488",
@@ -391,6 +391,16 @@
         "lesao": null
       },
       {
+        "id": "4243916",
+        "nome": "Patrick Johnson",
+        "camisa": "93",
+        "posicao": "DE",
+        "idade": 28,
+        "universidade": "Tulane",
+        "experiencia": 6,
+        "lesao": "Questionable"
+      },
+      {
         "id": "3121003",
         "nome": "Taron Johnson",
         "camisa": "3",
@@ -399,16 +409,6 @@
         "universidade": "Weber State",
         "experiencia": 9,
         "lesao": null
-      },
-      {
-        "id": "4431414",
-        "nome": "Tim Keenan III",
-        "camisa": "91",
-        "posicao": "DT",
-        "idade": 23,
-        "universidade": "Alabama",
-        "experiencia": 0,
-        "lesao": "Questionable"
       },
       {
         "id": "4239719",
@@ -438,7 +438,7 @@
         "idade": 26,
         "universidade": "South Alabama",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4917354",
@@ -498,7 +498,7 @@
         "idade": 25,
         "universidade": "Ole Miss",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4259632",
@@ -567,7 +567,7 @@
         "nome": "AJ Cole",
         "camisa": "6",
         "posicao": "P",
-        "idade": 30,
+        "idade": 31,
         "universidade": "NC State",
         "experiencia": 8,
         "lesao": null
@@ -625,13 +625,13 @@
         "lesao": "Injured Reserve"
       },
       {
-        "id": "4243916",
-        "nome": "Patrick Johnson",
-        "camisa": "93",
-        "posicao": "DE",
-        "idade": 28,
-        "universidade": "Tulane",
-        "experiencia": 6,
+        "id": "4431414",
+        "nome": "Tim Keenan III",
+        "camisa": "91",
+        "posicao": "DT",
+        "idade": 23,
+        "universidade": "Alabama",
+        "experiencia": 0,
         "lesao": "Injured Reserve"
       },
       {
@@ -642,6 +642,16 @@
         "idade": 23,
         "universidade": "Duke",
         "experiencia": 0,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4875295",
+        "nome": "Jackson Powers-Johnson",
+        "camisa": "58",
+        "posicao": "G",
+        "idade": 23,
+        "universidade": "Oregon",
+        "experiencia": 3,
         "lesao": "Injured Reserve"
       }
     ]

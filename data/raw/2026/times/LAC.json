@@ -41,7 +41,7 @@
       {
         "id": "3886812",
         "nome": "Jake Browning",
-        "camisa": null,
+        "camisa": "6",
         "posicao": "QB",
         "idade": 30,
         "universidade": "Washington",
@@ -116,7 +116,7 @@
         "idade": 28,
         "universidade": "Oregon",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4429811",
@@ -186,7 +186,7 @@
         "idade": 24,
         "universidade": "East Carolina",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "3123076",
@@ -256,7 +256,7 @@
         "idade": 23,
         "universidade": "Mississippi State",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Doubtful"
       },
       {
         "id": "4429020",
@@ -321,6 +321,16 @@
         "lesao": null
       },
       {
+        "id": "4577333",
+        "nome": "Andre Carter II",
+        "camisa": "51",
+        "posicao": "LB",
+        "idade": 26,
+        "universidade": "Army",
+        "experiencia": 3,
+        "lesao": null
+      },
+      {
         "id": "2576702",
         "nome": "Bud Dupree",
         "camisa": "48",
@@ -368,7 +378,7 @@
         "idade": 27,
         "universidade": "Washington State",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "3843769",
@@ -391,6 +401,16 @@
         "lesao": null
       },
       {
+        "id": "4427695",
+        "nome": "Kyu Blu Kelly",
+        "camisa": "38",
+        "posicao": "CB",
+        "idade": 25,
+        "universidade": "Stanford",
+        "experiencia": 2,
+        "lesao": null
+      },
+      {
         "id": "16710",
         "nome": "Khalil Mack",
         "camisa": "52",
@@ -408,7 +428,7 @@
         "idade": 25,
         "universidade": "Miami",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Doubtful"
       },
       {
         "id": "4429018",

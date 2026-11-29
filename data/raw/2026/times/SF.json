@@ -169,6 +169,16 @@
         "lesao": null
       },
       {
+        "id": "3920814",
+        "nome": "Austen Pleasants",
+        "camisa": "62",
+        "posicao": "OT",
+        "idade": 29,
+        "universidade": "Ohio",
+        "experiencia": 2,
+        "lesao": null
+      },
+      {
         "id": "5092959",
         "nome": "Dominick Puni",
         "camisa": "77",
@@ -186,7 +196,7 @@
         "idade": 26,
         "universidade": "Iowa State",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "3043116",
@@ -219,16 +229,6 @@
         "lesao": null
       },
       {
-        "id": "4034862",
-        "nome": "Jack Stoll",
-        "camisa": "89",
-        "posicao": "TE",
-        "idade": 28,
-        "universidade": "Nebraska",
-        "experiencia": 6,
-        "lesao": null
-      },
-      {
         "id": "4431466",
         "nome": "Jordan Watkins",
         "camisa": "17",
@@ -236,7 +236,7 @@
         "idade": 24,
         "universidade": "Ole Miss",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "13241",
@@ -266,20 +266,10 @@
         "idade": 24,
         "universidade": "Washington",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       }
     ],
     "defesa": [
-      {
-        "id": "4426698",
-        "nome": "Tatum Bethune",
-        "camisa": "48",
-        "posicao": "LB",
-        "idade": 25,
-        "universidade": "Florida State",
-        "experiencia": 3,
-        "lesao": null
-      },
       {
         "id": "4040605",
         "nome": "Nick Bosa",
@@ -408,7 +398,7 @@
         "idade": 27,
         "universidade": "Oregon",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4696211",
@@ -692,16 +682,6 @@
         "idade": 26,
         "universidade": "Florida",
         "experiencia": 3,
-        "lesao": "Injured Reserve"
-      },
-      {
-        "id": "3920814",
-        "nome": "Austen Pleasants",
-        "camisa": "62",
-        "posicao": "OT",
-        "idade": 29,
-        "universidade": "Ohio",
-        "experiencia": 2,
         "lesao": "Injured Reserve"
       },
       {

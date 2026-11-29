@@ -116,7 +116,7 @@
         "idade": 26,
         "universidade": "Coastal Carolina",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4431562",
@@ -318,7 +318,7 @@
         "idade": 31,
         "universidade": "Northern Iowa",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4725996",
@@ -328,7 +328,7 @@
         "idade": 23,
         "universidade": "Penn State",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4427207",
@@ -348,7 +348,7 @@
         "idade": 35,
         "universidade": "Illinois State",
         "experiencia": 12,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4040615",
@@ -421,6 +421,16 @@
         "lesao": null
       },
       {
+        "id": "2974348",
+        "nome": "Dean Lowry",
+        "camisa": "75",
+        "posicao": "DE",
+        "idade": 32,
+        "universidade": "Northwestern",
+        "experiencia": 11,
+        "lesao": null
+      },
+      {
         "id": "4371961",
         "nome": "Micah McFadden",
         "camisa": "41",
@@ -488,7 +498,7 @@
         "idade": 21,
         "universidade": "Ohio State",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3042476",
@@ -699,7 +709,7 @@
         "nome": "Gunner Olszewski",
         "camisa": "80",
         "posicao": "WR",
-        "idade": 29,
+        "idade": 30,
         "universidade": "Bemidji State",
         "experiencia": 8,
         "lesao": "Injured Reserve"
@@ -709,7 +719,7 @@
         "nome": "Rico Payton",
         "camisa": "36",
         "posicao": "CB",
-        "idade": 26,
+        "idade": 27,
         "universidade": "Pittsburg State",
         "experiencia": 3,
         "lesao": "Injured Reserve"

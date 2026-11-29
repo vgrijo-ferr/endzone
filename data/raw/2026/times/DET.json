@@ -233,7 +233,7 @@
         "nome": "Brock Wright",
         "camisa": "89",
         "posicao": "TE",
-        "idade": 27,
+        "idade": 28,
         "universidade": "Notre Dame",
         "experiencia": 6,
         "lesao": null
@@ -368,16 +368,6 @@
         "idade": 27,
         "universidade": "Oklahoma State",
         "experiencia": 4,
-        "lesao": null
-      },
-      {
-        "id": "4685442",
-        "nome": "Anthony Lucas",
-        "camisa": "61",
-        "posicao": "DE",
-        "idade": 22,
-        "universidade": "USC",
-        "experiencia": 0,
         "lesao": null
       },
       {

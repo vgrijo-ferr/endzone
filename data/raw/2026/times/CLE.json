@@ -136,7 +136,7 @@
         "idade": 30,
         "universidade": "Mississippi State",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4241463",
@@ -179,16 +179,6 @@
         "lesao": null
       },
       {
-        "id": "4722893",
-        "nome": "Jaleel McLaughlin",
-        "camisa": "38",
-        "posicao": "RB",
-        "idade": 26,
-        "universidade": "Youngstown State",
-        "experiencia": 4,
-        "lesao": null
-      },
-      {
         "id": "4876006",
         "nome": "Zaire Mitchell-Paden",
         "camisa": "80",
@@ -199,12 +189,32 @@
         "lesao": null
       },
       {
+        "id": "4685540",
+        "nome": "Carsen Ryan",
+        "camisa": "48",
+        "posicao": "TE",
+        "idade": 23,
+        "universidade": "BYU",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
         "id": "5081397",
         "nome": "Dylan Sampson",
         "camisa": "22",
         "posicao": "RB",
         "idade": 22,
         "universidade": "Tennessee",
+        "experiencia": 2,
+        "lesao": null
+      },
+      {
+        "id": "4601080",
+        "nome": "Raheim Sanders",
+        "camisa": "23",
+        "posicao": "RB",
+        "idade": 24,
+        "universidade": "South Carolina",
         "experiencia": 2,
         "lesao": null
       },
@@ -278,7 +288,7 @@
         "idade": 30,
         "universidade": "Tennessee",
         "experiencia": 10,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4360677",
@@ -358,7 +368,7 @@
         "idade": 25,
         "universidade": "Ohio State",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4605792",
@@ -375,7 +385,7 @@
         "nome": "Noah Igbinoghene",
         "camisa": "20",
         "posicao": "CB",
-        "idade": 26,
+        "idade": 27,
         "universidade": "Auburn",
         "experiencia": 7,
         "lesao": null
@@ -428,7 +438,7 @@
         "idade": 25,
         "universidade": "Missouri",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4686027",
@@ -518,7 +528,7 @@
         "idade": 30,
         "universidade": "Murray State",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4567242",
@@ -623,16 +633,6 @@
         "universidade": "Cincinnati",
         "experiencia": 0,
         "lesao": "Out"
-      },
-      {
-        "id": "4601080",
-        "nome": "Raheim Sanders",
-        "camisa": "23",
-        "posicao": "RB",
-        "idade": 24,
-        "universidade": "South Carolina",
-        "experiencia": 2,
-        "lesao": "Injured Reserve"
       },
       {
         "id": "4374280",

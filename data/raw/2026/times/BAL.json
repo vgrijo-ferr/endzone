@@ -106,7 +106,7 @@
         "idade": 32,
         "universidade": "Alabama",
         "experiencia": 11,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4432260",
@@ -136,7 +136,7 @@
         "idade": 22,
         "universidade": "Penn State",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4685736",
@@ -166,6 +166,16 @@
         "idade": 22,
         "universidade": "USC",
         "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "4877203",
+        "nome": "Gage Larvadain",
+        "camisa": "82",
+        "posicao": "WR",
+        "idade": 23,
+        "universidade": "South Carolina",
+        "experiencia": 2,
         "lesao": null
       },
       {
@@ -298,7 +308,7 @@
         "idade": 31,
         "universidade": "Colorado",
         "experiencia": 10,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4698244",
@@ -358,7 +368,7 @@
         "idade": 29,
         "universidade": "California",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "3052743",
@@ -421,6 +431,16 @@
         "lesao": null
       },
       {
+        "id": "2969961",
+        "nome": "Rayshawn Jenkins",
+        "camisa": "36",
+        "posicao": "S",
+        "idade": 32,
+        "universidade": "Miami",
+        "experiencia": 10,
+        "lesao": null
+      },
+      {
         "id": "4362139",
         "nome": "Travis Jones",
         "camisa": "98",
@@ -438,7 +458,7 @@
         "idade": 29,
         "universidade": "Texas A&M",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4694334",

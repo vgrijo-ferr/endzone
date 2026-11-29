@@ -46,7 +46,7 @@
         "idade": 22,
         "universidade": "Indiana",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4695404",
@@ -186,7 +186,7 @@
         "idade": 27,
         "universidade": "Memphis",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3134353",
@@ -438,7 +438,7 @@
         "idade": 26,
         "universidade": "Texas",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4837388",
@@ -507,6 +507,16 @@
         "posicao": "CB",
         "idade": 24,
         "universidade": null,
+        "experiencia": 3,
+        "lesao": null
+      },
+      {
+        "id": "4428617",
+        "nome": "T'Vondre Sweat",
+        "camisa": "99",
+        "posicao": "DT",
+        "idade": 25,
+        "universidade": "Texas",
         "experiencia": 3,
         "lesao": null
       },
@@ -662,16 +672,6 @@
         "idade": 25,
         "universidade": "Georgia",
         "experiencia": 2,
-        "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4428617",
-        "nome": "T'Vondre Sweat",
-        "camisa": "99",
-        "posicao": "DT",
-        "idade": 25,
-        "universidade": "Texas",
-        "experiencia": 3,
         "lesao": "Injured Reserve"
       },
       {

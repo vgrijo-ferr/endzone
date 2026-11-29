@@ -9,16 +9,6 @@
   "elenco": {
     "ataque": [
       {
-        "id": "4426553",
-        "nome": "Davis Allen",
-        "camisa": "87",
-        "posicao": "TE",
-        "idade": 25,
-        "universidade": "Clemson",
-        "experiencia": 4,
-        "lesao": "Questionable"
-      },
-      {
         "id": "4360797",
         "nome": "Tutu Atwell",
         "camisa": "8",
@@ -149,16 +139,6 @@
         "lesao": null
       },
       {
-        "id": "3912189",
-        "nome": "Bill Murray",
-        "camisa": "66",
-        "posicao": "G",
-        "idade": 29,
-        "universidade": "William & Mary",
-        "experiencia": 2,
-        "lesao": "Questionable"
-      },
-      {
         "id": "4242557",
         "nome": "Colby Parkinson",
         "camisa": "84",
@@ -236,6 +216,16 @@
         "idade": 38,
         "universidade": "Georgia",
         "experiencia": 18,
+        "lesao": null
+      },
+      {
+        "id": "4034862",
+        "nome": "Jack Stoll",
+        "camisa": null,
+        "posicao": "TE",
+        "idade": 28,
+        "universidade": "Nebraska",
+        "experiencia": 6,
         "lesao": null
       },
       {
@@ -585,6 +575,16 @@
         "lesao": "Injured Reserve"
       },
       {
+        "id": "4426553",
+        "nome": "Davis Allen",
+        "camisa": "87",
+        "posicao": "TE",
+        "idade": 25,
+        "universidade": "Clemson",
+        "experiencia": 4,
+        "lesao": "Injured Reserve"
+      },
+      {
         "id": "4877717",
         "nome": "Matthew Caldwell",
         "camisa": "2",
@@ -653,6 +653,16 @@
         "universidade": "Texas Tech",
         "experiencia": 5,
         "lesao": "Questionable"
+      },
+      {
+        "id": "3912189",
+        "nome": "Bill Murray",
+        "camisa": "66",
+        "posicao": "G",
+        "idade": 29,
+        "universidade": "William & Mary",
+        "experiencia": 2,
+        "lesao": "Injured Reserve"
       },
       {
         "id": "4426515",

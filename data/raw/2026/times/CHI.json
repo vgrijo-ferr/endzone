@@ -9,16 +9,6 @@
   "elenco": {
     "ataque": [
       {
-        "id": "4243315",
-        "nome": "Salvon Ahmed",
-        "camisa": "36",
-        "posicao": "RB",
-        "idade": 27,
-        "universidade": "Washington",
-        "experiencia": 5,
-        "lesao": null
-      },
-      {
         "id": "4434153",
         "nome": "Tyson Bagent",
         "camisa": "17",
@@ -126,7 +116,7 @@
         "idade": 22,
         "universidade": "Michigan",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Doubtful"
       },
       {
         "id": "4360319",
@@ -388,16 +378,6 @@
         "idade": 27,
         "universidade": "Utah",
         "experiencia": 7,
-        "lesao": null
-      },
-      {
-        "id": "4360203",
-        "nome": "Elijah Jones",
-        "camisa": "37",
-        "posicao": "CB",
-        "idade": 26,
-        "universidade": "Boston College",
-        "experiencia": 3,
         "lesao": null
       },
       {

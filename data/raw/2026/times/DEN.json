@@ -26,7 +26,7 @@
         "idade": 26,
         "universidade": "Missouri",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "5159802",
@@ -36,7 +36,7 @@
         "idade": 25,
         "universidade": "Utah",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4035662",
@@ -56,7 +56,7 @@
         "idade": 23,
         "universidade": "Boise State",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4702555",
@@ -76,7 +76,7 @@
         "idade": 27,
         "universidade": "Ohio State",
         "experiencia": 7,
-        "lesao": "Suspension"
+        "lesao": null
       },
       {
         "id": "4241820",
@@ -86,7 +86,7 @@
         "idade": 28,
         "universidade": "Texas",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3051876",
@@ -126,7 +126,7 @@
         "idade": 28,
         "universidade": "Texas",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "5225419",
@@ -186,7 +186,7 @@
         "idade": 22,
         "universidade": "Weber State",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4240551",
@@ -226,16 +226,6 @@
         "idade": 29,
         "universidade": "South Carolina",
         "experiencia": 6,
-        "lesao": null
-      },
-      {
-        "id": "4391845",
-        "nome": "Cody Schrader",
-        "camisa": "25",
-        "posicao": "RB",
-        "idade": 27,
-        "universidade": "Missouri",
-        "experiencia": 3,
         "lesao": null
       },
       {
@@ -824,10 +814,10 @@
       "data_utc": "2026-11-27T20:00Z",
       "em_casa": false,
       "adversario": "PIT",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 5,
+      "placar_adv": 27,
+      "resultado": "D"
     },
     {
       "id": "401873103",
@@ -908,35 +898,35 @@
       "nome": "Bo Nix",
       "camisa": "10",
       "posicao": "QB",
-      "valor": "193/322, 1955 jardas, 12 TD, 5 INT"
+      "valor": "215/362, 2124 jardas, 12 TD, 7 INT"
     },
     {
       "categoria": "Corrida",
-      "nome": "J.K. Dobbins",
-      "camisa": "27",
+      "nome": "Jonah Coleman",
+      "camisa": "20",
       "posicao": "RB",
-      "valor": "99 corridas, 324 jardas, 3 TD"
+      "valor": "86 corridas, 328 jardas, 6 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Jaylen Waddle",
       "camisa": "17",
       "posicao": "WR",
-      "valor": "33 recepções, 398 jardas, 2 TD"
+      "valor": "38 recepções, 451 jardas, 2 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Alex Singleton",
       "camisa": "49",
       "posicao": "LB",
-      "valor": "118"
+      "valor": "131"
     },
     {
       "categoria": "Sacks",
-      "nome": "Zach Allen",
-      "camisa": "99",
-      "posicao": "DE",
-      "valor": "5"
+      "nome": "Nik Bonitto",
+      "camisa": "15",
+      "posicao": "LB",
+      "valor": "6"
     },
     {
       "categoria": "Interceptações",

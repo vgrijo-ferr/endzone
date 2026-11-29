@@ -59,6 +59,16 @@
         "lesao": null
       },
       {
+        "id": "4367995",
+        "nome": "Henry Byrd",
+        "camisa": "68",
+        "posicao": "G",
+        "idade": 27,
+        "universidade": "Princeton",
+        "experiencia": 1,
+        "lesao": null
+      },
+      {
         "id": "14880",
         "nome": "Kirk Cousins",
         "camisa": "8",
@@ -96,7 +106,7 @@
         "idade": 27,
         "universidade": "Virginia Tech",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4565185",
@@ -206,7 +216,7 @@
         "idade": 29,
         "universidade": "Oklahoma",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3123954",
@@ -226,7 +236,7 @@
         "idade": 24,
         "universidade": "Indiana",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4592836",
@@ -288,7 +298,7 @@
         "idade": 30,
         "universidade": "Minnesota",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4431520",
@@ -308,6 +318,16 @@
         "idade": 23,
         "universidade": "Stephen F. Austin",
         "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "4574008",
+        "nome": "Kenny Dyson Jr.",
+        "camisa": "54",
+        "posicao": "LB",
+        "idade": 25,
+        "universidade": "Bryant",
+        "experiencia": 1,
         "lesao": null
       },
       {
@@ -398,7 +418,7 @@
         "idade": 27,
         "universidade": "Oklahoma",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4044540",
@@ -408,7 +428,7 @@
         "idade": 28,
         "universidade": "Massachusetts",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "5093973",
@@ -572,7 +592,7 @@
         "idade": 24,
         "universidade": "USC",
         "experiencia": 4,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "4608794",

@@ -298,7 +298,7 @@
         "idade": 28,
         "universidade": "Utah",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4567403",
@@ -328,7 +328,7 @@
         "idade": 25,
         "universidade": "LSU",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "3120464",
@@ -348,6 +348,16 @@
         "idade": 24,
         "universidade": "North Carolina",
         "experiencia": 3,
+        "lesao": null
+      },
+      {
+        "id": "4373320",
+        "nome": "Erick Hallett II",
+        "camisa": "41",
+        "posicao": "S",
+        "idade": 26,
+        "universidade": "Pittsburgh",
+        "experiencia": 2,
         "lesao": null
       },
       {
@@ -448,7 +458,7 @@
         "idade": 24,
         "universidade": "Auburn",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4876057",
@@ -570,6 +580,16 @@
         "idade": 30,
         "universidade": "Virginia Tech",
         "experiencia": 8,
+        "lesao": null
+      },
+      {
+        "id": "3128444",
+        "nome": "Matthew Wright",
+        "camisa": null,
+        "posicao": "PK",
+        "idade": 30,
+        "universidade": "UCF",
+        "experiencia": 4,
         "lesao": null
       }
     ],

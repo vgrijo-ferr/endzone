@@ -36,7 +36,7 @@
         "idade": 24,
         "universidade": "LSU",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "3128412",
@@ -136,7 +136,7 @@
         "idade": 26,
         "universidade": "Miami",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4429939",
@@ -166,7 +166,7 @@
         "idade": 25,
         "universidade": "USC",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4242546",
@@ -236,7 +236,7 @@
         "idade": 23,
         "universidade": "Georgia Tech",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "3117256",
@@ -246,7 +246,7 @@
         "idade": 30,
         "universidade": "Stanford",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3121595",
@@ -286,7 +286,7 @@
         "idade": 32,
         "universidade": "Virginia Tech",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4428656",
@@ -378,7 +378,7 @@
         "idade": 27,
         "universidade": "Iowa State",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "2976560",
@@ -388,7 +388,7 @@
         "idade": 32,
         "universidade": "LSU",
         "experiencia": 12,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4240059",
@@ -398,6 +398,16 @@
         "idade": 29,
         "universidade": "Buffalo",
         "experiencia": 3,
+        "lesao": null
+      },
+      {
+        "id": "4051069",
+        "nome": "Caleb Johnson",
+        "camisa": "47",
+        "posicao": "LB",
+        "idade": 28,
+        "universidade": "Houston Christian",
+        "experiencia": 5,
         "lesao": null
       },
       {
@@ -478,7 +488,7 @@
         "idade": 32,
         "universidade": "Louisville",
         "experiencia": 11,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4244300",

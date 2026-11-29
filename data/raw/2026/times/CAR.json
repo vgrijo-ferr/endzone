@@ -56,7 +56,7 @@
         "idade": 23,
         "universidade": "Notre Dame",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4034962",
@@ -166,7 +166,7 @@
         "idade": 23,
         "universidade": "Arizona",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4567096",
@@ -236,7 +236,7 @@
         "idade": 26,
         "universidade": "Notre Dame",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4709392",
@@ -266,7 +266,7 @@
         "idade": 34,
         "universidade": "Georgia Tech",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4685720",
@@ -388,7 +388,7 @@
         "idade": 28,
         "universidade": "Pittsburgh",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4875592",
@@ -458,7 +458,7 @@
         "idade": 30,
         "universidade": "Stanford",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4242975",
@@ -468,7 +468,7 @@
         "idade": 27,
         "universidade": "Miami",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4429110",

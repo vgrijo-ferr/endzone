@@ -16,7 +16,7 @@
         "idade": 26,
         "universidade": "Syracuse",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4369886",
@@ -36,7 +36,7 @@
         "idade": 22,
         "universidade": "Georgia",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4431210",
@@ -59,6 +59,16 @@
         "lesao": null
       },
       {
+        "id": "4685332",
+        "nome": "Kam Dewberry",
+        "camisa": "61",
+        "posicao": "G",
+        "idade": 22,
+        "universidade": "Alabama",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
         "id": "4361409",
         "nome": "Jahan Dotson",
         "camisa": "4",
@@ -66,7 +76,7 @@
         "idade": 26,
         "universidade": "Penn State",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4035886",
@@ -139,6 +149,16 @@
         "lesao": null
       },
       {
+        "id": "4685477",
+        "nome": "Jam Miller",
+        "camisa": "38",
+        "posicao": "RB",
+        "idade": 22,
+        "universidade": "Alabama",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
         "id": "4249624",
         "nome": "Nick Muse",
         "camisa": "87",
@@ -196,16 +216,6 @@
         "idade": 22,
         "universidade": "Minnesota St Moorhead",
         "experiencia": 0,
-        "lesao": null
-      },
-      {
-        "id": "4241479",
-        "nome": "Tua Tagovailoa",
-        "camisa": "1",
-        "posicao": "QB",
-        "idade": 28,
-        "universidade": "Alabama",
-        "experiencia": 7,
         "lesao": null
       },
       {
@@ -278,7 +288,7 @@
         "idade": 23,
         "universidade": "Oklahoma",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4360386",
@@ -298,7 +308,7 @@
         "idade": 23,
         "universidade": "Oklahoma",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4037626",
@@ -358,7 +368,7 @@
         "idade": 26,
         "universidade": "Alabama",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4240596",
@@ -458,7 +468,7 @@
         "idade": 34,
         "universidade": "Kentucky",
         "experiencia": 11,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4240849",
@@ -498,7 +508,17 @@
         "idade": 26,
         "universidade": "San Diego State",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
+      },
+      {
+        "id": "4360287",
+        "nome": "Delarrin Turner-Yell",
+        "camisa": "32",
+        "posicao": "S",
+        "idade": 26,
+        "universidade": "Oklahoma",
+        "experiencia": 4,
+        "lesao": null
       },
       {
         "id": "4685597",

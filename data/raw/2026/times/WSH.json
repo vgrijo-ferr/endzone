@@ -46,7 +46,7 @@
         "idade": 26,
         "universidade": "Arkansas",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4685030",
@@ -458,7 +458,7 @@
         "idade": 29,
         "universidade": "Texas",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4361422",
@@ -498,7 +498,7 @@
         "idade": 28,
         "universidade": "Louisiana Tech",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4428414",

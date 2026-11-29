@@ -146,7 +146,7 @@
         "idade": 24,
         "universidade": "Oregon",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4427140",
@@ -308,7 +308,7 @@
         "idade": 26,
         "universidade": "Pittsburgh",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4686334",
@@ -391,16 +391,6 @@
         "lesao": null
       },
       {
-        "id": "4816107",
-        "nome": "Benjamin Morrison",
-        "camisa": "21",
-        "posicao": "CB",
-        "idade": 22,
-        "universidade": "Notre Dame",
-        "experiencia": 2,
-        "lesao": "Questionable"
-      },
-      {
         "id": "3051942",
         "nome": "Al-Quadin Muhammad",
         "camisa": "97",
@@ -438,7 +428,7 @@
         "idade": 22,
         "universidade": "Kansas State",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4690795",
@@ -508,7 +498,7 @@
         "idade": 21,
         "universidade": "Missouri",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3134362",
@@ -538,7 +528,7 @@
         "idade": 28,
         "universidade": "Minnesota",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": "Out"
       }
     ],
     "especiais": [
@@ -602,6 +592,16 @@
         "idade": 24,
         "universidade": "Washington",
         "experiencia": 3,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4816107",
+        "nome": "Benjamin Morrison",
+        "camisa": "21",
+        "posicao": "CB",
+        "idade": 22,
+        "universidade": "Notre Dame",
+        "experiencia": 2,
         "lesao": "Injured Reserve"
       },
       {

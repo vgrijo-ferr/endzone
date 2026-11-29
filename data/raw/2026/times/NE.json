@@ -9,16 +9,6 @@
   "elenco": {
     "ataque": [
       {
-        "id": "4047646",
-        "nome": "A.J. Brown",
-        "camisa": "1",
-        "posicao": "WR",
-        "idade": 29,
-        "universidade": "Ole Miss",
-        "experiencia": 8,
-        "lesao": "Doubtful"
-      },
-      {
         "id": "4362890",
         "nome": "Ben Brown",
         "camisa": "77",
@@ -249,6 +239,16 @@
         "lesao": null
       },
       {
+        "id": "4259646",
+        "nome": "Alijah Vera-Tucker",
+        "camisa": "75",
+        "posicao": "G",
+        "idade": 27,
+        "universidade": "USC",
+        "experiencia": 6,
+        "lesao": "Questionable"
+      },
+      {
         "id": "4613202",
         "nome": "Kyle Williams",
         "camisa": "18",
@@ -278,7 +278,7 @@
         "idade": 27,
         "universidade": "Alabama",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4244310",
@@ -318,7 +318,7 @@
         "idade": 29,
         "universidade": "Auburn",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4240042",
@@ -358,6 +358,16 @@
         "idade": 24,
         "universidade": "Oregon",
         "experiencia": 4,
+        "lesao": null
+      },
+      {
+        "id": "4567171",
+        "nome": "Eric Gregory",
+        "camisa": "95",
+        "posicao": "DT",
+        "idade": 26,
+        "universidade": "Arkansas",
+        "experiencia": 2,
         "lesao": null
       },
       {
@@ -478,7 +488,7 @@
         "idade": 30,
         "universidade": "Western Michigan",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4431598",
@@ -554,6 +564,16 @@
       }
     ],
     "lesionados": [
+      {
+        "id": "4047646",
+        "nome": "A.J. Brown",
+        "camisa": "1",
+        "posicao": "WR",
+        "idade": 29,
+        "universidade": "Ole Miss",
+        "experiencia": 8,
+        "lesao": "Injured Reserve"
+      },
       {
         "id": "4361432",
         "nome": "Romeo Doubs",
@@ -642,16 +662,6 @@
         "idade": 25,
         "universidade": "Troy",
         "experiencia": 3,
-        "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4259646",
-        "nome": "Alijah Vera-Tucker",
-        "camisa": "75",
-        "posicao": "G",
-        "idade": 27,
-        "universidade": "USC",
-        "experiencia": 6,
         "lesao": "Injured Reserve"
       }
     ]

@@ -59,16 +59,6 @@
         "lesao": null
       },
       {
-        "id": "4605841",
-        "nome": "Nate Carter",
-        "camisa": "35",
-        "posicao": "RB",
-        "idade": 24,
-        "universidade": "Michigan State",
-        "experiencia": 2,
-        "lesao": null
-      },
-      {
         "id": "4688813",
         "nome": "Josh Downs",
         "camisa": "12",
@@ -173,7 +163,7 @@
         "nome": "Hunter Nourzad",
         "camisa": "64",
         "posicao": "C",
-        "idade": 25,
+        "idade": 26,
         "universidade": "Penn State",
         "experiencia": 3,
         "lesao": null

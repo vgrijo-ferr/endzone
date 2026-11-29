@@ -126,7 +126,7 @@
         "idade": 27,
         "universidade": "USC",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4912052",
@@ -276,7 +276,7 @@
         "idade": 26,
         "universidade": "Pittsburgh",
         "experiencia": 1,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4682745",
@@ -328,7 +328,7 @@
         "idade": 26,
         "universidade": "Kansas State",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4043130",
@@ -338,6 +338,16 @@
         "idade": 29,
         "universidade": "Texas Tech",
         "experiencia": 7,
+        "lesao": null
+      },
+      {
+        "id": "4242457",
+        "nome": "Matthew Butler",
+        "camisa": "91",
+        "posicao": "DT",
+        "idade": 27,
+        "universidade": "Tennessee",
+        "experiencia": 4,
         "lesao": null
       },
       {
@@ -379,6 +389,16 @@
         "universidade": "Michigan",
         "experiencia": 2,
         "lesao": null
+      },
+      {
+        "id": "3859006",
+        "nome": "Ronnie Harrison Jr.",
+        "camisa": "56",
+        "posicao": "LB",
+        "idade": 29,
+        "universidade": "Alabama",
+        "experiencia": 9,
+        "lesao": "Questionable"
       },
       {
         "id": "4259547",
@@ -438,7 +458,7 @@
         "idade": 24,
         "universidade": "Western Michigan",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4431586",
@@ -488,7 +508,7 @@
         "idade": 23,
         "universidade": "Maryland",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4046528",
@@ -528,7 +548,7 @@
         "idade": 24,
         "universidade": "UNLV",
         "experiencia": 1,
-        "lesao": "Questionable"
+        "lesao": null
       }
     ],
     "especiais": [
@@ -570,7 +590,7 @@
         "idade": 32,
         "universidade": "Clemson",
         "experiencia": 12,
-        "lesao": "Questionable"
+        "lesao": "Out"
       }
     ],
     "lesionados": [
@@ -592,16 +612,6 @@
         "idade": 23,
         "universidade": "Georgia Tech",
         "experiencia": 2,
-        "lesao": "Injured Reserve"
-      },
-      {
-        "id": "3859006",
-        "nome": "Ronnie Harrison Jr.",
-        "camisa": "56",
-        "posicao": "LB",
-        "idade": 29,
-        "universidade": "Alabama",
-        "experiencia": 9,
         "lesao": "Injured Reserve"
       },
       {

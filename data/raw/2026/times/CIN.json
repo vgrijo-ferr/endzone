@@ -136,7 +136,7 @@
         "idade": 27,
         "universidade": "Clemson",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4429000",
@@ -147,6 +147,16 @@
         "universidade": "Michigan",
         "experiencia": 2,
         "lesao": null
+      },
+      {
+        "id": "4368003",
+        "nome": "Andrei Iosivas",
+        "camisa": "80",
+        "posicao": "WR",
+        "idade": 27,
+        "universidade": "Princeton",
+        "experiencia": 4,
+        "lesao": "Questionable"
       },
       {
         "id": "2576188",
@@ -216,7 +226,7 @@
         "idade": 31,
         "universidade": "Kansas State",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4429010",
@@ -509,16 +519,6 @@
         "universidade": "Michigan",
         "experiencia": 4,
         "lesao": null
-      },
-      {
-        "id": "4240071",
-        "nome": "Russ Yeast",
-        "camisa": "22",
-        "posicao": "S",
-        "idade": 27,
-        "universidade": "Kansas State",
-        "experiencia": 3,
-        "lesao": null
       }
     ],
     "especiais": [
@@ -602,16 +602,6 @@
         "idade": 32,
         "universidade": "Southern Arkansas",
         "experiencia": 7,
-        "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4368003",
-        "nome": "Andrei Iosivas",
-        "camisa": "80",
-        "posicao": "WR",
-        "idade": 27,
-        "universidade": "Princeton",
-        "experiencia": 4,
         "lesao": "Injured Reserve"
       },
       {

@@ -123,7 +123,7 @@
         "nome": "Drew Kendall",
         "camisa": "66",
         "posicao": "C",
-        "idade": 24,
+        "idade": 25,
         "universidade": "Boston College",
         "experiencia": 2,
         "lesao": null
@@ -491,16 +491,6 @@
         "lesao": null
       },
       {
-        "id": "4691903",
-        "nome": "Mason Reiger",
-        "camisa": "90",
-        "posicao": "LB",
-        "idade": 24,
-        "universidade": "Wisconsin",
-        "experiencia": 0,
-        "lesao": null
-      },
-      {
         "id": "4428992",
         "nome": "Kelee Ringo",
         "camisa": "7",
@@ -538,16 +528,6 @@
         "idade": 23,
         "universidade": "Clemson",
         "experiencia": 3,
-        "lesao": null
-      },
-      {
-        "id": "4693345",
-        "nome": "Cole Wisniewski",
-        "camisa": "21",
-        "posicao": "S",
-        "idade": 24,
-        "universidade": "Texas Tech",
-        "experiencia": 0,
         "lesao": null
       },
       {
