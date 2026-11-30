@@ -5,57 +5,111 @@
   "folga": [],
   "jogos": [
     {
-      "id": "401873093",
-      "data_utc": "2026-11-29T21:05Z",
-      "status": "STATUS_HALFTIME",
+      "id": "401873094",
+      "data_utc": "2026-12-01T01:15Z",
+      "status": "STATUS_SCHEDULED",
       "finalizado": false,
       "casa": {
-        "abrev": "LAC",
-        "nome_curto": "Chargers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
-        "placar": 7
+        "abrev": "TB",
+        "nome_curto": "Buccaneers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
+        "placar": 0
       },
       "visitante": {
-        "abrev": "NE",
-        "nome_curto": "Patriots",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
-        "placar": 21
+        "abrev": "CAR",
+        "nome_curto": "Panthers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
+        "placar": 0
       }
     },
     {
-      "id": "401873092",
-      "data_utc": "2026-11-29T21:25Z",
-      "status": "STATUS_IN_PROGRESS",
-      "finalizado": false,
+      "id": "401873079",
+      "data_utc": "2026-11-26T01:00Z",
+      "status": "STATUS_FINAL",
+      "finalizado": true,
       "casa": {
-        "abrev": "ARI",
-        "nome_curto": "Cardinals",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
-        "placar": 7
+        "abrev": "LAR",
+        "nome_curto": "Rams",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+        "placar": 26
       },
       "visitante": {
-        "abrev": "WSH",
-        "nome_curto": "Commanders",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
-        "placar": 7
+        "abrev": "GB",
+        "nome_curto": "Packers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
+        "placar": 13
       }
     },
     {
-      "id": "401873091",
-      "data_utc": "2026-11-29T21:25Z",
-      "status": "STATUS_IN_PROGRESS",
-      "finalizado": false,
+      "id": "401873081",
+      "data_utc": "2026-11-26T18:00Z",
+      "status": "STATUS_FINAL",
+      "finalizado": true,
       "casa": {
-        "abrev": "SF",
-        "nome_curto": "49ers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
-        "placar": 3
+        "abrev": "DET",
+        "nome_curto": "Lions",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
+        "placar": 35
       },
       "visitante": {
-        "abrev": "SEA",
-        "nome_curto": "Seahawks",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
-        "placar": 14
+        "abrev": "CHI",
+        "nome_curto": "Bears",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
+        "placar": 39
+      }
+    },
+    {
+      "id": "401873080",
+      "data_utc": "2026-11-26T21:30Z",
+      "status": "STATUS_FINAL",
+      "finalizado": true,
+      "casa": {
+        "abrev": "DAL",
+        "nome_curto": "Cowboys",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
+        "placar": 38
+      },
+      "visitante": {
+        "abrev": "PHI",
+        "nome_curto": "Eagles",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
+        "placar": 39
+      }
+    },
+    {
+      "id": "401873082",
+      "data_utc": "2026-11-27T01:20Z",
+      "status": "STATUS_FINAL",
+      "finalizado": true,
+      "casa": {
+        "abrev": "BUF",
+        "nome_curto": "Bills",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
+        "placar": 13
+      },
+      "visitante": {
+        "abrev": "KC",
+        "nome_curto": "Chiefs",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
+        "placar": 10
+      }
+    },
+    {
+      "id": "401873083",
+      "data_utc": "2026-11-27T20:00Z",
+      "status": "STATUS_FINAL",
+      "finalizado": true,
+      "casa": {
+        "abrev": "PIT",
+        "nome_curto": "Steelers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+        "placar": 27
+      },
+      "visitante": {
+        "abrev": "DEN",
+        "nome_curto": "Broncos",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
+        "placar": 5
       }
     },
     {
@@ -167,129 +221,75 @@
       }
     },
     {
+      "id": "401873093",
+      "data_utc": "2026-11-29T21:05Z",
+      "status": "STATUS_FINAL",
+      "finalizado": true,
+      "casa": {
+        "abrev": "LAC",
+        "nome_curto": "Chargers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+        "placar": 10
+      },
+      "visitante": {
+        "abrev": "NE",
+        "nome_curto": "Patriots",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+        "placar": 35
+      }
+    },
+    {
+      "id": "401873092",
+      "data_utc": "2026-11-29T21:25Z",
+      "status": "STATUS_FINAL",
+      "finalizado": true,
+      "casa": {
+        "abrev": "ARI",
+        "nome_curto": "Cardinals",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
+        "placar": 17
+      },
+      "visitante": {
+        "abrev": "WSH",
+        "nome_curto": "Commanders",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
+        "placar": 27
+      }
+    },
+    {
+      "id": "401873091",
+      "data_utc": "2026-11-29T21:25Z",
+      "status": "STATUS_FINAL",
+      "finalizado": true,
+      "casa": {
+        "abrev": "SF",
+        "nome_curto": "49ers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+        "placar": 20
+      },
+      "visitante": {
+        "abrev": "SEA",
+        "nome_curto": "Seahawks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+        "placar": 17
+      }
+    },
+    {
       "id": "401873086",
       "data_utc": "2026-11-30T01:20Z",
-      "status": "STATUS_SCHEDULED",
-      "finalizado": false,
+      "status": "STATUS_FINAL",
+      "finalizado": true,
       "casa": {
         "abrev": "CLE",
         "nome_curto": "Browns",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
-        "placar": 0
+        "placar": 13
       },
       "visitante": {
         "abrev": "LV",
         "nome_curto": "Raiders",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
-        "placar": 0
-      }
-    },
-    {
-      "id": "401873079",
-      "data_utc": "2026-11-26T01:00Z",
-      "status": "STATUS_FINAL",
-      "finalizado": true,
-      "casa": {
-        "abrev": "LAR",
-        "nome_curto": "Rams",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
-        "placar": 26
-      },
-      "visitante": {
-        "abrev": "GB",
-        "nome_curto": "Packers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
-        "placar": 13
-      }
-    },
-    {
-      "id": "401873081",
-      "data_utc": "2026-11-26T18:00Z",
-      "status": "STATUS_FINAL",
-      "finalizado": true,
-      "casa": {
-        "abrev": "DET",
-        "nome_curto": "Lions",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
-        "placar": 35
-      },
-      "visitante": {
-        "abrev": "CHI",
-        "nome_curto": "Bears",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
-        "placar": 39
-      }
-    },
-    {
-      "id": "401873080",
-      "data_utc": "2026-11-26T21:30Z",
-      "status": "STATUS_FINAL",
-      "finalizado": true,
-      "casa": {
-        "abrev": "DAL",
-        "nome_curto": "Cowboys",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
-        "placar": 38
-      },
-      "visitante": {
-        "abrev": "PHI",
-        "nome_curto": "Eagles",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
-        "placar": 39
-      }
-    },
-    {
-      "id": "401873082",
-      "data_utc": "2026-11-27T01:20Z",
-      "status": "STATUS_FINAL",
-      "finalizado": true,
-      "casa": {
-        "abrev": "BUF",
-        "nome_curto": "Bills",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
-        "placar": 13
-      },
-      "visitante": {
-        "abrev": "KC",
-        "nome_curto": "Chiefs",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
-        "placar": 10
-      }
-    },
-    {
-      "id": "401873083",
-      "data_utc": "2026-11-27T20:00Z",
-      "status": "STATUS_FINAL",
-      "finalizado": true,
-      "casa": {
-        "abrev": "PIT",
-        "nome_curto": "Steelers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
-        "placar": 27
-      },
-      "visitante": {
-        "abrev": "DEN",
-        "nome_curto": "Broncos",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
-        "placar": 5
-      }
-    },
-    {
-      "id": "401873094",
-      "data_utc": "2026-12-01T01:15Z",
-      "status": "STATUS_SCHEDULED",
-      "finalizado": false,
-      "casa": {
-        "abrev": "TB",
-        "nome_curto": "Buccaneers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
-        "placar": 0
-      },
-      "visitante": {
-        "abrev": "CAR",
-        "nome_curto": "Panthers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
-        "placar": 0
+        "placar": 16
       }
     }
   ]

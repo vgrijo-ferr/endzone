@@ -1,0 +1,578 @@
+{
+  "id": "401873091",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 12,
+  "data_utc": "2026-11-29T21:25Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Levi's Stadium",
+    "cidade": "Santa Clara",
+    "estado": "CA",
+    "publico": 71797
+  },
+  "casa": {
+    "id": "25",
+    "abrev": "SF",
+    "nome": "San Francisco 49ers",
+    "nome_curto": "49ers",
+    "cor": "#aa0000",
+    "cor_alt": "#b3995d",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+    "placar": 20,
+    "vencedor": true,
+    "parciais": [
+      3,
+      0,
+      7,
+      10
+    ],
+    "recorde": "10-1"
+  },
+  "visitante": {
+    "id": "26",
+    "abrev": "SEA",
+    "nome": "Seattle Seahawks",
+    "nome_curto": "Seahawks",
+    "cor": "#002a5c",
+    "cor_alt": "#69be28",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+    "placar": 17,
+    "vencedor": false,
+    "parciais": [
+      0,
+      17,
+      0,
+      0
+    ],
+    "recorde": "6-5"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "10:39",
+      "time": "SF",
+      "tipo": "FG",
+      "texto": "Eddy Pineiro 38 Yd Field Goal",
+      "placar_casa": 3,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 2,
+      "relogio": "13:11",
+      "time": "SEA",
+      "tipo": "TD",
+      "texto": "Cooper Kupp 7 Yd pass from Sam Darnold (Jason Myers Kick)",
+      "placar_casa": 3,
+      "placar_visitante": 7
+    },
+    {
+      "quarto": 2,
+      "relogio": "4:22",
+      "time": "SEA",
+      "tipo": "TD",
+      "texto": "Jaxon Smith-Njigba 56 Yd pass from Sam Darnold (Jason Myers Kick)",
+      "placar_casa": 3,
+      "placar_visitante": 14
+    },
+    {
+      "quarto": 2,
+      "relogio": "0:00",
+      "time": "SEA",
+      "tipo": "FG",
+      "texto": "Jason Myers 43 Yd Field Goal",
+      "placar_casa": 3,
+      "placar_visitante": 17
+    },
+    {
+      "quarto": 3,
+      "relogio": "0:54",
+      "time": "SF",
+      "tipo": "TD",
+      "texto": "George Kittle 18 Yd pass from Mac Jones (Eddy Pineiro Kick)",
+      "placar_casa": 10,
+      "placar_visitante": 17
+    },
+    {
+      "quarto": 4,
+      "relogio": "11:59",
+      "time": "SF",
+      "tipo": "TD",
+      "texto": "Christian McCaffrey 9 Yd pass from Mac Jones (Eddy Pineiro Kick)",
+      "placar_casa": 17,
+      "placar_visitante": 17
+    },
+    {
+      "quarto": 4,
+      "relogio": "3:04",
+      "time": "SF",
+      "tipo": "FG",
+      "texto": "Eddy Pineiro 22 Yd Field Goal",
+      "placar_casa": 20,
+      "placar_visitante": 17
+    }
+  ],
+  "jogadores": {
+    "SEA": {
+      "passe": [
+        {
+          "nome": "Sam Darnold",
+          "camisa": "14",
+          "stats": {
+            "C/ATT": "19/27",
+            "YDS": "211",
+            "AVG": "7.8",
+            "TD": "2",
+            "INT": "2",
+            "SACKS": "9-66",
+            "QBR": "27.6",
+            "RTG": "87.1"
+          }
+        },
+        {
+          "nome": "Jaxon Smith-Njigba",
+          "camisa": "11",
+          "stats": {
+            "C/ATT": "0/1",
+            "YDS": "0",
+            "AVG": "0.0",
+            "TD": "0",
+            "INT": "0",
+            "SACKS": "0-0",
+            "QBR": "1.5",
+            "RTG": "39.6"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Zach Charbonnet",
+          "camisa": "26",
+          "stats": {
+            "CAR": "15",
+            "YDS": "58",
+            "AVG": "3.9",
+            "TD": "0",
+            "LONG": "9"
+          }
+        },
+        {
+          "nome": "Jadarian Price",
+          "camisa": "8",
+          "stats": {
+            "CAR": "8",
+            "YDS": "27",
+            "AVG": "3.4",
+            "TD": "0",
+            "LONG": "10"
+          }
+        },
+        {
+          "nome": "Sam Darnold",
+          "camisa": "14",
+          "stats": {
+            "CAR": "2",
+            "YDS": "26",
+            "AVG": "13.0",
+            "TD": "0",
+            "LONG": "25"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Jaxon Smith-Njigba",
+          "camisa": "11",
+          "stats": {
+            "REC": "7",
+            "YDS": "138",
+            "AVG": "19.7",
+            "TD": "1",
+            "LONG": "56",
+            "TGTS": "8"
+          }
+        },
+        {
+          "nome": "Cooper Kupp",
+          "camisa": "10",
+          "stats": {
+            "REC": "4",
+            "YDS": "38",
+            "AVG": "9.5",
+            "TD": "1",
+            "LONG": "12",
+            "TGTS": "5"
+          }
+        },
+        {
+          "nome": "AJ Barner",
+          "camisa": "88",
+          "stats": {
+            "REC": "4",
+            "YDS": "16",
+            "AVG": "4.0",
+            "TD": "0",
+            "LONG": "7",
+            "TGTS": "6"
+          }
+        },
+        {
+          "nome": "Zach Charbonnet",
+          "camisa": "26",
+          "stats": {
+            "REC": "3",
+            "YDS": "12",
+            "AVG": "4.0",
+            "TD": "0",
+            "LONG": "6",
+            "TGTS": "3"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Ernest Jones IV",
+          "camisa": "13",
+          "stats": {
+            "TOT": "10",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "3",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Julian Love",
+          "camisa": "20",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "2",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Byron Murphy II",
+          "camisa": "91",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "1",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Josh Jobe",
+          "camisa": "29",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Derick Hall",
+          "camisa": "58",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "3",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "2",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Ty Okada",
+          "camisa": "39",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "1",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "2",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Josh Jobe",
+          "camisa": "29",
+          "stats": {
+            "INT": "1",
+            "YDS": "12",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Jason Myers",
+          "camisa": "5",
+          "stats": {
+            "FG": "1/1",
+            "PCT": "100.0",
+            "LONG": "43",
+            "XP": "2/2",
+            "PTS": "5"
+          }
+        }
+      ]
+    },
+    "SF": {
+      "passe": [
+        {
+          "nome": "Mac Jones",
+          "camisa": "10",
+          "stats": {
+            "C/ATT": "18/35",
+            "YDS": "225",
+            "AVG": "6.4",
+            "TD": "2",
+            "INT": "1",
+            "SACKS": "1-8",
+            "QBR": "57.5",
+            "RTG": "78.9"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Christian McCaffrey",
+          "camisa": "23",
+          "stats": {
+            "CAR": "13",
+            "YDS": "55",
+            "AVG": "4.2",
+            "TD": "0",
+            "LONG": "16"
+          }
+        },
+        {
+          "nome": "Deebo Samuel Sr.",
+          "camisa": "19",
+          "stats": {
+            "CAR": "5",
+            "YDS": "22",
+            "AVG": "4.4",
+            "TD": "0",
+            "LONG": "8"
+          }
+        },
+        {
+          "nome": "Mac Jones",
+          "camisa": "10",
+          "stats": {
+            "CAR": "6",
+            "YDS": "18",
+            "AVG": "3.0",
+            "TD": "0",
+            "LONG": "13"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Deebo Samuel Sr.",
+          "camisa": "19",
+          "stats": {
+            "REC": "6",
+            "YDS": "87",
+            "AVG": "14.5",
+            "TD": "0",
+            "LONG": "29",
+            "TGTS": "8"
+          }
+        },
+        {
+          "nome": "George Kittle",
+          "camisa": "85",
+          "stats": {
+            "REC": "2",
+            "YDS": "55",
+            "AVG": "27.5",
+            "TD": "1",
+            "LONG": "37",
+            "TGTS": "8"
+          }
+        },
+        {
+          "nome": "Mike Evans",
+          "camisa": "5",
+          "stats": {
+            "REC": "2",
+            "YDS": "39",
+            "AVG": "19.5",
+            "TD": "0",
+            "LONG": "30",
+            "TGTS": "8"
+          }
+        },
+        {
+          "nome": "Christian McCaffrey",
+          "camisa": "23",
+          "stats": {
+            "REC": "5",
+            "YDS": "26",
+            "AVG": "5.2",
+            "TD": "1",
+            "LONG": "9",
+            "TGTS": "6"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "DeForest Buckner",
+          "camisa": "99",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "5",
+            "SACKS": "1.5",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "2",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Fred Warner",
+          "camisa": "54",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Dre Greenlaw",
+          "camisa": "57",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Ji'Ayir Brown",
+          "camisa": "27",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Renardo Green",
+          "camisa": "0",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Malik Mustapha",
+          "camisa": "6",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Upton Stout",
+          "camisa": "20",
+          "stats": {
+            "INT": "1",
+            "YDS": "30",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Ji'Ayir Brown",
+          "camisa": "27",
+          "stats": {
+            "INT": "1",
+            "YDS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Eddy Pineiro",
+          "camisa": "18",
+          "stats": {
+            "FG": "2/3",
+            "PCT": "66.7",
+            "LONG": "38",
+            "XP": "2/2",
+            "PTS": "8"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "SEA": {
+      "firstDowns": "16",
+      "thirdDownEff": "6-14",
+      "totalYards": "256",
+      "netPassingYards": "145",
+      "rushingYards": "111",
+      "turnovers": "2",
+      "possessionTime": "30:40"
+    },
+    "SF": {
+      "firstDowns": "17",
+      "thirdDownEff": "6-14",
+      "totalYards": "318",
+      "netPassingYards": "217",
+      "rushingYards": "101",
+      "turnovers": "1",
+      "possessionTime": "29:20"
+    }
+  }
+}

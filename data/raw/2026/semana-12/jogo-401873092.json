@@ -1,0 +1,596 @@
+{
+  "id": "401873092",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 12,
+  "data_utc": "2026-11-29T21:25Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "State Farm Stadium",
+    "cidade": "Glendale",
+    "estado": "AZ",
+    "publico": 55508
+  },
+  "casa": {
+    "id": "22",
+    "abrev": "ARI",
+    "nome": "Arizona Cardinals",
+    "nome_curto": "Cardinals",
+    "cor": "#a40227",
+    "cor_alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
+    "placar": 17,
+    "vencedor": false,
+    "parciais": [
+      0,
+      7,
+      0,
+      10
+    ],
+    "recorde": "3-9"
+  },
+  "visitante": {
+    "id": "28",
+    "abrev": "WSH",
+    "nome": "Washington Commanders",
+    "nome_curto": "Commanders",
+    "cor": "#5a1414",
+    "cor_alt": "#ffb612",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
+    "placar": 27,
+    "vencedor": true,
+    "parciais": [
+      0,
+      7,
+      3,
+      17
+    ],
+    "recorde": "5-5-1"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 2,
+      "relogio": "10:25",
+      "time": "WSH",
+      "tipo": "TD",
+      "texto": "Jacory Croskey-Merritt 5 Yd Rush (Drew Stevens Kick)",
+      "placar_casa": 0,
+      "placar_visitante": 7
+    },
+    {
+      "quarto": 2,
+      "relogio": "7:04",
+      "time": "ARI",
+      "tipo": "TD",
+      "texto": "Tyler Allgeier 13 Yd pass from Josh Johnson  (Chad Ryland Kick)",
+      "placar_casa": 7,
+      "placar_visitante": 7
+    },
+    {
+      "quarto": 3,
+      "relogio": "1:23",
+      "time": "WSH",
+      "tipo": "FG",
+      "texto": "Drew Stevens 52 Yd Field Goal",
+      "placar_casa": 7,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 4,
+      "relogio": "7:26",
+      "time": "WSH",
+      "tipo": "TD",
+      "texto": "Jacory Croskey-Merritt 2 Yd Rush (Drew Stevens Kick)",
+      "placar_casa": 7,
+      "placar_visitante": 17
+    },
+    {
+      "quarto": 4,
+      "relogio": "7:15",
+      "time": "WSH",
+      "tipo": "TD",
+      "texto": "Jordan Magee 24 Yd Fumble Return (Drew Stevens Kick)",
+      "placar_casa": 7,
+      "placar_visitante": 24
+    },
+    {
+      "quarto": 4,
+      "relogio": "3:58",
+      "time": "ARI",
+      "tipo": "FG",
+      "texto": "Chad Ryland 28 Yd Field Goal",
+      "placar_casa": 10,
+      "placar_visitante": 24
+    },
+    {
+      "quarto": 4,
+      "relogio": "3:01",
+      "time": "WSH",
+      "tipo": "FG",
+      "texto": "Drew Stevens 53 Yd Field Goal",
+      "placar_casa": 10,
+      "placar_visitante": 27
+    },
+    {
+      "quarto": 4,
+      "relogio": "1:49",
+      "time": "ARI",
+      "tipo": "TD",
+      "texto": "Trey McBride 6 Yd pass from Kedon Slovis (Chad Ryland Kick)",
+      "placar_casa": 17,
+      "placar_visitante": 27
+    }
+  ],
+  "jogadores": {
+    "WSH": {
+      "passe": [
+        {
+          "nome": "Jayden Daniels",
+          "camisa": "5",
+          "stats": {
+            "C/ATT": "21/30",
+            "YDS": "160",
+            "AVG": "5.3",
+            "TD": "0",
+            "INT": "1",
+            "SACKS": "1-6",
+            "QBR": "53.7",
+            "RTG": "68.8"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Austin Ekeler",
+          "camisa": "30",
+          "stats": {
+            "CAR": "6",
+            "YDS": "30",
+            "AVG": "5.0",
+            "TD": "0",
+            "LONG": "8"
+          }
+        },
+        {
+          "nome": "Jayden Daniels",
+          "camisa": "5",
+          "stats": {
+            "CAR": "5",
+            "YDS": "27",
+            "AVG": "5.4",
+            "TD": "0",
+            "LONG": "11"
+          }
+        },
+        {
+          "nome": "Jacory Croskey-Merritt",
+          "camisa": "22",
+          "stats": {
+            "CAR": "12",
+            "YDS": "14",
+            "AVG": "1.2",
+            "TD": "2",
+            "LONG": "5"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Stefon Diggs",
+          "camisa": "3",
+          "stats": {
+            "REC": "7",
+            "YDS": "66",
+            "AVG": "9.4",
+            "TD": "0",
+            "LONG": "18",
+            "TGTS": "7"
+          }
+        },
+        {
+          "nome": "Antonio Williams",
+          "camisa": "14",
+          "stats": {
+            "REC": "4",
+            "YDS": "32",
+            "AVG": "8.0",
+            "TD": "0",
+            "LONG": "15",
+            "TGTS": "4"
+          }
+        },
+        {
+          "nome": "Chig Okonkwo",
+          "camisa": "85",
+          "stats": {
+            "REC": "4",
+            "YDS": "28",
+            "AVG": "7.0",
+            "TD": "0",
+            "LONG": "11",
+            "TGTS": "7"
+          }
+        },
+        {
+          "nome": "Treylon Burks",
+          "camisa": "13",
+          "stats": {
+            "REC": "1",
+            "YDS": "18",
+            "AVG": "18.0",
+            "TD": "0",
+            "LONG": "18",
+            "TGTS": "2"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Quan Martin",
+          "camisa": "20",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Jeremy Reaves",
+          "camisa": "39",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "2",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Frankie Luvu",
+          "camisa": "4",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Nick Cross",
+          "camisa": "25",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Charles Omenihu",
+          "camisa": "90",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "1",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "2",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Rasul Douglas",
+          "camisa": "29",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "2",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Jeremy Reaves",
+          "camisa": "39",
+          "stats": {
+            "INT": "2",
+            "YDS": "18",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Rasul Douglas",
+          "camisa": "29",
+          "stats": {
+            "INT": "1",
+            "YDS": "18",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Nick Cross",
+          "camisa": "25",
+          "stats": {
+            "INT": "1",
+            "YDS": "17",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Drew Stevens",
+          "camisa": "19",
+          "stats": {
+            "FG": "2/3",
+            "PCT": "66.7",
+            "LONG": "53",
+            "XP": "3/3",
+            "PTS": "9"
+          }
+        }
+      ]
+    },
+    "ARI": {
+      "passe": [
+        {
+          "nome": "Kedon Slovis",
+          "camisa": "15",
+          "stats": {
+            "C/ATT": "8/11",
+            "YDS": "98",
+            "AVG": "8.9",
+            "TD": "1",
+            "INT": "1",
+            "SACKS": "1-0",
+            "QBR": "73.1",
+            "RTG": "92.2"
+          }
+        },
+        {
+          "nome": "Josh Johnson",
+          "camisa": "9",
+          "stats": {
+            "C/ATT": "7/16",
+            "YDS": "66",
+            "AVG": "4.1",
+            "TD": "1",
+            "INT": "3",
+            "SACKS": "0-0",
+            "QBR": "0.6",
+            "RTG": "37.0"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Tyler Allgeier",
+          "camisa": "22",
+          "stats": {
+            "CAR": "21",
+            "YDS": "83",
+            "AVG": "4.0",
+            "TD": "0",
+            "LONG": "13"
+          }
+        },
+        {
+          "nome": "Bam Knight",
+          "camisa": "20",
+          "stats": {
+            "CAR": "8",
+            "YDS": "54",
+            "AVG": "6.8",
+            "TD": "0",
+            "LONG": "24"
+          }
+        },
+        {
+          "nome": "Kedon Slovis",
+          "camisa": "15",
+          "stats": {
+            "CAR": "1",
+            "YDS": "9",
+            "AVG": "9.0",
+            "TD": "0",
+            "LONG": "9"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Trey McBride",
+          "camisa": "85",
+          "stats": {
+            "REC": "6",
+            "YDS": "67",
+            "AVG": "11.2",
+            "TD": "1",
+            "LONG": "28",
+            "TGTS": "9"
+          }
+        },
+        {
+          "nome": "Simi Fehoko",
+          "camisa": "80",
+          "stats": {
+            "REC": "4",
+            "YDS": "49",
+            "AVG": "12.3",
+            "TD": "0",
+            "LONG": "22",
+            "TGTS": "7"
+          }
+        },
+        {
+          "nome": "Harrison Wallace III",
+          "camisa": "83",
+          "stats": {
+            "REC": "3",
+            "YDS": "29",
+            "AVG": "9.7",
+            "TD": "0",
+            "LONG": "18",
+            "TGTS": "5"
+          }
+        },
+        {
+          "nome": "Tyler Allgeier",
+          "camisa": "22",
+          "stats": {
+            "REC": "1",
+            "YDS": "13",
+            "AVG": "13.0",
+            "TD": "1",
+            "LONG": "13",
+            "TGTS": "1"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Budda Baker",
+          "camisa": "3",
+          "stats": {
+            "TOT": "11",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Wydett Williams Jr.",
+          "camisa": "31",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Kalen King",
+          "camisa": "35",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Mack Wilson Sr.",
+          "camisa": "1",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Jack Gibbens",
+          "camisa": "50",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Denzel Burke",
+          "camisa": "29",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Mack Wilson Sr.",
+          "camisa": "1",
+          "stats": {
+            "INT": "1",
+            "YDS": "2",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Chad Ryland",
+          "camisa": "38",
+          "stats": {
+            "FG": "1/1",
+            "PCT": "100.0",
+            "LONG": "28",
+            "XP": "2/2",
+            "PTS": "5"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "WSH": {
+      "firstDowns": "15",
+      "thirdDownEff": "7-16",
+      "totalYards": "234",
+      "netPassingYards": "154",
+      "rushingYards": "80",
+      "turnovers": "1",
+      "possessionTime": "31:08"
+    },
+    "ARI": {
+      "firstDowns": "18",
+      "thirdDownEff": "6-13",
+      "totalYards": "315",
+      "netPassingYards": "164",
+      "rushingYards": "151",
+      "turnovers": "6",
+      "possessionTime": "28:52"
+    }
+  }
+}

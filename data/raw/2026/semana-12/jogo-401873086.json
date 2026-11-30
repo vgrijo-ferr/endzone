@@ -1,0 +1,549 @@
+{
+  "id": "401873086",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 12,
+  "data_utc": "2026-11-30T01:20Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Huntington Bank Field",
+    "cidade": "Cleveland",
+    "estado": "OH",
+    "publico": 64675
+  },
+  "casa": {
+    "id": "5",
+    "abrev": "CLE",
+    "nome": "Cleveland Browns",
+    "nome_curto": "Browns",
+    "cor": "#472a08",
+    "cor_alt": "#ff3c00",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
+    "placar": 13,
+    "vencedor": false,
+    "parciais": [
+      0,
+      10,
+      3,
+      0
+    ],
+    "recorde": "6-5"
+  },
+  "visitante": {
+    "id": "13",
+    "abrev": "LV",
+    "nome": "Las Vegas Raiders",
+    "nome_curto": "Raiders",
+    "cor": "#000000",
+    "cor_alt": "#a5acaf",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
+    "placar": 16,
+    "vencedor": true,
+    "parciais": [
+      0,
+      3,
+      7,
+      6
+    ],
+    "recorde": "5-7"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 2,
+      "relogio": "4:50",
+      "time": "CLE",
+      "tipo": "FG",
+      "texto": "Andre Szmyt 36 Yd Field Goal ",
+      "placar_casa": 3,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 2,
+      "relogio": "1:08",
+      "time": "LV",
+      "tipo": "FG",
+      "texto": "Matt Gay 54 Yd Field Goal",
+      "placar_casa": 3,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 2,
+      "relogio": "0:04",
+      "time": "CLE",
+      "tipo": "TD",
+      "texto": "Jerry Jeudy 4 Yd pass from Deshaun Watson (Andre Szmyt Kick)",
+      "placar_casa": 10,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 3,
+      "relogio": "13:21",
+      "time": "LV",
+      "tipo": "TD",
+      "texto": "Michael Mayer 22 Yd pass from Fernando Mendoza (Matt Gay Kick)",
+      "placar_casa": 10,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 3,
+      "relogio": "3:57",
+      "time": "CLE",
+      "tipo": "FG",
+      "texto": "Andre Szmyt 48 Yd Field Goal ",
+      "placar_casa": 13,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 4,
+      "relogio": "14:14",
+      "time": "LV",
+      "tipo": "FG",
+      "texto": "Matt Gay 38 Yd Field Goal",
+      "placar_casa": 13,
+      "placar_visitante": 13
+    },
+    {
+      "quarto": 4,
+      "relogio": "6:38",
+      "time": "LV",
+      "tipo": "FG",
+      "texto": "Matt Gay 43 Yd Field Goal",
+      "placar_casa": 13,
+      "placar_visitante": 16
+    }
+  ],
+  "jogadores": {
+    "LV": {
+      "passe": [
+        {
+          "nome": "Fernando Mendoza",
+          "camisa": "15",
+          "stats": {
+            "C/ATT": "11/15",
+            "YDS": "174",
+            "AVG": "11.6",
+            "TD": "1",
+            "INT": "0",
+            "SACKS": "6-24",
+            "QBR": "28.0",
+            "RTG": "133.8"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Ashton Jeanty",
+          "camisa": "2",
+          "stats": {
+            "CAR": "15",
+            "YDS": "42",
+            "AVG": "2.8",
+            "TD": "0",
+            "LONG": "13"
+          }
+        },
+        {
+          "nome": "Mike Washington Jr.",
+          "camisa": "4",
+          "stats": {
+            "CAR": "9",
+            "YDS": "19",
+            "AVG": "2.1",
+            "TD": "0",
+            "LONG": "11"
+          }
+        },
+        {
+          "nome": "Fernando Mendoza",
+          "camisa": "15",
+          "stats": {
+            "CAR": "8",
+            "YDS": "10",
+            "AVG": "1.3",
+            "TD": "0",
+            "LONG": "8"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Michael Mayer",
+          "camisa": "87",
+          "stats": {
+            "REC": "5",
+            "YDS": "73",
+            "AVG": "14.6",
+            "TD": "1",
+            "LONG": "23",
+            "TGTS": "5"
+          }
+        },
+        {
+          "nome": "Ashton Jeanty",
+          "camisa": "2",
+          "stats": {
+            "REC": "3",
+            "YDS": "66",
+            "AVG": "22.0",
+            "TD": "0",
+            "LONG": "31",
+            "TGTS": "3"
+          }
+        },
+        {
+          "nome": "Tre Tucker",
+          "camisa": "1",
+          "stats": {
+            "REC": "1",
+            "YDS": "24",
+            "AVG": "24.0",
+            "TD": "0",
+            "LONG": "24",
+            "TGTS": "2"
+          }
+        },
+        {
+          "nome": "Connor Heyward",
+          "camisa": "34",
+          "stats": {
+            "REC": "1",
+            "YDS": "8",
+            "AVG": "8.0",
+            "TD": "0",
+            "LONG": "8",
+            "TGTS": "2"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Nakobe Dean",
+          "camisa": "17",
+          "stats": {
+            "TOT": "10",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Darien Porter",
+          "camisa": "26",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "6",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Quay Walker",
+          "camisa": "7",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Taron Johnson",
+          "camisa": "3",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Treydan Stukes",
+          "camisa": "31",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Eric Stokes",
+          "camisa": "5",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [],
+      "chutes": [
+        {
+          "nome": "Matt Gay",
+          "camisa": "14",
+          "stats": {
+            "FG": "3/3",
+            "PCT": "100.0",
+            "LONG": "54",
+            "XP": "1/1",
+            "PTS": "10"
+          }
+        }
+      ]
+    },
+    "CLE": {
+      "passe": [
+        {
+          "nome": "Deshaun Watson",
+          "camisa": "4",
+          "stats": {
+            "C/ATT": "24/37",
+            "YDS": "270",
+            "AVG": "7.3",
+            "TD": "1",
+            "INT": "0",
+            "SACKS": "3-22",
+            "QBR": "60.1",
+            "RTG": "95.6"
+          }
+        },
+        {
+          "nome": "Shedeur Sanders",
+          "camisa": "2",
+          "stats": {
+            "C/ATT": "0/1",
+            "YDS": "0",
+            "AVG": "0.0",
+            "TD": "0",
+            "INT": "0",
+            "SACKS": "0-0",
+            "QBR": "0.1",
+            "RTG": "39.6"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Quinshon Judkins",
+          "camisa": "10",
+          "stats": {
+            "CAR": "12",
+            "YDS": "42",
+            "AVG": "3.5",
+            "TD": "0",
+            "LONG": "11"
+          }
+        },
+        {
+          "nome": "Deshaun Watson",
+          "camisa": "4",
+          "stats": {
+            "CAR": "4",
+            "YDS": "26",
+            "AVG": "6.5",
+            "TD": "0",
+            "LONG": "11"
+          }
+        },
+        {
+          "nome": "Dylan Sampson",
+          "camisa": "22",
+          "stats": {
+            "CAR": "3",
+            "YDS": "11",
+            "AVG": "3.7",
+            "TD": "0",
+            "LONG": "12"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Jerry Jeudy",
+          "camisa": "3",
+          "stats": {
+            "REC": "5",
+            "YDS": "70",
+            "AVG": "14.0",
+            "TD": "1",
+            "LONG": "22",
+            "TGTS": "8"
+          }
+        },
+        {
+          "nome": "KC Concepcion",
+          "camisa": "1",
+          "stats": {
+            "REC": "5",
+            "YDS": "62",
+            "AVG": "12.4",
+            "TD": "0",
+            "LONG": "35",
+            "TGTS": "8"
+          }
+        },
+        {
+          "nome": "Harold Fannin Jr.",
+          "camisa": "44",
+          "stats": {
+            "REC": "6",
+            "YDS": "52",
+            "AVG": "8.7",
+            "TD": "0",
+            "LONG": "14",
+            "TGTS": "7"
+          }
+        },
+        {
+          "nome": "Tylan Wallace",
+          "camisa": "16",
+          "stats": {
+            "REC": "3",
+            "YDS": "42",
+            "AVG": "14.0",
+            "TD": "0",
+            "LONG": "24",
+            "TGTS": "6"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Carson Schwesinger",
+          "camisa": "49",
+          "stats": {
+            "TOT": "14",
+            "SOLO": "7",
+            "SACKS": "2",
+            "TFL": "2",
+            "PD": "1",
+            "QB HTS": "2",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Ronnie Hickman",
+          "camisa": "33",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Grant Delpit",
+          "camisa": "9",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Emmanuel McNeil-Warren",
+          "camisa": "28",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Mason Graham",
+          "camisa": "94",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "2",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Quincy Williams",
+          "camisa": "5",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [],
+      "chutes": [
+        {
+          "nome": "Andre Szmyt",
+          "camisa": "25",
+          "stats": {
+            "FG": "2/2",
+            "PCT": "100.0",
+            "LONG": "48",
+            "XP": "1/1",
+            "PTS": "7"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "LV": {
+      "firstDowns": "12",
+      "thirdDownEff": "4-14",
+      "totalYards": "223",
+      "netPassingYards": "150",
+      "rushingYards": "73",
+      "turnovers": "0",
+      "possessionTime": "30:42"
+    },
+    "CLE": {
+      "firstDowns": "20",
+      "thirdDownEff": "4-13",
+      "totalYards": "325",
+      "netPassingYards": "248",
+      "rushingYards": "77",
+      "turnovers": "1",
+      "possessionTime": "29:18"
+    }
+  }
+}
