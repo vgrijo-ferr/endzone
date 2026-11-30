@@ -93,7 +93,7 @@
         "nome": "Tory Horton",
         "camisa": "15",
         "posicao": "WR",
-        "idade": 23,
+        "idade": 24,
         "universidade": "Colorado State",
         "experiencia": 2,
         "lesao": null
@@ -166,7 +166,7 @@
         "idade": 26,
         "universidade": "UConn",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4432734",
@@ -176,7 +176,7 @@
         "idade": 23,
         "universidade": "Alabama",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3129308",
@@ -276,7 +276,7 @@
         "idade": 27,
         "universidade": "Fort Valley State",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4693346",
@@ -580,7 +580,7 @@
         "idade": 28,
         "universidade": "Penn State",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "lesionados": [
@@ -784,10 +784,10 @@
       "data_utc": "2026-11-29T21:25Z",
       "em_casa": false,
       "adversario": "SF",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 17,
+      "placar_adv": 20,
+      "resultado": "D"
     },
     {
       "id": "401873108",
@@ -868,7 +868,7 @@
       "nome": "Sam Darnold",
       "camisa": "14",
       "posicao": "QB",
-      "valor": "127/211, 1478 jardas, 10 TD, 9 INT"
+      "valor": "146/238, 1689 jardas, 12 TD, 11 INT"
     },
     {
       "categoria": "Corrida",
@@ -882,20 +882,20 @@
       "nome": "Jaxon Smith-Njigba",
       "camisa": "11",
       "posicao": "WR",
-      "valor": "79 recepções, 1207 jardas, 10 TD"
+      "valor": "86 recepções, 1345 jardas, 11 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Ernest Jones IV",
       "camisa": "13",
       "posicao": "LB",
-      "valor": "98"
+      "valor": "108"
     },
     {
       "categoria": "Sacks",
-      "nome": "Byron Murphy II",
-      "camisa": "91",
-      "posicao": "DT",
+      "nome": "Derick Hall",
+      "camisa": "58",
+      "posicao": "LB",
       "valor": "5"
     },
     {

@@ -136,7 +136,7 @@
         "idade": 24,
         "universidade": "UTSA",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3930066",
@@ -156,7 +156,7 @@
         "idade": 23,
         "universidade": "Rutgers",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4602667",
@@ -186,7 +186,7 @@
         "idade": 25,
         "universidade": "Rice",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4360635",
@@ -236,7 +236,7 @@
         "idade": 25,
         "universidade": "Utah",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4697815",
@@ -256,7 +256,7 @@
         "idade": 22,
         "universidade": "Clemson",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3042702",
@@ -308,7 +308,7 @@
         "idade": 25,
         "universidade": "UCF",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4363097",
@@ -388,7 +388,7 @@
         "idade": 26,
         "universidade": "UCLA",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3127273",
@@ -784,10 +784,10 @@
       "data_utc": "2026-11-29T21:25Z",
       "em_casa": false,
       "adversario": "ARI",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 27,
+      "placar_adv": 17,
+      "resultado": "V"
     },
     {
       "id": "401873102",
@@ -868,42 +868,42 @@
       "nome": "Jayden Daniels",
       "camisa": "5",
       "posicao": "QB",
-      "valor": "161/248, 1788 jardas, 10 TD, 2 INT"
+      "valor": "182/278, 1948 jardas, 10 TD, 3 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Jayden Daniels",
       "camisa": "5",
       "posicao": "QB",
-      "valor": "48 corridas, 335 jardas, 2 TD"
+      "valor": "53 corridas, 362 jardas, 2 TD"
     },
     {
       "categoria": "Recepção",
-      "nome": "Antonio Williams",
-      "camisa": "14",
+      "nome": "Stefon Diggs",
+      "camisa": "3",
       "posicao": "WR",
-      "valor": "37 recepções, 448 jardas, 2 TD"
+      "valor": "47 recepções, 497 jardas, 6 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Sonny Styles",
       "camisa": "52",
       "posicao": "LB",
-      "valor": "85"
+      "valor": "89"
     },
     {
       "categoria": "Sacks",
       "nome": "Odafe Oweh",
       "camisa": "98",
       "posicao": "LB",
-      "valor": "5"
+      "valor": "6"
     },
     {
       "categoria": "Interceptações",
       "nome": "Rasul Douglas",
       "camisa": "29",
       "posicao": "CB",
-      "valor": "3"
+      "valor": "4"
     }
   ],
   "fonte": "ESPN"

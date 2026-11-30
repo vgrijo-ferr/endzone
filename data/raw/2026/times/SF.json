@@ -66,7 +66,7 @@
         "idade": 23,
         "universidade": "Kansas",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "16737",
@@ -76,7 +76,7 @@
         "idade": 33,
         "universidade": "Texas A&M",
         "experiencia": 13,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4040612",
@@ -186,7 +186,7 @@
         "idade": 26,
         "universidade": "Kansas",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4361741",
@@ -226,7 +226,7 @@
         "idade": 30,
         "universidade": "South Carolina",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4431466",
@@ -348,7 +348,7 @@
         "idade": 26,
         "universidade": "Florida State",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3916903",
@@ -358,7 +358,7 @@
         "idade": 29,
         "universidade": "Arkansas",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4432244",
@@ -388,7 +388,7 @@
         "idade": 28,
         "universidade": "Notre Dame",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4242488",
@@ -418,7 +418,7 @@
         "idade": 32,
         "universidade": "Jacksonville State",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4035840",
@@ -448,7 +448,7 @@
         "idade": 23,
         "universidade": "Washington",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4693337",
@@ -468,7 +468,7 @@
         "idade": 24,
         "universidade": "Western Kentucky",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4693371",
@@ -854,10 +854,10 @@
       "data_utc": "2026-11-29T21:25Z",
       "em_casa": true,
       "adversario": "SEA",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 20,
+      "placar_adv": 17,
+      "resultado": "V"
     },
     {
       "id": "401873095",
@@ -945,28 +945,28 @@
       "nome": "Christian McCaffrey",
       "camisa": "23",
       "posicao": "RB",
-      "valor": "127 corridas, 568 jardas, 11 TD"
+      "valor": "140 corridas, 623 jardas, 11 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "George Kittle",
       "camisa": "85",
       "posicao": "TE",
-      "valor": "47 recepções, 591 jardas, 7 TD"
+      "valor": "49 recepções, 646 jardas, 8 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Fred Warner",
       "camisa": "54",
       "posicao": "LB",
-      "valor": "96"
+      "valor": "105"
     },
     {
       "categoria": "Sacks",
-      "nome": "Keion White",
-      "camisa": "56",
-      "posicao": "DE",
-      "valor": "3.5"
+      "nome": "Osa Odighizuwa",
+      "camisa": "92",
+      "posicao": "DT",
+      "valor": "5"
     },
     {
       "categoria": "Interceptações",

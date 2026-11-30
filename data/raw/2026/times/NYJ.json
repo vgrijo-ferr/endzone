@@ -286,7 +286,7 @@
         "idade": 28,
         "universidade": "Virginia",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Out"
       }
     ],
     "defesa": [
@@ -298,7 +298,7 @@
         "idade": 23,
         "universidade": "Texas Tech",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4426686",
@@ -328,7 +328,7 @@
         "idade": 25,
         "universidade": "Louisville",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "14958",
@@ -398,7 +398,7 @@
         "idade": 24,
         "universidade": "William & Mary",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4700136",
@@ -458,7 +458,7 @@
         "idade": 30,
         "universidade": "Stanford",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "5118340",
@@ -538,7 +538,7 @@
         "idade": 23,
         "universidade": "Kentucky",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4570470",
@@ -826,10 +826,10 @@
       "data_utc": "2026-11-29T18:00Z",
       "em_casa": false,
       "adversario": "MIA",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 23,
+      "placar_adv": 12,
+      "resultado": "V"
     },
     {
       "id": "401873112",
@@ -898,42 +898,42 @@
       "nome": "Geno Smith",
       "camisa": "7",
       "posicao": "QB",
-      "valor": "213/313, 2402 jardas, 15 TD, 3 INT"
+      "valor": "227/335, 2645 jardas, 16 TD, 3 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Braelon Allen",
       "camisa": "0",
       "posicao": "RB",
-      "valor": "144 corridas, 713 jardas, 3 TD"
+      "valor": "157 corridas, 767 jardas, 3 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Garrett Wilson",
       "camisa": "5",
       "posicao": "WR",
-      "valor": "53 recepções, 672 jardas, 3 TD"
+      "valor": "57 recepções, 766 jardas, 3 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Jamien Sherwood",
       "camisa": "44",
       "posicao": "LB",
-      "valor": "96"
+      "valor": "101"
     },
     {
       "categoria": "Sacks",
       "nome": "David Bailey",
       "camisa": "31",
       "posicao": "LB",
-      "valor": "9.5"
+      "valor": "11.5"
     },
     {
       "categoria": "Interceptações",
       "nome": "Minkah Fitzpatrick",
       "camisa": "29",
       "posicao": "S",
-      "valor": "1"
+      "valor": "2"
     }
   ],
   "fonte": "ESPN"

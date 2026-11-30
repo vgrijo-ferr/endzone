@@ -41,12 +41,12 @@
       {
         "id": "4039034",
         "nome": "Shane Buechele",
-        "camisa": "6",
+        "camisa": "4",
         "posicao": "QB",
         "idade": 28,
         "universidade": "SMU",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4683151",
@@ -141,7 +141,7 @@
       {
         "id": "4570577",
         "nome": "Wanya Morris",
-        "camisa": null,
+        "camisa": "69",
         "posicao": "OT",
         "idade": 26,
         "universidade": "Oklahoma",
@@ -156,7 +156,7 @@
         "idade": 28,
         "universidade": "Youngstown State",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4362580",
@@ -398,7 +398,7 @@
         "idade": 30,
         "universidade": "LSU",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4426473",
@@ -458,7 +458,7 @@
         "idade": 27,
         "universidade": "Nebraska",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3863182",
@@ -796,10 +796,10 @@
       "data_utc": "2026-11-29T18:00Z",
       "em_casa": true,
       "adversario": "NYG",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 30,
+      "placar_adv": 34,
+      "resultado": "D"
     },
     {
       "id": "401873114",
@@ -868,7 +868,14 @@
       "nome": "Jonathan Taylor",
       "camisa": "28",
       "posicao": "RB",
-      "valor": "188 corridas, 760 jardas, 8 TD"
+      "valor": "209 corridas, 893 jardas, 10 TD"
+    },
+    {
+      "categoria": "Recepção",
+      "nome": "Tyler Warren",
+      "camisa": "84",
+      "posicao": "TE",
+      "valor": "47 recepções, 361 jardas, 2 TD"
     },
     {
       "categoria": "Tackles",
@@ -882,14 +889,14 @@
       "nome": "Adetomiwa Adebawore",
       "camisa": "95",
       "posicao": "DT",
-      "valor": "5"
+      "valor": "6"
     },
     {
       "categoria": "Interceptações",
-      "nome": "Cam Bynum",
-      "camisa": "0",
+      "nome": "A.J. Haulcy",
+      "camisa": "25",
       "posicao": "S",
-      "valor": "1"
+      "valor": "2"
     }
   ],
   "fonte": "ESPN"

@@ -96,7 +96,7 @@
         "idade": 23,
         "universidade": "Notre Dame",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4432708",
@@ -126,7 +126,7 @@
         "idade": 27,
         "universidade": "LSU",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4362504",
@@ -296,7 +296,7 @@
         "idade": 25,
         "universidade": "Louisiana",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       }
     ],
     "defesa": [
@@ -308,7 +308,7 @@
         "idade": 25,
         "universidade": "Alabama",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4243956",
@@ -368,7 +368,7 @@
         "idade": 28,
         "universidade": "Illinois",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4241250",
@@ -378,7 +378,7 @@
         "idade": 27,
         "universidade": "Iowa State",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "2976560",
@@ -568,7 +568,7 @@
         "idade": 22,
         "universidade": "Clemson",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "especiais": [
@@ -659,7 +659,7 @@
         "nome": "Ali Gaye",
         "camisa": "95",
         "posicao": "DE",
-        "idade": 27,
+        "idade": 28,
         "universidade": "LSU",
         "experiencia": 3,
         "lesao": "Injured Reserve"
@@ -854,10 +854,10 @@
       "data_utc": "2026-11-29T18:00Z",
       "em_casa": true,
       "adversario": "BAL",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 26,
+      "placar_adv": 23,
+      "resultado": "V"
     },
     {
       "id": "401873107",
@@ -938,21 +938,21 @@
       "nome": "C.J. Stroud",
       "camisa": "7",
       "posicao": "QB",
-      "valor": "222/347, 2656 jardas, 22 TD, 4 INT"
+      "valor": "248/389, 3002 jardas, 24 TD, 4 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Woody Marks",
       "camisa": "4",
       "posicao": "RB",
-      "valor": "107 corridas, 391 jardas, 2 TD"
+      "valor": "114 corridas, 404 jardas, 2 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Nico Collins",
       "camisa": "12",
       "posicao": "WR",
-      "valor": "40 recepções, 536 jardas, 6 TD"
+      "valor": "46 recepções, 638 jardas, 6 TD"
     },
     {
       "categoria": "Tackles",

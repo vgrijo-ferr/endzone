@@ -46,7 +46,7 @@
         "idade": 22,
         "universidade": "Ohio State",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3917660",
@@ -86,7 +86,7 @@
         "idade": 29,
         "universidade": "Iowa",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4606711",
@@ -96,7 +96,7 @@
         "idade": 24,
         "universidade": "Oregon State",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "3929645",
@@ -196,7 +196,7 @@
         "idade": 26,
         "universidade": "North Carolina",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4258199",
@@ -296,7 +296,7 @@
         "idade": 27,
         "universidade": "BYU",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4433938",
@@ -468,7 +468,7 @@
         "idade": 25,
         "universidade": "Louisville",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4240475",
@@ -498,7 +498,7 @@
         "idade": 33,
         "universidade": "Fort Hays",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4361194",
@@ -814,10 +814,10 @@
       "data_utc": "2026-11-29T18:00Z",
       "em_casa": false,
       "adversario": "CIN",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 9,
+      "placar_adv": 19,
+      "resultado": "D"
     },
     {
       "id": "401873099",
@@ -898,35 +898,35 @@
       "nome": "Tyler Shough",
       "camisa": "6",
       "posicao": "QB",
-      "valor": "254/385, 2395 jardas, 16 TD, 8 INT"
+      "valor": "274/423, 2633 jardas, 17 TD, 9 INT"
     },
     {
       "categoria": "Corrida",
-      "nome": "Tyler Shough",
-      "camisa": "6",
-      "posicao": "QB",
-      "valor": "43 corridas, 221 jardas, 2 TD"
+      "nome": "Travis Etienne Jr.",
+      "camisa": "3",
+      "posicao": "RB",
+      "valor": "67 corridas, 265 jardas"
     },
     {
       "categoria": "Recepção",
       "nome": "Chris Olave",
       "camisa": "12",
       "posicao": "WR",
-      "valor": "68 recepções, 866 jardas, 2 TD"
+      "valor": "75 recepções, 995 jardas, 2 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Pete Werner",
       "camisa": "20",
       "posicao": "LB",
-      "valor": "70"
+      "valor": "75"
     },
     {
       "categoria": "Sacks",
-      "nome": "Carl Granderson",
-      "camisa": "96",
+      "nome": "Chase Young",
+      "camisa": "99",
       "posicao": "DE",
-      "valor": "8.5"
+      "valor": "9"
     },
     {
       "categoria": "Interceptações",

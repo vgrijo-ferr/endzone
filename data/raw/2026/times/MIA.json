@@ -106,7 +106,7 @@
         "idade": 26,
         "universidade": "UConn",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4685116",
@@ -126,7 +126,7 @@
         "idade": 27,
         "universidade": "USC",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4912052",
@@ -136,7 +136,7 @@
         "idade": 22,
         "universidade": "NC State",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4880236",
@@ -246,7 +246,7 @@
         "idade": 26,
         "universidade": "Penn State",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4569603",
@@ -256,7 +256,7 @@
         "idade": 25,
         "universidade": "Virginia",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4248425",
@@ -378,7 +378,7 @@
         "idade": 28,
         "universidade": "Mississippi State",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4894654",
@@ -488,7 +488,7 @@
         "idade": 26,
         "universidade": "Auburn",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4880346",
@@ -804,10 +804,10 @@
       "data_utc": "2026-11-29T18:00Z",
       "em_casa": true,
       "adversario": "NYJ",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 12,
+      "placar_adv": 23,
+      "resultado": "D"
     },
     {
       "id": "401873103",
@@ -895,21 +895,21 @@
       "nome": "Ollie Gordon II",
       "camisa": "0",
       "posicao": "RB",
-      "valor": "138 corridas, 608 jardas, 4 TD"
+      "valor": "154 corridas, 673 jardas, 4 TD"
     },
     {
       "categoria": "Recepção",
-      "nome": "Malik Washington",
-      "camisa": "6",
+      "nome": "Caleb Douglas",
+      "camisa": "7",
       "posicao": "WR",
-      "valor": "39 recepções, 430 jardas, 1 TD"
+      "valor": "27 recepções, 446 jardas, 2 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Jacob Rodriguez",
       "camisa": "10",
       "posicao": "LB",
-      "valor": "93"
+      "valor": "103"
     },
     {
       "categoria": "Sacks",

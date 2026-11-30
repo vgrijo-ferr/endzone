@@ -56,7 +56,7 @@
         "idade": 25,
         "universidade": "Minnesota",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4367995",
@@ -266,7 +266,7 @@
         "idade": 33,
         "universidade": "North Dakota State",
         "experiencia": 11,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4433959",
@@ -298,7 +298,7 @@
         "idade": 30,
         "universidade": "Minnesota",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4431520",
@@ -358,7 +358,7 @@
         "idade": 28,
         "universidade": "Tennessee",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4046537",
@@ -448,7 +448,7 @@
         "idade": 37,
         "universidade": "Notre Dame",
         "experiencia": 14,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "5082397",
@@ -794,10 +794,10 @@
       "data_utc": "2026-11-29T18:00Z",
       "em_casa": true,
       "adversario": "ATL",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 28,
+      "placar_adv": 14,
+      "resultado": "V"
     },
     {
       "id": "401873106",
@@ -885,14 +885,14 @@
       "nome": "Aaron Jones Sr.",
       "camisa": "33",
       "posicao": "RB",
-      "valor": "134 corridas, 551 jardas, 4 TD"
+      "valor": "143 corridas, 591 jardas, 5 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Justin Jefferson",
       "camisa": "18",
       "posicao": "WR",
-      "valor": "47 recepções, 553 jardas, 4 TD"
+      "valor": "55 recepções, 627 jardas, 4 TD"
     },
     {
       "categoria": "Tackles",
@@ -906,14 +906,14 @@
       "nome": "Andrew Van Ginkel",
       "camisa": "43",
       "posicao": "LB",
-      "valor": "8.5"
+      "valor": "10"
     },
     {
       "categoria": "Interceptações",
       "nome": "Byron Murphy Jr.",
       "camisa": "7",
       "posicao": "CB",
-      "valor": "4"
+      "valor": "5"
     }
   ],
   "fonte": "ESPN"

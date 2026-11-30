@@ -66,7 +66,7 @@
         "idade": 25,
         "universidade": "Florida",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4431252",
@@ -156,7 +156,7 @@
         "idade": 28,
         "universidade": "Texas A&M",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4429121",
@@ -266,7 +266,7 @@
         "idade": 27,
         "universidade": "NC State",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "defesa": [
@@ -308,7 +308,7 @@
         "idade": 25,
         "universidade": "Utah",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4870707",
@@ -498,7 +498,7 @@
         "idade": 24,
         "universidade": "Georgia",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4369835",
@@ -508,7 +508,7 @@
         "idade": 27,
         "universidade": "Tennessee",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3117258",
@@ -523,12 +523,12 @@
       {
         "id": "4431426",
         "nome": "Corey Thornton",
-        "camisa": null,
+        "camisa": "47",
         "posicao": "CB",
         "idade": 25,
         "universidade": "Louisville",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4917635",
@@ -590,7 +590,7 @@
         "idade": 30,
         "universidade": "UCF",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       }
     ],
     "lesionados": [
@@ -824,10 +824,10 @@
       "data_utc": "2026-11-29T18:00Z",
       "em_casa": false,
       "adversario": "JAX",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 20,
+      "placar_adv": 37,
+      "resultado": "D"
     },
     {
       "id": "401873102",
@@ -908,35 +908,35 @@
       "nome": "Cam Ward",
       "camisa": "1",
       "posicao": "QB",
-      "valor": "204/317, 1962 jardas, 10 TD, 6 INT"
+      "valor": "231/353, 2215 jardas, 11 TD, 6 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Tony Pollard",
       "camisa": "20",
       "posicao": "RB",
-      "valor": "163 corridas, 738 jardas, 6 TD"
+      "valor": "183 corridas, 813 jardas, 6 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Carnell Tate",
       "camisa": "14",
       "posicao": "WR",
-      "valor": "36 recepções, 471 jardas, 2 TD"
+      "valor": "44 recepções, 612 jardas, 2 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Anthony Hill Jr.",
       "camisa": "53",
       "posicao": "LB",
-      "valor": "88"
+      "valor": "99"
     },
     {
       "categoria": "Sacks",
       "nome": "Jacob Martin",
       "camisa": "57",
       "posicao": "DE",
-      "valor": "7.5"
+      "valor": "8.5"
     }
   ],
   "fonte": "ESPN"

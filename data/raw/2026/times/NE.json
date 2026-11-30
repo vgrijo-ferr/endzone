@@ -26,7 +26,7 @@
         "idade": 24,
         "universidade": "Missouri",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4685298",
@@ -56,7 +56,7 @@
         "idade": 25,
         "universidade": "Texas A&M",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4240391",
@@ -86,7 +86,7 @@
         "idade": 29,
         "universidade": "Toledo",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3046439",
@@ -106,7 +106,7 @@
         "idade": 33,
         "universidade": "North Carolina",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4431431",
@@ -206,7 +206,7 @@
         "idade": 25,
         "universidade": "Oklahoma",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4916597",
@@ -246,7 +246,7 @@
         "idade": 27,
         "universidade": "USC",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4613202",
@@ -278,7 +278,7 @@
         "idade": 27,
         "universidade": "Alabama",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4244310",
@@ -348,7 +348,7 @@
         "idade": 23,
         "universidade": "Florida State",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4686772",
@@ -408,7 +408,7 @@
         "idade": 29,
         "universidade": "Ohio State",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4241720",
@@ -794,10 +794,10 @@
       "data_utc": "2026-11-29T21:05Z",
       "em_casa": false,
       "adversario": "LAC",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 35,
+      "placar_adv": 10,
+      "resultado": "V"
     },
     {
       "id": "401873105",
@@ -885,28 +885,28 @@
       "nome": "Rhamondre Stevenson",
       "camisa": "38",
       "posicao": "RB",
-      "valor": "108 corridas, 403 jardas, 2 TD"
+      "valor": "126 corridas, 512 jardas, 5 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "DeMario Douglas",
       "camisa": "3",
       "posicao": "WR",
-      "valor": "32 recepções, 438 jardas, 4 TD"
+      "valor": "34 recepções, 456 jardas, 4 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Christian Elliss",
       "camisa": "53",
       "posicao": "LB",
-      "valor": "75"
+      "valor": "82"
     },
     {
       "categoria": "Sacks",
       "nome": "Elijah Ponder",
       "camisa": "91",
       "posicao": "LB",
-      "valor": "7.5"
+      "valor": "8.5"
     },
     {
       "categoria": "Interceptações",

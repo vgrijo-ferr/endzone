@@ -16,7 +16,7 @@
         "idade": 25,
         "universidade": "Tennessee",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4373626",
@@ -86,7 +86,7 @@
         "idade": 25,
         "universidade": "Florida",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4360739",
@@ -186,7 +186,7 @@
         "idade": 25,
         "universidade": "NC State",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4239944",
@@ -196,7 +196,7 @@
         "idade": 28,
         "universidade": "Boston College",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4361307",
@@ -308,7 +308,7 @@
         "idade": 31,
         "universidade": "Baylor",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4241987",
@@ -358,7 +358,7 @@
         "idade": 27,
         "universidade": "Tulsa",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4430821",
@@ -478,7 +478,7 @@
         "idade": 23,
         "universidade": "Iowa",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4429071",
@@ -528,7 +528,7 @@
         "idade": 26,
         "universidade": "UAB",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4568506",
@@ -916,10 +916,10 @@
       "data_utc": "2026-11-29T21:25Z",
       "em_casa": true,
       "adversario": "WSH",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 17,
+      "placar_adv": 27,
+      "resultado": "D"
     },
     {
       "id": "401873104",
@@ -988,28 +988,28 @@
       "nome": "Tyler Allgeier",
       "camisa": "22",
       "posicao": "RB",
-      "valor": "101 corridas, 406 jardas, 2 TD"
+      "valor": "122 corridas, 489 jardas, 2 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Trey McBride",
       "camisa": "85",
       "posicao": "TE",
-      "valor": "87 recepções, 689 jardas, 5 TD"
+      "valor": "93 recepções, 756 jardas, 6 TD"
     },
     {
       "categoria": "Tackles",
-      "nome": "Mack Wilson Sr.",
-      "camisa": "1",
-      "posicao": "LB",
-      "valor": "80"
-    },
-    {
-      "categoria": "Sacks",
       "nome": "Budda Baker",
       "camisa": "3",
       "posicao": "S",
-      "valor": "3.5"
+      "valor": "85"
+    },
+    {
+      "categoria": "Sacks",
+      "nome": "Josh Sweat",
+      "camisa": "10",
+      "posicao": "LB",
+      "valor": "4"
     },
     {
       "categoria": "Interceptações",

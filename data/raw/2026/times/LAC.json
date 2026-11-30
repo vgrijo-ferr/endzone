@@ -66,7 +66,7 @@
         "idade": 26,
         "universidade": "TCU",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4595342",
@@ -196,7 +196,7 @@
         "idade": 30,
         "universidade": "Miami",
         "experiencia": 12,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4411189",
@@ -246,7 +246,7 @@
         "idade": 24,
         "universidade": "Boston College",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4685553",
@@ -256,7 +256,7 @@
         "idade": 23,
         "universidade": "Mississippi State",
         "experiencia": 0,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "4429020",
@@ -276,7 +276,7 @@
         "idade": 25,
         "universidade": "Troy",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "defesa": [
@@ -428,7 +428,7 @@
         "idade": 25,
         "universidade": "Miami",
         "experiencia": 0,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "4429018",
@@ -518,7 +518,7 @@
         "idade": 24,
         "universidade": "Maryland",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4374269",
@@ -538,7 +538,7 @@
         "idade": 32,
         "universidade": "Alabama",
         "experiencia": 10,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4431442",
@@ -548,7 +548,7 @@
         "idade": 24,
         "universidade": "USC",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4431467",
@@ -568,7 +568,7 @@
         "idade": 25,
         "universidade": "Villanova",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4360745",
@@ -578,7 +578,7 @@
         "idade": 26,
         "universidade": "Stanford",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       }
     ],
     "especiais": [
@@ -824,10 +824,10 @@
       "data_utc": "2026-11-29T21:05Z",
       "em_casa": true,
       "adversario": "NE",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 10,
+      "placar_adv": 35,
+      "resultado": "D"
     },
     {
       "id": "401873101",
@@ -915,19 +915,19 @@
       "nome": "Omarion Hampton",
       "camisa": "8",
       "posicao": "RB",
-      "valor": "138 corridas, 563 jardas, 4 TD"
+      "valor": "160 corridas, 663 jardas, 5 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Tre' Harris",
       "camisa": "9",
       "posicao": "WR",
-      "valor": "28 recepções, 376 jardas"
+      "valor": "34 recepções, 433 jardas"
     },
     {
       "categoria": "Tackles",
-      "nome": "Daiyan Henley",
-      "camisa": "0",
+      "nome": "Del'Shawn Phillips",
+      "camisa": "53",
       "posicao": "LB",
       "valor": "62"
     },
@@ -943,7 +943,7 @@
       "nome": "Cam Hart",
       "camisa": "20",
       "posicao": "CB",
-      "valor": "2"
+      "valor": "3"
     }
   ],
   "fonte": "ESPN"

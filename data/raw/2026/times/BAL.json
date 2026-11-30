@@ -33,7 +33,7 @@
         "nome": "Rashod Bateman",
         "camisa": "7",
         "posicao": "WR",
-        "idade": 26,
+        "idade": 27,
         "universidade": "Minnesota",
         "experiencia": 6,
         "lesao": null
@@ -226,7 +226,7 @@
         "idade": 22,
         "universidade": "Clemson",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4430876",
@@ -246,7 +246,7 @@
         "idade": 23,
         "universidade": "Indiana",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4035479",
@@ -488,7 +488,7 @@
         "idade": 25,
         "universidade": "Virginia Tech",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4702918",
@@ -498,7 +498,7 @@
         "idade": 23,
         "universidade": "Duke",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4430831",
@@ -846,10 +846,10 @@
       "data_utc": "2026-11-29T18:00Z",
       "em_casa": false,
       "adversario": "HOU",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 23,
+      "placar_adv": 26,
+      "resultado": "D"
     },
     {
       "id": "401873116",
@@ -925,28 +925,28 @@
       "nome": "Derrick Henry",
       "camisa": "22",
       "posicao": "RB",
-      "valor": "198 corridas, 793 jardas, 11 TD"
+      "valor": "218 corridas, 876 jardas, 11 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Zay Flowers",
       "camisa": "4",
       "posicao": "WR",
-      "valor": "57 recepções, 785 jardas, 3 TD"
+      "valor": "62 recepções, 895 jardas, 4 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Roquan Smith",
       "camisa": "0",
       "posicao": "LB",
-      "valor": "91"
+      "valor": "100"
     },
     {
       "categoria": "Sacks",
       "nome": "Mike Green",
       "camisa": "15",
       "posicao": "LB",
-      "valor": "7.5"
+      "valor": "10"
     },
     {
       "categoria": "Interceptações",

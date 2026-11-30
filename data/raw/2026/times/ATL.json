@@ -216,7 +216,7 @@
         "idade": 22,
         "universidade": "Minnesota St Moorhead",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4034961",
@@ -246,7 +246,7 @@
         "idade": 23,
         "universidade": "Texas",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4035020",
@@ -348,7 +348,7 @@
         "idade": 31,
         "universidade": "Southeast Missouri State",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4426412",
@@ -518,7 +518,7 @@
         "idade": 26,
         "universidade": "Oklahoma",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Doubtful"
       },
       {
         "id": "4685597",
@@ -804,10 +804,10 @@
       "data_utc": "2026-11-29T18:00Z",
       "em_casa": false,
       "adversario": "MIN",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 14,
+      "placar_adv": 28,
+      "resultado": "D"
     },
     {
       "id": "401873098",
@@ -888,28 +888,28 @@
       "nome": "Michael Penix Jr.",
       "camisa": "9",
       "posicao": "QB",
-      "valor": "147/242, 1730 jardas, 10 TD, 7 INT"
+      "valor": "161/263, 1905 jardas, 10 TD, 10 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Bijan Robinson",
       "camisa": "7",
       "posicao": "RB",
-      "valor": "185 corridas, 951 jardas, 6 TD"
+      "valor": "212 corridas, 1102 jardas, 7 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Drake London",
       "camisa": "5",
       "posicao": "WR",
-      "valor": "50 recepções, 801 jardas, 1 TD"
+      "valor": "56 recepções, 909 jardas, 1 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Kendal Daniels",
       "camisa": "53",
       "posicao": "LB",
-      "valor": "69"
+      "valor": "75"
     },
     {
       "categoria": "Sacks",

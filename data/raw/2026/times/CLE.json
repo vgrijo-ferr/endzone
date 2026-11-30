@@ -16,7 +16,7 @@
         "idade": 23,
         "universidade": "Florida",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4430949",
@@ -46,7 +46,7 @@
         "idade": 22,
         "universidade": "Washington",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4816090",
@@ -56,7 +56,7 @@
         "idade": 23,
         "universidade": "Alabama",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4870653",
@@ -76,7 +76,7 @@
         "idade": 24,
         "universidade": "Western Kentucky",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "5083076",
@@ -106,7 +106,7 @@
         "idade": 25,
         "universidade": "Oregon",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4431325",
@@ -116,7 +116,7 @@
         "idade": 24,
         "universidade": "Arkansas",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3131498",
@@ -246,7 +246,7 @@
         "idade": 31,
         "universidade": "Clemson",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4362018",
@@ -388,7 +388,7 @@
         "idade": 27,
         "universidade": "Auburn",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "5150249",
@@ -418,7 +418,7 @@
         "idade": 26,
         "universidade": "James Madison",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "5085888",
@@ -784,10 +784,10 @@
       "data_utc": "2026-11-30T01:20Z",
       "em_casa": true,
       "adversario": "LV",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 13,
+      "placar_adv": 16,
+      "resultado": "D"
     },
     {
       "id": "401873097",
@@ -868,35 +868,35 @@
       "nome": "Deshaun Watson",
       "camisa": "4",
       "posicao": "QB",
-      "valor": "188/289, 2118 jardas, 7 TD, 4 INT"
+      "valor": "212/326, 2388 jardas, 8 TD, 4 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Quinshon Judkins",
       "camisa": "10",
       "posicao": "RB",
-      "valor": "126 corridas, 423 jardas, 4 TD"
+      "valor": "138 corridas, 465 jardas, 4 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Harold Fannin Jr.",
       "camisa": "44",
       "posicao": "TE",
-      "valor": "44 recepções, 544 jardas, 4 TD"
+      "valor": "50 recepções, 596 jardas, 4 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Carson Schwesinger",
       "camisa": "49",
       "posicao": "LB",
-      "valor": "102"
+      "valor": "116"
     },
     {
       "categoria": "Sacks",
-      "nome": "Isaiah McGuire",
-      "camisa": "57",
-      "posicao": "DE",
-      "valor": "4"
+      "nome": "Maliek Collins",
+      "camisa": "96",
+      "posicao": "DT",
+      "valor": "5.5"
     },
     {
       "categoria": "Interceptações",
