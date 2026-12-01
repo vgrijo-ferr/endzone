@@ -226,7 +226,7 @@
         "idade": 22,
         "universidade": "Clemson",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4430876",
@@ -246,7 +246,7 @@
         "idade": 23,
         "universidade": "Indiana",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4035479",
@@ -488,7 +488,7 @@
         "idade": 25,
         "universidade": "Virginia Tech",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4702918",
@@ -498,7 +498,7 @@
         "idade": 23,
         "universidade": "Duke",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4430831",

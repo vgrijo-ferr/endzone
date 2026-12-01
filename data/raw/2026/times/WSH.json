@@ -103,7 +103,7 @@
         "nome": "Stefon Diggs",
         "camisa": "3",
         "posicao": "WR",
-        "idade": 32,
+        "idade": 33,
         "universidade": "Maryland",
         "experiencia": 12,
         "lesao": null
@@ -136,7 +136,7 @@
         "idade": 24,
         "universidade": "UTSA",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3930066",
@@ -156,7 +156,7 @@
         "idade": 23,
         "universidade": "Rutgers",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4602667",
@@ -236,7 +236,7 @@
         "idade": 25,
         "universidade": "Utah",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4697815",
@@ -256,7 +256,7 @@
         "idade": 22,
         "universidade": "Clemson",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Doubtful"
       },
       {
         "id": "3042702",
@@ -308,7 +308,7 @@
         "idade": 25,
         "universidade": "UCF",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4363097",

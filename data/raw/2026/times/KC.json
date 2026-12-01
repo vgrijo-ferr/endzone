@@ -76,7 +76,7 @@
         "idade": 27,
         "universidade": "North Carolina",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4362887",
@@ -176,16 +176,6 @@
         "idade": 24,
         "universidade": "LSU",
         "experiencia": 0,
-        "lesao": "Out"
-      },
-      {
-        "id": "4682626",
-        "nome": "Pete Nygra",
-        "camisa": "50",
-        "posicao": "C",
-        "idade": 24,
-        "universidade": "Louisville",
-        "experiencia": 0,
         "lesao": null
       },
       {
@@ -206,7 +196,7 @@
         "idade": 23,
         "universidade": "Ole Miss",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4428331",
@@ -256,16 +246,6 @@
         "idade": 26,
         "universidade": "Michigan State",
         "experiencia": 5,
-        "lesao": "Out"
-      },
-      {
-        "id": "3118892",
-        "nome": "Justin Watson",
-        "camisa": "84",
-        "posicao": "WR",
-        "idade": 30,
-        "universidade": "Pennsylvania",
-        "experiencia": 9,
         "lesao": null
       },
       {
@@ -398,7 +378,7 @@
         "idade": 26,
         "universidade": "Auburn",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4685232",
@@ -478,7 +458,7 @@
         "idade": 24,
         "universidade": "Southern Arkansas",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "5081927",
@@ -667,7 +647,7 @@
       {
         "id": "4430723",
         "nome": "Jared Wiley",
-        "camisa": "12",
+        "camisa": "89",
         "posicao": "TE",
         "idade": 26,
         "universidade": "TCU",

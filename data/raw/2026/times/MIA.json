@@ -106,7 +106,7 @@
         "idade": 26,
         "universidade": "UConn",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4685116",
@@ -136,7 +136,7 @@
         "idade": 22,
         "universidade": "NC State",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4880236",
@@ -246,7 +246,7 @@
         "idade": 26,
         "universidade": "Penn State",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4569603",
@@ -256,7 +256,7 @@
         "idade": 25,
         "universidade": "Virginia",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4248425",
@@ -488,7 +488,7 @@
         "idade": 26,
         "universidade": "Auburn",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4880346",

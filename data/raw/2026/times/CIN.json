@@ -146,7 +146,7 @@
         "idade": 24,
         "universidade": "Michigan",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4368003",
@@ -206,7 +206,7 @@
         "idade": 22,
         "universidade": "Duke",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3116389",
@@ -455,7 +455,7 @@
         "nome": "Boye Mafe",
         "camisa": "53",
         "posicao": "DE",
-        "idade": 27,
+        "idade": 28,
         "universidade": "Minnesota",
         "experiencia": 5,
         "lesao": null
@@ -488,7 +488,7 @@
         "idade": 23,
         "universidade": "Navy",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4240612",

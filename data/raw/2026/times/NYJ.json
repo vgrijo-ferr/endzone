@@ -286,7 +286,7 @@
         "idade": 28,
         "universidade": "Virginia",
         "experiencia": 5,
-        "lesao": "Out"
+        "lesao": null
       }
     ],
     "defesa": [
@@ -328,7 +328,7 @@
         "idade": 25,
         "universidade": "Louisville",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "14958",
@@ -398,7 +398,7 @@
         "idade": 24,
         "universidade": "William & Mary",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4700136",
@@ -538,7 +538,7 @@
         "idade": 23,
         "universidade": "Kentucky",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4570470",

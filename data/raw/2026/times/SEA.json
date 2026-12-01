@@ -166,7 +166,7 @@
         "idade": 26,
         "universidade": "UConn",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4432734",
@@ -176,7 +176,7 @@
         "idade": 23,
         "universidade": "Alabama",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3129308",
@@ -276,7 +276,7 @@
         "idade": 27,
         "universidade": "Fort Valley State",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4693346",

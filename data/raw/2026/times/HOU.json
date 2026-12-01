@@ -96,7 +96,7 @@
         "idade": 23,
         "universidade": "Notre Dame",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4432708",
@@ -296,7 +296,7 @@
         "idade": 25,
         "universidade": "Louisiana",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       }
     ],
     "defesa": [

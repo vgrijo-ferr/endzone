@@ -46,7 +46,7 @@
         "idade": 22,
         "universidade": "Ohio State",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3917660",
@@ -226,7 +226,7 @@
         "idade": 27,
         "universidade": "Louisville",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4367775",
@@ -296,7 +296,7 @@
         "idade": 27,
         "universidade": "BYU",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4433938",
@@ -498,7 +498,7 @@
         "idade": 33,
         "universidade": "Fort Hays",
         "experiencia": 9,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4361194",

@@ -66,7 +66,7 @@
         "idade": 25,
         "universidade": "Florida",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4431252",
@@ -291,6 +291,16 @@
         "lesao": null
       },
       {
+        "id": "4426698",
+        "nome": "Tatum Bethune",
+        "camisa": null,
+        "posicao": "LB",
+        "idade": 25,
+        "universidade": "Florida State",
+        "experiencia": null,
+        "lesao": null
+      },
+      {
         "id": "4035663",
         "nome": "Terrell Burgess",
         "camisa": "38",
@@ -298,16 +308,6 @@
         "idade": 28,
         "universidade": "Utah",
         "experiencia": 6,
-        "lesao": "Out"
-      },
-      {
-        "id": "4567403",
-        "nome": "Mohamoud Diabate",
-        "camisa": "44",
-        "posicao": "LB",
-        "idade": 25,
-        "universidade": "Utah",
-        "experiencia": 4,
         "lesao": "Out"
       },
       {
@@ -498,7 +498,7 @@
         "idade": 24,
         "universidade": "Georgia",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4369835",
@@ -528,7 +528,7 @@
         "idade": 25,
         "universidade": "Louisville",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4917635",
@@ -581,16 +581,6 @@
         "universidade": "Virginia Tech",
         "experiencia": 8,
         "lesao": null
-      },
-      {
-        "id": "3128444",
-        "nome": "Matthew Wright",
-        "camisa": null,
-        "posicao": "PK",
-        "idade": 30,
-        "universidade": "UCF",
-        "experiencia": 4,
-        "lesao": "Out"
       }
     ],
     "lesionados": [

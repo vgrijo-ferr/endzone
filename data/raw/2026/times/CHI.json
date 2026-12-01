@@ -59,16 +59,6 @@
         "lesao": null
       },
       {
-        "id": "5065495",
-        "nome": "Kaden Davis",
-        "camisa": "81",
-        "posicao": "WR",
-        "idade": 28,
-        "universidade": "Northwest Missouri State",
-        "experiencia": 1,
-        "lesao": null
-      },
-      {
         "id": "3930040",
         "nome": "Jonah Jackson",
         "camisa": "73",
@@ -106,7 +96,7 @@
         "idade": 38,
         "universidade": "Houston",
         "experiencia": 14,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4723086",
@@ -116,7 +106,7 @@
         "idade": 22,
         "universidade": "Michigan",
         "experiencia": 2,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "4360319",
@@ -126,7 +116,7 @@
         "idade": 27,
         "universidade": "Clemson",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4608686",
@@ -398,7 +388,7 @@
         "idade": 23,
         "universidade": "Wake Forest",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4259181",
@@ -523,12 +513,12 @@
       {
         "id": "3122797",
         "nome": "Isaac Yiadom",
-        "camisa": null,
+        "camisa": "16",
         "posicao": "CB",
         "idade": 30,
         "universidade": "Boston College",
         "experiencia": 9,
-        "lesao": "Out"
+        "lesao": null
       }
     ],
     "especiais": [
@@ -677,7 +667,7 @@
       {
         "id": "4241611",
         "nome": "Nephi Sewell",
-        "camisa": "45",
+        "camisa": "46",
         "posicao": "LB",
         "idade": 27,
         "universidade": "Utah",

@@ -56,7 +56,7 @@
         "idade": 25,
         "universidade": "Minnesota",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4367995",
@@ -159,16 +159,6 @@
         "lesao": null
       },
       {
-        "id": "3886598",
-        "nome": "Jauan Jennings",
-        "camisa": "14",
-        "posicao": "WR",
-        "idade": 29,
-        "universidade": "Tennessee",
-        "experiencia": 6,
-        "lesao": null
-      },
-      {
         "id": "4360637",
         "nome": "Jeshaun Jones",
         "camisa": "82",
@@ -266,7 +256,17 @@
         "idade": 33,
         "universidade": "North Dakota State",
         "experiencia": 11,
-        "lesao": "Out"
+        "lesao": null
+      },
+      {
+        "id": "4241983",
+        "nome": "Cody White",
+        "camisa": null,
+        "posicao": "WR",
+        "idade": 28,
+        "universidade": "Michigan State",
+        "experiencia": null,
+        "lesao": null
       },
       {
         "id": "4433959",
@@ -358,7 +358,7 @@
         "idade": 28,
         "universidade": "Tennessee",
         "experiencia": 5,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4046537",

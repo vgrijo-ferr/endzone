@@ -26,7 +26,7 @@
         "idade": 27,
         "universidade": "Louisville",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4873706",
@@ -56,16 +56,6 @@
         "idade": 24,
         "universidade": "Kentucky",
         "experiencia": 0,
-        "lesao": "Out"
-      },
-      {
-        "id": "4429466",
-        "nome": "Drake Dabney",
-        "camisa": "49",
-        "posicao": "TE",
-        "idade": 24,
-        "universidade": "TCU",
-        "experiencia": 1,
         "lesao": null
       },
       {
@@ -106,7 +96,7 @@
         "idade": 27,
         "universidade": "South Florida",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4819231",

@@ -9,16 +9,6 @@
   "elenco": {
     "ataque": [
       {
-        "id": "4429202",
-        "nome": "Israel Abanikanda",
-        "camisa": "37",
-        "posicao": "RB",
-        "idade": 24,
-        "universidade": "Pittsburgh",
-        "experiencia": 3,
-        "lesao": null
-      },
-      {
         "id": "4685120",
         "nome": "T.J. Bass",
         "camisa": "66",
@@ -26,7 +16,7 @@
         "idade": 27,
         "universidade": "Oregon",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Doubtful"
       },
       {
         "id": "4426663",
@@ -96,16 +86,6 @@
         "idade": 26,
         "universidade": "North Carolina",
         "experiencia": 5,
-        "lesao": null
-      },
-      {
-        "id": "4685409",
-        "nome": "Jordan Hudson",
-        "camisa": "18",
-        "posicao": "WR",
-        "idade": 23,
-        "universidade": "SMU",
-        "experiencia": 0,
         "lesao": null
       },
       {
@@ -268,7 +248,7 @@
         "idade": 22,
         "universidade": "Michigan",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4429249",
@@ -298,7 +278,7 @@
         "idade": 33,
         "universidade": "Florida",
         "experiencia": 11,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4595352",
@@ -401,16 +381,6 @@
         "lesao": null
       },
       {
-        "id": "4360307",
-        "nome": "Derion Kendrick",
-        "camisa": "15",
-        "posicao": "CB",
-        "idade": 26,
-        "universidade": "Georgia",
-        "experiencia": 5,
-        "lesao": null
-      },
-      {
         "id": "4427816",
         "nome": "Marist Liufau",
         "camisa": "35",
@@ -488,16 +458,6 @@
         "idade": 25,
         "universidade": "East Carolina",
         "experiencia": 2,
-        "lesao": null
-      },
-      {
-        "id": "4044448",
-        "nome": "Curtis Robinson",
-        "camisa": "42",
-        "posicao": "LB",
-        "idade": 28,
-        "universidade": "Stanford",
-        "experiencia": 5,
         "lesao": null
       },
       {

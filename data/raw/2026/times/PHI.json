@@ -56,7 +56,7 @@
         "idade": 27,
         "universidade": "SMU",
         "experiencia": 5,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4715355",
@@ -71,12 +71,12 @@
       {
         "id": "4696203",
         "nome": "Ajani Cornelius",
-        "camisa": "65",
+        "camisa": "74",
         "posicao": "OT",
         "idade": 24,
         "universidade": "Oregon",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3926231",
@@ -179,16 +179,6 @@
         "lesao": null
       },
       {
-        "id": "4241555",
-        "nome": "Elijah Mitchell",
-        "camisa": "38",
-        "posicao": "RB",
-        "idade": 28,
-        "universidade": "Louisiana",
-        "experiencia": 6,
-        "lesao": null
-      },
-      {
         "id": "4372414",
         "nome": "Elijah Moore",
         "camisa": "19",
@@ -236,17 +226,7 @@
         "idade": 24,
         "universidade": "North Dakota State",
         "experiencia": 0,
-        "lesao": "Out"
-      },
-      {
-        "id": "4360238",
-        "nome": "Dameon Pierce",
-        "camisa": "39",
-        "posicao": "RB",
-        "idade": 26,
-        "universidade": "Florida",
-        "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4431545",
@@ -352,13 +332,13 @@
       },
       {
         "id": "4240585",
-        "nome": "AJ Epenesa",
+        "nome": "A.J. Epenesa",
         "camisa": "57",
         "posicao": "DE",
         "idade": 28,
         "universidade": "Iowa",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3139368",
@@ -401,16 +381,6 @@
         "lesao": null
       },
       {
-        "id": "5165139",
-        "nome": "Keyshawn James-Newby",
-        "camisa": "50",
-        "posicao": "LB",
-        "idade": 24,
-        "universidade": "New Mexico",
-        "experiencia": 0,
-        "lesao": null
-      },
-      {
         "id": "2971027",
         "nome": "Jonathan Jones",
         "camisa": "31",
@@ -425,7 +395,7 @@
         "nome": "Mac McWilliams",
         "camisa": "22",
         "posicao": "CB",
-        "idade": 24,
+        "idade": 25,
         "universidade": "UCF",
         "experiencia": 2,
         "lesao": null
@@ -478,16 +448,6 @@
         "idade": 25,
         "universidade": "Texas",
         "experiencia": 4,
-        "lesao": null
-      },
-      {
-        "id": "4567535",
-        "nome": "Anfernee Orji",
-        "camisa": "45",
-        "posicao": "LB",
-        "idade": 26,
-        "universidade": "Vanderbilt",
-        "experiencia": null,
         "lesao": null
       },
       {

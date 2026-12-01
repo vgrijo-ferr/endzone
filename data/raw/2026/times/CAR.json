@@ -29,16 +29,6 @@
         "lesao": null
       },
       {
-        "id": "4239934",
-        "nome": "AJ Dillon",
-        "camisa": "28",
-        "posicao": "RB",
-        "idade": 28,
-        "universidade": "Boston College",
-        "experiencia": 7,
-        "lesao": null
-      },
-      {
         "id": "4685350",
         "nome": "Trevor Etienne",
         "camisa": "23",
@@ -86,7 +76,7 @@
         "idade": 28,
         "universidade": "Arkansas",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4870694",
@@ -106,7 +96,7 @@
         "idade": 23,
         "universidade": "Kansas State",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4241416",
@@ -136,7 +126,7 @@
         "idade": 25,
         "universidade": "Georgia Tech",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4430034",
@@ -328,7 +318,7 @@
         "idade": 25,
         "universidade": "Illinois",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3917016",
@@ -371,6 +361,16 @@
         "lesao": null
       },
       {
+        "id": "4714157",
+        "nome": "Thomas Incoom",
+        "camisa": "48",
+        "posicao": "LB",
+        "idade": 27,
+        "universidade": "Central Michigan",
+        "experiencia": 4,
+        "lesao": null
+      },
+      {
         "id": "3917853",
         "nome": "Mike Jackson",
         "camisa": "2",
@@ -398,7 +398,7 @@
         "idade": 23,
         "universidade": "Miami (OH)",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "5151083",
@@ -548,7 +548,7 @@
         "idade": 27,
         "universidade": "Florida",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Out"
       }
     ],
     "especiais": [
@@ -642,16 +642,6 @@
         "idade": 27,
         "universidade": "South Carolina",
         "experiencia": 6,
-        "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4714157",
-        "nome": "Thomas Incoom",
-        "camisa": "48",
-        "posicao": "LB",
-        "idade": 27,
-        "universidade": "Central Michigan",
-        "experiencia": 4,
         "lesao": "Injured Reserve"
       },
       {
@@ -824,10 +814,10 @@
       "data_utc": "2026-12-01T01:15Z",
       "em_casa": false,
       "adversario": "TB",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 38,
+      "placar_adv": 20,
+      "resultado": "V"
     },
     {
       "id": "401873106",
@@ -908,35 +898,35 @@
       "nome": "Bryce Young",
       "camisa": "9",
       "posicao": "QB",
-      "valor": "225/368, 2651 jardas, 18 TD, 7 INT"
+      "valor": "247/397, 2955 jardas, 20 TD, 7 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Chuba Hubbard",
       "camisa": "30",
       "posicao": "RB",
-      "valor": "188 corridas, 831 jardas, 9 TD"
+      "valor": "213 corridas, 1029 jardas, 12 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Tetairoa McMillan",
       "camisa": "4",
       "posicao": "WR",
-      "valor": "55 recepções, 731 jardas, 4 TD"
+      "valor": "61 recepções, 808 jardas, 4 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Devin Lloyd",
       "camisa": "55",
       "posicao": "LB",
-      "valor": "67"
+      "valor": "73"
     },
     {
       "categoria": "Sacks",
       "nome": "Princely Umanmielen",
       "camisa": "3",
       "posicao": "LB",
-      "valor": "4.5"
+      "valor": "5.5"
     },
     {
       "categoria": "Interceptações",

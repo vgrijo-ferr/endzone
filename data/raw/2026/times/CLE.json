@@ -23,7 +23,7 @@
         "nome": "Austin Blaske",
         "camisa": null,
         "posicao": "OT",
-        "idade": 24,
+        "idade": 25,
         "universidade": "North Carolina",
         "experiencia": 0,
         "lesao": null
@@ -56,7 +56,7 @@
         "idade": 23,
         "universidade": "Alabama",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4870653",
@@ -106,7 +106,7 @@
         "idade": 25,
         "universidade": "Oregon",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4431325",
@@ -116,7 +116,7 @@
         "idade": 24,
         "universidade": "Arkansas",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3131498",
@@ -246,7 +246,7 @@
         "idade": 31,
         "universidade": "Clemson",
         "experiencia": 10,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4362018",
@@ -388,7 +388,7 @@
         "idade": 27,
         "universidade": "Auburn",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "5150249",
@@ -418,7 +418,7 @@
         "idade": 26,
         "universidade": "James Madison",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "5085888",

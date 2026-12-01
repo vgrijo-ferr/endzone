@@ -66,7 +66,7 @@
         "idade": 23,
         "universidade": "Kansas",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "16737",
@@ -186,7 +186,7 @@
         "idade": 26,
         "universidade": "Kansas",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": "Doubtful"
       },
       {
         "id": "4361741",
@@ -388,7 +388,7 @@
         "idade": 28,
         "universidade": "Notre Dame",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4242488",
@@ -448,7 +448,7 @@
         "idade": 23,
         "universidade": "Washington",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4693337",

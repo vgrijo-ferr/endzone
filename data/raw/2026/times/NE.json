@@ -26,7 +26,7 @@
         "idade": 24,
         "universidade": "Missouri",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4685298",
@@ -56,7 +56,7 @@
         "idade": 25,
         "universidade": "Texas A&M",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4240391",
@@ -348,7 +348,7 @@
         "idade": 23,
         "universidade": "Florida State",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4686772",

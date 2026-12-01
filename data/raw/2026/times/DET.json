@@ -179,16 +179,6 @@
         "lesao": null
       },
       {
-        "id": "4432545",
-        "nome": "Jabari Small",
-        "camisa": "26",
-        "posicao": "RB",
-        "idade": 25,
-        "universidade": "Tennessee",
-        "experiencia": 1,
-        "lesao": null
-      },
-      {
         "id": "4374302",
         "nome": "Amon-Ra St. Brown",
         "camisa": "14",
@@ -248,7 +238,7 @@
         "idade": 21,
         "universidade": "Arizona State",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4036507",
@@ -441,16 +431,6 @@
         "lesao": null
       },
       {
-        "id": "4567219",
-        "nome": "Owen Pappoe",
-        "camisa": "51",
-        "posicao": "LB",
-        "idade": 26,
-        "universidade": "Auburn",
-        "experiencia": 4,
-        "lesao": null
-      },
-      {
         "id": "4566092",
         "nome": "Ennis Rakestraw Jr.",
         "camisa": "2",
@@ -498,7 +478,17 @@
         "idade": 26,
         "universidade": "Mississippi State",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
+      },
+      {
+        "id": "4035434",
+        "nome": "Devin White",
+        "camisa": "45",
+        "posicao": "LB",
+        "idade": 28,
+        "universidade": "LSU",
+        "experiencia": 8,
+        "lesao": "Questionable"
       },
       {
         "id": "5143915",
@@ -712,16 +702,6 @@
         "idade": 27,
         "universidade": "Houston",
         "experiencia": 6,
-        "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4035434",
-        "nome": "Devin White",
-        "camisa": "45",
-        "posicao": "LB",
-        "idade": 28,
-        "universidade": "LSU",
-        "experiencia": 8,
         "lesao": "Injured Reserve"
       }
     ]

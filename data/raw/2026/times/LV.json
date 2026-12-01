@@ -233,10 +233,10 @@
         "nome": "Dont'e Thornton Jr.",
         "camisa": "10",
         "posicao": "WR",
-        "idade": 23,
+        "idade": 24,
         "universidade": "Tennessee",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4428718",
@@ -388,7 +388,7 @@
         "idade": 23,
         "universidade": "Arizona",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4243916",

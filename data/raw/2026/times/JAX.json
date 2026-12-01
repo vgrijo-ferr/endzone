@@ -136,7 +136,7 @@
         "idade": 27,
         "universidade": "Stanford",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "3916433",
@@ -338,7 +338,7 @@
         "idade": 31,
         "universidade": "UCLA",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4334300",
@@ -378,7 +378,7 @@
         "idade": 23,
         "universidade": "Maryland",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4429168",
@@ -398,7 +398,7 @@
         "idade": 25,
         "universidade": "Florida State",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4047655",
@@ -498,7 +498,7 @@
         "idade": 23,
         "universidade": "Texas A&M",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4877475",
@@ -518,7 +518,7 @@
         "idade": 24,
         "universidade": "Minnesota",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3124587",

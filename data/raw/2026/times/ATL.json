@@ -109,6 +109,16 @@
         "lesao": null
       },
       {
+        "id": "3917792",
+        "nome": "Daniel Jones",
+        "camisa": null,
+        "posicao": "QB",
+        "idade": 29,
+        "universidade": "Duke",
+        "experiencia": 8,
+        "lesao": null
+      },
+      {
         "id": "2973637",
         "nome": "Corey Levin",
         "camisa": "62",
@@ -216,7 +226,7 @@
         "idade": 22,
         "universidade": "Minnesota St Moorhead",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4034961",
@@ -246,7 +256,7 @@
         "idade": 23,
         "universidade": "Texas",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4035020",
@@ -511,16 +521,6 @@
         "lesao": null
       },
       {
-        "id": "4360287",
-        "nome": "Delarrin Turner-Yell",
-        "camisa": "32",
-        "posicao": "S",
-        "idade": 26,
-        "universidade": "Oklahoma",
-        "experiencia": 4,
-        "lesao": "Doubtful"
-      },
-      {
         "id": "4685597",
         "nome": "Jalon Walker",
         "camisa": "11",
@@ -673,6 +673,16 @@
         "universidade": "Washington",
         "experiencia": 0,
         "lesao": "Out"
+      },
+      {
+        "id": "4360287",
+        "nome": "Delarrin Turner-Yell",
+        "camisa": "32",
+        "posicao": "S",
+        "idade": 26,
+        "universidade": "Oklahoma",
+        "experiencia": 4,
+        "lesao": "Injured Reserve"
       }
     ]
   },

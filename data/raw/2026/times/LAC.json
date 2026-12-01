@@ -179,6 +179,16 @@
         "lesao": null
       },
       {
+        "id": "4722893",
+        "nome": "Jaleel McLaughlin",
+        "camisa": null,
+        "posicao": "RB",
+        "idade": 26,
+        "universidade": "Youngstown State",
+        "experiencia": null,
+        "lesao": null
+      },
+      {
         "id": "4596334",
         "nome": "Keaton Mitchell",
         "camisa": "34",
@@ -276,7 +286,7 @@
         "idade": 25,
         "universidade": "Troy",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": "Doubtful"
       }
     ],
     "defesa": [

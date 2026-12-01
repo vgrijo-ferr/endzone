@@ -16,7 +16,7 @@
         "idade": 25,
         "universidade": "Tennessee",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4373626",
@@ -86,7 +86,7 @@
         "idade": 25,
         "universidade": "Florida",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4360739",
@@ -186,7 +186,7 @@
         "idade": 25,
         "universidade": "NC State",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Doubtful"
       },
       {
         "id": "4239944",
@@ -256,7 +256,7 @@
         "idade": 23,
         "universidade": "Ole Miss",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3059839",
@@ -308,7 +308,7 @@
         "idade": 31,
         "universidade": "Baylor",
         "experiencia": 10,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4241987",
@@ -488,7 +488,7 @@
         "idade": 24,
         "universidade": "Ohio State",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4362225",
@@ -528,7 +528,7 @@
         "idade": 26,
         "universidade": "UAB",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4568506",

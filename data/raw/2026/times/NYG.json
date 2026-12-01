@@ -26,7 +26,7 @@
         "idade": 23,
         "universidade": "Illinois",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4691889",
@@ -106,7 +106,7 @@
         "idade": 25,
         "universidade": "Penn State",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4361050",
@@ -216,7 +216,7 @@
         "idade": 27,
         "universidade": "Oklahoma State",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4040761",
@@ -478,7 +478,7 @@
         "idade": 27,
         "universidade": "Pittsburgh",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "2977670",
@@ -692,7 +692,7 @@
         "idade": 21,
         "universidade": "Miami",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4361266",
