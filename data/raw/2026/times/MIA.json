@@ -249,16 +249,6 @@
         "lesao": null
       },
       {
-        "id": "4569603",
-        "nome": "Malik Washington",
-        "camisa": "6",
-        "posicao": "WR",
-        "idade": 25,
-        "universidade": "Virginia",
-        "experiencia": 3,
-        "lesao": "Out"
-      },
-      {
         "id": "4248425",
         "nome": "Carlos Washington Jr.",
         "camisa": "26",
@@ -276,7 +266,7 @@
         "idade": 26,
         "universidade": "Pittsburgh",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4682745",
@@ -328,7 +318,7 @@
         "idade": 26,
         "universidade": "Kansas State",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4043130",
@@ -389,16 +379,6 @@
         "universidade": "Michigan",
         "experiencia": 2,
         "lesao": null
-      },
-      {
-        "id": "3859006",
-        "nome": "Ronnie Harrison Jr.",
-        "camisa": "56",
-        "posicao": "LB",
-        "idade": 29,
-        "universidade": "Alabama",
-        "experiencia": 9,
-        "lesao": "Questionable"
       },
       {
         "id": "4259547",
@@ -590,7 +570,7 @@
         "idade": 32,
         "universidade": "Clemson",
         "experiencia": 12,
-        "lesao": "Out"
+        "lesao": "Questionable"
       }
     ],
     "lesionados": [
@@ -612,6 +592,16 @@
         "idade": 23,
         "universidade": "Georgia Tech",
         "experiencia": 2,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "3859006",
+        "nome": "Ronnie Harrison Jr.",
+        "camisa": "56",
+        "posicao": "LB",
+        "idade": 29,
+        "universidade": "Alabama",
+        "experiencia": 9,
         "lesao": "Injured Reserve"
       },
       {
@@ -661,6 +651,16 @@
         "posicao": "TE",
         "idade": 26,
         "universidade": "Nevada",
+        "experiencia": 3,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4569603",
+        "nome": "Malik Washington",
+        "camisa": "6",
+        "posicao": "WR",
+        "idade": 25,
+        "universidade": "Virginia",
         "experiencia": 3,
         "lesao": "Injured Reserve"
       },

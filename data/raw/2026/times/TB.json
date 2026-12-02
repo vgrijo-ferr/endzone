@@ -156,7 +156,7 @@
         "idade": 26,
         "universidade": "Michigan",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4034779",
@@ -206,7 +206,7 @@
         "idade": 23,
         "universidade": "Notre Dame",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4890373",
@@ -236,7 +236,7 @@
         "idade": 31,
         "universidade": "North Dakota State",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4430871",
@@ -298,7 +298,7 @@
         "idade": 24,
         "universidade": "Clemson",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4429511",
@@ -308,7 +308,7 @@
         "idade": 26,
         "universidade": "Pittsburgh",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4686334",
@@ -538,7 +538,7 @@
         "idade": 28,
         "universidade": "Minnesota",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": "Questionable"
       }
     ],
     "especiais": [
@@ -582,16 +582,6 @@
         "idade": 27,
         "universidade": "Kansas State",
         "experiencia": 4,
-        "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4427677",
-        "nome": "Mohamed Kamara",
-        "camisa": "59",
-        "posicao": "LB",
-        "idade": 27,
-        "universidade": "Colorado State",
-        "experiencia": 2,
         "lesao": "Injured Reserve"
       },
       {

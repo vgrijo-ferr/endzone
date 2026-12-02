@@ -39,16 +39,6 @@
         "lesao": "Injured Reserve"
       },
       {
-        "id": "4685279",
-        "nome": "Jaydon Blue",
-        "camisa": "30",
-        "posicao": "RB",
-        "idade": 22,
-        "universidade": "Texas",
-        "experiencia": 2,
-        "lesao": null
-      },
-      {
         "id": "4241374",
         "nome": "Grant Calcaterra",
         "camisa": "81",
@@ -170,7 +160,7 @@
       },
       {
         "id": "4360698",
-        "nome": "Joe Milton",
+        "nome": "Joe Milton III",
         "camisa": "14",
         "posicao": "QB",
         "idade": 26,
@@ -328,7 +318,7 @@
         "idade": 27,
         "universidade": "Penn State",
         "experiencia": 5,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4240585",
@@ -388,7 +378,7 @@
         "idade": 33,
         "universidade": "Auburn",
         "experiencia": 11,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4689651",

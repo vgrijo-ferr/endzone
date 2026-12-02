@@ -36,7 +36,7 @@
         "idade": 22,
         "universidade": "Alabama",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4808759",
@@ -56,7 +56,7 @@
         "idade": 27,
         "universidade": "Wisconsin",
         "experiencia": 5,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "5083754",
@@ -136,7 +136,7 @@
         "idade": 25,
         "universidade": "Ole Miss",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4361988",
@@ -398,16 +398,16 @@
         "idade": 29,
         "universidade": "Texas",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
-        "id": "13976",
-        "nome": "Von Miller",
-        "camisa": "40",
-        "posicao": "LB",
-        "idade": 37,
-        "universidade": "Texas A&M",
-        "experiencia": 16,
+        "id": "4702577",
+        "nome": "Devin Moore",
+        "camisa": "29",
+        "posicao": "CB",
+        "idade": 23,
+        "universidade": "Florida",
+        "experiencia": 0,
         "lesao": null
       },
       {
@@ -468,16 +468,6 @@
         "idade": 27,
         "universidade": "Michigan State",
         "experiencia": 3,
-        "lesao": null
-      },
-      {
-        "id": "4360590",
-        "nome": "Juanyeh Thomas",
-        "camisa": "43",
-        "posicao": "S",
-        "idade": 26,
-        "universidade": "Georgia Tech",
-        "experiencia": 4,
         "lesao": null
       },
       {
@@ -611,16 +601,6 @@
         "posicao": "LB",
         "idade": 23,
         "universidade": "UCF",
-        "experiencia": 0,
-        "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4702577",
-        "nome": "Devin Moore",
-        "camisa": "29",
-        "posicao": "CB",
-        "idade": 23,
-        "universidade": "Florida",
         "experiencia": 0,
         "lesao": "Injured Reserve"
       }

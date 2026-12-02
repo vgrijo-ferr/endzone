@@ -36,7 +36,7 @@
         "idade": 24,
         "universidade": "LSU",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "3128412",
@@ -136,7 +136,7 @@
         "idade": 26,
         "universidade": "Miami",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4429939",
@@ -236,7 +236,7 @@
         "idade": 23,
         "universidade": "Georgia Tech",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "3117256",
@@ -388,17 +388,7 @@
         "idade": 32,
         "universidade": "LSU",
         "experiencia": 12,
-        "lesao": "Out"
-      },
-      {
-        "id": "4240059",
-        "nome": "Ja'Marcus Ingram",
-        "camisa": "20",
-        "posicao": "CB",
-        "idade": 29,
-        "universidade": "Buffalo",
-        "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4051069",
@@ -629,7 +619,7 @@
         "nome": "Solomon Byrd",
         "camisa": "50",
         "posicao": "DE",
-        "idade": 26,
+        "idade": 27,
         "universidade": "USC",
         "experiencia": 1,
         "lesao": "Injured Reserve"

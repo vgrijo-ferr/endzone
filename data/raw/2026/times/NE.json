@@ -206,7 +206,7 @@
         "idade": 25,
         "universidade": "Oklahoma",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4916597",
@@ -318,7 +318,7 @@
         "idade": 29,
         "universidade": "Auburn",
         "experiencia": 8,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4240042",
@@ -619,7 +619,7 @@
         "nome": "Khalil Jacobs",
         "camisa": "59",
         "posicao": "LB",
-        "idade": 22,
+        "idade": 23,
         "universidade": "Missouri",
         "experiencia": 0,
         "lesao": "Injured Reserve"

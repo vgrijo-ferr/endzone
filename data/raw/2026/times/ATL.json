@@ -16,7 +16,7 @@
         "idade": 26,
         "universidade": "Syracuse",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4369886",
@@ -36,7 +36,7 @@
         "idade": 22,
         "universidade": "Georgia",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4431210",
@@ -76,7 +76,7 @@
         "idade": 26,
         "universidade": "Penn State",
         "experiencia": 5,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4035886",
@@ -106,16 +106,6 @@
         "idade": 32,
         "universidade": "Stanford",
         "experiencia": 11,
-        "lesao": null
-      },
-      {
-        "id": "3917792",
-        "nome": "Daniel Jones",
-        "camisa": null,
-        "posicao": "QB",
-        "idade": 29,
-        "universidade": "Duke",
-        "experiencia": 8,
         "lesao": null
       },
       {
@@ -298,7 +288,7 @@
         "idade": 23,
         "universidade": "Oklahoma",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4360386",
@@ -378,7 +368,7 @@
         "idade": 26,
         "universidade": "Alabama",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4240596",

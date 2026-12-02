@@ -79,6 +79,16 @@
         "lesao": null
       },
       {
+        "id": "4243322",
+        "nome": "Jake Haener",
+        "camisa": "13",
+        "posicao": "QB",
+        "idade": 27,
+        "universidade": "Fresno State",
+        "experiencia": 3,
+        "lesao": null
+      },
+      {
         "id": "4426489",
         "nome": "Bryan Hudson",
         "camisa": "60",
@@ -318,7 +328,7 @@
         "idade": 31,
         "universidade": "Northern Iowa",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4725996",
@@ -348,7 +358,7 @@
         "idade": 35,
         "universidade": "Illinois State",
         "experiencia": 12,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4040615",
@@ -465,20 +475,10 @@
         "nome": "Dru Phillips",
         "camisa": "22",
         "posicao": "CB",
-        "idade": 24,
+        "idade": 25,
         "universidade": "Kentucky",
         "experiencia": 3,
-        "lesao": "Out"
-      },
-      {
-        "id": "4240706",
-        "nome": "Jason Pinnock",
-        "camisa": "25",
-        "posicao": "S",
-        "idade": 27,
-        "universidade": "Pittsburgh",
-        "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "2977670",

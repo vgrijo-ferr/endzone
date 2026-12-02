@@ -351,16 +351,6 @@
         "lesao": null
       },
       {
-        "id": "4682980",
-        "nome": "Derrick Harmon",
-        "camisa": "99",
-        "posicao": "DT",
-        "idade": 23,
-        "universidade": "Oregon",
-        "experiencia": 2,
-        "lesao": null
-      },
-      {
         "id": "4360308",
         "nome": "KJ Henry",
         "camisa": "57",
@@ -398,7 +388,7 @@
         "idade": 29,
         "universidade": "Charlotte",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "3116689",
@@ -408,7 +398,7 @@
         "idade": 30,
         "universidade": "North Carolina",
         "experiencia": 8,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "5084849",
@@ -428,6 +418,16 @@
         "idade": 29,
         "universidade": "Central Michigan",
         "experiencia": 7,
+        "lesao": null
+      },
+      {
+        "id": "4240759",
+        "nome": "Esezi Otomewo",
+        "camisa": "93",
+        "posicao": "DT",
+        "idade": 27,
+        "universidade": "Minnesota",
+        "experiencia": 4,
         "lesao": null
       },
       {
@@ -602,6 +602,16 @@
         "idade": 25,
         "universidade": "Penn State",
         "experiencia": 1,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4682980",
+        "nome": "Derrick Harmon",
+        "camisa": "99",
+        "posicao": "DT",
+        "idade": 23,
+        "universidade": "Oregon",
+        "experiencia": 2,
         "lesao": "Injured Reserve"
       },
       {

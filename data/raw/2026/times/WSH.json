@@ -46,7 +46,7 @@
         "idade": 26,
         "universidade": "Arkansas",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4685030",
@@ -351,16 +351,6 @@
         "lesao": null
       },
       {
-        "id": "4261606",
-        "nome": "Darren Hall",
-        "camisa": "41",
-        "posicao": "S",
-        "idade": 26,
-        "universidade": "San Diego State",
-        "experiencia": 5,
-        "lesao": null
-      },
-      {
         "id": "4361357",
         "nome": "Javontae Jean-Baptiste",
         "camisa": "41",
@@ -498,7 +488,7 @@
         "idade": 28,
         "universidade": "Louisiana Tech",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4428414",

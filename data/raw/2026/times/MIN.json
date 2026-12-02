@@ -19,16 +19,6 @@
         "lesao": null
       },
       {
-        "id": "4712579",
-        "nome": "Dillon Bell",
-        "camisa": "89",
-        "posicao": "WR",
-        "idade": 23,
-        "universidade": "Georgia",
-        "experiencia": 0,
-        "lesao": null
-      },
-      {
         "id": "3930270",
         "nome": "Blake Brandel",
         "camisa": "64",
@@ -106,7 +96,7 @@
         "idade": 27,
         "universidade": "Virginia Tech",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4565185",
@@ -298,7 +288,7 @@
         "idade": 30,
         "universidade": "Minnesota",
         "experiencia": 8,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4431520",
@@ -428,7 +418,7 @@
         "idade": 28,
         "universidade": "Massachusetts",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "5093973",
@@ -592,7 +582,7 @@
         "idade": 24,
         "universidade": "USC",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4608794",

@@ -36,7 +36,7 @@
         "idade": 24,
         "universidade": "Miami",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4366910",
@@ -66,16 +66,6 @@
         "idade": 24,
         "universidade": "Texas",
         "experiencia": 2,
-        "lesao": null
-      },
-      {
-        "id": "4039050",
-        "nome": "Devin Duvernay",
-        "camisa": "81",
-        "posicao": "WR",
-        "idade": 29,
-        "universidade": "Texas",
-        "experiencia": 6,
         "lesao": null
       },
       {
@@ -136,7 +126,7 @@
         "idade": 27,
         "universidade": "UCLA",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4426844",
@@ -279,6 +269,16 @@
         "lesao": null
       },
       {
+        "id": "4570738",
+        "nome": "Ke'Shawn Williams",
+        "camisa": null,
+        "posicao": "WR",
+        "idade": 24,
+        "universidade": "Indiana",
+        "experiencia": 2,
+        "lesao": null
+      },
+      {
         "id": "4241482",
         "nome": "Jedrick Wills Jr.",
         "camisa": "79",
@@ -297,16 +297,6 @@
         "posicao": "S",
         "idade": 30,
         "universidade": "Washington",
-        "experiencia": 10,
-        "lesao": null
-      },
-      {
-        "id": "3051775",
-        "nome": "Andrew Billings",
-        "camisa": "95",
-        "posicao": "DT",
-        "idade": 31,
-        "universidade": "Baylor",
         "experiencia": 10,
         "lesao": null
       },
@@ -378,16 +368,6 @@
         "idade": 28,
         "universidade": "Minnesota",
         "experiencia": 4,
-        "lesao": null
-      },
-      {
-        "id": "4689674",
-        "nome": "Art Green",
-        "camisa": "23",
-        "posicao": "CB",
-        "idade": 26,
-        "universidade": "Houston",
-        "experiencia": 3,
         "lesao": null
       },
       {

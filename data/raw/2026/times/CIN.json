@@ -136,7 +136,7 @@
         "idade": 27,
         "universidade": "Clemson",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4429000",
@@ -226,7 +226,7 @@
         "idade": 31,
         "universidade": "Kansas State",
         "experiencia": 8,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4429010",
@@ -765,7 +765,7 @@
       "id": "401873119",
       "semana": 14,
       "tipo": 2,
-      "data_utc": "2026-12-13T21:25Z",
+      "data_utc": "2026-12-13T18:00Z",
       "em_casa": true,
       "adversario": "KC",
       "finalizado": false,

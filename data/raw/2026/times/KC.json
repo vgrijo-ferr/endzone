@@ -156,7 +156,7 @@
         "idade": 28,
         "universidade": "Western Michigan",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4367645",
@@ -428,7 +428,7 @@
         "idade": 24,
         "universidade": "Tennessee",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4685491",
@@ -508,7 +508,7 @@
         "idade": 21,
         "universidade": "Clemson",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "especiais": [
@@ -530,6 +530,16 @@
         "idade": 31,
         "universidade": "Georgia Tech",
         "experiencia": 10,
+        "lesao": null
+      },
+      {
+        "id": "15683",
+        "nome": "Justin Tucker",
+        "camisa": "42",
+        "posicao": "PK",
+        "idade": 37,
+        "universidade": "Texas",
+        "experiencia": 14,
         "lesao": null
       },
       {
@@ -805,7 +815,7 @@
       "id": "401873119",
       "semana": 14,
       "tipo": 2,
-      "data_utc": "2026-12-13T21:25Z",
+      "data_utc": "2026-12-13T18:00Z",
       "em_casa": false,
       "adversario": "CIN",
       "finalizado": false,

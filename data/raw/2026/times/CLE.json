@@ -19,6 +19,16 @@
         "lesao": null
       },
       {
+        "id": "4712579",
+        "nome": "Dillon Bell",
+        "camisa": "89",
+        "posicao": "WR",
+        "idade": 23,
+        "universidade": "Georgia",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
         "id": "4430949",
         "nome": "Austin Blaske",
         "camisa": null,
@@ -46,7 +56,7 @@
         "idade": 22,
         "universidade": "Washington",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4816090",
@@ -239,16 +249,6 @@
         "lesao": null
       },
       {
-        "id": "3122840",
-        "nome": "Deshaun Watson",
-        "camisa": "4",
-        "posicao": "QB",
-        "idade": 31,
-        "universidade": "Clemson",
-        "experiencia": 10,
-        "lesao": "Out"
-      },
-      {
         "id": "4362018",
         "nome": "Blake Whiteheart",
         "camisa": "86",
@@ -288,7 +288,7 @@
         "idade": 30,
         "universidade": "Tennessee",
         "experiencia": 10,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4360677",
@@ -642,6 +642,16 @@
         "idade": 26,
         "universidade": "Washington",
         "experiencia": 2,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "3122840",
+        "nome": "Deshaun Watson",
+        "camisa": "4",
+        "posicao": "QB",
+        "idade": 31,
+        "universidade": "Clemson",
+        "experiencia": 10,
         "lesao": "Injured Reserve"
       },
       {

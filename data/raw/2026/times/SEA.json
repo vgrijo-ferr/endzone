@@ -139,16 +139,6 @@
         "lesao": null
       },
       {
-        "id": "3924327",
-        "nome": "Drew Lock",
-        "camisa": "2",
-        "posicao": "QB",
-        "idade": 30,
-        "universidade": "Missouri",
-        "experiencia": 8,
-        "lesao": null
-      },
-      {
         "id": "4245171",
         "nome": "Abraham Lucas",
         "camisa": "72",
@@ -156,7 +146,7 @@
         "idade": 28,
         "universidade": "Washington State",
         "experiencia": 5,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4427843",
@@ -186,7 +176,7 @@
         "idade": 30,
         "universidade": "Notre Dame",
         "experiencia": 9,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4370807",
@@ -498,7 +488,7 @@
         "idade": 33,
         "universidade": "Alabama",
         "experiencia": 11,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4037521",
@@ -622,6 +612,16 @@
         "idade": 26,
         "universidade": "Boise State",
         "experiencia": 3,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "3924327",
+        "nome": "Drew Lock",
+        "camisa": "2",
+        "posicao": "QB",
+        "idade": 30,
+        "universidade": "Missouri",
+        "experiencia": 8,
         "lesao": "Injured Reserve"
       },
       {
