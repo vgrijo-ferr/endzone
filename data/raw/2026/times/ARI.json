@@ -36,7 +36,7 @@
         "idade": 24,
         "universidade": "Miami",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Doubtful"
       },
       {
         "id": "4366910",
@@ -321,6 +321,16 @@
         "lesao": null
       },
       {
+        "id": "4240619",
+        "nome": "Zachary Carter",
+        "camisa": "90",
+        "posicao": "DT",
+        "idade": 27,
+        "universidade": "Florida",
+        "experiencia": 4,
+        "lesao": "Injured Reserve"
+      },
+      {
         "id": "4426923",
         "nome": "Kei'Trel Clark",
         "camisa": "13",
@@ -398,7 +408,7 @@
         "idade": 27,
         "universidade": "Auburn",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4040805",
@@ -632,16 +642,6 @@
         "idade": 25,
         "universidade": "Oregon",
         "experiencia": 2,
-        "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4240619",
-        "nome": "Zachary Carter",
-        "camisa": "90",
-        "posicao": "DT",
-        "idade": 27,
-        "universidade": "Florida",
-        "experiencia": 4,
         "lesao": "Injured Reserve"
       },
       {

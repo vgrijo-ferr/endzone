@@ -69,16 +69,6 @@
         "lesao": null
       },
       {
-        "id": "4241985",
-        "nome": "J.K. Dobbins",
-        "camisa": "27",
-        "posicao": "RB",
-        "idade": 27,
-        "universidade": "Ohio State",
-        "experiencia": 7,
-        "lesao": null
-      },
-      {
         "id": "4241820",
         "nome": "Sam Ehlinger",
         "camisa": "4",
@@ -448,7 +438,7 @@
         "idade": 28,
         "universidade": "Washington",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4875336",

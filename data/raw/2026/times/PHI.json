@@ -26,17 +26,7 @@
         "idade": 22,
         "universidade": "Miami",
         "experiencia": 0,
-        "lesao": null
-      },
-      {
-        "id": "4429013",
-        "nome": "Tank Bigsby",
-        "camisa": "8",
-        "posicao": "RB",
-        "idade": 24,
-        "universidade": "Auburn",
-        "experiencia": 4,
-        "lesao": "Injured Reserve"
+        "lesao": "Questionable"
       },
       {
         "id": "4241374",
@@ -106,7 +96,7 @@
         "idade": 31,
         "universidade": "South Dakota State",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": "Doubtful"
       },
       {
         "id": "4567802",
@@ -116,7 +106,7 @@
         "idade": 25,
         "universidade": "Boston College",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4582836",
@@ -226,7 +216,7 @@
         "idade": 24,
         "universidade": "Clemson",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4241478",
@@ -298,7 +288,7 @@
         "idade": 27,
         "universidade": "Duke",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4682618",
@@ -358,7 +348,7 @@
         "idade": 25,
         "universidade": "Baylor",
         "experiencia": 1,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4571162",
@@ -408,7 +398,7 @@
         "idade": 23,
         "universidade": "Georgia",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4218312",
@@ -481,6 +471,16 @@
         "lesao": null
       },
       {
+        "id": "4693345",
+        "nome": "Cole Wisniewski",
+        "camisa": "21",
+        "posicao": "S",
+        "idade": 24,
+        "universidade": "Texas Tech",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
         "id": "4245185",
         "nome": "Riq Woolen",
         "camisa": "2",
@@ -542,6 +542,16 @@
         "idade": 29,
         "universidade": "Wisconsin",
         "experiencia": 7,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4429013",
+        "nome": "Tank Bigsby",
+        "camisa": "8",
+        "posicao": "RB",
+        "idade": 24,
+        "universidade": "Auburn",
+        "experiencia": 4,
         "lesao": "Injured Reserve"
       },
       {

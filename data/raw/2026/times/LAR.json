@@ -86,7 +86,7 @@
         "idade": 33,
         "universidade": "Western Kentucky",
         "experiencia": 11,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4036135",
@@ -246,7 +246,7 @@
         "idade": 26,
         "universidade": "Notre Dame",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       }
     ],
     "defesa": [
@@ -268,7 +268,7 @@
         "idade": 27,
         "universidade": "Arkansas",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4568217",
@@ -328,7 +328,7 @@
         "idade": 30,
         "universidade": "Texas A&M",
         "experiencia": 10,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4431118",

@@ -163,7 +163,7 @@
         "nome": "Aaron Jones Sr.",
         "camisa": "33",
         "posicao": "RB",
-        "idade": 31,
+        "idade": 32,
         "universidade": "UTEP",
         "experiencia": 10,
         "lesao": null
@@ -216,7 +216,7 @@
         "idade": 24,
         "universidade": "Indiana",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4592836",
@@ -408,7 +408,7 @@
         "idade": 27,
         "universidade": "Oklahoma",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4044540",

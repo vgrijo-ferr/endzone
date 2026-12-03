@@ -9,6 +9,16 @@
   "elenco": {
     "ataque": [
       {
+        "id": "4678008",
+        "nome": "Jonathon Brooks",
+        "camisa": "25",
+        "posicao": "RB",
+        "idade": 23,
+        "universidade": "Texas",
+        "experiencia": 3,
+        "lesao": null
+      },
+      {
         "id": "4576075",
         "nome": "Corey Bullock",
         "camisa": "67",
@@ -86,7 +96,7 @@
         "idade": 22,
         "universidade": "Georgia",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4874515",
@@ -126,16 +136,6 @@
         "idade": 25,
         "universidade": "Georgia Tech",
         "experiencia": 0,
-        "lesao": null
-      },
-      {
-        "id": "4430034",
-        "nome": "Xavier Legette",
-        "camisa": "17",
-        "posicao": "WR",
-        "idade": 25,
-        "universidade": "South Carolina",
-        "experiencia": 3,
         "lesao": null
       },
       {
@@ -256,7 +256,7 @@
         "idade": 34,
         "universidade": "Georgia Tech",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4685720",
@@ -458,7 +458,7 @@
         "idade": 30,
         "universidade": "Stanford",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4242975",
@@ -595,16 +595,6 @@
         "lesao": "Injured Reserve"
       },
       {
-        "id": "4678008",
-        "nome": "Jonathon Brooks",
-        "camisa": "25",
-        "posicao": "RB",
-        "idade": 23,
-        "universidade": "Texas",
-        "experiencia": 3,
-        "lesao": "Injured Reserve"
-      },
-      {
         "id": "4256062",
         "nome": "Brady Christensen",
         "camisa": "70",
@@ -652,6 +642,16 @@
         "idade": 24,
         "universidade": "Florida",
         "experiencia": 2,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4430034",
+        "nome": "Xavier Legette",
+        "camisa": "17",
+        "posicao": "WR",
+        "idade": 25,
+        "universidade": "South Carolina",
+        "experiencia": 3,
         "lesao": "Injured Reserve"
       },
       {

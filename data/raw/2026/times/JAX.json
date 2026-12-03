@@ -146,7 +146,7 @@
         "idade": 30,
         "universidade": "NC State",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4431463",
@@ -176,7 +176,7 @@
         "idade": 27,
         "universidade": "Bowling Green",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3059989",
@@ -348,7 +348,7 @@
         "idade": 32,
         "universidade": "Sioux Falls",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3115383",
@@ -489,6 +489,16 @@
         "universidade": "Clemson",
         "experiencia": 3,
         "lesao": null
+      },
+      {
+        "id": "4683347",
+        "nome": "Caleb Ransaw",
+        "camisa": "27",
+        "posicao": "S",
+        "idade": 23,
+        "universidade": "Tulane",
+        "experiencia": 2,
+        "lesao": "Injured Reserve"
       },
       {
         "id": "4612298",
@@ -702,16 +712,6 @@
         "idade": 30,
         "universidade": "Notre Dame",
         "experiencia": 6,
-        "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4683347",
-        "nome": "Caleb Ransaw",
-        "camisa": "27",
-        "posicao": "S",
-        "idade": 23,
-        "universidade": "Tulane",
-        "experiencia": 2,
         "lesao": "Injured Reserve"
       }
     ]

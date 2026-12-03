@@ -36,7 +36,7 @@
         "idade": 22,
         "universidade": "LSU",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4695193",
@@ -86,7 +86,7 @@
         "idade": 29,
         "universidade": "Toledo",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3046439",
@@ -176,7 +176,7 @@
         "idade": 35,
         "universidade": "Virginia",
         "experiencia": 13,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3055886",
@@ -206,7 +206,7 @@
         "idade": 25,
         "universidade": "Oklahoma",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4916597",
@@ -246,7 +246,7 @@
         "idade": 27,
         "universidade": "USC",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4613202",
@@ -278,7 +278,7 @@
         "idade": 27,
         "universidade": "Alabama",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4244310",
@@ -338,7 +338,7 @@
         "idade": 27,
         "universidade": "Idaho",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4611993",

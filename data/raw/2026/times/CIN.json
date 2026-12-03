@@ -226,7 +226,7 @@
         "idade": 31,
         "universidade": "Kansas State",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4429010",
@@ -358,7 +358,7 @@
         "idade": 31,
         "universidade": "NC State",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4426422",

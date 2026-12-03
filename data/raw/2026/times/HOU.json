@@ -106,7 +106,7 @@
         "idade": 24,
         "universidade": "Ohio State",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4686422",
@@ -186,7 +186,7 @@
         "idade": 29,
         "universidade": "Iowa State",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3843945",
@@ -226,7 +226,7 @@
         "idade": 27,
         "universidade": "Fresno State",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4839498",
@@ -378,7 +378,7 @@
         "idade": 27,
         "universidade": "Iowa State",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "2976560",
@@ -388,7 +388,7 @@
         "idade": 32,
         "universidade": "LSU",
         "experiencia": 12,
-        "lesao": "Questionable"
+        "lesao": "Doubtful"
       },
       {
         "id": "4051069",

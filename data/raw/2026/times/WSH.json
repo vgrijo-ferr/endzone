@@ -39,6 +39,16 @@
         "lesao": null
       },
       {
+        "id": "4361577",
+        "nome": "Dyami Brown",
+        "camisa": "6",
+        "posicao": "WR",
+        "idade": 27,
+        "universidade": "North Carolina",
+        "experiencia": 6,
+        "lesao": "Injured Reserve"
+      },
+      {
         "id": "4567156",
         "nome": "Treylon Burks",
         "camisa": "13",
@@ -76,7 +86,7 @@
         "idade": 27,
         "universidade": "Texas",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4575131",
@@ -116,7 +126,7 @@
         "idade": 31,
         "universidade": "Western Colorado",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4683463",
@@ -156,6 +166,16 @@
         "idade": 23,
         "universidade": "Rutgers",
         "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "2548591",
+        "nome": "Billy Kilmer",
+        "camisa": "17",
+        "posicao": "RB",
+        "idade": 87,
+        "universidade": "UCLA",
+        "experiencia": null,
         "lesao": null
       },
       {
@@ -206,7 +226,7 @@
         "idade": 33,
         "universidade": "Duke",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4244615",
@@ -256,7 +276,7 @@
         "idade": 22,
         "universidade": "Clemson",
         "experiencia": 0,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "3042702",
@@ -266,7 +286,7 @@
         "idade": 32,
         "universidade": "Eastern Michigan",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4361088",
@@ -458,7 +478,7 @@
         "idade": 27,
         "universidade": "Penn State",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4572460",
@@ -574,16 +594,6 @@
       }
     ],
     "lesionados": [
-      {
-        "id": "4361577",
-        "nome": "Dyami Brown",
-        "camisa": "6",
-        "posicao": "WR",
-        "idade": 27,
-        "universidade": "North Carolina",
-        "experiencia": 6,
-        "lesao": "Injured Reserve"
-      },
       {
         "id": "4426901",
         "nome": "Leo Chenal",

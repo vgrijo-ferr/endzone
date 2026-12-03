@@ -146,7 +146,7 @@
         "idade": 25,
         "universidade": "Georgia",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4383429",
@@ -268,7 +268,7 @@
         "idade": 25,
         "universidade": "Alabama",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4242521",
@@ -298,7 +298,7 @@
         "idade": 31,
         "universidade": "Virginia Tech",
         "experiencia": 10,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4027919",
@@ -388,7 +388,7 @@
         "idade": 23,
         "universidade": "Michigan",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "5144894",
@@ -458,7 +458,7 @@
         "idade": 27,
         "universidade": "Oklahoma State",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4034861",
@@ -488,7 +488,7 @@
         "idade": 28,
         "universidade": "LSU",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "5143915",

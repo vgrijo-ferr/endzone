@@ -16,7 +16,7 @@
         "idade": 27,
         "universidade": "Oregon",
         "experiencia": 4,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "4426663",
@@ -96,6 +96,16 @@
         "idade": 25,
         "universidade": "Georgia",
         "experiencia": 4,
+        "lesao": null
+      },
+      {
+        "id": "4362066",
+        "nome": "Elijah Klein",
+        "camisa": null,
+        "posicao": "G",
+        "idade": 26,
+        "universidade": "UTEP",
+        "experiencia": 3,
         "lesao": null
       },
       {

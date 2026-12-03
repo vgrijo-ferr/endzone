@@ -76,7 +76,7 @@
         "idade": 23,
         "universidade": "Texas",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4047365",
@@ -266,7 +266,7 @@
         "idade": 36,
         "universidade": "Wisconsin",
         "experiencia": 14,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "defesa": [
@@ -368,7 +368,7 @@
         "idade": 23,
         "universidade": "Missouri",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4239947",
@@ -428,7 +428,7 @@
         "idade": 27,
         "universidade": "Penn State",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4240677",
@@ -448,7 +448,7 @@
         "idade": 23,
         "universidade": "Texas",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4258206",
@@ -478,7 +478,7 @@
         "idade": 25,
         "universidade": "Iowa",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4036153",

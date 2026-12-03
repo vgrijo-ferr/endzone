@@ -186,7 +186,7 @@
         "idade": 23,
         "universidade": "LSU",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "2975417",
@@ -269,16 +269,6 @@
         "lesao": null
       },
       {
-        "id": "4360516",
-        "nome": "Tyrone Tracy Jr.",
-        "camisa": "29",
-        "posicao": "RB",
-        "idade": 27,
-        "universidade": "Purdue",
-        "experiencia": 3,
-        "lesao": "Injured Reserve"
-      },
-      {
         "id": "2969939",
         "nome": "Jameis Winston",
         "camisa": "19",
@@ -286,7 +276,7 @@
         "idade": 32,
         "universidade": "Florida State",
         "experiencia": 12,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "defesa": [
@@ -308,7 +298,7 @@
         "idade": 25,
         "universidade": "Maryland",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4362234",
@@ -338,7 +328,7 @@
         "idade": 23,
         "universidade": "Penn State",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4427207",
@@ -358,7 +348,7 @@
         "idade": 35,
         "universidade": "Illinois State",
         "experiencia": 12,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4040615",
@@ -378,7 +368,7 @@
         "idade": 26,
         "universidade": "Oregon",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4921249",
@@ -388,7 +378,7 @@
         "idade": 21,
         "universidade": "Tennessee",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "5159928",
@@ -451,6 +441,16 @@
         "lesao": null
       },
       {
+        "id": "13976",
+        "nome": "Von Miller",
+        "camisa": null,
+        "posicao": "LB",
+        "idade": 37,
+        "universidade": "Texas A&M",
+        "experiencia": null,
+        "lesao": null
+      },
+      {
         "id": "4430261",
         "nome": "Tyler Nubin",
         "camisa": "27",
@@ -458,7 +458,7 @@
         "idade": 25,
         "universidade": "Minnesota",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "5144942",
@@ -488,7 +488,7 @@
         "idade": 32,
         "universidade": "Clemson",
         "experiencia": 11,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4950400",
@@ -518,16 +518,6 @@
         "idade": 25,
         "universidade": "Oregon",
         "experiencia": 5,
-        "lesao": null
-      },
-      {
-        "id": "4334405",
-        "nome": "Tavierre Thomas",
-        "camisa": "37",
-        "posicao": "S",
-        "idade": 30,
-        "universidade": "Ferris State",
-        "experiencia": null,
         "lesao": null
       },
       {
@@ -732,6 +722,26 @@
         "idade": 33,
         "universidade": "UTEP",
         "experiencia": 10,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4334405",
+        "nome": "Tavierre Thomas",
+        "camisa": "37",
+        "posicao": "S",
+        "idade": 30,
+        "universidade": "Ferris State",
+        "experiencia": null,
+        "lesao": "Questionable"
+      },
+      {
+        "id": "4360516",
+        "nome": "Tyrone Tracy Jr.",
+        "camisa": "29",
+        "posicao": "RB",
+        "idade": 27,
+        "universidade": "Purdue",
+        "experiencia": 3,
         "lesao": "Injured Reserve"
       }
     ]

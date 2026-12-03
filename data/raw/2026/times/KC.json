@@ -89,6 +89,16 @@
         "lesao": null
       },
       {
+        "id": "4379401",
+        "nome": "John FitzPatrick",
+        "camisa": "82",
+        "posicao": "TE",
+        "idade": 26,
+        "universidade": "Georgia",
+        "experiencia": 4,
+        "lesao": null
+      },
+      {
         "id": "4240472",
         "nome": "Noah Gray",
         "camisa": "83",
@@ -156,7 +166,7 @@
         "idade": 28,
         "universidade": "Western Michigan",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4367645",
@@ -209,16 +219,6 @@
         "lesao": null
       },
       {
-        "id": "5082630",
-        "nome": "Jalen Royals",
-        "camisa": "11",
-        "posicao": "WR",
-        "idade": 23,
-        "universidade": "Utah State",
-        "experiencia": 2,
-        "lesao": "Questionable"
-      },
-      {
         "id": "4242459",
         "nome": "Trey Smith",
         "camisa": "65",
@@ -226,7 +226,7 @@
         "idade": 27,
         "universidade": "Tennessee",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4431595",
@@ -428,7 +428,7 @@
         "idade": 24,
         "universidade": "Tennessee",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4685491",
@@ -592,6 +592,16 @@
         "idade": 24,
         "universidade": "Louisiana Tech",
         "experiencia": 1,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "5082630",
+        "nome": "Jalen Royals",
+        "camisa": "11",
+        "posicao": "WR",
+        "idade": 23,
+        "universidade": "Utah State",
+        "experiencia": 2,
         "lesao": "Injured Reserve"
       },
       {

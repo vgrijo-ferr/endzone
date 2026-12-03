@@ -86,7 +86,7 @@
         "idade": 23,
         "universidade": "Florida",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4039160",
@@ -156,7 +156,7 @@
         "idade": 28,
         "universidade": "Texas A&M",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4429121",
@@ -236,7 +236,7 @@
         "idade": 21,
         "universidade": "Ohio State",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3039707",
@@ -328,7 +328,7 @@
         "idade": 25,
         "universidade": "LSU",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3120464",
@@ -338,7 +338,7 @@
         "idade": 30,
         "universidade": "Stephen F. Austin",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4429834",
@@ -545,7 +545,7 @@
         "nome": "Kevin Winston Jr.",
         "camisa": "23",
         "posicao": "S",
-        "idade": 22,
+        "idade": 23,
         "universidade": "Penn State",
         "experiencia": 2,
         "lesao": null

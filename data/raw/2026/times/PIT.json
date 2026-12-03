@@ -33,7 +33,7 @@
         "nome": "Germie Bernard",
         "camisa": "17",
         "posicao": "WR",
-        "idade": 22,
+        "idade": 23,
         "universidade": "Alabama",
         "experiencia": 0,
         "lesao": null
@@ -338,7 +338,7 @@
         "idade": 29,
         "universidade": "Texas",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4685327",
@@ -388,7 +388,7 @@
         "idade": 29,
         "universidade": "Charlotte",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3116689",
@@ -398,7 +398,7 @@
         "idade": 30,
         "universidade": "North Carolina",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "5084849",

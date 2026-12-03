@@ -9,6 +9,16 @@
   "elenco": {
     "ataque": [
       {
+        "id": "4243315",
+        "nome": "Salvon Ahmed",
+        "camisa": "36",
+        "posicao": "RB",
+        "idade": 27,
+        "universidade": "Washington",
+        "experiencia": 5,
+        "lesao": null
+      },
+      {
         "id": "4434153",
         "nome": "Tyson Bagent",
         "camisa": "17",
@@ -76,7 +86,7 @@
         "idade": 25,
         "universidade": "Texas",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4686907",
@@ -226,7 +236,7 @@
         "idade": 25,
         "universidade": "USC",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4426358",

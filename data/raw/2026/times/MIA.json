@@ -36,7 +36,7 @@
         "idade": 29,
         "universidade": "Texas State",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4685307",
@@ -76,7 +76,7 @@
         "idade": 26,
         "universidade": "UCLA",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "5144457",
@@ -96,7 +96,7 @@
         "idade": 22,
         "universidade": "Oklahoma State",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4362135",
@@ -153,7 +153,7 @@
         "nome": "Jarrett Kingston",
         "camisa": "62",
         "posicao": "OT",
-        "idade": 26,
+        "idade": 27,
         "universidade": "USC",
         "experiencia": 3,
         "lesao": null
@@ -298,7 +298,7 @@
         "idade": 29,
         "universidade": "BYU",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4036660",
@@ -408,7 +408,7 @@
         "idade": 22,
         "universidade": "San Diego State",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4880273",
@@ -428,7 +428,7 @@
         "idade": 24,
         "universidade": "Florida",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4433974",
@@ -458,7 +458,7 @@
         "idade": 24,
         "universidade": "Texas Tech",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4567225",
@@ -468,7 +468,7 @@
         "idade": 26,
         "universidade": "Auburn",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4880346",
@@ -488,7 +488,7 @@
         "idade": 23,
         "universidade": "Maryland",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4046528",

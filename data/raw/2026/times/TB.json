@@ -79,16 +79,6 @@
         "lesao": null
       },
       {
-        "id": "4371733",
-        "nome": "Kenny Gainwell",
-        "camisa": "1",
-        "posicao": "RB",
-        "idade": 27,
-        "universidade": "Memphis",
-        "experiencia": 6,
-        "lesao": "Questionable"
-      },
-      {
         "id": "3116165",
         "nome": "Chris Godwin Jr.",
         "camisa": "14",
@@ -348,7 +338,7 @@
         "idade": 25,
         "universidade": "Pittsburgh",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "2575164",
@@ -574,6 +564,16 @@
       }
     ],
     "lesionados": [
+      {
+        "id": "4371733",
+        "nome": "Kenny Gainwell",
+        "camisa": "1",
+        "posicao": "RB",
+        "idade": 27,
+        "universidade": "Memphis",
+        "experiencia": 6,
+        "lesao": "Injured Reserve"
+      },
       {
         "id": "4248533",
         "nome": "Josh Hayes",
