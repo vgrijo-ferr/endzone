@@ -1,0 +1,545 @@
+{
+  "id": "401873096",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 13,
+  "data_utc": "2026-12-04T01:15Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "SoFi Stadium",
+    "cidade": "Inglewood",
+    "estado": "CA",
+    "publico": 72662
+  },
+  "casa": {
+    "id": "14",
+    "abrev": "LAR",
+    "nome": "Los Angeles Rams",
+    "nome_curto": "Rams",
+    "cor": "#003594",
+    "cor_alt": "#ffd100",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+    "placar": 10,
+    "vencedor": false,
+    "parciais": [
+      0,
+      7,
+      3,
+      0
+    ],
+    "recorde": "7-5"
+  },
+  "visitante": {
+    "id": "12",
+    "abrev": "KC",
+    "nome": "Kansas City Chiefs",
+    "nome_curto": "Chiefs",
+    "cor": "#e31837",
+    "cor_alt": "#ffb612",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+    "placar": 17,
+    "vencedor": true,
+    "parciais": [
+      0,
+      9,
+      0,
+      8
+    ],
+    "recorde": "9-3"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 2,
+      "relogio": "12:36",
+      "time": "KC",
+      "tipo": "FG",
+      "texto": "Justin Tucker 49 Yd Field Goal",
+      "placar_casa": 0,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 2,
+      "relogio": "8:36",
+      "time": "LAR",
+      "tipo": "TD",
+      "texto": "Max Klare 16 Yd pass from Matthew Stafford (Brandon McManus Kick)",
+      "placar_casa": 7,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 2,
+      "relogio": "3:46",
+      "time": "KC",
+      "tipo": "FG",
+      "texto": "Justin Tucker 34 Yd Field Goal",
+      "placar_casa": 7,
+      "placar_visitante": 6
+    },
+    {
+      "quarto": 2,
+      "relogio": "0:04",
+      "time": "KC",
+      "tipo": "FG",
+      "texto": "Justin Tucker 32 Yd Field Goal",
+      "placar_casa": 7,
+      "placar_visitante": 9
+    },
+    {
+      "quarto": 3,
+      "relogio": "10:03",
+      "time": "LAR",
+      "tipo": "FG",
+      "texto": "Brandon McManus 22 Yd Field Goal",
+      "placar_casa": 10,
+      "placar_visitante": 9
+    },
+    {
+      "quarto": 4,
+      "relogio": "10:55",
+      "time": "KC",
+      "tipo": "TD",
+      "texto": "Kenneth Walker III 5 Yd Rush (Patrick Mahomes Pass to Travis Kelce for Two-Point Conversion)",
+      "placar_casa": 10,
+      "placar_visitante": 17
+    }
+  ],
+  "jogadores": {
+    "KC": {
+      "passe": [
+        {
+          "nome": "Patrick Mahomes",
+          "camisa": "15",
+          "stats": {
+            "C/ATT": "28/43",
+            "YDS": "315",
+            "AVG": "7.3",
+            "TD": "0",
+            "INT": "2",
+            "SACKS": "0-0",
+            "QBR": "68.8",
+            "RTG": "67.5"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Kenneth Walker III",
+          "camisa": "9",
+          "stats": {
+            "CAR": "20",
+            "YDS": "60",
+            "AVG": "3.0",
+            "TD": "1",
+            "LONG": "11"
+          }
+        },
+        {
+          "nome": "Patrick Mahomes",
+          "camisa": "15",
+          "stats": {
+            "CAR": "5",
+            "YDS": "26",
+            "AVG": "5.2",
+            "TD": "0",
+            "LONG": "11"
+          }
+        },
+        {
+          "nome": "Emmett Johnson",
+          "camisa": "10",
+          "stats": {
+            "CAR": "1",
+            "YDS": "-2",
+            "AVG": "-2.0",
+            "TD": "0",
+            "LONG": "-2"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Josh Downs",
+          "camisa": "12",
+          "stats": {
+            "REC": "8",
+            "YDS": "86",
+            "AVG": "10.8",
+            "TD": "0",
+            "LONG": "27",
+            "TGTS": "10"
+          }
+        },
+        {
+          "nome": "Xavier Worthy",
+          "camisa": "1",
+          "stats": {
+            "REC": "3",
+            "YDS": "55",
+            "AVG": "18.3",
+            "TD": "0",
+            "LONG": "38",
+            "TGTS": "4"
+          }
+        },
+        {
+          "nome": "Rashee Rice",
+          "camisa": "4",
+          "stats": {
+            "REC": "4",
+            "YDS": "52",
+            "AVG": "13.0",
+            "TD": "0",
+            "LONG": "16",
+            "TGTS": "7"
+          }
+        },
+        {
+          "nome": "Kenneth Walker III",
+          "camisa": "9",
+          "stats": {
+            "REC": "3",
+            "YDS": "40",
+            "AVG": "13.3",
+            "TD": "0",
+            "LONG": "18",
+            "TGTS": "3"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Drue Tranquill",
+          "camisa": "23",
+          "stats": {
+            "TOT": "11",
+            "SOLO": "6",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Nick Bolton",
+          "camisa": "32",
+          "stats": {
+            "TOT": "11",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Chamarri Conner",
+          "camisa": "27",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Ashton Gillotte",
+          "camisa": "97",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Marcus Harris",
+          "camisa": "96",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "1",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Chris Jones",
+          "camisa": "95",
+          "stats": {
+            "TOT": "3",
+            "SOLO": "2",
+            "SACKS": "2",
+            "TFL": "2",
+            "PD": "0",
+            "QB HTS": "4",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [],
+      "chutes": [
+        {
+          "nome": "Justin Tucker",
+          "camisa": "25",
+          "stats": {
+            "FG": "3/4",
+            "PCT": "75.0",
+            "LONG": "49",
+            "XP": "0/0",
+            "PTS": "9"
+          }
+        }
+      ]
+    },
+    "LAR": {
+      "passe": [
+        {
+          "nome": "Matthew Stafford",
+          "camisa": "9",
+          "stats": {
+            "C/ATT": "14/22",
+            "YDS": "126",
+            "AVG": "5.7",
+            "TD": "1",
+            "INT": "0",
+            "SACKS": "3-24",
+            "QBR": "59.9",
+            "RTG": "94.1"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Blake Corum",
+          "camisa": "24",
+          "stats": {
+            "CAR": "19",
+            "YDS": "107",
+            "AVG": "5.6",
+            "TD": "0",
+            "LONG": "45"
+          }
+        },
+        {
+          "nome": "Kyren Williams",
+          "camisa": "23",
+          "stats": {
+            "CAR": "4",
+            "YDS": "14",
+            "AVG": "3.5",
+            "TD": "0",
+            "LONG": "6"
+          }
+        },
+        {
+          "nome": "Matthew Stafford",
+          "camisa": "9",
+          "stats": {
+            "CAR": "3",
+            "YDS": "12",
+            "AVG": "4.0",
+            "TD": "0",
+            "LONG": "7"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Tyler Higbee",
+          "camisa": "89",
+          "stats": {
+            "REC": "2",
+            "YDS": "33",
+            "AVG": "16.5",
+            "TD": "0",
+            "LONG": "17",
+            "TGTS": "3"
+          }
+        },
+        {
+          "nome": "Konata Mumpfield",
+          "camisa": "4",
+          "stats": {
+            "REC": "3",
+            "YDS": "33",
+            "AVG": "11.0",
+            "TD": "0",
+            "LONG": "19",
+            "TGTS": "4"
+          }
+        },
+        {
+          "nome": "Colby Parkinson",
+          "camisa": "84",
+          "stats": {
+            "REC": "4",
+            "YDS": "29",
+            "AVG": "7.3",
+            "TD": "0",
+            "LONG": "15",
+            "TGTS": "4"
+          }
+        },
+        {
+          "nome": "Max Klare",
+          "camisa": "86",
+          "stats": {
+            "REC": "1",
+            "YDS": "16",
+            "AVG": "16.0",
+            "TD": "1",
+            "LONG": "16",
+            "TGTS": "2"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Quentin Lake",
+          "camisa": "37",
+          "stats": {
+            "TOT": "13",
+            "SOLO": "10",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Trent McDuffie",
+          "camisa": "22",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Kam Curl",
+          "camisa": "3",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Kamren Kinchens",
+          "camisa": "5",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Tyler Davis",
+          "camisa": "90",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Josh Wallace",
+          "camisa": "30",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "2",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Kamren Kinchens",
+          "camisa": "5",
+          "stats": {
+            "INT": "1",
+            "YDS": "3",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Quentin Lake",
+          "camisa": "37",
+          "stats": {
+            "INT": "1",
+            "YDS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Brandon McManus",
+          "camisa": "19",
+          "stats": {
+            "FG": "1/2",
+            "PCT": "50.0",
+            "LONG": "22",
+            "XP": "1/1",
+            "PTS": "4"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "KC": {
+      "firstDowns": "23",
+      "thirdDownEff": "9-16",
+      "totalYards": "399",
+      "netPassingYards": "315",
+      "rushingYards": "84",
+      "turnovers": "2",
+      "possessionTime": "32:04"
+    },
+    "LAR": {
+      "firstDowns": "15",
+      "thirdDownEff": "5-12",
+      "totalYards": "238",
+      "netPassingYards": "102",
+      "rushingYards": "136",
+      "turnovers": "0",
+      "possessionTime": "27:56"
+    }
+  }
+}
