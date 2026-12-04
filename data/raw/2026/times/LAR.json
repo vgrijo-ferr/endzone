@@ -196,7 +196,7 @@
         "idade": 23,
         "universidade": "Alabama",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4386544",
@@ -216,7 +216,7 @@
         "idade": 38,
         "universidade": "Georgia",
         "experiencia": 18,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4034862",
@@ -328,7 +328,7 @@
         "idade": 30,
         "universidade": "Texas A&M",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4431118",
@@ -348,7 +348,7 @@
         "idade": 27,
         "universidade": "Toledo",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4596363",
@@ -418,7 +418,7 @@
         "idade": 29,
         "universidade": "NC State",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4598574",
@@ -428,7 +428,7 @@
         "idade": 23,
         "universidade": "Wisconsin",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "5082391",
@@ -520,7 +520,7 @@
         "idade": 25,
         "universidade": "Wingate",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4566192",
@@ -846,10 +846,10 @@
       "data_utc": "2026-12-04T01:15Z",
       "em_casa": true,
       "adversario": "KC",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 10,
+      "placar_adv": 17,
+      "resultado": "D"
     },
     {
       "id": "401873120",
@@ -918,14 +918,14 @@
       "nome": "Matthew Stafford",
       "camisa": "9",
       "posicao": "QB",
-      "valor": "264/395, 2763 jardas, 19 TD, 11 INT"
+      "valor": "278/417, 2889 jardas, 20 TD, 11 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Blake Corum",
       "camisa": "24",
       "posicao": "RB",
-      "valor": "135 corridas, 731 jardas, 6 TD"
+      "valor": "154 corridas, 838 jardas, 6 TD"
     },
     {
       "categoria": "Recepção",
@@ -936,10 +936,10 @@
     },
     {
       "categoria": "Tackles",
-      "nome": "Nate Landman",
-      "camisa": "53",
-      "posicao": "LB",
-      "valor": "72"
+      "nome": "Quentin Lake",
+      "camisa": "37",
+      "posicao": "S",
+      "valor": "82"
     },
     {
       "categoria": "Sacks",
@@ -953,7 +953,7 @@
       "nome": "Quentin Lake",
       "camisa": "37",
       "posicao": "S",
-      "valor": "3"
+      "valor": "4"
     }
   ],
   "fonte": "ESPN"

@@ -79,16 +79,6 @@
         "lesao": null
       },
       {
-        "id": "4243322",
-        "nome": "Jake Haener",
-        "camisa": "13",
-        "posicao": "QB",
-        "idade": 27,
-        "universidade": "Fresno State",
-        "experiencia": 3,
-        "lesao": null
-      },
-      {
         "id": "4426489",
         "nome": "Bryan Hudson",
         "camisa": "60",
@@ -368,7 +358,7 @@
         "idade": 26,
         "universidade": "Oregon",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4921249",
@@ -447,7 +437,7 @@
         "posicao": "LB",
         "idade": 37,
         "universidade": "Texas A&M",
-        "experiencia": null,
+        "experiencia": 16,
         "lesao": null
       },
       {
@@ -478,7 +468,7 @@
         "idade": 25,
         "universidade": "Kentucky",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "2977670",
@@ -488,7 +478,7 @@
         "idade": 32,
         "universidade": "Clemson",
         "experiencia": 11,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4950400",
@@ -550,7 +540,7 @@
         "idade": 28,
         "universidade": "Penn State",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "5082424",

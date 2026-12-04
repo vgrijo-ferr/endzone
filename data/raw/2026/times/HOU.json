@@ -126,7 +126,7 @@
         "idade": 27,
         "universidade": "LSU",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4362504",
@@ -236,7 +236,7 @@
         "idade": 23,
         "universidade": "Georgia Tech",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3117256",
@@ -308,7 +308,7 @@
         "idade": 25,
         "universidade": "Alabama",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4243956",

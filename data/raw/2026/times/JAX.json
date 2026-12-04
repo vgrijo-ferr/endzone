@@ -179,16 +179,6 @@
         "lesao": "Questionable"
       },
       {
-        "id": "3059989",
-        "nome": "Nick Mullens",
-        "camisa": "14",
-        "posicao": "QB",
-        "idade": 31,
-        "universidade": "Southern Miss",
-        "experiencia": 8,
-        "lesao": null
-      },
-      {
         "id": "4608929",
         "nome": "Emmanuel Pregnon",
         "camisa": "75",
@@ -348,7 +338,7 @@
         "idade": 32,
         "universidade": "Sioux Falls",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3115383",

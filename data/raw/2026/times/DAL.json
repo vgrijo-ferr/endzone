@@ -236,7 +236,7 @@
         "idade": 30,
         "universidade": "TCU",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4361579",
@@ -448,7 +448,7 @@
         "idade": 22,
         "universidade": "Alabama",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4426506",

@@ -39,16 +39,6 @@
         "lesao": "Doubtful"
       },
       {
-        "id": "4366910",
-        "nome": "Shawn Bowman",
-        "camisa": "44",
-        "posicao": "TE",
-        "idade": 26,
-        "universidade": "Rutgers",
-        "experiencia": 1,
-        "lesao": null
-      },
-      {
         "id": "4692835",
         "nome": "Jalen Brooks",
         "camisa": "86",
@@ -86,16 +76,6 @@
         "idade": 29,
         "universidade": "Stanford",
         "experiencia": 6,
-        "lesao": null
-      },
-      {
-        "id": "4372019",
-        "nome": "Jerome Ford",
-        "camisa": "34",
-        "posicao": "RB",
-        "idade": 27,
-        "universidade": "Cincinnati",
-        "experiencia": 5,
         "lesao": null
       },
       {
@@ -156,16 +136,6 @@
         "idade": 40,
         "universidade": "San Diego",
         "experiencia": 13,
-        "lesao": null
-      },
-      {
-        "id": "3059722",
-        "nome": "Zay Jones",
-        "camisa": "7",
-        "posicao": "WR",
-        "idade": 31,
-        "universidade": "East Carolina",
-        "experiencia": 9,
         "lesao": null
       },
       {
@@ -271,7 +241,7 @@
       {
         "id": "4570738",
         "nome": "Ke'Shawn Williams",
-        "camisa": null,
+        "camisa": "81",
         "posicao": "WR",
         "idade": 24,
         "universidade": "Indiana",
@@ -328,7 +298,7 @@
         "idade": 27,
         "universidade": "Florida",
         "experiencia": 4,
-        "lesao": "Injured Reserve"
+        "lesao": null
       },
       {
         "id": "4426923",
@@ -428,7 +398,7 @@
         "idade": 24,
         "universidade": "Rutgers",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4685503",
@@ -438,16 +408,6 @@
         "idade": 23,
         "universidade": "Ole Miss",
         "experiencia": 2,
-        "lesao": null
-      },
-      {
-        "id": "4900789",
-        "nome": "Cameron Robertson",
-        "camisa": "49",
-        "posicao": "LB",
-        "idade": 22,
-        "universidade": "SMU",
-        "experiencia": 0,
         "lesao": null
       },
       {

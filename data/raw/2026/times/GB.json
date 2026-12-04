@@ -196,7 +196,7 @@
         "idade": 31,
         "universidade": "Florida International",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4635009",
@@ -288,7 +288,7 @@
         "idade": 24,
         "universidade": "Georgia",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4887255",
@@ -395,7 +395,7 @@
         "nome": "Nick Niemann",
         "camisa": "31",
         "posicao": "LB",
-        "idade": 28,
+        "idade": 29,
         "universidade": "Iowa",
         "experiencia": 6,
         "lesao": null
@@ -408,7 +408,7 @@
         "idade": 29,
         "universidade": "South Carolina",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4374037",

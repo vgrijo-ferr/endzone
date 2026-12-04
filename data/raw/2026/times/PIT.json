@@ -86,7 +86,7 @@
         "idade": 28,
         "universidade": "Penn State",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "5081508",
@@ -166,7 +166,7 @@
         "idade": 28,
         "universidade": "Ole Miss",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4426368",
@@ -206,7 +206,7 @@
         "idade": 29,
         "universidade": "USC",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3116407",
@@ -329,16 +329,6 @@
         "universidade": "Kentucky",
         "experiencia": 6,
         "lesao": "Questionable"
-      },
-      {
-        "id": "3929846",
-        "nome": "DeShon Elliott",
-        "camisa": "25",
-        "posicao": "S",
-        "idade": 29,
-        "universidade": "Texas",
-        "experiencia": 9,
-        "lesao": "Out"
       },
       {
         "id": "4685327",
@@ -592,6 +582,16 @@
         "idade": 23,
         "universidade": "Iowa",
         "experiencia": 0,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "3929846",
+        "nome": "DeShon Elliott",
+        "camisa": "25",
+        "posicao": "S",
+        "idade": 29,
+        "universidade": "Texas",
+        "experiencia": 9,
         "lesao": "Injured Reserve"
       },
       {

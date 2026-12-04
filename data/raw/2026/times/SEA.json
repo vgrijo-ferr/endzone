@@ -26,7 +26,7 @@
         "idade": 25,
         "universidade": "LSU",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4426385",
@@ -136,7 +136,7 @@
         "idade": 33,
         "universidade": "Eastern Washington",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4245171",
@@ -169,6 +169,16 @@
         "lesao": null
       },
       {
+        "id": "3059989",
+        "nome": "Nick Mullens",
+        "camisa": "17",
+        "posicao": "QB",
+        "idade": 31,
+        "universidade": "Southern Miss",
+        "experiencia": 8,
+        "lesao": null
+      },
+      {
         "id": "3129308",
         "nome": "Quenton Nelson",
         "camisa": "53",
@@ -196,7 +206,7 @@
         "idade": 23,
         "universidade": "Notre Dame",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4243176",
@@ -358,7 +368,7 @@
         "idade": 27,
         "universidade": "South Carolina",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4686540",
@@ -378,7 +388,7 @@
         "idade": 34,
         "universidade": "Boise State",
         "experiencia": 13,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4046675",
@@ -398,7 +408,7 @@
         "idade": 25,
         "universidade": "Notre Dame",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4572055",
@@ -428,7 +438,7 @@
         "idade": 29,
         "universidade": "USC",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4364623",
@@ -528,7 +538,7 @@
         "idade": 32,
         "universidade": "USC",
         "experiencia": 12,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4575431",
@@ -561,16 +571,6 @@
         "universidade": "Marist",
         "experiencia": 12,
         "lesao": null
-      },
-      {
-        "id": "4259606",
-        "nome": "Chris Stoll",
-        "camisa": "41",
-        "posicao": "LS",
-        "idade": 28,
-        "universidade": "Penn State",
-        "experiencia": 4,
-        "lesao": "Questionable"
       }
     ],
     "lesionados": [
@@ -652,6 +652,16 @@
         "idade": 24,
         "universidade": "Iowa",
         "experiencia": 2,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4259606",
+        "nome": "Chris Stoll",
+        "camisa": "41",
+        "posicao": "LS",
+        "idade": 28,
+        "universidade": "Penn State",
+        "experiencia": 4,
         "lesao": "Injured Reserve"
       }
     ]

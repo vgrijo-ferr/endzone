@@ -56,7 +56,7 @@
         "idade": 29,
         "universidade": "LSU",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4362628",
@@ -137,16 +137,6 @@
         "universidade": "Clemson",
         "experiencia": 7,
         "lesao": "Questionable"
-      },
-      {
-        "id": "4429000",
-        "nome": "Myles Hinton",
-        "camisa": "77",
-        "posicao": "OT",
-        "idade": 24,
-        "universidade": "Michigan",
-        "experiencia": 2,
-        "lesao": null
       },
       {
         "id": "4368003",
@@ -318,6 +308,16 @@
         "idade": 27,
         "universidade": "Cincinnati",
         "experiencia": 5,
+        "lesao": null
+      },
+      {
+        "id": "3125356",
+        "nome": "Jalen Davis",
+        "camisa": "35",
+        "posicao": "CB",
+        "idade": 30,
+        "universidade": "Utah State",
+        "experiencia": 6,
         "lesao": null
       },
       {
@@ -572,16 +572,6 @@
         "idade": 31,
         "universidade": "Vanderbilt",
         "experiencia": 9,
-        "lesao": "Injured Reserve"
-      },
-      {
-        "id": "3125356",
-        "nome": "Jalen Davis",
-        "camisa": "35",
-        "posicao": "CB",
-        "idade": 30,
-        "universidade": "Utah State",
-        "experiencia": 6,
         "lesao": "Injured Reserve"
       },
       {

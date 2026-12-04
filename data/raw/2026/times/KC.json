@@ -76,7 +76,7 @@
         "idade": 27,
         "universidade": "North Carolina",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4362887",
@@ -185,6 +185,16 @@
         "posicao": "QB",
         "idade": 24,
         "universidade": "LSU",
+        "experiencia": 0,
+        "lesao": "Out"
+      },
+      {
+        "id": "4682626",
+        "nome": "Pete Nygra",
+        "camisa": "50",
+        "posicao": "C",
+        "idade": 24,
+        "universidade": "Louisville",
         "experiencia": 0,
         "lesao": null
       },
@@ -468,7 +478,7 @@
         "idade": 22,
         "universidade": "Oklahoma",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4256074",
@@ -508,7 +518,7 @@
         "idade": 21,
         "universidade": "Clemson",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Out"
       }
     ],
     "especiais": [
@@ -530,7 +540,7 @@
         "idade": 31,
         "universidade": "Georgia Tech",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "15683",
@@ -816,10 +826,10 @@
       "data_utc": "2026-12-04T01:15Z",
       "em_casa": false,
       "adversario": "LAR",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 17,
+      "placar_adv": 10,
+      "resultado": "V"
     },
     {
       "id": "401873119",
@@ -888,35 +898,35 @@
       "nome": "Patrick Mahomes",
       "camisa": "15",
       "posicao": "QB",
-      "valor": "242/366, 2883 jardas, 22 TD, 4 INT"
+      "valor": "270/409, 3198 jardas, 22 TD, 6 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Kenneth Walker III",
       "camisa": "9",
       "posicao": "RB",
-      "valor": "159 corridas, 872 jardas, 7 TD"
+      "valor": "179 corridas, 932 jardas, 8 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Travis Kelce",
       "camisa": "87",
       "posicao": "TE",
-      "valor": "45 recepções, 657 jardas, 4 TD"
+      "valor": "48 recepções, 671 jardas, 4 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Nick Bolton",
       "camisa": "32",
       "posicao": "LB",
-      "valor": "108"
+      "valor": "119"
     },
     {
       "categoria": "Sacks",
       "nome": "George Karlaftis",
       "camisa": "56",
       "posicao": "DE",
-      "valor": "8"
+      "valor": "9"
     },
     {
       "categoria": "Interceptações",

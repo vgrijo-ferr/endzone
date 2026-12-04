@@ -86,7 +86,7 @@
         "idade": 27,
         "universidade": "Texas",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4575131",
@@ -286,7 +286,7 @@
         "idade": 32,
         "universidade": "Eastern Michigan",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4361088",
@@ -478,7 +478,7 @@
         "idade": 27,
         "universidade": "Penn State",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4572460",

@@ -69,6 +69,16 @@
         "lesao": null
       },
       {
+        "id": "4571810",
+        "nome": "C.J. Hanson",
+        "camisa": null,
+        "posicao": "G",
+        "idade": 25,
+        "universidade": "Holy Cross",
+        "experiencia": 3,
+        "lesao": null
+      },
+      {
         "id": "3930040",
         "nome": "Jonah Jackson",
         "camisa": "73",
@@ -246,7 +256,7 @@
         "idade": 25,
         "universidade": "Tennessee",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "defesa": [
