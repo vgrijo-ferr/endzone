@@ -36,7 +36,7 @@
         "idade": 24,
         "universidade": "Miami",
         "experiencia": 0,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "4692835",
@@ -146,7 +146,7 @@
         "idade": 25,
         "universidade": "NC State",
         "experiencia": 4,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "4239944",
@@ -216,7 +216,7 @@
         "idade": 23,
         "universidade": "Ole Miss",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3059839",

@@ -236,7 +236,7 @@
         "idade": 24,
         "universidade": "Arizona State",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "3049339",
@@ -266,7 +266,7 @@
         "idade": 32,
         "universidade": "Florida State",
         "experiencia": 12,
-        "lesao": "Questionable"
+        "lesao": null
       }
     ],
     "defesa": [
@@ -308,7 +308,7 @@
         "idade": 31,
         "universidade": "Northern Iowa",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4725996",
@@ -540,7 +540,7 @@
         "idade": 28,
         "universidade": "Penn State",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "5082424",
@@ -722,7 +722,7 @@
         "idade": 30,
         "universidade": "Ferris State",
         "experiencia": null,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4360516",

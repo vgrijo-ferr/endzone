@@ -56,7 +56,7 @@
         "idade": 26,
         "universidade": "Arkansas",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4685030",
@@ -126,7 +126,7 @@
         "idade": 31,
         "universidade": "Western Colorado",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4683463",
@@ -206,7 +206,7 @@
         "idade": 25,
         "universidade": "Rice",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4360635",
@@ -398,7 +398,7 @@
         "idade": 26,
         "universidade": "UCLA",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "3127273",
@@ -508,7 +508,7 @@
         "idade": 28,
         "universidade": "Louisiana Tech",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4428414",

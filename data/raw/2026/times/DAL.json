@@ -46,7 +46,7 @@
         "idade": 22,
         "universidade": "Georgia Southern",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4242355",
@@ -236,7 +236,7 @@
         "idade": 30,
         "universidade": "TCU",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4361579",
@@ -355,7 +355,7 @@
         "nome": "Rashan Gary",
         "camisa": "7",
         "posicao": "LB",
-        "idade": 28,
+        "idade": 29,
         "universidade": "Michigan",
         "experiencia": 8,
         "lesao": null

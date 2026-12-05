@@ -56,7 +56,7 @@
         "idade": 29,
         "universidade": "Wisconsin",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4569682",
@@ -86,7 +86,7 @@
         "idade": 29,
         "universidade": "Iowa",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4606711",
@@ -96,7 +96,7 @@
         "idade": 24,
         "universidade": "Oregon State",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3929645",
@@ -106,7 +106,7 @@
         "idade": 30,
         "universidade": "Oregon",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3054850",
@@ -196,7 +196,7 @@
         "idade": 26,
         "universidade": "North Carolina",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4258199",

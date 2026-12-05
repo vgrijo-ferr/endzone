@@ -189,16 +189,6 @@
         "lesao": "Out"
       },
       {
-        "id": "4682626",
-        "nome": "Pete Nygra",
-        "camisa": "50",
-        "posicao": "C",
-        "idade": 24,
-        "universidade": "Louisville",
-        "experiencia": 0,
-        "lesao": null
-      },
-      {
         "id": "4685489",
         "nome": "Jaydn Ott",
         "camisa": "34",
@@ -541,16 +531,6 @@
         "universidade": "Georgia Tech",
         "experiencia": 10,
         "lesao": "Out"
-      },
-      {
-        "id": "15683",
-        "nome": "Justin Tucker",
-        "camisa": "42",
-        "posicao": "PK",
-        "idade": 37,
-        "universidade": "Texas",
-        "experiencia": 14,
-        "lesao": null
       },
       {
         "id": "16665",

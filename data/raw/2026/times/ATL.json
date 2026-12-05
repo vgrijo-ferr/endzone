@@ -76,7 +76,7 @@
         "idade": 26,
         "universidade": "Penn State",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4035886",
@@ -186,7 +186,7 @@
         "idade": 26,
         "universidade": "Washington",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4360248",
@@ -288,7 +288,7 @@
         "idade": 23,
         "universidade": "Oklahoma",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4360386",
@@ -308,7 +308,7 @@
         "idade": 23,
         "universidade": "Oklahoma",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4037626",
@@ -318,7 +318,7 @@
         "idade": 28,
         "universidade": "Virginia Tech",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Doubtful"
       },
       {
         "id": "4429014",
@@ -418,7 +418,7 @@
         "idade": 23,
         "universidade": "Tennessee",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4685502",

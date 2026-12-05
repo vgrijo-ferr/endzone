@@ -76,7 +76,7 @@
         "idade": 26,
         "universidade": "UCLA",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "5144457",
@@ -126,7 +126,7 @@
         "idade": 27,
         "universidade": "USC",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4912052",
@@ -266,7 +266,7 @@
         "idade": 26,
         "universidade": "Pittsburgh",
         "experiencia": 1,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4682745",
@@ -408,7 +408,7 @@
         "idade": 22,
         "universidade": "San Diego State",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4880273",
@@ -428,7 +428,7 @@
         "idade": 24,
         "universidade": "Florida",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4433974",
@@ -458,7 +458,7 @@
         "idade": 24,
         "universidade": "Texas Tech",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4567225",
@@ -468,7 +468,7 @@
         "idade": 26,
         "universidade": "Auburn",
         "experiencia": 1,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4880346",
@@ -488,7 +488,7 @@
         "idade": 23,
         "universidade": "Maryland",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4046528",
@@ -570,7 +570,7 @@
         "idade": 32,
         "universidade": "Clemson",
         "experiencia": 12,
-        "lesao": "Questionable"
+        "lesao": "Out"
       }
     ],
     "lesionados": [

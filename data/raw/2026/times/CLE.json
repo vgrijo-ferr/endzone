@@ -16,7 +16,7 @@
         "idade": 23,
         "universidade": "Florida",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4712579",
@@ -76,7 +76,7 @@
         "idade": 22,
         "universidade": "Texas A&M",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4613104",
@@ -86,7 +86,7 @@
         "idade": 24,
         "universidade": "Western Kentucky",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "5083076",
@@ -146,7 +146,7 @@
         "idade": 30,
         "universidade": "Mississippi State",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4241463",
@@ -156,7 +156,7 @@
         "idade": 27,
         "universidade": "Alabama",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4247347",
@@ -288,7 +288,7 @@
         "idade": 30,
         "universidade": "Tennessee",
         "experiencia": 10,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4360677",
@@ -338,7 +338,7 @@
         "idade": 23,
         "universidade": "Michigan",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4600415",

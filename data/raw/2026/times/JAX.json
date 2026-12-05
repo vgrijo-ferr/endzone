@@ -129,16 +129,6 @@
         "lesao": null
       },
       {
-        "id": "4242554",
-        "nome": "Walker Little",
-        "camisa": "72",
-        "posicao": "OT",
-        "idade": 27,
-        "universidade": "Stanford",
-        "experiencia": 6,
-        "lesao": "Out"
-      },
-      {
         "id": "3916433",
         "nome": "Jakobi Meyers",
         "camisa": "3",
@@ -146,7 +136,7 @@
         "idade": 30,
         "universidade": "NC State",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4431463",
@@ -156,7 +146,7 @@
         "idade": 24,
         "universidade": "West Virginia",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4430481",
@@ -176,7 +166,7 @@
         "idade": 27,
         "universidade": "Bowling Green",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4608929",
@@ -206,7 +196,7 @@
         "idade": 25,
         "universidade": "Penn State",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4432773",
@@ -236,7 +226,7 @@
         "idade": 23,
         "universidade": "Virginia Tech",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4035791",
@@ -256,7 +246,7 @@
         "idade": 24,
         "universidade": "Penn State",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "5085024",
@@ -381,16 +371,6 @@
         "lesao": null
       },
       {
-        "id": "4426448",
-        "nome": "Jarrian Jones",
-        "camisa": "4",
-        "posicao": "CB",
-        "idade": 25,
-        "universidade": "Florida State",
-        "experiencia": 3,
-        "lesao": "Out"
-      },
-      {
         "id": "4047655",
         "nome": "Jaylon Jones",
         "camisa": "36",
@@ -488,7 +468,7 @@
         "idade": 23,
         "universidade": "Tulane",
         "experiencia": 2,
-        "lesao": "Injured Reserve"
+        "lesao": "Questionable"
       },
       {
         "id": "4612298",
@@ -665,6 +645,26 @@
         "lesao": "Injured Reserve"
       },
       {
+        "id": "4426448",
+        "nome": "Jarrian Jones",
+        "camisa": "4",
+        "posicao": "CB",
+        "idade": 25,
+        "universidade": "Florida State",
+        "experiencia": 3,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4242554",
+        "nome": "Walker Little",
+        "camisa": "72",
+        "posicao": "OT",
+        "idade": 27,
+        "universidade": "Stanford",
+        "experiencia": 6,
+        "lesao": "Injured Reserve"
+      },
+      {
         "id": "5083287",
         "nome": "Devon Marshall",
         "camisa": "40",
@@ -682,7 +682,7 @@
         "idade": 29,
         "universidade": "California",
         "experiencia": 8,
-        "lesao": "Injured Reserve"
+        "lesao": "Questionable"
       },
       {
         "id": "2970716",

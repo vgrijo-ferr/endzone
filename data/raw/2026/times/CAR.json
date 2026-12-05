@@ -86,7 +86,7 @@
         "idade": 28,
         "universidade": "Arkansas",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4870694",
@@ -226,7 +226,7 @@
         "idade": 26,
         "universidade": "Notre Dame",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4709392",
@@ -256,7 +256,7 @@
         "idade": 34,
         "universidade": "Georgia Tech",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4685720",
@@ -468,7 +468,7 @@
         "idade": 27,
         "universidade": "Miami",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4429110",

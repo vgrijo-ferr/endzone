@@ -186,7 +186,7 @@
         "idade": 26,
         "universidade": "Kansas",
         "experiencia": 3,
-        "lesao": "Doubtful"
+        "lesao": "Questionable"
       },
       {
         "id": "4361741",
@@ -226,7 +226,7 @@
         "idade": 30,
         "universidade": "South Carolina",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4431466",
@@ -236,7 +236,7 @@
         "idade": 24,
         "universidade": "Ole Miss",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "13241",
@@ -288,7 +288,7 @@
         "idade": 26,
         "universidade": "Penn State",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "2971282",
@@ -348,7 +348,7 @@
         "idade": 26,
         "universidade": "Florida State",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3916903",
@@ -358,7 +358,7 @@
         "idade": 29,
         "universidade": "Arkansas",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4432244",
@@ -418,7 +418,7 @@
         "idade": 32,
         "universidade": "Jacksonville State",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4035840",
@@ -468,7 +468,7 @@
         "idade": 24,
         "universidade": "Western Kentucky",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4693371",
@@ -518,7 +518,7 @@
         "idade": 24,
         "universidade": "Indiana",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4243493",

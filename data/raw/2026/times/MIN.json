@@ -288,7 +288,7 @@
         "idade": 30,
         "universidade": "Minnesota",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4431520",
@@ -418,7 +418,7 @@
         "idade": 28,
         "universidade": "Massachusetts",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "5093973",
@@ -609,7 +609,7 @@
         "nome": "Donovan Jackson",
         "camisa": "74",
         "posicao": "G",
-        "idade": 23,
+        "idade": 24,
         "universidade": "Ohio State",
         "experiencia": 2,
         "lesao": "Injured Reserve"

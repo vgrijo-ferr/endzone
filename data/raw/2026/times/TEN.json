@@ -86,7 +86,7 @@
         "idade": 23,
         "universidade": "Florida",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4039160",
@@ -156,7 +156,7 @@
         "idade": 28,
         "universidade": "Texas A&M",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4429121",
@@ -266,7 +266,7 @@
         "idade": 27,
         "universidade": "NC State",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       }
     ],
     "defesa": [
@@ -508,7 +508,7 @@
         "idade": 28,
         "universidade": "Tennessee",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3117258",

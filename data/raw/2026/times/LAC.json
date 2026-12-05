@@ -66,7 +66,7 @@
         "idade": 26,
         "universidade": "TCU",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4595342",
@@ -196,7 +196,7 @@
         "idade": 24,
         "universidade": "East Carolina",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3123076",
@@ -256,7 +256,7 @@
         "idade": 24,
         "universidade": "Boston College",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4685553",
@@ -266,7 +266,7 @@
         "idade": 23,
         "universidade": "Mississippi State",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4429020",
@@ -286,7 +286,7 @@
         "idade": 25,
         "universidade": "Troy",
         "experiencia": 3,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       }
     ],
     "defesa": [
@@ -388,7 +388,7 @@
         "idade": 27,
         "universidade": "Washington State",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "3843769",
@@ -438,7 +438,7 @@
         "idade": 25,
         "universidade": "Miami",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4429018",
@@ -548,7 +548,7 @@
         "idade": 32,
         "universidade": "Alabama",
         "experiencia": 10,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4431442",

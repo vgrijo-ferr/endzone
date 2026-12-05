@@ -16,7 +16,7 @@
         "idade": 29,
         "universidade": "Penn State",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "5219831",
@@ -26,14 +26,14 @@
         "idade": 22,
         "universidade": "Miami",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4241374",
         "nome": "Grant Calcaterra",
         "camisa": "81",
         "posicao": "TE",
-        "idade": 27,
+        "idade": 28,
         "universidade": "SMU",
         "experiencia": 5,
         "lesao": null
@@ -96,7 +96,7 @@
         "idade": 31,
         "universidade": "South Dakota State",
         "experiencia": 9,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "4567802",
@@ -106,7 +106,7 @@
         "idade": 25,
         "universidade": "Boston College",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4582836",
@@ -216,7 +216,7 @@
         "idade": 24,
         "universidade": "Clemson",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4241478",
@@ -298,7 +298,7 @@
         "idade": 23,
         "universidade": "Iowa",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4257591",
@@ -308,7 +308,7 @@
         "idade": 27,
         "universidade": "Penn State",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4240585",
@@ -328,7 +328,7 @@
         "idade": 30,
         "universidade": "Wyoming",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "3916409",
@@ -368,7 +368,7 @@
         "idade": 33,
         "universidade": "Auburn",
         "experiencia": 11,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4689651",
@@ -398,7 +398,7 @@
         "idade": 23,
         "universidade": "Georgia",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4218312",

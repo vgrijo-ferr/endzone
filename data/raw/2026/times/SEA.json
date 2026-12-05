@@ -186,7 +186,7 @@
         "idade": 30,
         "universidade": "Notre Dame",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4370807",
@@ -408,7 +408,7 @@
         "idade": 25,
         "universidade": "Notre Dame",
         "experiencia": 1,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4572055",
