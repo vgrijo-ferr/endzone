@@ -1,0 +1,587 @@
+{
+  "id": "401873101",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 13,
+  "data_utc": "2026-12-06T18:00Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Raymond James Stadium",
+    "cidade": "Tampa",
+    "estado": "FL",
+    "publico": 60742
+  },
+  "casa": {
+    "id": "27",
+    "abrev": "TB",
+    "nome": "Tampa Bay Buccaneers",
+    "nome_curto": "Buccaneers",
+    "cor": "#bd1c36",
+    "cor_alt": "#3e3a35",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
+    "placar": 20,
+    "vencedor": true,
+    "parciais": [
+      3,
+      10,
+      0,
+      7
+    ],
+    "recorde": "4-8"
+  },
+  "visitante": {
+    "id": "24",
+    "abrev": "LAC",
+    "nome": "Los Angeles Chargers",
+    "nome_curto": "Chargers",
+    "cor": "#0080c6",
+    "cor_alt": "#ffc20e",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+    "placar": 12,
+    "vencedor": false,
+    "parciais": [
+      3,
+      0,
+      3,
+      6
+    ],
+    "recorde": "1-11"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "8:15",
+      "time": "TB",
+      "tipo": "FG",
+      "texto": "Chase McLaughlin 49 Yd Field Goal",
+      "placar_casa": 3,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 1,
+      "relogio": "3:55",
+      "time": "LAC",
+      "tipo": "FG",
+      "texto": "Cameron Dicker 41 Yd Field Goal ",
+      "placar_casa": 3,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 2,
+      "relogio": "8:34",
+      "time": "TB",
+      "tipo": "FG",
+      "texto": "Chase McLaughlin 48 Yd Field Goal",
+      "placar_casa": 6,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 2,
+      "relogio": "0:35",
+      "time": "TB",
+      "tipo": "TD",
+      "texto": "Bucky Irving 16 Yd pass from Baker Mayfield (Chase McLaughlin Kick)",
+      "placar_casa": 13,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 3,
+      "relogio": "7:16",
+      "time": "LAC",
+      "tipo": "FG",
+      "texto": "Cameron Dicker 25 Yd Field Goal",
+      "placar_casa": 13,
+      "placar_visitante": 6
+    },
+    {
+      "quarto": 4,
+      "relogio": "14:49",
+      "time": "LAC",
+      "tipo": "FG",
+      "texto": "Cameron Dicker 34 Yd Field Goal",
+      "placar_casa": 13,
+      "placar_visitante": 9
+    },
+    {
+      "quarto": 4,
+      "relogio": "6:50",
+      "time": "TB",
+      "tipo": "TD",
+      "texto": "Baker Mayfield 1 Yd Rush (Chase McLaughlin Kick)",
+      "placar_casa": 20,
+      "placar_visitante": 9
+    },
+    {
+      "quarto": 4,
+      "relogio": "3:32",
+      "time": "LAC",
+      "tipo": "FG",
+      "texto": "Cameron Dicker 55 Yd Field Goal ",
+      "placar_casa": 20,
+      "placar_visitante": 12
+    }
+  ],
+  "jogadores": {
+    "LAC": {
+      "passe": [
+        {
+          "nome": "Justin Herbert",
+          "camisa": "10",
+          "stats": {
+            "C/ATT": "17/28",
+            "YDS": "189",
+            "AVG": "6.8",
+            "TD": "0",
+            "INT": "2",
+            "SACKS": "2-10",
+            "QBR": "44.6",
+            "RTG": "51.0"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Omarion Hampton",
+          "camisa": "8",
+          "stats": {
+            "CAR": "16",
+            "YDS": "49",
+            "AVG": "3.1",
+            "TD": "0",
+            "LONG": "13"
+          }
+        },
+        {
+          "nome": "Justin Herbert",
+          "camisa": "10",
+          "stats": {
+            "CAR": "3",
+            "YDS": "14",
+            "AVG": "4.7",
+            "TD": "0",
+            "LONG": "10"
+          }
+        },
+        {
+          "nome": "Keaton Mitchell",
+          "camisa": "34",
+          "stats": {
+            "CAR": "3",
+            "YDS": "3",
+            "AVG": "1.0",
+            "TD": "0",
+            "LONG": "4"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Ladd McConkey",
+          "camisa": "15",
+          "stats": {
+            "REC": "6",
+            "YDS": "112",
+            "AVG": "18.7",
+            "TD": "0",
+            "LONG": "34",
+            "TGTS": "9"
+          }
+        },
+        {
+          "nome": "David Njoku",
+          "camisa": "83",
+          "stats": {
+            "REC": "5",
+            "YDS": "38",
+            "AVG": "7.6",
+            "TD": "0",
+            "LONG": "18",
+            "TGTS": "5"
+          }
+        },
+        {
+          "nome": "Quentin Johnston",
+          "camisa": "1",
+          "stats": {
+            "REC": "2",
+            "YDS": "19",
+            "AVG": "9.5",
+            "TD": "0",
+            "LONG": "14",
+            "TGTS": "4"
+          }
+        },
+        {
+          "nome": "Tre' Harris",
+          "camisa": "9",
+          "stats": {
+            "REC": "2",
+            "YDS": "9",
+            "AVG": "4.5",
+            "TD": "0",
+            "LONG": "6",
+            "TGTS": "3"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Tony Jefferson",
+          "camisa": "23",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "7",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Del'Shawn Phillips",
+          "camisa": "53",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Khalil Mack",
+          "camisa": "52",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "6",
+            "SACKS": "0",
+            "TFL": "2",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Elijah Molden",
+          "camisa": "2",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Cam Hart",
+          "camisa": "20",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Tarheeb Still",
+          "camisa": "4",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Avery Smith",
+          "camisa": "46",
+          "stats": {
+            "INT": "1",
+            "YDS": "25",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Cameron Dicker",
+          "camisa": "11",
+          "stats": {
+            "FG": "4/4",
+            "PCT": "100.0",
+            "LONG": "55",
+            "XP": "0/0",
+            "PTS": "12"
+          }
+        }
+      ]
+    },
+    "TB": {
+      "passe": [
+        {
+          "nome": "Baker Mayfield",
+          "camisa": "6",
+          "stats": {
+            "C/ATT": "19/27",
+            "YDS": "234",
+            "AVG": "8.7",
+            "TD": "1",
+            "INT": "1",
+            "SACKS": "0-0",
+            "QBR": "95.0",
+            "RTG": "93.8"
+          }
+        },
+        {
+          "nome": "Emeka Egbuka",
+          "camisa": "2",
+          "stats": {
+            "C/ATT": "0/1",
+            "YDS": "0",
+            "AVG": "0.0",
+            "TD": "0",
+            "INT": "0",
+            "SACKS": "0-0",
+            "QBR": "5.4",
+            "RTG": "39.6"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Bucky Irving",
+          "camisa": "7",
+          "stats": {
+            "CAR": "30",
+            "YDS": "85",
+            "AVG": "2.8",
+            "TD": "0",
+            "LONG": "17"
+          }
+        },
+        {
+          "nome": "Baker Mayfield",
+          "camisa": "6",
+          "stats": {
+            "CAR": "7",
+            "YDS": "20",
+            "AVG": "2.9",
+            "TD": "1",
+            "LONG": "16"
+          }
+        },
+        {
+          "nome": "Tez Johnson",
+          "camisa": "15",
+          "stats": {
+            "CAR": "2",
+            "YDS": "-9",
+            "AVG": "-4.5",
+            "TD": "0",
+            "LONG": "1"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Cade Otton",
+          "camisa": "88",
+          "stats": {
+            "REC": "4",
+            "YDS": "58",
+            "AVG": "14.5",
+            "TD": "0",
+            "LONG": "21",
+            "TGTS": "4"
+          }
+        },
+        {
+          "nome": "Emeka Egbuka",
+          "camisa": "2",
+          "stats": {
+            "REC": "5",
+            "YDS": "57",
+            "AVG": "11.4",
+            "TD": "0",
+            "LONG": "25",
+            "TGTS": "7"
+          }
+        },
+        {
+          "nome": "Ted Hurst III",
+          "camisa": "17",
+          "stats": {
+            "REC": "2",
+            "YDS": "37",
+            "AVG": "18.5",
+            "TD": "0",
+            "LONG": "20",
+            "TGTS": "3"
+          }
+        },
+        {
+          "nome": "Chris Godwin Jr.",
+          "camisa": "14",
+          "stats": {
+            "REC": "4",
+            "YDS": "34",
+            "AVG": "8.5",
+            "TD": "0",
+            "LONG": "15",
+            "TGTS": "5"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Josiah Trotter",
+          "camisa": "45",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "5",
+            "SACKS": "0.5",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Tykee Smith",
+          "camisa": "23",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "6",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "2",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Jacob Parrish",
+          "camisa": "25",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "6",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Zyon McCollum",
+          "camisa": "27",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Yaya Diaby",
+          "camisa": "0",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "1",
+            "SACKS": "0.5",
+            "TFL": "1",
+            "PD": "1",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Keionte Scott",
+          "camisa": "22",
+          "stats": {
+            "TOT": "3",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Alex Anzalone",
+          "camisa": "34",
+          "stats": {
+            "INT": "1",
+            "YDS": "5",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Tykee Smith",
+          "camisa": "23",
+          "stats": {
+            "INT": "1",
+            "YDS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Chase McLaughlin",
+          "camisa": "4",
+          "stats": {
+            "FG": "2/2",
+            "PCT": "100.0",
+            "LONG": "49",
+            "XP": "2/2",
+            "PTS": "8"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "LAC": {
+      "firstDowns": "17",
+      "thirdDownEff": "6-13",
+      "totalYards": "245",
+      "netPassingYards": "179",
+      "rushingYards": "66",
+      "turnovers": "2",
+      "possessionTime": "25:47"
+    },
+    "TB": {
+      "firstDowns": "22",
+      "thirdDownEff": "9-16",
+      "totalYards": "330",
+      "netPassingYards": "234",
+      "rushingYards": "96",
+      "turnovers": "2",
+      "possessionTime": "34:13"
+    }
+  }
+}

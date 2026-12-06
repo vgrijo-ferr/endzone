@@ -1,0 +1,591 @@
+{
+  "id": "401873099",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 13,
+  "data_utc": "2026-12-06T18:00Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Caesars Superdome",
+    "cidade": "New Orleans",
+    "estado": "LA",
+    "publico": 70018
+  },
+  "casa": {
+    "id": "18",
+    "abrev": "NO",
+    "nome": "New Orleans Saints",
+    "nome_curto": "Saints",
+    "cor": "#d3bc8d",
+    "cor_alt": "#000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
+    "placar": 20,
+    "vencedor": false,
+    "parciais": [
+      7,
+      3,
+      3,
+      7
+    ],
+    "recorde": "3-9"
+  },
+  "visitante": {
+    "id": "9",
+    "abrev": "GB",
+    "nome": "Green Bay Packers",
+    "nome_curto": "Packers",
+    "cor": "#204e32",
+    "cor_alt": "#ffb612",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+    "placar": 33,
+    "vencedor": true,
+    "parciais": [
+      7,
+      3,
+      17,
+      6
+    ],
+    "recorde": "7-5"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "9:29",
+      "time": "GB",
+      "tipo": "TD",
+      "texto": "Matthew Golden 9 Yd pass from Jordan Love (Trey Smack Kick)",
+      "placar_casa": 0,
+      "placar_visitante": 7
+    },
+    {
+      "quarto": 1,
+      "relogio": "3:34",
+      "time": "NO",
+      "tipo": "TD",
+      "texto": "Noah Fant 8 Yd pass from Spencer Rattler (Charlie Smyth Kick)",
+      "placar_casa": 7,
+      "placar_visitante": 7
+    },
+    {
+      "quarto": 2,
+      "relogio": "7:26",
+      "time": "GB",
+      "tipo": "FG",
+      "texto": "Trey Smack 28 Yd Field Goal",
+      "placar_casa": 7,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 2,
+      "relogio": "1:01",
+      "time": "NO",
+      "tipo": "FG",
+      "texto": "Charlie Smyth 25 Yd Field Goal",
+      "placar_casa": 10,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 3,
+      "relogio": "12:47",
+      "time": "GB",
+      "tipo": "FG",
+      "texto": "Trey Smack 28 Yd Field Goal",
+      "placar_casa": 10,
+      "placar_visitante": 13
+    },
+    {
+      "quarto": 3,
+      "relogio": "6:30",
+      "time": "NO",
+      "tipo": "FG",
+      "texto": "Charlie Smyth 27 Yd Field Goal",
+      "placar_casa": 13,
+      "placar_visitante": 13
+    },
+    {
+      "quarto": 3,
+      "relogio": "6:14",
+      "time": "GB",
+      "tipo": "TD",
+      "texto": "Christian Watson 57 Yd pass from Jordan Love (Trey Smack Kick)",
+      "placar_casa": 13,
+      "placar_visitante": 20
+    },
+    {
+      "quarto": 3,
+      "relogio": "0:00",
+      "time": "GB",
+      "tipo": "TD",
+      "texto": "Bo Melton 15 Yd pass from Jordan Love (Trey Smack Kick)",
+      "placar_casa": 13,
+      "placar_visitante": 27
+    },
+    {
+      "quarto": 4,
+      "relogio": "12:59",
+      "time": "NO",
+      "tipo": "TD",
+      "texto": "Devaughn Vele 8 Yd pass from Spencer Rattler (Charlie Smyth Kick)",
+      "placar_casa": 20,
+      "placar_visitante": 27
+    },
+    {
+      "quarto": 4,
+      "relogio": "10:19",
+      "time": "GB",
+      "tipo": "FG",
+      "texto": "Trey Smack 50 Yd Field Goal",
+      "placar_casa": 20,
+      "placar_visitante": 30
+    },
+    {
+      "quarto": 4,
+      "relogio": "3:05",
+      "time": "GB",
+      "tipo": "FG",
+      "texto": "Trey Smack 45 Yd Field Goal",
+      "placar_casa": 20,
+      "placar_visitante": 33
+    }
+  ],
+  "jogadores": {
+    "GB": {
+      "passe": [
+        {
+          "nome": "Jordan Love",
+          "camisa": "10",
+          "stats": {
+            "C/ATT": "19/31",
+            "YDS": "344",
+            "AVG": "11.1",
+            "TD": "3",
+            "INT": "1",
+            "SACKS": "2-19",
+            "QBR": "89.8",
+            "RTG": "118.2"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Josh Jacobs",
+          "camisa": "8",
+          "stats": {
+            "CAR": "18",
+            "YDS": "69",
+            "AVG": "3.8",
+            "TD": "0",
+            "LONG": "11"
+          }
+        },
+        {
+          "nome": "Kaleb Johnson",
+          "camisa": "26",
+          "stats": {
+            "CAR": "5",
+            "YDS": "12",
+            "AVG": "2.4",
+            "TD": "0",
+            "LONG": "6"
+          }
+        },
+        {
+          "nome": "Chris Brooks",
+          "camisa": "30",
+          "stats": {
+            "CAR": "2",
+            "YDS": "7",
+            "AVG": "3.5",
+            "TD": "0",
+            "LONG": "5"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Matthew Golden",
+          "camisa": "0",
+          "stats": {
+            "REC": "6",
+            "YDS": "136",
+            "AVG": "22.7",
+            "TD": "1",
+            "LONG": "53",
+            "TGTS": "9"
+          }
+        },
+        {
+          "nome": "Christian Watson",
+          "camisa": "9",
+          "stats": {
+            "REC": "4",
+            "YDS": "103",
+            "AVG": "25.8",
+            "TD": "1",
+            "LONG": "57",
+            "TGTS": "7"
+          }
+        },
+        {
+          "nome": "Chris Brooks",
+          "camisa": "30",
+          "stats": {
+            "REC": "1",
+            "YDS": "29",
+            "AVG": "29.0",
+            "TD": "0",
+            "LONG": "29",
+            "TGTS": "2"
+          }
+        },
+        {
+          "nome": "Savion Williams",
+          "camisa": "83",
+          "stats": {
+            "REC": "1",
+            "YDS": "19",
+            "AVG": "19.0",
+            "TD": "0",
+            "LONG": "19",
+            "TGTS": "1"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Evan Williams",
+          "camisa": "33",
+          "stats": {
+            "TOT": "11",
+            "SOLO": "6",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Ty'Ron Hopper",
+          "camisa": "59",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "5",
+            "SACKS": "1",
+            "TFL": "2",
+            "PD": "1",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Keisean Nixon",
+          "camisa": "25",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "4",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Zaire Franklin",
+          "camisa": "44",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Karl Brooks",
+          "camisa": "94",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Xavier McKinney",
+          "camisa": "29",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Xavier McKinney",
+          "camisa": "29",
+          "stats": {
+            "INT": "1",
+            "YDS": "2",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Trey Smack",
+          "camisa": "28",
+          "stats": {
+            "FG": "4/4",
+            "PCT": "100.0",
+            "LONG": "50",
+            "XP": "3/3",
+            "PTS": "15"
+          }
+        }
+      ]
+    },
+    "NO": {
+      "passe": [
+        {
+          "nome": "Spencer Rattler",
+          "camisa": "2",
+          "stats": {
+            "C/ATT": "12/24",
+            "YDS": "114",
+            "AVG": "4.8",
+            "TD": "2",
+            "INT": "1",
+            "SACKS": "4-19",
+            "QBR": "45.0",
+            "RTG": "74.0"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Travis Etienne Jr.",
+          "camisa": "3",
+          "stats": {
+            "CAR": "17",
+            "YDS": "118",
+            "AVG": "6.9",
+            "TD": "0",
+            "LONG": "26"
+          }
+        },
+        {
+          "nome": "Audric Estime",
+          "camisa": "30",
+          "stats": {
+            "CAR": "19",
+            "YDS": "106",
+            "AVG": "5.6",
+            "TD": "0",
+            "LONG": "22"
+          }
+        },
+        {
+          "nome": "Spencer Rattler",
+          "camisa": "2",
+          "stats": {
+            "CAR": "4",
+            "YDS": "25",
+            "AVG": "6.3",
+            "TD": "0",
+            "LONG": "15"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Jordyn Tyson",
+          "camisa": "0",
+          "stats": {
+            "REC": "2",
+            "YDS": "38",
+            "AVG": "19.0",
+            "TD": "0",
+            "LONG": "20",
+            "TGTS": "2"
+          }
+        },
+        {
+          "nome": "Devaughn Vele",
+          "camisa": "14",
+          "stats": {
+            "REC": "3",
+            "YDS": "30",
+            "AVG": "10.0",
+            "TD": "1",
+            "LONG": "13",
+            "TGTS": "5"
+          }
+        },
+        {
+          "nome": "Noah Fant",
+          "camisa": "87",
+          "stats": {
+            "REC": "3",
+            "YDS": "20",
+            "AVG": "6.7",
+            "TD": "1",
+            "LONG": "10",
+            "TGTS": "4"
+          }
+        },
+        {
+          "nome": "Chris Olave",
+          "camisa": "12",
+          "stats": {
+            "REC": "1",
+            "YDS": "9",
+            "AVG": "9.0",
+            "TD": "0",
+            "LONG": "9",
+            "TGTS": "7"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Jordan Howden",
+          "camisa": "31",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "6",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Julian Blackmon",
+          "camisa": "23",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Decamerion Richardson",
+          "camisa": "25",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Colby Wooden",
+          "camisa": "50",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Pete Werner",
+          "camisa": "20",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Jonas Sanker",
+          "camisa": "7",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Julian Blackmon",
+          "camisa": "23",
+          "stats": {
+            "INT": "1",
+            "YDS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Charlie Smyth",
+          "camisa": "39",
+          "stats": {
+            "FG": "2/2",
+            "PCT": "100.0",
+            "LONG": "27",
+            "XP": "2/2",
+            "PTS": "8"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "GB": {
+      "firstDowns": "17",
+      "thirdDownEff": "2-11",
+      "totalYards": "415",
+      "netPassingYards": "325",
+      "rushingYards": "90",
+      "turnovers": "1",
+      "possessionTime": "26:25"
+    },
+    "NO": {
+      "firstDowns": "23",
+      "thirdDownEff": "7-15",
+      "totalYards": "341",
+      "netPassingYards": "95",
+      "rushingYards": "246",
+      "turnovers": "3",
+      "possessionTime": "33:35"
+    }
+  }
+}

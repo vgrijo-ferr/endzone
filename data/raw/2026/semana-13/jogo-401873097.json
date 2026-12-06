@@ -1,0 +1,559 @@
+{
+  "id": "401873097",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 13,
+  "data_utc": "2026-12-06T18:00Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Huntington Bank Field",
+    "cidade": "Cleveland",
+    "estado": "OH",
+    "publico": 57550
+  },
+  "casa": {
+    "id": "5",
+    "abrev": "CLE",
+    "nome": "Cleveland Browns",
+    "nome_curto": "Browns",
+    "cor": "#472a08",
+    "cor_alt": "#ff3c00",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
+    "placar": 27,
+    "vencedor": true,
+    "parciais": [
+      14,
+      0,
+      10,
+      3
+    ],
+    "recorde": "7-5"
+  },
+  "visitante": {
+    "id": "4",
+    "abrev": "CIN",
+    "nome": "Cincinnati Bengals",
+    "nome_curto": "Bengals",
+    "cor": "#fb4f14",
+    "cor_alt": "#000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+    "placar": 10,
+    "vencedor": false,
+    "parciais": [
+      7,
+      3,
+      0,
+      0
+    ],
+    "recorde": "8-4"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "13:10",
+      "time": "CLE",
+      "tipo": "TD",
+      "texto": "Dylan Sampson 17 Yd Rush (Andre Szmyt Kick)",
+      "placar_casa": 7,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 1,
+      "relogio": "9:33",
+      "time": "CIN",
+      "tipo": "TD",
+      "texto": "Samaje Perine 4 Yd Rush (Evan McPherson Kick)",
+      "placar_casa": 7,
+      "placar_visitante": 7
+    },
+    {
+      "quarto": 1,
+      "relogio": "7:56",
+      "time": "CLE",
+      "tipo": "TD",
+      "texto": "KC Concepcion 66 Yd pass from Shedeur Sanders (Andre Szmyt Kick)",
+      "placar_casa": 14,
+      "placar_visitante": 7
+    },
+    {
+      "quarto": 2,
+      "relogio": "0:05",
+      "time": "CIN",
+      "tipo": "FG",
+      "texto": "Evan McPherson 19 Yd Field Goal",
+      "placar_casa": 14,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 3,
+      "relogio": "10:48",
+      "time": "CLE",
+      "tipo": "TD",
+      "texto": "Jerry Jeudy 3 Yd pass from Shedeur Sanders (Andre Szmyt Kick)",
+      "placar_casa": 21,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 3,
+      "relogio": "1:21",
+      "time": "CLE",
+      "tipo": "FG",
+      "texto": "Andre Szmyt 28 Yd Field Goal ",
+      "placar_casa": 24,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 4,
+      "relogio": "4:05",
+      "time": "CLE",
+      "tipo": "FG",
+      "texto": "Andre Szmyt 31 Yd Field Goal ",
+      "placar_casa": 27,
+      "placar_visitante": 10
+    }
+  ],
+  "jogadores": {
+    "CIN": {
+      "passe": [
+        {
+          "nome": "Joe Burrow",
+          "camisa": "9",
+          "stats": {
+            "C/ATT": "24/46",
+            "YDS": "306",
+            "AVG": "6.7",
+            "TD": "0",
+            "INT": "1",
+            "SACKS": "5-32",
+            "QBR": "44.5",
+            "RTG": "64.2"
+          }
+        },
+        {
+          "nome": "Joe Flacco",
+          "camisa": "16",
+          "stats": {
+            "C/ATT": "1/1",
+            "YDS": "23",
+            "AVG": "23.0",
+            "TD": "0",
+            "INT": "0",
+            "SACKS": "0-0",
+            "QBR": "100.0",
+            "RTG": "118.8"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Chase Brown",
+          "camisa": "30",
+          "stats": {
+            "CAR": "4",
+            "YDS": "26",
+            "AVG": "6.5",
+            "TD": "0",
+            "LONG": "13"
+          }
+        },
+        {
+          "nome": "Tahj Brooks",
+          "camisa": "25",
+          "stats": {
+            "CAR": "5",
+            "YDS": "18",
+            "AVG": "3.6",
+            "TD": "0",
+            "LONG": "6"
+          }
+        },
+        {
+          "nome": "Samaje Perine",
+          "camisa": "34",
+          "stats": {
+            "CAR": "7",
+            "YDS": "17",
+            "AVG": "2.4",
+            "TD": "1",
+            "LONG": "7"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Ja'Marr Chase",
+          "camisa": "1",
+          "stats": {
+            "REC": "12",
+            "YDS": "172",
+            "AVG": "14.3",
+            "TD": "0",
+            "LONG": "38",
+            "TGTS": "23"
+          }
+        },
+        {
+          "nome": "Andrei Iosivas",
+          "camisa": "80",
+          "stats": {
+            "REC": "3",
+            "YDS": "45",
+            "AVG": "15.0",
+            "TD": "0",
+            "LONG": "18",
+            "TGTS": "6"
+          }
+        },
+        {
+          "nome": "Chase Brown",
+          "camisa": "30",
+          "stats": {
+            "REC": "4",
+            "YDS": "37",
+            "AVG": "9.3",
+            "TD": "0",
+            "LONG": "19",
+            "TGTS": "5"
+          }
+        },
+        {
+          "nome": "Colbie Young",
+          "camisa": "86",
+          "stats": {
+            "REC": "1",
+            "YDS": "23",
+            "AVG": "23.0",
+            "TD": "0",
+            "LONG": "23",
+            "TGTS": "3"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Bryan Cook",
+          "camisa": "6",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "6",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Barrett Carter",
+          "camisa": "49",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Swayze Bozeman",
+          "camisa": "47",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "B.J. Hill",
+          "camisa": "92",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Jordan Battle",
+          "camisa": "27",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "3",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Myles Murphy",
+          "camisa": "99",
+          "stats": {
+            "TOT": "3",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [],
+      "chutes": [
+        {
+          "nome": "Evan McPherson",
+          "camisa": "2",
+          "stats": {
+            "FG": "1/1",
+            "PCT": "100.0",
+            "LONG": "19",
+            "XP": "1/1",
+            "PTS": "4"
+          }
+        }
+      ]
+    },
+    "CLE": {
+      "passe": [
+        {
+          "nome": "Shedeur Sanders",
+          "camisa": "2",
+          "stats": {
+            "C/ATT": "14/21",
+            "YDS": "209",
+            "AVG": "10.0",
+            "TD": "2",
+            "INT": "0",
+            "SACKS": "2-12",
+            "QBR": "60.6",
+            "RTG": "130.9"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Shedeur Sanders",
+          "camisa": "2",
+          "stats": {
+            "CAR": "11",
+            "YDS": "75",
+            "AVG": "6.8",
+            "TD": "0",
+            "LONG": "27"
+          }
+        },
+        {
+          "nome": "Quinshon Judkins",
+          "camisa": "10",
+          "stats": {
+            "CAR": "12",
+            "YDS": "57",
+            "AVG": "4.8",
+            "TD": "0",
+            "LONG": "23"
+          }
+        },
+        {
+          "nome": "Dylan Sampson",
+          "camisa": "22",
+          "stats": {
+            "CAR": "4",
+            "YDS": "25",
+            "AVG": "6.3",
+            "TD": "1",
+            "LONG": "17"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "KC Concepcion",
+          "camisa": "1",
+          "stats": {
+            "REC": "3",
+            "YDS": "84",
+            "AVG": "28.0",
+            "TD": "1",
+            "LONG": "66",
+            "TGTS": "3"
+          }
+        },
+        {
+          "nome": "Harold Fannin Jr.",
+          "camisa": "44",
+          "stats": {
+            "REC": "5",
+            "YDS": "61",
+            "AVG": "12.2",
+            "TD": "0",
+            "LONG": "23",
+            "TGTS": "9"
+          }
+        },
+        {
+          "nome": "Quinshon Judkins",
+          "camisa": "10",
+          "stats": {
+            "REC": "2",
+            "YDS": "27",
+            "AVG": "13.5",
+            "TD": "0",
+            "LONG": "20",
+            "TGTS": "3"
+          }
+        },
+        {
+          "nome": "Denzel Boston",
+          "camisa": "12",
+          "stats": {
+            "REC": "1",
+            "YDS": "19",
+            "AVG": "19.0",
+            "TD": "0",
+            "LONG": "19",
+            "TGTS": "1"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Quincy Williams",
+          "camisa": "5",
+          "stats": {
+            "TOT": "13",
+            "SOLO": "7",
+            "SACKS": "1",
+            "TFL": "3",
+            "PD": "1",
+            "QB HTS": "3",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Tyson Campbell",
+          "camisa": "7",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Denzel Ward",
+          "camisa": "21",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "3",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Mason Graham",
+          "camisa": "94",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "3",
+            "SACKS": "0.5",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "3",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Grant Delpit",
+          "camisa": "9",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Myles Harden",
+          "camisa": "26",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "2",
+            "QB HTS": "2",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Denzel Ward",
+          "camisa": "21",
+          "stats": {
+            "INT": "1",
+            "YDS": "34",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Andre Szmyt",
+          "camisa": "25",
+          "stats": {
+            "FG": "2/2",
+            "PCT": "100.0",
+            "LONG": "31",
+            "XP": "3/3",
+            "PTS": "9"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "CIN": {
+      "firstDowns": "21",
+      "thirdDownEff": "3-13",
+      "totalYards": "358",
+      "netPassingYards": "297",
+      "rushingYards": "61",
+      "turnovers": "2",
+      "possessionTime": "31:20"
+    },
+    "CLE": {
+      "firstDowns": "16",
+      "thirdDownEff": "5-12",
+      "totalYards": "367",
+      "netPassingYards": "197",
+      "rushingYards": "170",
+      "turnovers": "1",
+      "possessionTime": "28:40"
+    }
+  }
+}

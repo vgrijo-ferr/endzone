@@ -1,0 +1,554 @@
+{
+  "id": "401873100",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 13,
+  "data_utc": "2026-12-06T18:00Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Soldier Field",
+    "cidade": "Chicago",
+    "estado": "IL",
+    "publico": 59077
+  },
+  "casa": {
+    "id": "3",
+    "abrev": "CHI",
+    "nome": "Chicago Bears",
+    "nome_curto": "Bears",
+    "cor": "#0b1c3a",
+    "cor_alt": "#e64100",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+    "placar": 27,
+    "vencedor": true,
+    "parciais": [
+      0,
+      10,
+      7,
+      10
+    ],
+    "recorde": "10-2"
+  },
+  "visitante": {
+    "id": "30",
+    "abrev": "JAX",
+    "nome": "Jacksonville Jaguars",
+    "nome_curto": "Jaguars",
+    "cor": "#007487",
+    "cor_alt": "#d7a22a",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
+    "placar": 9,
+    "vencedor": false,
+    "parciais": [
+      6,
+      3,
+      0,
+      0
+    ],
+    "recorde": "8-4"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "3:42",
+      "time": "JAX",
+      "tipo": "TD",
+      "texto": "Trevor Lawrence 9 Yd Rush (Cam Little PAT Failed)",
+      "placar_casa": 0,
+      "placar_visitante": 6
+    },
+    {
+      "quarto": 2,
+      "relogio": "7:34",
+      "time": "JAX",
+      "tipo": "FG",
+      "texto": "Cam Little 33 Yd Field Goal",
+      "placar_casa": 0,
+      "placar_visitante": 9
+    },
+    {
+      "quarto": 2,
+      "relogio": "0:34",
+      "time": "CHI",
+      "tipo": "TD",
+      "texto": "Rome Odunze 49 Yd pass from Caleb Williams (Cairo Santos Kick)",
+      "placar_casa": 7,
+      "placar_visitante": 9
+    },
+    {
+      "quarto": 2,
+      "relogio": "0:02",
+      "time": "CHI",
+      "tipo": "FG",
+      "texto": "Cairo Santos 47 Yd Field Goal ",
+      "placar_casa": 10,
+      "placar_visitante": 9
+    },
+    {
+      "quarto": 3,
+      "relogio": "13:43",
+      "time": "CHI",
+      "tipo": "TD",
+      "texto": "Zavion Thomas 32 Yd pass from Caleb Williams (Cairo Santos Kick)",
+      "placar_casa": 17,
+      "placar_visitante": 9
+    },
+    {
+      "quarto": 4,
+      "relogio": "7:20",
+      "time": "CHI",
+      "tipo": "FG",
+      "texto": "Cairo Santos 37 Yd Field Goal ",
+      "placar_casa": 20,
+      "placar_visitante": 9
+    },
+    {
+      "quarto": 4,
+      "relogio": "2:16",
+      "time": "CHI",
+      "tipo": "TD",
+      "texto": "Rome Odunze 44 Yd pass from Caleb Williams (Cairo Santos Kick)",
+      "placar_casa": 27,
+      "placar_visitante": 9
+    }
+  ],
+  "jogadores": {
+    "JAX": {
+      "passe": [
+        {
+          "nome": "Trevor Lawrence",
+          "camisa": "16",
+          "stats": {
+            "C/ATT": "18/38",
+            "YDS": "149",
+            "AVG": "3.9",
+            "TD": "0",
+            "INT": "3",
+            "SACKS": "2-18",
+            "QBR": "49.8",
+            "RTG": "25.0"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Ameer Abdullah",
+          "camisa": "20",
+          "stats": {
+            "CAR": "12",
+            "YDS": "51",
+            "AVG": "4.3",
+            "TD": "0",
+            "LONG": "19"
+          }
+        },
+        {
+          "nome": "Trevor Lawrence",
+          "camisa": "16",
+          "stats": {
+            "CAR": "5",
+            "YDS": "46",
+            "AVG": "9.2",
+            "TD": "1",
+            "LONG": "26"
+          }
+        },
+        {
+          "nome": "Chris Rodriguez Jr.",
+          "camisa": "24",
+          "stats": {
+            "CAR": "7",
+            "YDS": "17",
+            "AVG": "2.4",
+            "TD": "0",
+            "LONG": "8"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Jakobi Meyers",
+          "camisa": "3",
+          "stats": {
+            "REC": "9",
+            "YDS": "83",
+            "AVG": "9.2",
+            "TD": "0",
+            "LONG": "15",
+            "TGTS": "15"
+          }
+        },
+        {
+          "nome": "Ameer Abdullah",
+          "camisa": "20",
+          "stats": {
+            "REC": "2",
+            "YDS": "18",
+            "AVG": "9.0",
+            "TD": "0",
+            "LONG": "16",
+            "TGTS": "2"
+          }
+        },
+        {
+          "nome": "Tanner Koziol",
+          "camisa": "88",
+          "stats": {
+            "REC": "2",
+            "YDS": "18",
+            "AVG": "9.0",
+            "TD": "0",
+            "LONG": "13",
+            "TGTS": "3"
+          }
+        },
+        {
+          "nome": "Josh Cameron",
+          "camisa": "19",
+          "stats": {
+            "REC": "2",
+            "YDS": "15",
+            "AVG": "7.5",
+            "TD": "0",
+            "LONG": "8",
+            "TGTS": "6"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Jessie Bates III",
+          "camisa": "0",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "7",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Foyesade Oluokun",
+          "camisa": "23",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Ventrell Miller",
+          "camisa": "51",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Davon Godchaux",
+          "camisa": "94",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Travis Hunter",
+          "camisa": "12",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Josh Hines-Allen",
+          "camisa": "41",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "1",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [],
+      "chutes": [
+        {
+          "nome": "Cam Little",
+          "camisa": "39",
+          "stats": {
+            "FG": "1/1",
+            "PCT": "100.0",
+            "LONG": "33",
+            "XP": "0/1",
+            "PTS": "3"
+          }
+        }
+      ]
+    },
+    "CHI": {
+      "passe": [
+        {
+          "nome": "Caleb Williams",
+          "camisa": "18",
+          "stats": {
+            "C/ATT": "17/34",
+            "YDS": "234",
+            "AVG": "6.9",
+            "TD": "3",
+            "INT": "0",
+            "SACKS": "1-6",
+            "QBR": "58.9",
+            "RTG": "101.8"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Kyle Monangai",
+          "camisa": "25",
+          "stats": {
+            "CAR": "12",
+            "YDS": "55",
+            "AVG": "4.6",
+            "TD": "0",
+            "LONG": "10"
+          }
+        },
+        {
+          "nome": "D'Andre Swift",
+          "camisa": "4",
+          "stats": {
+            "CAR": "12",
+            "YDS": "35",
+            "AVG": "2.9",
+            "TD": "0",
+            "LONG": "9"
+          }
+        },
+        {
+          "nome": "Caleb Williams",
+          "camisa": "18",
+          "stats": {
+            "CAR": "3",
+            "YDS": "-2",
+            "AVG": "-0.7",
+            "TD": "0",
+            "LONG": "0"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Rome Odunze",
+          "camisa": "15",
+          "stats": {
+            "REC": "5",
+            "YDS": "129",
+            "AVG": "25.8",
+            "TD": "2",
+            "LONG": "49",
+            "TGTS": "7"
+          }
+        },
+        {
+          "nome": "Zavion Thomas",
+          "camisa": "13",
+          "stats": {
+            "REC": "2",
+            "YDS": "39",
+            "AVG": "19.5",
+            "TD": "1",
+            "LONG": "32",
+            "TGTS": "3"
+          }
+        },
+        {
+          "nome": "Luther Burden III",
+          "camisa": "10",
+          "stats": {
+            "REC": "5",
+            "YDS": "35",
+            "AVG": "7.0",
+            "TD": "0",
+            "LONG": "14",
+            "TGTS": "6"
+          }
+        },
+        {
+          "nome": "Kyle Monangai",
+          "camisa": "25",
+          "stats": {
+            "REC": "1",
+            "YDS": "13",
+            "AVG": "13.0",
+            "TD": "0",
+            "LONG": "13",
+            "TGTS": "1"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "T.J. Edwards",
+          "camisa": "53",
+          "stats": {
+            "TOT": "11",
+            "SOLO": "6",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "2",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Dillon Thieneman",
+          "camisa": "31",
+          "stats": {
+            "TOT": "10",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Cam Lewis",
+          "camisa": "21",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "2",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Clark Phillips III",
+          "camisa": "20",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "2",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Montez Sweat",
+          "camisa": "98",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "2",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Noah Sewell",
+          "camisa": "44",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Jaylon Johnson",
+          "camisa": "1",
+          "stats": {
+            "INT": "2",
+            "YDS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Clark Phillips III",
+          "camisa": "20",
+          "stats": {
+            "INT": "1",
+            "YDS": "15",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Cairo Santos",
+          "camisa": "8",
+          "stats": {
+            "FG": "2/3",
+            "PCT": "66.7",
+            "LONG": "47",
+            "XP": "3/3",
+            "PTS": "9"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "JAX": {
+      "firstDowns": "13",
+      "thirdDownEff": "3-16",
+      "totalYards": "245",
+      "netPassingYards": "131",
+      "rushingYards": "114",
+      "turnovers": "4",
+      "possessionTime": "31:56"
+    },
+    "CHI": {
+      "firstDowns": "12",
+      "thirdDownEff": "5-17",
+      "totalYards": "316",
+      "netPassingYards": "228",
+      "rushingYards": "88",
+      "turnovers": "0",
+      "possessionTime": "28:04"
+    }
+  }
+}

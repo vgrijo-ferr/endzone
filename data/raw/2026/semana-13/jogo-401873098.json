@@ -1,0 +1,568 @@
+{
+  "id": "401873098",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 13,
+  "data_utc": "2026-12-06T18:00Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Mercedes-Benz Stadium",
+    "cidade": "Atlanta",
+    "estado": "GA",
+    "publico": 71845
+  },
+  "casa": {
+    "id": "1",
+    "abrev": "ATL",
+    "nome": "Atlanta Falcons",
+    "nome_curto": "Falcons",
+    "cor": "#a71930",
+    "cor_alt": "#000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
+    "placar": 12,
+    "vencedor": false,
+    "parciais": [
+      2,
+      0,
+      0,
+      10
+    ],
+    "recorde": "3-9"
+  },
+  "visitante": {
+    "id": "8",
+    "abrev": "DET",
+    "nome": "Detroit Lions",
+    "nome_curto": "Lions",
+    "cor": "#0076b6",
+    "cor_alt": "#bbbbbb",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
+    "placar": 20,
+    "vencedor": true,
+    "parciais": [
+      7,
+      0,
+      7,
+      6
+    ],
+    "recorde": "9-3"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "9:13",
+      "time": "DET",
+      "tipo": "TD",
+      "texto": "Isaac TeSlaa 38 Yd pass from Jared Goff (Jake Bates Kick)",
+      "placar_casa": 0,
+      "placar_visitante": 7
+    },
+    {
+      "quarto": 1,
+      "relogio": "7:04",
+      "time": "ATL",
+      "tipo": "SF",
+      "texto": "Jared Goff Sacked by Za'Darius Smith in the endzone for Safety",
+      "placar_casa": 2,
+      "placar_visitante": 7
+    },
+    {
+      "quarto": 3,
+      "relogio": "1:32",
+      "time": "DET",
+      "tipo": "TD",
+      "texto": "Jahmyr Gibbs 3 Yd Rush (Jake Bates Kick)",
+      "placar_casa": 2,
+      "placar_visitante": 14
+    },
+    {
+      "quarto": 4,
+      "relogio": "11:16",
+      "time": "DET",
+      "tipo": "FG",
+      "texto": "Jake Bates 29 Yd Field Goal",
+      "placar_casa": 2,
+      "placar_visitante": 17
+    },
+    {
+      "quarto": 4,
+      "relogio": "6:52",
+      "time": "ATL",
+      "tipo": "TD",
+      "texto": "Drake London 4 Yd pass from Andy Dalton (Jake Moody Kick)",
+      "placar_casa": 9,
+      "placar_visitante": 17
+    },
+    {
+      "quarto": 4,
+      "relogio": "3:40",
+      "time": "DET",
+      "tipo": "FG",
+      "texto": "Jake Bates 32 Yd Field Goal ",
+      "placar_casa": 9,
+      "placar_visitante": 20
+    },
+    {
+      "quarto": 4,
+      "relogio": "2:26",
+      "time": "ATL",
+      "tipo": "FG",
+      "texto": "Jake Moody 42 Yd Field Goal",
+      "placar_casa": 12,
+      "placar_visitante": 20
+    }
+  ],
+  "jogadores": {
+    "DET": {
+      "passe": [
+        {
+          "nome": "Jared Goff",
+          "camisa": "16",
+          "stats": {
+            "C/ATT": "19/29",
+            "YDS": "258",
+            "AVG": "8.9",
+            "TD": "1",
+            "INT": "0",
+            "SACKS": "2-12",
+            "QBR": "31.9",
+            "RTG": "105.2"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Sione Vaki",
+          "camisa": "33",
+          "stats": {
+            "CAR": "9",
+            "YDS": "50",
+            "AVG": "5.6",
+            "TD": "0",
+            "LONG": "13"
+          }
+        },
+        {
+          "nome": "Jahmyr Gibbs",
+          "camisa": "0",
+          "stats": {
+            "CAR": "17",
+            "YDS": "34",
+            "AVG": "2.0",
+            "TD": "1",
+            "LONG": "19"
+          }
+        },
+        {
+          "nome": "Jared Goff",
+          "camisa": "16",
+          "stats": {
+            "CAR": "6",
+            "YDS": "10",
+            "AVG": "1.7",
+            "TD": "0",
+            "LONG": "8"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Jahmyr Gibbs",
+          "camisa": "0",
+          "stats": {
+            "REC": "5",
+            "YDS": "91",
+            "AVG": "18.2",
+            "TD": "0",
+            "LONG": "42",
+            "TGTS": "5"
+          }
+        },
+        {
+          "nome": "Amon-Ra St. Brown",
+          "camisa": "14",
+          "stats": {
+            "REC": "6",
+            "YDS": "61",
+            "AVG": "10.2",
+            "TD": "0",
+            "LONG": "23",
+            "TGTS": "9"
+          }
+        },
+        {
+          "nome": "Isaac TeSlaa",
+          "camisa": "18",
+          "stats": {
+            "REC": "1",
+            "YDS": "38",
+            "AVG": "38.0",
+            "TD": "1",
+            "LONG": "38",
+            "TGTS": "1"
+          }
+        },
+        {
+          "nome": "Jameson Williams",
+          "camisa": "1",
+          "stats": {
+            "REC": "1",
+            "YDS": "28",
+            "AVG": "28.0",
+            "TD": "0",
+            "LONG": "28",
+            "TGTS": "2"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Roger McCreary",
+          "camisa": "21",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "6",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Brian Branch",
+          "camisa": "32",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "6",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Devin White",
+          "camisa": "45",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "5",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "1",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Chuck Clark",
+          "camisa": "36",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Trevor Nowaske",
+          "camisa": "53",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "2",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Derrick Barnes",
+          "camisa": "55",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Devin White",
+          "camisa": "45",
+          "stats": {
+            "INT": "1",
+            "YDS": "9",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Kerby Joseph",
+          "camisa": "31",
+          "stats": {
+            "INT": "1",
+            "YDS": "8",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Jake Bates",
+          "camisa": "39",
+          "stats": {
+            "FG": "2/3",
+            "PCT": "66.7",
+            "LONG": "32",
+            "XP": "2/2",
+            "PTS": "8"
+          }
+        }
+      ]
+    },
+    "ATL": {
+      "passe": [
+        {
+          "nome": "Andy Dalton",
+          "camisa": "13",
+          "stats": {
+            "C/ATT": "23/40",
+            "YDS": "253",
+            "AVG": "6.3",
+            "TD": "1",
+            "INT": "2",
+            "SACKS": "0-0",
+            "QBR": "16.2",
+            "RTG": "63.9"
+          }
+        },
+        {
+          "nome": "Michael Penix Jr.",
+          "camisa": "9",
+          "stats": {
+            "C/ATT": "0/1",
+            "YDS": "0",
+            "AVG": "0.0",
+            "TD": "0",
+            "INT": "0",
+            "SACKS": "1-0",
+            "QBR": "0.3",
+            "RTG": "39.6"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Bijan Robinson",
+          "camisa": "7",
+          "stats": {
+            "CAR": "15",
+            "YDS": "18",
+            "AVG": "1.2",
+            "TD": "0",
+            "LONG": "7"
+          }
+        },
+        {
+          "nome": "Zachariah Branch",
+          "camisa": "17",
+          "stats": {
+            "CAR": "2",
+            "YDS": "8",
+            "AVG": "4.0",
+            "TD": "0",
+            "LONG": "11"
+          }
+        },
+        {
+          "nome": "Andy Dalton",
+          "camisa": "13",
+          "stats": {
+            "CAR": "3",
+            "YDS": "3",
+            "AVG": "1.0",
+            "TD": "0",
+            "LONG": "1"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Drake London",
+          "camisa": "5",
+          "stats": {
+            "REC": "8",
+            "YDS": "88",
+            "AVG": "11.0",
+            "TD": "1",
+            "LONG": "19",
+            "TGTS": "11"
+          }
+        },
+        {
+          "nome": "Bijan Robinson",
+          "camisa": "7",
+          "stats": {
+            "REC": "6",
+            "YDS": "74",
+            "AVG": "12.3",
+            "TD": "0",
+            "LONG": "26",
+            "TGTS": "11"
+          }
+        },
+        {
+          "nome": "Kyle Pitts Sr.",
+          "camisa": "8",
+          "stats": {
+            "REC": "3",
+            "YDS": "44",
+            "AVG": "14.7",
+            "TD": "0",
+            "LONG": "37",
+            "TGTS": "6"
+          }
+        },
+        {
+          "nome": "Chris Blair",
+          "camisa": "19",
+          "stats": {
+            "REC": "2",
+            "YDS": "19",
+            "AVG": "9.5",
+            "TD": "0",
+            "LONG": "10",
+            "TGTS": "4"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Xavier Watts",
+          "camisa": "31",
+          "stats": {
+            "TOT": "10",
+            "SOLO": "7",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "1",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "DeMarcco Hellams",
+          "camisa": "23",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "LaCale London",
+          "camisa": "94",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "A.J. Terrell Jr.",
+          "camisa": "24",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Josh Woods",
+          "camisa": "42",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Kendal Daniels",
+          "camisa": "53",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [],
+      "chutes": [
+        {
+          "nome": "Jake Moody",
+          "camisa": "39",
+          "stats": {
+            "FG": "1/1",
+            "PCT": "100.0",
+            "LONG": "42",
+            "XP": "1/1",
+            "PTS": "4"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "DET": {
+      "firstDowns": "19",
+      "thirdDownEff": "1-10",
+      "totalYards": "336",
+      "netPassingYards": "246",
+      "rushingYards": "90",
+      "turnovers": "0",
+      "possessionTime": "32:42"
+    },
+    "ATL": {
+      "firstDowns": "17",
+      "thirdDownEff": "1-12",
+      "totalYards": "282",
+      "netPassingYards": "253",
+      "rushingYards": "29",
+      "turnovers": "2",
+      "possessionTime": "27:18"
+    }
+  }
+}
