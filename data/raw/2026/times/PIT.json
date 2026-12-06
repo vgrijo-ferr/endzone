@@ -59,6 +59,16 @@
         "lesao": null
       },
       {
+        "id": "4431258",
+        "nome": "Gennings Dunker",
+        "camisa": "73",
+        "posicao": "G",
+        "idade": 23,
+        "universidade": "Iowa",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
         "id": "4427170",
         "nome": "Troy Fautanu",
         "camisa": "76",
@@ -307,6 +317,16 @@
         "posicao": "LB",
         "idade": 25,
         "universidade": "Washington",
+        "experiencia": 2,
+        "lesao": null
+      },
+      {
+        "id": "4426882",
+        "nome": "Sebastian Castro",
+        "camisa": "49",
+        "posicao": "S",
+        "idade": 26,
+        "universidade": "Iowa",
         "experiencia": 2,
         "lesao": null
       },
@@ -572,16 +592,6 @@
         "idade": 29,
         "universidade": "Auburn",
         "experiencia": 6,
-        "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4431258",
-        "nome": "Gennings Dunker",
-        "camisa": "73",
-        "posicao": "G",
-        "idade": 23,
-        "universidade": "Iowa",
-        "experiencia": 0,
         "lesao": "Injured Reserve"
       },
       {

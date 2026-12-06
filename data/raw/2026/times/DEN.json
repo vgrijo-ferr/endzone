@@ -109,6 +109,16 @@
         "lesao": null
       },
       {
+        "id": "4568490",
+        "nome": "RJ Harvey",
+        "camisa": "12",
+        "posicao": "RB",
+        "idade": 25,
+        "universidade": "UCF",
+        "experiencia": 2,
+        "lesao": "Questionable"
+      },
+      {
         "id": "4039057",
         "nome": "Lil'Jordan Humphrey",
         "camisa": "5",
@@ -315,7 +325,7 @@
         "nome": "Jahdae Barron",
         "camisa": "23",
         "posicao": "CB",
-        "idade": 24,
+        "idade": 25,
         "universidade": "Texas",
         "experiencia": 2,
         "lesao": null
@@ -569,7 +579,7 @@
         "nome": "Levelle Bailey",
         "camisa": "56",
         "posicao": "LB",
-        "idade": 25,
+        "idade": 26,
         "universidade": "Fresno State",
         "experiencia": 2,
         "lesao": "Injured Reserve"
@@ -623,16 +633,6 @@
         "universidade": "South Carolina",
         "experiencia": 2,
         "lesao": "Out"
-      },
-      {
-        "id": "4568490",
-        "nome": "RJ Harvey",
-        "camisa": "12",
-        "posicao": "RB",
-        "idade": 25,
-        "universidade": "UCF",
-        "experiencia": 2,
-        "lesao": "Injured Reserve"
       },
       {
         "id": "4242358",

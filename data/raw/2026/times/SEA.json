@@ -26,7 +26,7 @@
         "idade": 25,
         "universidade": "LSU",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4426385",
@@ -136,7 +136,7 @@
         "idade": 33,
         "universidade": "Eastern Washington",
         "experiencia": 10,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4245171",
@@ -146,7 +146,7 @@
         "idade": 28,
         "universidade": "Washington State",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4427843",
@@ -206,7 +206,7 @@
         "idade": 23,
         "universidade": "Notre Dame",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4243176",
@@ -368,7 +368,7 @@
         "idade": 27,
         "universidade": "South Carolina",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4686540",
@@ -388,7 +388,7 @@
         "idade": 34,
         "universidade": "Boise State",
         "experiencia": 13,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4046675",
@@ -438,7 +438,7 @@
         "idade": 29,
         "universidade": "USC",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4364623",
@@ -498,7 +498,7 @@
         "idade": 33,
         "universidade": "Alabama",
         "experiencia": 11,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4037521",
@@ -538,7 +538,7 @@
         "idade": 32,
         "universidade": "USC",
         "experiencia": 12,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4575431",

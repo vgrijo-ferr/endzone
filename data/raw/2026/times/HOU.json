@@ -149,6 +149,16 @@
         "lesao": "Out"
       },
       {
+        "id": "4575558",
+        "nome": "Josh Kelly",
+        "camisa": "85",
+        "posicao": "WR",
+        "idade": 25,
+        "universidade": "Texas Tech",
+        "experiencia": 1,
+        "lesao": null
+      },
+      {
         "id": "4695705",
         "nome": "Marlin Klein",
         "camisa": "83",
@@ -371,16 +381,6 @@
         "lesao": "Out"
       },
       {
-        "id": "4241250",
-        "nome": "Jake Hummel",
-        "camisa": "33",
-        "posicao": "LB",
-        "idade": 27,
-        "universidade": "Iowa State",
-        "experiencia": 5,
-        "lesao": "Out"
-      },
-      {
         "id": "2976560",
         "nome": "Danielle Hunter",
         "camisa": "55",
@@ -428,6 +428,16 @@
         "idade": 21,
         "universidade": "Ohio State",
         "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "4361707",
+        "nome": "Chad Muma",
+        "camisa": "49",
+        "posicao": "LB",
+        "idade": 27,
+        "universidade": "Wyoming",
+        "experiencia": 4,
         "lesao": null
       },
       {
@@ -682,6 +692,16 @@
         "idade": 26,
         "universidade": "TCU",
         "experiencia": 4,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4241250",
+        "nome": "Jake Hummel",
+        "camisa": "33",
+        "posicao": "LB",
+        "idade": 27,
+        "universidade": "Iowa State",
+        "experiencia": 5,
         "lesao": "Injured Reserve"
       },
       {

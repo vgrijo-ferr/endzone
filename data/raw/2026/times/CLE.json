@@ -96,7 +96,7 @@
         "idade": 22,
         "universidade": "Bowling Green",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4870723",
@@ -126,6 +126,16 @@
         "idade": 24,
         "universidade": "Arkansas",
         "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "4708486",
+        "nome": "Jimmy Horn Jr.",
+        "camisa": null,
+        "posicao": "WR",
+        "idade": 24,
+        "universidade": "Colorado",
+        "experiencia": 2,
         "lesao": null
       },
       {
@@ -408,16 +418,6 @@
         "idade": 28,
         "universidade": "Stony Brook",
         "experiencia": 4,
-        "lesao": null
-      },
-      {
-        "id": "4372463",
-        "nome": "Jamree Kromah",
-        "camisa": null,
-        "posicao": "DE",
-        "idade": 26,
-        "universidade": "James Madison",
-        "experiencia": 1,
         "lesao": null
       },
       {

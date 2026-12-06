@@ -69,6 +69,16 @@
         "lesao": null
       },
       {
+        "id": "4361432",
+        "nome": "Romeo Doubs",
+        "camisa": "87",
+        "posicao": "WR",
+        "idade": 26,
+        "universidade": "Nevada",
+        "experiencia": 5,
+        "lesao": "Questionable"
+      },
+      {
         "id": "4427095",
         "nome": "DeMario Douglas",
         "camisa": "3",
@@ -226,16 +236,6 @@
         "idade": 28,
         "universidade": "Oklahoma",
         "experiencia": 6,
-        "lesao": null
-      },
-      {
-        "id": "15718",
-        "nome": "Greg Van Roten",
-        "camisa": "70",
-        "posicao": "G",
-        "idade": 36,
-        "universidade": "Pennsylvania",
-        "experiencia": 12,
         "lesao": null
       },
       {
@@ -501,6 +501,16 @@
         "lesao": null
       },
       {
+        "id": "4247722",
+        "nome": "Benton Whitley",
+        "camisa": "42",
+        "posicao": "LB",
+        "idade": 27,
+        "universidade": "Holy Cross",
+        "experiencia": 4,
+        "lesao": null
+      },
+      {
         "id": "4239699",
         "nome": "Milton Williams",
         "camisa": "97",
@@ -572,16 +582,6 @@
         "idade": 29,
         "universidade": "Ole Miss",
         "experiencia": 8,
-        "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4361432",
-        "nome": "Romeo Doubs",
-        "camisa": "87",
-        "posicao": "WR",
-        "idade": 26,
-        "universidade": "Nevada",
-        "experiencia": 5,
         "lesao": "Injured Reserve"
       },
       {

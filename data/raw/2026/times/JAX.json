@@ -49,6 +49,16 @@
         "lesao": null
       },
       {
+        "id": "3916414",
+        "nome": "Geron Christian",
+        "camisa": "61",
+        "posicao": "OT",
+        "idade": 30,
+        "universidade": "Louisville",
+        "experiencia": 9,
+        "lesao": null
+      },
+      {
         "id": "4048231",
         "nome": "Ezra Cleveland",
         "camisa": "76",
@@ -358,6 +368,16 @@
         "idade": 23,
         "universidade": "Maryland",
         "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "4577494",
+        "nome": "Alijah Huzzie",
+        "camisa": "21",
+        "posicao": "CB",
+        "idade": 25,
+        "universidade": "North Carolina",
+        "experiencia": 1,
         "lesao": null
       },
       {

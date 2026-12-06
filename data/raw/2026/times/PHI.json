@@ -79,6 +79,16 @@
         "lesao": null
       },
       {
+        "id": "4239934",
+        "nome": "AJ Dillon",
+        "camisa": "34",
+        "posicao": "RB",
+        "idade": 28,
+        "universidade": "Boston College",
+        "experiencia": 7,
+        "lesao": null
+      },
+      {
         "id": "15835",
         "nome": "Zach Ertz",
         "camisa": "86",
@@ -428,6 +438,16 @@
         "idade": 25,
         "universidade": "Texas",
         "experiencia": 4,
+        "lesao": null
+      },
+      {
+        "id": "4691903",
+        "nome": "Mason Reiger",
+        "camisa": "90",
+        "posicao": "LB",
+        "idade": 24,
+        "universidade": "Wisconsin",
+        "experiencia": 0,
         "lesao": null
       },
       {

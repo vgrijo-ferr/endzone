@@ -281,6 +281,16 @@
         "lesao": null
       },
       {
+        "id": "4360255",
+        "nome": "Brian Asamoah II",
+        "camisa": "41",
+        "posicao": "LB",
+        "idade": 26,
+        "universidade": "Oklahoma",
+        "experiencia": 4,
+        "lesao": null
+      },
+      {
         "id": "4431194",
         "nome": "Billy Bowman Jr.",
         "camisa": "33",
@@ -311,16 +321,6 @@
         "lesao": null
       },
       {
-        "id": "4037626",
-        "nome": "Divine Deablo",
-        "camisa": "0",
-        "posicao": "LB",
-        "idade": 28,
-        "universidade": "Virginia Tech",
-        "experiencia": 6,
-        "lesao": "Doubtful"
-      },
-      {
         "id": "4429014",
         "nome": "Gervon Dexter Sr.",
         "camisa": "95",
@@ -348,6 +348,16 @@
         "idade": 31,
         "universidade": "Southeast Missouri State",
         "experiencia": 9,
+        "lesao": null
+      },
+      {
+        "id": "4261606",
+        "nome": "Darren Hall",
+        "camisa": "41",
+        "posicao": "S",
+        "idade": 26,
+        "universidade": "San Diego State",
+        "experiencia": 5,
         "lesao": null
       },
       {
@@ -582,6 +592,16 @@
         "idade": 26,
         "universidade": "Notre Dame",
         "experiencia": 3,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4037626",
+        "nome": "Divine Deablo",
+        "camisa": "0",
+        "posicao": "LB",
+        "idade": 28,
+        "universidade": "Virginia Tech",
+        "experiencia": 6,
         "lesao": "Injured Reserve"
       },
       {

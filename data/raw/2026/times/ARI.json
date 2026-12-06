@@ -59,13 +59,13 @@
         "lesao": null
       },
       {
-        "id": "4567410",
-        "nome": "Kingsley Eguakun",
-        "camisa": "64",
-        "posicao": "C",
-        "idade": 25,
-        "universidade": "Florida",
-        "experiencia": 2,
+        "id": "2579604",
+        "nome": "Phillip Dorsett II",
+        "camisa": "23",
+        "posicao": "WR",
+        "idade": 33,
+        "universidade": "Miami",
+        "experiencia": 9,
         "lesao": null
       },
       {
@@ -76,6 +76,16 @@
         "idade": 29,
         "universidade": "Stanford",
         "experiencia": 6,
+        "lesao": null
+      },
+      {
+        "id": "4372019",
+        "nome": "Jerome Ford",
+        "camisa": "34",
+        "posicao": "RB",
+        "idade": 27,
+        "universidade": "Cincinnati",
+        "experiencia": 5,
         "lesao": null
       },
       {
@@ -495,8 +505,18 @@
         "nome": "Wydett Williams Jr.",
         "camisa": "31",
         "posicao": "S",
-        "idade": 22,
+        "idade": 23,
         "universidade": "Ole Miss",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "4613029",
+        "nome": "Riley Wilson",
+        "camisa": "53",
+        "posicao": "LB",
+        "idade": 24,
+        "universidade": "Arizona",
         "experiencia": 0,
         "lesao": null
       },

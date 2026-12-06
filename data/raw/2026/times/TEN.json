@@ -29,6 +29,16 @@
         "lesao": null
       },
       {
+        "id": "4710000",
+        "nome": "Fernando Carmona",
+        "camisa": "66",
+        "posicao": "G",
+        "idade": 24,
+        "universidade": "Arkansas",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
         "id": "4240657",
         "nome": "Michael Carter",
         "camisa": "35",
@@ -86,7 +96,7 @@
         "idade": 23,
         "universidade": "Florida",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Injured Reserve"
       },
       {
         "id": "4039160",
@@ -381,16 +391,6 @@
         "lesao": null
       },
       {
-        "id": "4045701",
-        "nome": "Timmy Horne",
-        "camisa": "94",
-        "posicao": "DT",
-        "idade": 29,
-        "universidade": "Kansas State",
-        "experiencia": 4,
-        "lesao": null
-      },
-      {
         "id": "4567962",
         "nome": "Jermaine Johnson II",
         "camisa": "11",
@@ -592,16 +592,6 @@
         "idade": 26,
         "universidade": "Michigan State",
         "experiencia": 2,
-        "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4710000",
-        "nome": "Fernando Carmona",
-        "camisa": "66",
-        "posicao": "G",
-        "idade": 24,
-        "universidade": "Arkansas",
-        "experiencia": 0,
         "lesao": "Injured Reserve"
       },
       {

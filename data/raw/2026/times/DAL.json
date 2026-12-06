@@ -46,7 +46,7 @@
         "idade": 22,
         "universidade": "Georgia Southern",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4242355",
@@ -56,7 +56,7 @@
         "idade": 27,
         "universidade": "Wisconsin",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "5083754",
@@ -146,7 +146,7 @@
         "idade": 25,
         "universidade": "Ole Miss",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4361988",
@@ -408,7 +408,7 @@
         "idade": 29,
         "universidade": "Texas",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4702577",
@@ -448,7 +448,7 @@
         "idade": 22,
         "universidade": "Alabama",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4426506",
@@ -498,7 +498,7 @@
         "idade": 28,
         "universidade": "Alabama",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4428914",

@@ -46,7 +46,7 @@
         "idade": 27,
         "universidade": "North Carolina",
         "experiencia": 6,
-        "lesao": "Injured Reserve"
+        "lesao": null
       },
       {
         "id": "4567156",
@@ -106,6 +106,16 @@
         "idade": 25,
         "universidade": "LSU",
         "experiencia": 3,
+        "lesao": null
+      },
+      {
+        "id": "4692796",
+        "nome": "Nick DeGennaro",
+        "camisa": "88",
+        "posicao": "WR",
+        "idade": 25,
+        "universidade": "James Madison",
+        "experiencia": 0,
         "lesao": null
       },
       {
@@ -239,6 +249,16 @@
         "lesao": null
       },
       {
+        "id": "5153070",
+        "nome": "Esa Pole",
+        "camisa": null,
+        "posicao": "OT",
+        "idade": 25,
+        "universidade": "Washington State",
+        "experiencia": 2,
+        "lesao": null
+      },
+      {
         "id": "4690923",
         "nome": "Ben Sinnott",
         "camisa": "82",
@@ -321,16 +341,6 @@
         "lesao": null
       },
       {
-        "id": "4428343",
-        "nome": "Ricky Barber",
-        "camisa": "50",
-        "posicao": "DT",
-        "idade": 25,
-        "universidade": "UCF",
-        "experiencia": 1,
-        "lesao": null
-      },
-      {
         "id": "4363097",
         "nome": "Percy Butler",
         "camisa": "35",
@@ -391,14 +401,14 @@
         "lesao": null
       },
       {
-        "id": "4361090",
-        "nome": "Ale Kaho",
-        "camisa": "51",
+        "id": "4429185",
+        "nome": "Austin Keys",
+        "camisa": "57",
         "posicao": "LB",
-        "idade": 26,
-        "universidade": "UCLA",
-        "experiencia": 2,
-        "lesao": "Out"
+        "idade": 24,
+        "universidade": "Auburn",
+        "experiencia": 3,
+        "lesao": null
       },
       {
         "id": "3127273",
@@ -602,6 +612,16 @@
         "idade": 26,
         "universidade": "Wisconsin",
         "experiencia": 5,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4361090",
+        "nome": "Ale Kaho",
+        "camisa": "51",
+        "posicao": "LB",
+        "idade": 26,
+        "universidade": "UCLA",
+        "experiencia": 2,
         "lesao": "Injured Reserve"
       },
       {

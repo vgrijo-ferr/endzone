@@ -451,16 +451,6 @@
         "lesao": null
       },
       {
-        "id": "4241411",
-        "nome": "Malcolm Rodriguez",
-        "camisa": "44",
-        "posicao": "LB",
-        "idade": 27,
-        "universidade": "Oklahoma State",
-        "experiencia": 5,
-        "lesao": "Out"
-      },
-      {
         "id": "4034861",
         "nome": "Ben Stille",
         "camisa": "96",
@@ -681,6 +671,16 @@
         "posicao": "RB",
         "idade": 27,
         "universidade": "Rutgers",
+        "experiencia": 5,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4241411",
+        "nome": "Malcolm Rodriguez",
+        "camisa": "44",
+        "posicao": "LB",
+        "idade": 27,
+        "universidade": "Oklahoma State",
         "experiencia": 5,
         "lesao": "Injured Reserve"
       },

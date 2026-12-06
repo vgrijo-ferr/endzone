@@ -441,6 +441,16 @@
         "lesao": null
       },
       {
+        "id": "4426347",
+        "nome": "Mazi Smith",
+        "camisa": null,
+        "posicao": "DT",
+        "idade": 25,
+        "universidade": "Michigan",
+        "experiencia": 5,
+        "lesao": null
+      },
+      {
         "id": "4683643",
         "nome": "Barryn Sorrell",
         "camisa": "99",

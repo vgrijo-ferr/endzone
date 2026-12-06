@@ -69,6 +69,16 @@
         "lesao": null
       },
       {
+        "id": "4259592",
+        "nome": "Sean Clifford",
+        "camisa": "4",
+        "posicao": "QB",
+        "idade": 28,
+        "universidade": "Penn State",
+        "experiencia": 2,
+        "lesao": null
+      },
+      {
         "id": "5085189",
         "nome": "Jack Endries",
         "camisa": "84",
@@ -428,7 +438,7 @@
         "idade": 26,
         "universidade": "South Carolina",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4035483",

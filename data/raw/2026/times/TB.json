@@ -139,16 +139,6 @@
         "lesao": null
       },
       {
-        "id": "4427140",
-        "nome": "Trevor Keegan",
-        "camisa": "64",
-        "posicao": "G",
-        "idade": 26,
-        "universidade": "Michigan",
-        "experiencia": 3,
-        "lesao": null
-      },
-      {
         "id": "4034779",
         "nome": "Ko Kieft",
         "camisa": "41",
@@ -177,6 +167,16 @@
         "universidade": "Oklahoma",
         "experiencia": 9,
         "lesao": null
+      },
+      {
+        "id": "4430834",
+        "nome": "Jalen McMillan",
+        "camisa": "11",
+        "posicao": "WR",
+        "idade": 24,
+        "universidade": "Washington",
+        "experiencia": 3,
+        "lesao": "Questionable"
       },
       {
         "id": "4243331",
@@ -582,16 +582,6 @@
         "idade": 27,
         "universidade": "Kansas State",
         "experiencia": 4,
-        "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4430834",
-        "nome": "Jalen McMillan",
-        "camisa": "11",
-        "posicao": "WR",
-        "idade": 24,
-        "universidade": "Washington",
-        "experiencia": 3,
         "lesao": "Injured Reserve"
       },
       {

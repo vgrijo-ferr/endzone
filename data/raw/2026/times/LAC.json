@@ -129,6 +129,16 @@
         "lesao": null
       },
       {
+        "id": "4878878",
+        "nome": "Amar Johnson",
+        "camisa": "35",
+        "posicao": "RB",
+        "idade": 23,
+        "universidade": "South Dakota State",
+        "experiencia": 1,
+        "lesao": null
+      },
+      {
         "id": "4429025",
         "nome": "Quentin Johnston",
         "camisa": "1",
@@ -255,16 +265,6 @@
         "posicao": "G",
         "idade": 24,
         "universidade": "Boston College",
-        "experiencia": 0,
-        "lesao": "Out"
-      },
-      {
-        "id": "4685553",
-        "nome": "Brenen Thompson",
-        "camisa": "89",
-        "posicao": "WR",
-        "idade": 23,
-        "universidade": "Mississippi State",
         "experiencia": 0,
         "lesao": "Out"
       },
@@ -692,6 +692,16 @@
         "idade": 24,
         "universidade": "Pittsburgh",
         "experiencia": 1,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4685553",
+        "nome": "Brenen Thompson",
+        "camisa": "89",
+        "posicao": "WR",
+        "idade": 23,
+        "universidade": "Mississippi State",
+        "experiencia": 0,
         "lesao": "Injured Reserve"
       },
       {
