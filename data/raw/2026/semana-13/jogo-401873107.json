@@ -1,0 +1,537 @@
+{
+  "id": "401873107",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 13,
+  "data_utc": "2026-12-07T01:20Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Acrisure Stadium",
+    "cidade": "Pittsburgh",
+    "estado": "PA",
+    "publico": 65838
+  },
+  "casa": {
+    "id": "23",
+    "abrev": "PIT",
+    "nome": "Pittsburgh Steelers",
+    "nome_curto": "Steelers",
+    "cor": "#000000",
+    "cor_alt": "#ffb612",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
+    "placar": 13,
+    "vencedor": true,
+    "parciais": [
+      0,
+      7,
+      3,
+      3
+    ],
+    "recorde": "8-4"
+  },
+  "visitante": {
+    "id": "34",
+    "abrev": "HOU",
+    "nome": "Houston Texans",
+    "nome_curto": "Texans",
+    "cor": "#021018",
+    "cor_alt": "#eb0028",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+    "placar": 10,
+    "vencedor": false,
+    "parciais": [
+      0,
+      3,
+      7,
+      0
+    ],
+    "recorde": "5-7"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 2,
+      "relogio": "0:54",
+      "time": "HOU",
+      "tipo": "FG",
+      "texto": "Ka'imi Fairbairn 37 Yd Field Goal",
+      "placar_casa": 0,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 2,
+      "relogio": "0:05",
+      "time": "PIT",
+      "tipo": "TD",
+      "texto": "Pat Freiermuth 5 Yd pass from Mason Rudolph (Chris Boswell Kick)",
+      "placar_casa": 7,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 3,
+      "relogio": "8:46",
+      "time": "HOU",
+      "tipo": "TD",
+      "texto": "Marlin Klein 2 Yd pass from C.J. Stroud (Ka'imi Fairbairn Kick)",
+      "placar_casa": 7,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 3,
+      "relogio": "2:11",
+      "time": "PIT",
+      "tipo": "FG",
+      "texto": "Chris Boswell 29 Yd Field Goal ",
+      "placar_casa": 10,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 4,
+      "relogio": "0:00",
+      "time": "PIT",
+      "tipo": "FG",
+      "texto": "Chris Boswell 32 Yd Field Goal ",
+      "placar_casa": 13,
+      "placar_visitante": 10
+    }
+  ],
+  "jogadores": {
+    "HOU": {
+      "passe": [
+        {
+          "nome": "C.J. Stroud",
+          "camisa": "7",
+          "stats": {
+            "C/ATT": "25/39",
+            "YDS": "238",
+            "AVG": "6.1",
+            "TD": "1",
+            "INT": "1",
+            "SACKS": "1-9",
+            "QBR": "62.2",
+            "RTG": "78.8"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Woody Marks",
+          "camisa": "4",
+          "stats": {
+            "CAR": "10",
+            "YDS": "45",
+            "AVG": "4.5",
+            "TD": "0",
+            "LONG": "14"
+          }
+        },
+        {
+          "nome": "David Montgomery",
+          "camisa": "32",
+          "stats": {
+            "CAR": "7",
+            "YDS": "10",
+            "AVG": "1.4",
+            "TD": "0",
+            "LONG": "4"
+          }
+        },
+        {
+          "nome": "C.J. Stroud",
+          "camisa": "7",
+          "stats": {
+            "CAR": "2",
+            "YDS": "3",
+            "AVG": "1.5",
+            "TD": "0",
+            "LONG": "4"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Xavier Hutchinson",
+          "camisa": "19",
+          "stats": {
+            "REC": "4",
+            "YDS": "83",
+            "AVG": "20.8",
+            "TD": "0",
+            "LONG": "45",
+            "TGTS": "7"
+          }
+        },
+        {
+          "nome": "Marvin Harrison Jr.",
+          "camisa": "18",
+          "stats": {
+            "REC": "4",
+            "YDS": "48",
+            "AVG": "12.0",
+            "TD": "0",
+            "LONG": "22",
+            "TGTS": "6"
+          }
+        },
+        {
+          "nome": "David Montgomery",
+          "camisa": "32",
+          "stats": {
+            "REC": "4",
+            "YDS": "29",
+            "AVG": "7.3",
+            "TD": "0",
+            "LONG": "13",
+            "TGTS": "5"
+          }
+        },
+        {
+          "nome": "Tank Dell",
+          "camisa": "1",
+          "stats": {
+            "REC": "4",
+            "YDS": "25",
+            "AVG": "6.3",
+            "TD": "0",
+            "LONG": "10",
+            "TGTS": "5"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Tommy Togiai",
+          "camisa": "72",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Henry To'oTo'o",
+          "camisa": "39",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Kamari Lassiter",
+          "camisa": "3",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Calen Bullock",
+          "camisa": "2",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Jalen Pitre",
+          "camisa": "5",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "2",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Kenneth Murray Jr.",
+          "camisa": "50",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Kamari Lassiter",
+          "camisa": "3",
+          "stats": {
+            "INT": "1",
+            "YDS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Ka'imi Fairbairn",
+          "camisa": "15",
+          "stats": {
+            "FG": "1/2",
+            "PCT": "50.0",
+            "LONG": "37",
+            "XP": "1/1",
+            "PTS": "4"
+          }
+        }
+      ]
+    },
+    "PIT": {
+      "passe": [
+        {
+          "nome": "Mason Rudolph",
+          "camisa": "2",
+          "stats": {
+            "C/ATT": "20/29",
+            "YDS": "286",
+            "AVG": "9.9",
+            "TD": "1",
+            "INT": "1",
+            "SACKS": "0-0",
+            "QBR": "78.0",
+            "RTG": "97.8"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Jaylen Warren",
+          "camisa": "30",
+          "stats": {
+            "CAR": "18",
+            "YDS": "63",
+            "AVG": "3.5",
+            "TD": "0",
+            "LONG": "13"
+          }
+        },
+        {
+          "nome": "Lew Nichols",
+          "camisa": "31",
+          "stats": {
+            "CAR": "2",
+            "YDS": "3",
+            "AVG": "1.5",
+            "TD": "0",
+            "LONG": "6"
+          }
+        },
+        {
+          "nome": "Mason Rudolph",
+          "camisa": "2",
+          "stats": {
+            "CAR": "5",
+            "YDS": "2",
+            "AVG": "0.4",
+            "TD": "0",
+            "LONG": "3"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "DK Metcalf",
+          "camisa": "4",
+          "stats": {
+            "REC": "4",
+            "YDS": "59",
+            "AVG": "14.8",
+            "TD": "0",
+            "LONG": "21",
+            "TGTS": "7"
+          }
+        },
+        {
+          "nome": "Max Hurleman",
+          "camisa": "84",
+          "stats": {
+            "REC": "2",
+            "YDS": "56",
+            "AVG": "28.0",
+            "TD": "0",
+            "LONG": "31",
+            "TGTS": "3"
+          }
+        },
+        {
+          "nome": "Darnell Washington",
+          "camisa": "80",
+          "stats": {
+            "REC": "1",
+            "YDS": "54",
+            "AVG": "54.0",
+            "TD": "0",
+            "LONG": "54",
+            "TGTS": "2"
+          }
+        },
+        {
+          "nome": "Roman Wilson",
+          "camisa": "14",
+          "stats": {
+            "REC": "1",
+            "YDS": "31",
+            "AVG": "31.0",
+            "TD": "0",
+            "LONG": "31",
+            "TGTS": "1"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Payton Wilson",
+          "camisa": "41",
+          "stats": {
+            "TOT": "12",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Jamel Dean",
+          "camisa": "35",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Daylen Everette",
+          "camisa": "23",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Jalen Ramsey",
+          "camisa": "5",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Robert Spears-Jennings",
+          "camisa": "28",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Patrick Queen",
+          "camisa": "6",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "1",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Jamel Dean",
+          "camisa": "35",
+          "stats": {
+            "INT": "1",
+            "YDS": "12",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Chris Boswell",
+          "camisa": "9",
+          "stats": {
+            "FG": "2/2",
+            "PCT": "100.0",
+            "LONG": "32",
+            "XP": "1/1",
+            "PTS": "7"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "HOU": {
+      "firstDowns": "21",
+      "thirdDownEff": "4-9",
+      "totalYards": "287",
+      "netPassingYards": "229",
+      "rushingYards": "58",
+      "turnovers": "1",
+      "possessionTime": "31:12"
+    },
+    "PIT": {
+      "firstDowns": "16",
+      "thirdDownEff": "8-15",
+      "totalYards": "350",
+      "netPassingYards": "286",
+      "rushingYards": "64",
+      "turnovers": "1",
+      "possessionTime": "28:48"
+    }
+  }
+}
