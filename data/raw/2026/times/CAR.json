@@ -86,7 +86,7 @@
         "idade": 28,
         "universidade": "Arkansas",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4870694",
@@ -96,7 +96,7 @@
         "idade": 22,
         "universidade": "Georgia",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4874515",
@@ -106,7 +106,7 @@
         "idade": 23,
         "universidade": "Kansas State",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4241416",
@@ -136,7 +136,7 @@
         "idade": 25,
         "universidade": "Georgia Tech",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4362647",
@@ -196,7 +196,7 @@
         "idade": 23,
         "universidade": "Texas",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4696902",
@@ -246,7 +246,7 @@
         "idade": 26,
         "universidade": "Penn State",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "2576925",
@@ -318,7 +318,7 @@
         "idade": 25,
         "universidade": "Illinois",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3917016",
@@ -338,7 +338,7 @@
         "idade": 23,
         "universidade": "Duke",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4360773",
@@ -458,7 +458,7 @@
         "idade": 30,
         "universidade": "Stanford",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4242975",
@@ -826,10 +826,10 @@
       "data_utc": "2026-12-06T21:25Z",
       "em_casa": false,
       "adversario": "MIN",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 17,
+      "placar_adv": 30,
+      "resultado": "D"
     },
     {
       "id": "401873115",
@@ -898,28 +898,28 @@
       "nome": "Bryce Young",
       "camisa": "9",
       "posicao": "QB",
-      "valor": "247/397, 2955 jardas, 20 TD, 7 INT"
+      "valor": "270/435, 3210 jardas, 22 TD, 7 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Chuba Hubbard",
       "camisa": "30",
       "posicao": "RB",
-      "valor": "213 corridas, 1029 jardas, 12 TD"
+      "valor": "224 corridas, 1080 jardas, 12 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Tetairoa McMillan",
       "camisa": "4",
       "posicao": "WR",
-      "valor": "61 recepções, 808 jardas, 4 TD"
+      "valor": "66 recepções, 902 jardas, 5 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Devin Lloyd",
       "camisa": "55",
       "posicao": "LB",
-      "valor": "73"
+      "valor": "81"
     },
     {
       "categoria": "Sacks",

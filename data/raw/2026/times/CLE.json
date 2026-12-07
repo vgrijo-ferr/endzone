@@ -53,10 +53,10 @@
         "nome": "Denzel Boston",
         "camisa": "12",
         "posicao": "WR",
-        "idade": 22,
+        "idade": 23,
         "universidade": "Washington",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4816090",
@@ -66,7 +66,7 @@
         "idade": 23,
         "universidade": "Alabama",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4870653",
@@ -126,7 +126,7 @@
         "idade": 24,
         "universidade": "Arkansas",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4708486",
@@ -136,7 +136,7 @@
         "idade": 24,
         "universidade": "Colorado",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3131498",
@@ -398,7 +398,7 @@
         "idade": 27,
         "universidade": "Auburn",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "5150249",
@@ -408,7 +408,7 @@
         "idade": 23,
         "universidade": "Alabama",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4033855",
@@ -468,7 +468,7 @@
         "idade": 22,
         "universidade": "Missouri",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4251125",
@@ -488,7 +488,7 @@
         "idade": 23,
         "universidade": "UCLA",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4035505",
@@ -806,10 +806,10 @@
       "data_utc": "2026-12-06T18:00Z",
       "em_casa": true,
       "adversario": "CIN",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 27,
+      "placar_adv": 10,
+      "resultado": "V"
     },
     {
       "id": "401873110",
@@ -885,21 +885,21 @@
       "nome": "Quinshon Judkins",
       "camisa": "10",
       "posicao": "RB",
-      "valor": "138 corridas, 465 jardas, 4 TD"
+      "valor": "150 corridas, 522 jardas, 4 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Harold Fannin Jr.",
       "camisa": "44",
       "posicao": "TE",
-      "valor": "50 recepções, 596 jardas, 4 TD"
+      "valor": "55 recepções, 657 jardas, 4 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Carson Schwesinger",
       "camisa": "49",
       "posicao": "LB",
-      "valor": "116"
+      "valor": "120"
     },
     {
       "categoria": "Sacks",
@@ -913,7 +913,7 @@
       "nome": "Denzel Ward",
       "camisa": "21",
       "posicao": "CB",
-      "valor": "3"
+      "valor": "4"
     }
   ],
   "fonte": "ESPN"

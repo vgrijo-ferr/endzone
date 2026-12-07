@@ -26,7 +26,7 @@
         "idade": 23,
         "universidade": "Illinois",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4691889",
@@ -79,6 +79,16 @@
         "lesao": null
       },
       {
+        "id": "4243322",
+        "nome": "Jake Haener",
+        "camisa": "13",
+        "posicao": "QB",
+        "idade": 27,
+        "universidade": "Fresno State",
+        "experiencia": 3,
+        "lesao": null
+      },
+      {
         "id": "4426489",
         "nome": "Bryan Hudson",
         "camisa": "60",
@@ -106,7 +116,7 @@
         "idade": 25,
         "universidade": "Penn State",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4361050",
@@ -176,7 +186,7 @@
         "idade": 23,
         "universidade": "LSU",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "2975417",
@@ -288,7 +298,7 @@
         "idade": 25,
         "universidade": "Maryland",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4362234",
@@ -318,7 +328,7 @@
         "idade": 23,
         "universidade": "Penn State",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4427207",
@@ -368,7 +378,7 @@
         "idade": 21,
         "universidade": "Tennessee",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "5159928",
@@ -433,7 +443,7 @@
       {
         "id": "13976",
         "nome": "Von Miller",
-        "camisa": null,
+        "camisa": "38",
         "posicao": "LB",
         "idade": 37,
         "universidade": "Texas A&M",
@@ -597,7 +607,7 @@
       {
         "id": "4429281",
         "nome": "Korie Black",
-        "camisa": "38",
+        "camisa": "23",
         "posicao": "CB",
         "idade": 24,
         "universidade": "Oklahoma State",
@@ -672,7 +682,7 @@
         "idade": 21,
         "universidade": "Miami",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4361266",
@@ -876,10 +886,10 @@
       "data_utc": "2026-12-06T18:00Z",
       "em_casa": true,
       "adversario": "SF",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 23,
+      "placar_adv": 33,
+      "resultado": "D"
     },
     {
       "id": "401873121",
@@ -948,7 +958,7 @@
       "nome": "J.J. McCarthy",
       "camisa": "18",
       "posicao": "QB",
-      "valor": "97/164, 1356 jardas, 4 TD, 3 INT"
+      "valor": "116/198, 1594 jardas, 6 TD, 5 INT"
     },
     {
       "categoria": "Corrida",
@@ -962,14 +972,14 @@
       "nome": "Malik Nabers",
       "camisa": "1",
       "posicao": "WR",
-      "valor": "69 recepções, 824 jardas, 3 TD"
+      "valor": "71 recepções, 851 jardas, 3 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Arvell Reese",
       "camisa": "52",
       "posicao": "LB",
-      "valor": "95"
+      "valor": "103"
     },
     {
       "categoria": "Sacks",

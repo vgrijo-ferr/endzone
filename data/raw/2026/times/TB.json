@@ -176,7 +176,7 @@
         "idade": 24,
         "universidade": "Washington",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4243331",
@@ -196,7 +196,7 @@
         "idade": 23,
         "universidade": "Notre Dame",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4890373",
@@ -226,7 +226,7 @@
         "idade": 31,
         "universidade": "North Dakota State",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4430871",
@@ -288,7 +288,7 @@
         "idade": 24,
         "universidade": "Clemson",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4429511",
@@ -428,7 +428,7 @@
         "idade": 24,
         "universidade": "SMU",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4566165",
@@ -438,7 +438,7 @@
         "idade": 25,
         "universidade": "Marshall",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3054857",
@@ -736,10 +736,10 @@
       "data_utc": "2026-12-06T18:00Z",
       "em_casa": true,
       "adversario": "LAC",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 20,
+      "placar_adv": 12,
+      "resultado": "V"
     },
     {
       "id": "401873116",
@@ -808,28 +808,28 @@
       "nome": "Baker Mayfield",
       "camisa": "6",
       "posicao": "QB",
-      "valor": "137/221, 1432 jardas, 6 TD, 6 INT"
+      "valor": "156/248, 1666 jardas, 7 TD, 7 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Bucky Irving",
       "camisa": "7",
       "posicao": "RB",
-      "valor": "200 corridas, 1037 jardas, 10 TD"
+      "valor": "230 corridas, 1122 jardas, 10 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Emeka Egbuka",
       "camisa": "2",
       "posicao": "WR",
-      "valor": "40 recepções, 370 jardas, 3 TD"
+      "valor": "45 recepções, 427 jardas, 3 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Josiah Trotter",
       "camisa": "45",
       "posicao": "LB",
-      "valor": "100"
+      "valor": "109"
     },
     {
       "categoria": "Sacks",
@@ -843,7 +843,7 @@
       "nome": "Alex Anzalone",
       "camisa": "34",
       "posicao": "LB",
-      "valor": "4"
+      "valor": "5"
     }
   ],
   "fonte": "ESPN"

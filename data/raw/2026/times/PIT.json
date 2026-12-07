@@ -16,7 +16,7 @@
         "idade": 22,
         "universidade": "Penn State",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4372056",
@@ -56,7 +56,7 @@
         "idade": 28,
         "universidade": "South Carolina",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4431258",
@@ -96,7 +96,7 @@
         "idade": 28,
         "universidade": "Penn State",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "5081508",
@@ -106,7 +106,7 @@
         "idade": 23,
         "universidade": "Navy",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4241087",
@@ -216,7 +216,7 @@
         "idade": 29,
         "universidade": "USC",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3116407",
@@ -266,7 +266,7 @@
         "idade": 24,
         "universidade": "Iowa",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4431492",
@@ -438,7 +438,7 @@
         "idade": 27,
         "universidade": "Minnesota",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4242207",
@@ -816,10 +816,10 @@
       "data_utc": "2026-12-07T01:20Z",
       "em_casa": true,
       "adversario": "HOU",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 13,
+      "placar_adv": 10,
+      "resultado": "V"
     },
     {
       "id": "401873123",
@@ -888,33 +888,33 @@
       "nome": "Jaylen Warren",
       "camisa": "30",
       "posicao": "RB",
-      "valor": "155 corridas, 793 jardas, 2 TD"
+      "valor": "173 corridas, 856 jardas, 2 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "DK Metcalf",
       "camisa": "4",
       "posicao": "WR",
-      "valor": "39 recepções, 470 jardas, 3 TD"
+      "valor": "43 recepções, 529 jardas, 3 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Payton Wilson",
       "camisa": "41",
       "posicao": "LB",
-      "valor": "99"
+      "valor": "111"
     },
     {
       "categoria": "Sacks",
       "nome": "T.J. Watt",
       "camisa": "90",
       "posicao": "LB",
-      "valor": "7.5"
+      "valor": "8.5"
     },
     {
       "categoria": "Interceptações",
-      "nome": "Daylen Everette",
-      "camisa": "23",
+      "nome": "Jamel Dean",
+      "camisa": "35",
       "posicao": "CB",
       "valor": "2"
     }

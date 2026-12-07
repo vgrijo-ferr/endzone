@@ -246,7 +246,7 @@
         "idade": 28,
         "universidade": "Wisconsin",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4432620",
@@ -368,7 +368,7 @@
         "idade": 23,
         "universidade": "Maryland",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4577494",
@@ -428,7 +428,7 @@
         "idade": 24,
         "universidade": "Auburn",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4360502",
@@ -438,7 +438,7 @@
         "idade": 26,
         "universidade": "Iowa",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4240610",
@@ -498,7 +498,7 @@
         "idade": 23,
         "universidade": "Texas A&M",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4877475",
@@ -702,7 +702,7 @@
         "idade": 29,
         "universidade": "California",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "2970716",
@@ -866,10 +866,10 @@
       "data_utc": "2026-12-06T18:00Z",
       "em_casa": false,
       "adversario": "CHI",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 9,
+      "placar_adv": 27,
+      "resultado": "D"
     },
     {
       "id": "401873123",
@@ -938,7 +938,7 @@
       "nome": "Trevor Lawrence",
       "camisa": "16",
       "posicao": "QB",
-      "valor": "221/337, 2843 jardas, 22 TD, 7 INT"
+      "valor": "239/375, 2992 jardas, 22 TD, 10 INT"
     },
     {
       "categoria": "Corrida",
@@ -959,7 +959,7 @@
       "nome": "Foyesade Oluokun",
       "camisa": "23",
       "posicao": "LB",
-      "valor": "84"
+      "valor": "91"
     },
     {
       "categoria": "Sacks",

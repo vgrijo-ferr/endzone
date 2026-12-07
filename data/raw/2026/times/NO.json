@@ -26,7 +26,7 @@
         "idade": 22,
         "universidade": "LSU",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4702559",
@@ -46,7 +46,7 @@
         "idade": 22,
         "universidade": "Ohio State",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3917660",
@@ -126,7 +126,7 @@
         "idade": 24,
         "universidade": "Kansas State",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4879276",
@@ -196,7 +196,7 @@
         "idade": 26,
         "universidade": "North Carolina",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4258199",
@@ -358,7 +358,7 @@
         "idade": 26,
         "universidade": "Mississippi State",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4566088",
@@ -368,7 +368,7 @@
         "idade": 24,
         "universidade": "Texas",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3918310",
@@ -478,7 +478,7 @@
         "idade": 25,
         "universidade": "Louisville",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4240475",
@@ -508,7 +508,7 @@
         "idade": 33,
         "universidade": "Fort Hays",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4361194",
@@ -836,10 +836,10 @@
       "data_utc": "2026-12-06T18:00Z",
       "em_casa": true,
       "adversario": "GB",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 20,
+      "placar_adv": 33,
+      "resultado": "D"
     },
     {
       "id": "401873115",
@@ -915,35 +915,35 @@
       "nome": "Travis Etienne Jr.",
       "camisa": "3",
       "posicao": "RB",
-      "valor": "67 corridas, 265 jardas"
+      "valor": "84 corridas, 383 jardas"
     },
     {
       "categoria": "Recepção",
       "nome": "Chris Olave",
       "camisa": "12",
       "posicao": "WR",
-      "valor": "75 recepções, 995 jardas, 2 TD"
+      "valor": "76 recepções, 1004 jardas, 2 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Pete Werner",
       "camisa": "20",
       "posicao": "LB",
-      "valor": "75"
+      "valor": "80"
     },
     {
       "categoria": "Sacks",
-      "nome": "Chase Young",
-      "camisa": "99",
+      "nome": "Carl Granderson",
+      "camisa": "96",
       "posicao": "DE",
-      "valor": "9"
+      "valor": "10.5"
     },
     {
       "categoria": "Interceptações",
       "nome": "Julian Blackmon",
       "camisa": "23",
       "posicao": "S",
-      "valor": "2"
+      "valor": "3"
     }
   ],
   "fonte": "ESPN"

@@ -16,7 +16,7 @@
         "idade": 29,
         "universidade": "Notre Dame",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4240090",
@@ -26,7 +26,7 @@
         "idade": 27,
         "universidade": "Louisville",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4873706",
@@ -76,7 +76,7 @@
         "idade": 23,
         "universidade": "Texas",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4047365",
@@ -86,7 +86,7 @@
         "idade": 28,
         "universidade": "Alabama",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4360887",
@@ -96,7 +96,7 @@
         "idade": 27,
         "universidade": "South Florida",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4819231",
@@ -126,7 +126,7 @@
         "idade": 25,
         "universidade": "USC",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4036378",
@@ -196,7 +196,7 @@
         "idade": 31,
         "universidade": "Florida International",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4635009",
@@ -236,7 +236,7 @@
         "idade": 27,
         "universidade": "North Dakota State",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "2312707",
@@ -266,7 +266,7 @@
         "idade": 36,
         "universidade": "Wisconsin",
         "experiencia": 14,
-        "lesao": "Questionable"
+        "lesao": "Out"
       }
     ],
     "defesa": [
@@ -288,7 +288,7 @@
         "idade": 24,
         "universidade": "Georgia",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4887255",
@@ -338,7 +338,7 @@
         "idade": 30,
         "universidade": "Syracuse",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4427356",
@@ -408,7 +408,7 @@
         "idade": 29,
         "universidade": "South Carolina",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4374037",
@@ -438,12 +438,12 @@
         "idade": 28,
         "universidade": "Oregon",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4426347",
         "nome": "Mazi Smith",
-        "camisa": null,
+        "camisa": "63",
         "posicao": "DT",
         "idade": 25,
         "universidade": "Michigan",
@@ -468,7 +468,7 @@
         "idade": 29,
         "universidade": "Minnesota",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4430965",
@@ -488,7 +488,7 @@
         "idade": 25,
         "universidade": "Iowa",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4036153",
@@ -816,10 +816,10 @@
       "data_utc": "2026-12-06T18:00Z",
       "em_casa": false,
       "adversario": "NO",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 33,
+      "placar_adv": 20,
+      "resultado": "V"
     },
     {
       "id": "401873122",
@@ -888,28 +888,28 @@
       "nome": "Jordan Love",
       "camisa": "10",
       "posicao": "QB",
-      "valor": "249/397, 3036 jardas, 21 TD, 9 INT"
+      "valor": "268/428, 3380 jardas, 24 TD, 10 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Kaleb Johnson",
       "camisa": "26",
       "posicao": "RB",
-      "valor": "60 corridas, 227 jardas, 1 TD"
+      "valor": "65 corridas, 239 jardas, 1 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Christian Watson",
       "camisa": "9",
       "posicao": "WR",
-      "valor": "56 recepções, 981 jardas, 8 TD"
+      "valor": "60 recepções, 1084 jardas, 9 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Evan Williams",
       "camisa": "33",
       "posicao": "S",
-      "valor": "93"
+      "valor": "104"
     },
     {
       "categoria": "Sacks",
@@ -923,7 +923,7 @@
       "nome": "Xavier McKinney",
       "camisa": "29",
       "posicao": "S",
-      "valor": "6"
+      "valor": "7"
     }
   ],
   "fonte": "ESPN"

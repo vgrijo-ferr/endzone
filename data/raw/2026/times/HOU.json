@@ -86,7 +86,7 @@
         "idade": 24,
         "universidade": "Minnesota",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4432699",
@@ -96,7 +96,7 @@
         "idade": 23,
         "universidade": "Notre Dame",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4432708",
@@ -106,7 +106,7 @@
         "idade": 24,
         "universidade": "Ohio State",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4686422",
@@ -266,7 +266,7 @@
         "idade": 30,
         "universidade": "Auburn",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4426496",
@@ -296,7 +296,7 @@
         "idade": 32,
         "universidade": "Virginia Tech",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4428656",
@@ -642,7 +642,7 @@
         "idade": 27,
         "universidade": "Houston",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "2969921",
@@ -876,10 +876,10 @@
       "data_utc": "2026-12-07T01:20Z",
       "em_casa": false,
       "adversario": "PIT",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 10,
+      "placar_adv": 13,
+      "resultado": "D"
     },
     {
       "id": "401873113",
@@ -948,21 +948,21 @@
       "nome": "C.J. Stroud",
       "camisa": "7",
       "posicao": "QB",
-      "valor": "248/389, 3002 jardas, 24 TD, 4 INT"
+      "valor": "273/428, 3240 jardas, 25 TD, 5 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Woody Marks",
       "camisa": "4",
       "posicao": "RB",
-      "valor": "114 corridas, 404 jardas, 2 TD"
+      "valor": "124 corridas, 449 jardas, 2 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Nico Collins",
       "camisa": "12",
       "posicao": "WR",
-      "valor": "46 recepções, 638 jardas, 6 TD"
+      "valor": "49 recepções, 653 jardas, 6 TD"
     },
     {
       "categoria": "Tackles",

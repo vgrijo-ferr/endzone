@@ -46,7 +46,7 @@
         "idade": 25,
         "universidade": "Minnesota",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4367995",
@@ -56,7 +56,7 @@
         "idade": 27,
         "universidade": "Princeton",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "14880",
@@ -96,7 +96,7 @@
         "idade": 27,
         "universidade": "Virginia Tech",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4565185",
@@ -216,7 +216,7 @@
         "idade": 24,
         "universidade": "Indiana",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4592836",
@@ -246,7 +246,7 @@
         "idade": 33,
         "universidade": "North Dakota State",
         "experiencia": 11,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4241983",
@@ -478,7 +478,7 @@
         "idade": 31,
         "universidade": "Wisconsin",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "16772",
@@ -582,7 +582,7 @@
         "idade": 24,
         "universidade": "USC",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4608794",
@@ -796,10 +796,10 @@
       "data_utc": "2026-12-06T21:25Z",
       "em_casa": true,
       "adversario": "CAR",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 30,
+      "placar_adv": 17,
+      "resultado": "V"
     },
     {
       "id": "401873109",
@@ -875,14 +875,14 @@
       "nome": "Aaron Jones Sr.",
       "camisa": "33",
       "posicao": "RB",
-      "valor": "143 corridas, 591 jardas, 5 TD"
+      "valor": "154 corridas, 647 jardas, 5 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Justin Jefferson",
       "camisa": "18",
       "posicao": "WR",
-      "valor": "55 recepções, 627 jardas, 4 TD"
+      "valor": "68 recepções, 846 jardas, 5 TD"
     },
     {
       "categoria": "Tackles",

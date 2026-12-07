@@ -16,7 +16,7 @@
         "idade": 25,
         "universidade": "Tennessee",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4373626",
@@ -116,7 +116,7 @@
         "idade": 27,
         "universidade": "UCLA",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4426844",
@@ -338,7 +338,7 @@
         "idade": 27,
         "universidade": "Tulsa",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4430821",
@@ -388,7 +388,7 @@
         "idade": 27,
         "universidade": "Auburn",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4040805",
@@ -408,7 +408,7 @@
         "idade": 24,
         "universidade": "Rutgers",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4685503",
@@ -729,7 +729,7 @@
         "nome": "Andrew Wingard",
         "camisa": "28",
         "posicao": "S",
-        "idade": 29,
+        "idade": 30,
         "universidade": "Wyoming",
         "experiencia": 8,
         "lesao": "Injured Reserve"
@@ -888,10 +888,10 @@
       "data_utc": "2026-12-06T21:05Z",
       "em_casa": true,
       "adversario": "PHI",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 39,
+      "placar_adv": 38,
+      "resultado": "V"
     },
     {
       "id": "401873135",
@@ -948,21 +948,21 @@
       "nome": "Tyler Allgeier",
       "camisa": "22",
       "posicao": "RB",
-      "valor": "122 corridas, 489 jardas, 2 TD"
+      "valor": "151 corridas, 630 jardas, 3 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Trey McBride",
       "camisa": "85",
       "posicao": "TE",
-      "valor": "93 recepções, 756 jardas, 6 TD"
+      "valor": "96 recepções, 820 jardas, 7 TD"
     },
     {
       "categoria": "Tackles",
-      "nome": "Budda Baker",
-      "camisa": "3",
-      "posicao": "S",
-      "valor": "85"
+      "nome": "Mack Wilson Sr.",
+      "camisa": "1",
+      "posicao": "LB",
+      "valor": "92"
     },
     {
       "categoria": "Sacks",
@@ -973,10 +973,10 @@
     },
     {
       "categoria": "Interceptações",
-      "nome": "Budda Baker",
-      "camisa": "3",
-      "posicao": "S",
-      "valor": "1"
+      "nome": "Mack Wilson Sr.",
+      "camisa": "1",
+      "posicao": "LB",
+      "valor": "3"
     }
   ],
   "fonte": "ESPN"

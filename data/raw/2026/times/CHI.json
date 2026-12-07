@@ -126,7 +126,7 @@
         "idade": 38,
         "universidade": "Houston",
         "experiencia": 14,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4723086",
@@ -146,7 +146,7 @@
         "idade": 27,
         "universidade": "Clemson",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4608686",
@@ -256,7 +256,7 @@
         "idade": 25,
         "universidade": "USC",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4426358",
@@ -266,7 +266,7 @@
         "idade": 25,
         "universidade": "Tennessee",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       }
     ],
     "defesa": [
@@ -278,7 +278,7 @@
         "idade": 27,
         "universidade": "Duke",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4683553",
@@ -328,7 +328,7 @@
         "idade": 22,
         "universidade": "Arizona State",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3892883",
@@ -348,7 +348,7 @@
         "idade": 26,
         "universidade": "Washington",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4365629",
@@ -418,7 +418,7 @@
         "idade": 23,
         "universidade": "Wake Forest",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4259181",
@@ -846,10 +846,10 @@
       "data_utc": "2026-12-06T18:00Z",
       "em_casa": true,
       "adversario": "JAX",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 27,
+      "placar_adv": 9,
+      "resultado": "V"
     },
     {
       "id": "401873111",
@@ -918,41 +918,41 @@
       "nome": "Caleb Williams",
       "camisa": "18",
       "posicao": "QB",
-      "valor": "179/262, 2072 jardas, 12 TD, 6 INT"
+      "valor": "196/296, 2306 jardas, 15 TD, 6 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "D'Andre Swift",
       "camisa": "4",
       "posicao": "RB",
-      "valor": "177 corridas, 692 jardas, 11 TD"
+      "valor": "189 corridas, 727 jardas, 11 TD"
     },
     {
       "categoria": "Recepção",
-      "nome": "Luther Burden III",
-      "camisa": "10",
+      "nome": "Rome Odunze",
+      "camisa": "15",
       "posicao": "WR",
-      "valor": "54 recepções, 698 jardas, 4 TD"
+      "valor": "47 recepções, 789 jardas, 5 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Dillon Thieneman",
       "camisa": "31",
       "posicao": "S",
-      "valor": "71"
+      "valor": "81"
     },
     {
       "categoria": "Sacks",
       "nome": "Jeffery Simmons",
       "camisa": "99",
       "posicao": "DT",
-      "valor": "5"
+      "valor": "6"
     },
     {
       "categoria": "Interceptações",
-      "nome": "Dillon Thieneman",
-      "camisa": "31",
-      "posicao": "S",
+      "nome": "Jaylon Johnson",
+      "camisa": "1",
+      "posicao": "CB",
       "valor": "3"
     }
   ],

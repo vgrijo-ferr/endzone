@@ -46,7 +46,7 @@
         "idade": 30,
         "universidade": "Washington",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4876658",
@@ -56,7 +56,7 @@
         "idade": 23,
         "universidade": "Memphis",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4362477",
@@ -106,7 +106,7 @@
         "idade": 24,
         "universidade": "Ole Miss",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4038941",
@@ -116,7 +116,7 @@
         "idade": 28,
         "universidade": "Oregon",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4429811",
@@ -196,7 +196,7 @@
         "idade": 26,
         "universidade": "Youngstown State",
         "experiencia": null,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4596334",
@@ -216,7 +216,7 @@
         "idade": 30,
         "universidade": "Miami",
         "experiencia": 12,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4411189",
@@ -348,7 +348,7 @@
         "idade": 33,
         "universidade": "Kentucky",
         "experiencia": 12,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4038946",
@@ -475,7 +475,7 @@
         "nome": "Denzel Perryman",
         "camisa": "6",
         "posicao": "LB",
-        "idade": 33,
+        "idade": 34,
         "universidade": "Miami",
         "experiencia": 12,
         "lesao": null
@@ -528,7 +528,7 @@
         "idade": 24,
         "universidade": "Maryland",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4374269",
@@ -856,10 +856,10 @@
       "data_utc": "2026-12-06T18:00Z",
       "em_casa": false,
       "adversario": "TB",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 12,
+      "placar_adv": 20,
+      "resultado": "D"
     },
     {
       "id": "401873118",
@@ -928,28 +928,28 @@
       "nome": "Justin Herbert",
       "camisa": "10",
       "posicao": "QB",
-      "valor": "171/274, 1851 jardas, 8 TD, 11 INT"
+      "valor": "188/302, 2040 jardas, 8 TD, 13 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Omarion Hampton",
       "camisa": "8",
       "posicao": "RB",
-      "valor": "160 corridas, 663 jardas, 5 TD"
+      "valor": "176 corridas, 712 jardas, 5 TD"
     },
     {
       "categoria": "Recepção",
-      "nome": "Tre' Harris",
-      "camisa": "9",
+      "nome": "Ladd McConkey",
+      "camisa": "15",
       "posicao": "WR",
-      "valor": "34 recepções, 433 jardas"
+      "valor": "30 recepções, 473 jardas, 3 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Del'Shawn Phillips",
       "camisa": "53",
       "posicao": "LB",
-      "valor": "62"
+      "valor": "71"
     },
     {
       "categoria": "Sacks",

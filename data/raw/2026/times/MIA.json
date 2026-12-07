@@ -36,7 +36,7 @@
         "idade": 29,
         "universidade": "Texas State",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4685307",
@@ -106,7 +106,7 @@
         "idade": 26,
         "universidade": "UConn",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4685116",
@@ -136,7 +136,7 @@
         "idade": 22,
         "universidade": "NC State",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4880236",
@@ -201,7 +201,7 @@
       {
         "id": "4241802",
         "nome": "Jalen Reagor",
-        "camisa": "17",
+        "camisa": "88",
         "posicao": "WR",
         "idade": 27,
         "universidade": "TCU",
@@ -236,7 +236,7 @@
         "idade": 24,
         "universidade": "Mississippi State",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4426446",
@@ -298,7 +298,7 @@
         "idade": 29,
         "universidade": "BYU",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4036660",
@@ -318,7 +318,7 @@
         "idade": 26,
         "universidade": "Kansas State",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4043130",
@@ -368,7 +368,7 @@
         "idade": 28,
         "universidade": "Mississippi State",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4894654",
@@ -438,7 +438,7 @@
         "idade": 24,
         "universidade": "Western Michigan",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4431586",
@@ -816,10 +816,10 @@
       "data_utc": "2026-12-06T21:05Z",
       "em_casa": false,
       "adversario": "DEN",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 10,
+      "placar_adv": 41,
+      "resultado": "D"
     },
     {
       "id": "401873111",
@@ -895,28 +895,28 @@
       "nome": "Ollie Gordon II",
       "camisa": "0",
       "posicao": "RB",
-      "valor": "154 corridas, 673 jardas, 4 TD"
+      "valor": "161 corridas, 705 jardas, 4 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Caleb Douglas",
       "camisa": "7",
       "posicao": "WR",
-      "valor": "27 recepções, 446 jardas, 2 TD"
+      "valor": "31 recepções, 516 jardas, 2 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Jacob Rodriguez",
       "camisa": "10",
       "posicao": "LB",
-      "valor": "103"
+      "valor": "114"
     },
     {
       "categoria": "Sacks",
       "nome": "Chop Robinson",
       "camisa": "44",
       "posicao": "LB",
-      "valor": "5"
+      "valor": "6"
     },
     {
       "categoria": "Interceptações",

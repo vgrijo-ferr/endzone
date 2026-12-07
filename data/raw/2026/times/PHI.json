@@ -56,7 +56,7 @@
         "idade": 24,
         "universidade": "Oregon",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3926231",
@@ -216,7 +216,7 @@
         "idade": 24,
         "universidade": "North Dakota State",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4431545",
@@ -236,7 +236,7 @@
         "idade": 28,
         "universidade": "Alabama",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4362805",
@@ -328,7 +328,7 @@
         "idade": 28,
         "universidade": "Iowa",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3139368",
@@ -488,7 +488,7 @@
         "idade": 23,
         "universidade": "Clemson",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4693345",
@@ -776,10 +776,10 @@
       "data_utc": "2026-12-06T21:05Z",
       "em_casa": false,
       "adversario": "ARI",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 38,
+      "placar_adv": 39,
+      "resultado": "D"
     },
     {
       "id": "401873114",
@@ -855,28 +855,28 @@
       "nome": "Saquon Barkley",
       "camisa": "26",
       "posicao": "RB",
-      "valor": "91 corridas, 378 jardas, 4 TD"
+      "valor": "104 corridas, 478 jardas, 6 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "DeVonta Smith",
       "camisa": "6",
       "posicao": "WR",
-      "valor": "42 recepções, 551 jardas, 4 TD"
+      "valor": "46 recepções, 611 jardas, 5 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Jeremiah Trotter Jr.",
       "camisa": "54",
       "posicao": "LB",
-      "valor": "76"
+      "valor": "79"
     },
     {
       "categoria": "Sacks",
       "nome": "Nolan Smith Jr.",
       "camisa": "3",
       "posicao": "LB",
-      "valor": "6"
+      "valor": "8"
     },
     {
       "categoria": "Interceptações",

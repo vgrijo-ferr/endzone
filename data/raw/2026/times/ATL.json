@@ -16,7 +16,7 @@
         "idade": 26,
         "universidade": "Syracuse",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4369886",
@@ -36,7 +36,7 @@
         "idade": 22,
         "universidade": "Georgia",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4431210",
@@ -46,7 +46,7 @@
         "idade": 23,
         "universidade": "Notre Dame",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "14012",
@@ -81,7 +81,7 @@
       {
         "id": "4035886",
         "nome": "Khalil Herbert",
-        "camisa": "40",
+        "camisa": "25",
         "posicao": "RB",
         "idade": 28,
         "universidade": "Virginia Tech",
@@ -106,7 +106,7 @@
         "idade": 32,
         "universidade": "Stanford",
         "experiencia": 11,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "2973637",
@@ -216,7 +216,7 @@
         "idade": 22,
         "universidade": "Minnesota St Moorhead",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4034961",
@@ -231,7 +231,7 @@
       {
         "id": "4243220",
         "nome": "Andrew Vorhees",
-        "camisa": "72",
+        "camisa": "74",
         "posicao": "G",
         "idade": 27,
         "universidade": "USC",
@@ -246,7 +246,7 @@
         "idade": 23,
         "universidade": "Texas",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4035020",
@@ -308,7 +308,7 @@
         "idade": 26,
         "universidade": "Illinois",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4595343",
@@ -358,7 +358,7 @@
         "idade": 26,
         "universidade": "San Diego State",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4426412",
@@ -378,7 +378,7 @@
         "idade": 26,
         "universidade": "Alabama",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4240596",
@@ -418,7 +418,7 @@
         "idade": 25,
         "universidade": "Rutgers",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "5081394",
@@ -518,7 +518,7 @@
         "idade": 26,
         "universidade": "San Diego State",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4685597",
@@ -575,7 +575,7 @@
       {
         "id": "4372066",
         "nome": "Jake Moody",
-        "camisa": "45",
+        "camisa": "39",
         "posicao": "PK",
         "idade": 27,
         "universidade": "Michigan",
@@ -836,10 +836,10 @@
       "data_utc": "2026-12-06T18:00Z",
       "em_casa": true,
       "adversario": "DET",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 12,
+      "placar_adv": 20,
+      "resultado": "D"
     },
     {
       "id": "401873110",
@@ -908,35 +908,35 @@
       "nome": "Michael Penix Jr.",
       "camisa": "9",
       "posicao": "QB",
-      "valor": "161/263, 1905 jardas, 10 TD, 10 INT"
+      "valor": "161/264, 1905 jardas, 10 TD, 10 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Bijan Robinson",
       "camisa": "7",
       "posicao": "RB",
-      "valor": "212 corridas, 1102 jardas, 7 TD"
+      "valor": "227 corridas, 1120 jardas, 7 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Drake London",
       "camisa": "5",
       "posicao": "WR",
-      "valor": "56 recepções, 909 jardas, 1 TD"
+      "valor": "64 recepções, 997 jardas, 2 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Kendal Daniels",
       "camisa": "53",
       "posicao": "LB",
-      "valor": "75"
+      "valor": "79"
     },
     {
       "categoria": "Sacks",
       "nome": "Za'Darius Smith",
       "camisa": "55",
       "posicao": "DE",
-      "valor": "4.5"
+      "valor": "5.5"
     }
   ],
   "fonte": "ESPN"

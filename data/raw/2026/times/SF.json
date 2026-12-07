@@ -76,7 +76,7 @@
         "idade": 33,
         "universidade": "Texas A&M",
         "experiencia": 13,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4040612",
@@ -116,7 +116,7 @@
         "idade": 28,
         "universidade": "Alabama",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "16002",
@@ -186,7 +186,7 @@
         "idade": 26,
         "universidade": "Kansas",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4361741",
@@ -216,7 +216,7 @@
         "idade": 26,
         "universidade": "Indiana",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3126486",
@@ -298,7 +298,7 @@
         "idade": 32,
         "universidade": "Oregon",
         "experiencia": 11,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3858271",
@@ -388,7 +388,7 @@
         "idade": 28,
         "universidade": "Notre Dame",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4242488",
@@ -408,7 +408,7 @@
         "idade": 24,
         "universidade": "Wake Forest",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3057524",
@@ -448,7 +448,7 @@
         "idade": 23,
         "universidade": "Washington",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4693337",
@@ -513,12 +513,12 @@
       {
         "id": "4686308",
         "nome": "C.J. West",
-        "camisa": "99",
+        "camisa": "90",
         "posicao": "DT",
         "idade": 24,
         "universidade": "Indiana",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4243493",
@@ -866,10 +866,10 @@
       "data_utc": "2026-12-06T18:00Z",
       "em_casa": false,
       "adversario": "NYG",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 33,
+      "placar_adv": 23,
+      "resultado": "V"
     },
     {
       "id": "401873120",
@@ -938,28 +938,28 @@
       "nome": "Brock Purdy",
       "camisa": "13",
       "posicao": "QB",
-      "valor": "206/290, 2624 jardas, 23 TD, 5 INT"
+      "valor": "231/324, 2932 jardas, 27 TD, 5 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Christian McCaffrey",
       "camisa": "23",
       "posicao": "RB",
-      "valor": "140 corridas, 623 jardas, 11 TD"
+      "valor": "155 corridas, 718 jardas, 11 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "George Kittle",
       "camisa": "85",
       "posicao": "TE",
-      "valor": "49 recepções, 646 jardas, 8 TD"
+      "valor": "52 recepções, 704 jardas, 9 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Fred Warner",
       "camisa": "54",
       "posicao": "LB",
-      "valor": "105"
+      "valor": "111"
     },
     {
       "categoria": "Sacks",

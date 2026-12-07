@@ -36,7 +36,7 @@
         "idade": 25,
         "universidade": "Utah",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4035662",
@@ -49,6 +49,16 @@
         "lesao": null
       },
       {
+        "id": "4600981",
+        "nome": "Pat Bryant",
+        "camisa": "13",
+        "posicao": "WR",
+        "idade": 23,
+        "universidade": "Illinois",
+        "experiencia": 2,
+        "lesao": null
+      },
+      {
         "id": "4868598",
         "nome": "Kage Casey",
         "camisa": "78",
@@ -56,7 +66,7 @@
         "idade": 23,
         "universidade": "Boise State",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4702555",
@@ -76,7 +86,7 @@
         "idade": 28,
         "universidade": "Texas",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3051876",
@@ -116,7 +126,7 @@
         "idade": 25,
         "universidade": "UCF",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4039057",
@@ -126,7 +136,7 @@
         "idade": 28,
         "universidade": "Texas",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "5225419",
@@ -448,7 +458,7 @@
         "idade": 28,
         "universidade": "Washington",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4875336",
@@ -583,16 +593,6 @@
         "universidade": "Fresno State",
         "experiencia": 2,
         "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4600981",
-        "nome": "Pat Bryant",
-        "camisa": "13",
-        "posicao": "WR",
-        "idade": 23,
-        "universidade": "Illinois",
-        "experiencia": 2,
-        "lesao": null
       },
       {
         "id": "4361691",
@@ -816,10 +816,10 @@
       "data_utc": "2026-12-06T21:05Z",
       "em_casa": true,
       "adversario": "MIA",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 41,
+      "placar_adv": 10,
+      "resultado": "V"
     },
     {
       "id": "401873112",
@@ -888,35 +888,35 @@
       "nome": "Bo Nix",
       "camisa": "10",
       "posicao": "QB",
-      "valor": "215/362, 2124 jardas, 12 TD, 7 INT"
+      "valor": "238/389, 2382 jardas, 15 TD, 7 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Jonah Coleman",
       "camisa": "20",
       "posicao": "RB",
-      "valor": "86 corridas, 328 jardas, 6 TD"
+      "valor": "104 corridas, 418 jardas, 7 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Jaylen Waddle",
       "camisa": "17",
       "posicao": "WR",
-      "valor": "38 recepções, 451 jardas, 2 TD"
+      "valor": "43 recepções, 495 jardas, 2 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Alex Singleton",
       "camisa": "49",
       "posicao": "LB",
-      "valor": "131"
+      "valor": "137"
     },
     {
       "categoria": "Sacks",
       "nome": "Nik Bonitto",
       "camisa": "15",
       "posicao": "LB",
-      "valor": "6"
+      "valor": "7"
     },
     {
       "categoria": "Interceptações",

@@ -246,7 +246,7 @@
         "idade": 21,
         "universidade": "Ohio State",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3039707",
@@ -303,7 +303,7 @@
       {
         "id": "4426698",
         "nome": "Tatum Bethune",
-        "camisa": null,
+        "camisa": "48",
         "posicao": "LB",
         "idade": 25,
         "universidade": "Florida State",
@@ -318,7 +318,7 @@
         "idade": 28,
         "universidade": "Utah",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4870707",
@@ -348,7 +348,7 @@
         "idade": 30,
         "universidade": "Stephen F. Austin",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4429834",
@@ -408,7 +408,7 @@
         "idade": 24,
         "universidade": "Texas A&M",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4367828",
@@ -418,12 +418,12 @@
         "idade": 26,
         "universidade": "Harvard",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4373956",
         "nome": "Jonah Laulu",
-        "camisa": null,
+        "camisa": "96",
         "posicao": "DT",
         "idade": 26,
         "universidade": "Oklahoma",
@@ -508,7 +508,7 @@
         "idade": 28,
         "universidade": "Tennessee",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "3117258",
@@ -816,10 +816,10 @@
       "data_utc": "2026-12-06T18:00Z",
       "em_casa": true,
       "adversario": "WSH",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 27,
+      "placar_adv": 20,
+      "resultado": "V"
     },
     {
       "id": "401873117",
@@ -888,35 +888,35 @@
       "nome": "Cam Ward",
       "camisa": "1",
       "posicao": "QB",
-      "valor": "231/353, 2215 jardas, 11 TD, 6 INT"
+      "valor": "250/378, 2500 jardas, 13 TD, 6 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Tony Pollard",
       "camisa": "20",
       "posicao": "RB",
-      "valor": "183 corridas, 813 jardas, 6 TD"
+      "valor": "220 corridas, 918 jardas, 6 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Carnell Tate",
       "camisa": "14",
       "posicao": "WR",
-      "valor": "44 recepções, 612 jardas, 2 TD"
+      "valor": "50 recepções, 799 jardas, 3 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Anthony Hill Jr.",
       "camisa": "53",
       "posicao": "LB",
-      "valor": "99"
+      "valor": "111"
     },
     {
       "categoria": "Sacks",
       "nome": "Jacob Martin",
       "camisa": "57",
       "posicao": "DE",
-      "valor": "8.5"
+      "valor": "9.5"
     }
   ],
   "fonte": "ESPN"

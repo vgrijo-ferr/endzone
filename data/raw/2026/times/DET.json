@@ -66,7 +66,7 @@
         "idade": 24,
         "universidade": "Alabama",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3046779",
@@ -146,7 +146,7 @@
         "idade": 25,
         "universidade": "Georgia",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4383429",
@@ -176,7 +176,7 @@
         "idade": 26,
         "universidade": "Oregon",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4374302",
@@ -238,7 +238,7 @@
         "idade": 21,
         "universidade": "Arizona State",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4036507",
@@ -268,7 +268,7 @@
         "idade": 25,
         "universidade": "Alabama",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4242521",
@@ -385,10 +385,10 @@
         "nome": "Derrick Moore",
         "camisa": "8",
         "posicao": "DE",
-        "idade": 23,
+        "idade": 24,
         "universidade": "Michigan",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "5144894",
@@ -488,7 +488,7 @@
         "idade": 26,
         "universidade": "Saginaw Valley State",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4431615",
@@ -518,7 +518,7 @@
         "idade": 29,
         "universidade": "South Carolina",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3910229",
@@ -846,10 +846,10 @@
       "data_utc": "2026-12-06T18:00Z",
       "em_casa": false,
       "adversario": "ATL",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 20,
+      "placar_adv": 12,
+      "resultado": "V"
     },
     {
       "id": "401873117",
@@ -918,28 +918,28 @@
       "nome": "Jared Goff",
       "camisa": "16",
       "posicao": "QB",
-      "valor": "250/368, 3029 jardas, 21 TD, 5 INT"
+      "valor": "269/397, 3287 jardas, 22 TD, 5 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Jahmyr Gibbs",
       "camisa": "0",
       "posicao": "RB",
-      "valor": "243 corridas, 1303 jardas, 16 TD"
+      "valor": "260 corridas, 1337 jardas, 17 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Amon-Ra St. Brown",
       "camisa": "14",
       "posicao": "WR",
-      "valor": "77 recepções, 938 jardas, 8 TD"
+      "valor": "83 recepções, 999 jardas, 8 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Chuck Clark",
       "camisa": "36",
       "posicao": "S",
-      "valor": "61"
+      "valor": "68"
     },
     {
       "categoria": "Sacks",

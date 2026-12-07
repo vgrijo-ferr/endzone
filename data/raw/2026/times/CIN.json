@@ -56,7 +56,7 @@
         "idade": 29,
         "universidade": "LSU",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4362628",
@@ -146,7 +146,7 @@
         "idade": 27,
         "universidade": "Clemson",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4368003",
@@ -176,7 +176,7 @@
         "idade": 21,
         "universidade": "Auburn",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4384852",
@@ -206,7 +206,7 @@
         "idade": 22,
         "universidade": "Duke",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3116389",
@@ -328,7 +328,7 @@
         "idade": 30,
         "universidade": "Utah State",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4726127",
@@ -498,7 +498,7 @@
         "idade": 23,
         "universidade": "Navy",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4240612",
@@ -756,10 +756,10 @@
       "data_utc": "2026-12-06T18:00Z",
       "em_casa": false,
       "adversario": "CLE",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 10,
+      "placar_adv": 27,
+      "resultado": "D"
     },
     {
       "id": "401873119",
@@ -828,35 +828,35 @@
       "nome": "Joe Burrow",
       "camisa": "9",
       "posicao": "QB",
-      "valor": "293/399, 3236 jardas, 30 TD, 6 INT"
+      "valor": "317/445, 3542 jardas, 30 TD, 7 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Chase Brown",
       "camisa": "30",
       "posicao": "RB",
-      "valor": "131 corridas, 474 jardas, 1 TD"
+      "valor": "135 corridas, 500 jardas, 1 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Ja'Marr Chase",
       "camisa": "1",
       "posicao": "WR",
-      "valor": "70 recepções, 924 jardas, 7 TD"
+      "valor": "82 recepções, 1096 jardas, 7 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Barrett Carter",
       "camisa": "49",
       "posicao": "LB",
-      "valor": "89"
+      "valor": "96"
     },
     {
       "categoria": "Sacks",
       "nome": "Boye Mafe",
       "camisa": "53",
       "posicao": "DE",
-      "valor": "11.5"
+      "valor": "12.5"
     },
     {
       "categoria": "Interceptações",
