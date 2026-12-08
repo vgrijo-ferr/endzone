@@ -186,7 +186,7 @@
         "idade": 24,
         "universidade": "LSU",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4685489",
@@ -530,7 +530,7 @@
         "idade": 31,
         "universidade": "Georgia Tech",
         "experiencia": 10,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "16665",

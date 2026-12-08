@@ -79,6 +79,16 @@
         "lesao": null
       },
       {
+        "id": "4241985",
+        "nome": "J.K. Dobbins",
+        "camisa": "27",
+        "posicao": "RB",
+        "idade": 27,
+        "universidade": "Ohio State",
+        "experiencia": 7,
+        "lesao": null
+      },
+      {
         "id": "4889929",
         "nome": "Quinn Ewers",
         "camisa": "10",
@@ -321,16 +331,6 @@
         "lesao": null
       },
       {
-        "id": "3134316",
-        "nome": "Matt Dickerson",
-        "camisa": "93",
-        "posicao": "DE",
-        "idade": 31,
-        "universidade": "UCLA",
-        "experiencia": 6,
-        "lesao": null
-      },
-      {
         "id": "4334300",
         "nome": "Dennis Gardeck",
         "camisa": "47",
@@ -368,7 +368,7 @@
         "idade": 23,
         "universidade": "Maryland",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4577494",
@@ -498,7 +498,7 @@
         "idade": 23,
         "universidade": "Texas A&M",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4877475",
@@ -602,6 +602,16 @@
         "idade": 25,
         "universidade": "Cincinnati",
         "experiencia": 1,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "3134316",
+        "nome": "Matt Dickerson",
+        "camisa": "93",
+        "posicao": "DE",
+        "idade": 31,
+        "universidade": "UCLA",
+        "experiencia": 6,
         "lesao": "Injured Reserve"
       },
       {

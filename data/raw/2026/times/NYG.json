@@ -26,7 +26,7 @@
         "idade": 23,
         "universidade": "Illinois",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4691889",
@@ -116,7 +116,7 @@
         "idade": 25,
         "universidade": "Penn State",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4361050",
@@ -226,16 +226,6 @@
         "idade": 27,
         "universidade": "Oklahoma State",
         "experiencia": 3,
-        "lesao": null
-      },
-      {
-        "id": "4040761",
-        "nome": "Devin Singletary",
-        "camisa": "26",
-        "posicao": "RB",
-        "idade": 29,
-        "universidade": "Florida Atlantic",
-        "experiencia": 8,
         "lesao": null
       },
       {

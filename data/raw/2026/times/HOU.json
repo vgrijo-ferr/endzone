@@ -96,7 +96,7 @@
         "idade": 23,
         "universidade": "Notre Dame",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4432708",
@@ -266,7 +266,7 @@
         "idade": 30,
         "universidade": "Auburn",
         "experiencia": 9,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4426496",
@@ -296,7 +296,7 @@
         "idade": 32,
         "universidade": "Virginia Tech",
         "experiencia": 9,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4428656",
@@ -709,7 +709,7 @@
         "nome": "Graham Mertz",
         "camisa": "18",
         "posicao": "QB",
-        "idade": 25,
+        "idade": 26,
         "universidade": "Florida",
         "experiencia": 2,
         "lesao": "Injured Reserve"

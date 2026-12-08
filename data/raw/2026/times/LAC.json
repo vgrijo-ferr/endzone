@@ -46,7 +46,7 @@
         "idade": 30,
         "universidade": "Washington",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4876658",
@@ -196,7 +196,7 @@
         "idade": 26,
         "universidade": "Youngstown State",
         "experiencia": null,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4596334",

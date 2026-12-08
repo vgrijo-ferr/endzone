@@ -156,7 +156,7 @@
         "idade": 26,
         "universidade": "UConn",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4432734",
@@ -176,7 +176,7 @@
         "idade": 31,
         "universidade": "Southern Miss",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3129308",
@@ -553,6 +553,16 @@
     ],
     "especiais": [
       {
+        "id": "3925443",
+        "nome": "Jacob Bobenmoyer",
+        "camisa": "46",
+        "posicao": "LS",
+        "idade": 29,
+        "universidade": "Northern Colorado",
+        "experiencia": 7,
+        "lesao": null
+      },
+      {
         "id": "3929851",
         "nome": "Michael Dickson",
         "camisa": "4",
@@ -806,10 +816,10 @@
       "data_utc": "2026-12-08T01:15Z",
       "em_casa": true,
       "adversario": "DAL",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 36,
+      "placar_adv": 10,
+      "resultado": "V"
     },
     {
       "id": "401873121",
@@ -878,35 +888,35 @@
       "nome": "Sam Darnold",
       "camisa": "14",
       "posicao": "QB",
-      "valor": "146/238, 1689 jardas, 12 TD, 11 INT"
+      "valor": "156/252, 1826 jardas, 12 TD, 11 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Emanuel Wilson",
       "camisa": "23",
       "posicao": "RB",
-      "valor": "111 corridas, 403 jardas, 3 TD"
+      "valor": "125 corridas, 490 jardas, 3 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Jaxon Smith-Njigba",
       "camisa": "11",
       "posicao": "WR",
-      "valor": "86 recepções, 1345 jardas, 11 TD"
+      "valor": "88 recepções, 1377 jardas, 11 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Ernest Jones IV",
       "camisa": "13",
       "posicao": "LB",
-      "valor": "108"
+      "valor": "115"
     },
     {
       "categoria": "Sacks",
-      "nome": "Derick Hall",
-      "camisa": "58",
-      "posicao": "LB",
-      "valor": "5"
+      "nome": "Byron Murphy II",
+      "camisa": "91",
+      "posicao": "DT",
+      "valor": "6"
     },
     {
       "categoria": "Interceptações",

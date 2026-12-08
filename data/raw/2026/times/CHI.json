@@ -126,7 +126,7 @@
         "idade": 38,
         "universidade": "Houston",
         "experiencia": 14,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4723086",
@@ -146,7 +146,7 @@
         "idade": 27,
         "universidade": "Clemson",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4608686",
@@ -328,7 +328,7 @@
         "idade": 22,
         "universidade": "Arizona State",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3892883",
@@ -418,7 +418,7 @@
         "idade": 23,
         "universidade": "Wake Forest",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4259181",

@@ -156,7 +156,7 @@
         "idade": 24,
         "universidade": "UTSA",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3930066",
@@ -176,7 +176,7 @@
         "idade": 23,
         "universidade": "Rutgers",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "2548591",
@@ -256,7 +256,7 @@
         "idade": 25,
         "universidade": "Washington State",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4690923",
@@ -276,7 +276,7 @@
         "idade": 25,
         "universidade": "Utah",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4697815",
@@ -338,16 +338,6 @@
         "idade": 29,
         "universidade": "Kansas",
         "experiencia": 9,
-        "lesao": null
-      },
-      {
-        "id": "4428343",
-        "nome": "Ricky Barber",
-        "camisa": "50",
-        "posicao": "DT",
-        "idade": 25,
-        "universidade": "UCF",
-        "experiencia": 1,
         "lesao": null
       },
       {

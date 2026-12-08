@@ -56,7 +56,7 @@
         "idade": 24,
         "universidade": "Oregon",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3926231",
@@ -216,7 +216,7 @@
         "idade": 24,
         "universidade": "North Dakota State",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4431545",
@@ -328,7 +328,7 @@
         "idade": 28,
         "universidade": "Iowa",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3139368",
@@ -425,7 +425,7 @@
         "nome": "Andrew Mukuba",
         "camisa": "24",
         "posicao": "S",
-        "idade": 23,
+        "idade": 24,
         "universidade": "Texas",
         "experiencia": 2,
         "lesao": null
@@ -508,7 +508,7 @@
         "idade": 27,
         "universidade": "UTSA",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4567123",

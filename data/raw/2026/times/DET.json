@@ -176,7 +176,7 @@
         "idade": 26,
         "universidade": "Oregon",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4374302",
@@ -238,7 +238,7 @@
         "idade": 21,
         "universidade": "Arizona State",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4036507",
@@ -488,7 +488,7 @@
         "idade": 26,
         "universidade": "Saginaw Valley State",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4431615",

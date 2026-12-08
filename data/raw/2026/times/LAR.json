@@ -196,7 +196,7 @@
         "idade": 23,
         "universidade": "Alabama",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4386544",
@@ -246,7 +246,7 @@
         "idade": 26,
         "universidade": "Notre Dame",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "defesa": [
@@ -348,7 +348,7 @@
         "idade": 27,
         "universidade": "Toledo",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4596363",
@@ -418,7 +418,7 @@
         "idade": 29,
         "universidade": "NC State",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4598574",
@@ -428,7 +428,7 @@
         "idade": 23,
         "universidade": "Wisconsin",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "5082391",
@@ -448,7 +448,7 @@
         "idade": 25,
         "universidade": "LSU",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Doubtful"
       },
       {
         "id": "4682983",
@@ -520,7 +520,7 @@
         "idade": 25,
         "universidade": "Wingate",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4566192",

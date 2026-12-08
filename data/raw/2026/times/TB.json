@@ -196,7 +196,7 @@
         "idade": 23,
         "universidade": "Notre Dame",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4890373",
@@ -226,7 +226,7 @@
         "idade": 31,
         "universidade": "North Dakota State",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4430871",
@@ -288,7 +288,7 @@
         "idade": 24,
         "universidade": "Clemson",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4429511",
@@ -328,6 +328,16 @@
         "idade": 23,
         "universidade": "Arizona",
         "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "4248533",
+        "nome": "Josh Hayes",
+        "camisa": "32",
+        "posicao": "CB",
+        "idade": 27,
+        "universidade": "Kansas State",
+        "experiencia": 4,
         "lesao": null
       },
       {
@@ -428,17 +438,7 @@
         "idade": 24,
         "universidade": "SMU",
         "experiencia": 2,
-        "lesao": "Out"
-      },
-      {
-        "id": "4566165",
-        "nome": "JJ Roberts",
-        "camisa": "36",
-        "posicao": "S",
-        "idade": 25,
-        "universidade": "Marshall",
-        "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3054857",
@@ -572,16 +572,6 @@
         "idade": 27,
         "universidade": "Memphis",
         "experiencia": 6,
-        "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4248533",
-        "nome": "Josh Hayes",
-        "camisa": "32",
-        "posicao": "CB",
-        "idade": 27,
-        "universidade": "Kansas State",
-        "experiencia": 4,
         "lesao": "Injured Reserve"
       },
       {

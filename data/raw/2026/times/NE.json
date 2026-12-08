@@ -26,7 +26,7 @@
         "idade": 24,
         "universidade": "Missouri",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4685298",
@@ -56,7 +56,7 @@
         "idade": 25,
         "universidade": "Texas A&M",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4240391",
@@ -86,7 +86,7 @@
         "idade": 25,
         "universidade": "Liberty",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4039505",
@@ -96,14 +96,14 @@
         "idade": 29,
         "universidade": "Toledo",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3046439",
         "nome": "Hunter Henry",
         "camisa": "85",
         "posicao": "TE",
-        "idade": 31,
+        "idade": 32,
         "universidade": "Arkansas",
         "experiencia": 11,
         "lesao": null
@@ -186,7 +186,7 @@
         "idade": 35,
         "universidade": "Virginia",
         "experiencia": 13,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3055886",
@@ -338,7 +338,7 @@
         "idade": 27,
         "universidade": "Idaho",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4611993",
@@ -418,7 +418,7 @@
         "idade": 28,
         "universidade": "Houston",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4428072",
@@ -458,7 +458,7 @@
         "idade": 24,
         "universidade": "Wake Forest",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4432758",
@@ -528,7 +528,7 @@
         "idade": 26,
         "universidade": "SMU",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4428930",

@@ -216,7 +216,7 @@
         "idade": 26,
         "universidade": "Indiana",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3126486",
@@ -388,7 +388,7 @@
         "idade": 28,
         "universidade": "Notre Dame",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4242488",
@@ -448,7 +448,7 @@
         "idade": 23,
         "universidade": "Washington",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4693337",
@@ -518,7 +518,7 @@
         "idade": 24,
         "universidade": "Indiana",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4243493",

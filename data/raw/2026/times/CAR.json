@@ -106,7 +106,7 @@
         "idade": 23,
         "universidade": "Kansas State",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4241416",
@@ -136,7 +136,7 @@
         "idade": 25,
         "universidade": "Georgia Tech",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4362647",
@@ -196,7 +196,7 @@
         "idade": 23,
         "universidade": "Texas",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4696902",
@@ -318,7 +318,7 @@
         "idade": 25,
         "universidade": "Illinois",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3917016",
@@ -338,7 +338,7 @@
         "idade": 23,
         "universidade": "Duke",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4360773",

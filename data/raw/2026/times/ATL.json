@@ -186,7 +186,7 @@
         "idade": 26,
         "universidade": "Washington",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4360248",
@@ -216,7 +216,7 @@
         "idade": 22,
         "universidade": "Minnesota St Moorhead",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4034961",
@@ -246,7 +246,7 @@
         "idade": 23,
         "universidade": "Texas",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4035020",
@@ -358,7 +358,7 @@
         "idade": 26,
         "universidade": "San Diego State",
         "experiencia": 5,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4426412",
@@ -418,7 +418,7 @@
         "idade": 25,
         "universidade": "Rutgers",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "5081394",

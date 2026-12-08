@@ -26,7 +26,7 @@
         "idade": 22,
         "universidade": "LSU",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Doubtful"
       },
       {
         "id": "4702559",
@@ -119,16 +119,6 @@
         "lesao": null
       },
       {
-        "id": "4696488",
-        "nome": "Easton Kilty",
-        "camisa": "73",
-        "posicao": "OT",
-        "idade": 24,
-        "universidade": "Kansas State",
-        "experiencia": 1,
-        "lesao": "Out"
-      },
-      {
         "id": "4879276",
         "nome": "Bryce Lance",
         "camisa": "18",
@@ -196,7 +186,7 @@
         "idade": 26,
         "universidade": "North Carolina",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4258199",
@@ -331,6 +321,16 @@
         "lesao": null
       },
       {
+        "id": "4257580",
+        "nome": "Christian Braswell",
+        "camisa": null,
+        "posicao": "CB",
+        "idade": 27,
+        "universidade": "Rutgers",
+        "experiencia": 3,
+        "lesao": null
+      },
+      {
         "id": "4429040",
         "nome": "Vernon Broughton",
         "camisa": "91",
@@ -368,7 +368,7 @@
         "idade": 24,
         "universidade": "Texas",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3918310",
@@ -508,7 +508,7 @@
         "idade": 33,
         "universidade": "Fort Hays",
         "experiencia": 9,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4361194",

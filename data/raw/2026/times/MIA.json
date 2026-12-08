@@ -96,7 +96,7 @@
         "idade": 22,
         "universidade": "Oklahoma State",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4362135",
@@ -106,7 +106,7 @@
         "idade": 26,
         "universidade": "UConn",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4685116",
@@ -136,7 +136,7 @@
         "idade": 22,
         "universidade": "NC State",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4880236",
@@ -236,7 +236,7 @@
         "idade": 24,
         "universidade": "Mississippi State",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4426446",
@@ -355,7 +355,7 @@
         "nome": "Marcellas Dial Jr.",
         "camisa": "24",
         "posicao": "CB",
-        "idade": 25,
+        "idade": 26,
         "universidade": "South Carolina",
         "experiencia": 3,
         "lesao": null
@@ -438,7 +438,7 @@
         "idade": 24,
         "universidade": "Western Michigan",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4431586",

@@ -9,16 +9,6 @@
   "elenco": {
     "ataque": [
       {
-        "id": "4685120",
-        "nome": "T.J. Bass",
-        "camisa": "66",
-        "posicao": "G",
-        "idade": 27,
-        "universidade": "Oregon",
-        "experiencia": 4,
-        "lesao": "Out"
-      },
-      {
         "id": "4426663",
         "nome": "Cooper Beebe",
         "camisa": "56",
@@ -36,7 +26,7 @@
         "idade": 22,
         "universidade": "Alabama",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4808759",
@@ -101,12 +91,12 @@
       {
         "id": "4362066",
         "nome": "Elijah Klein",
-        "camisa": null,
+        "camisa": "75",
         "posicao": "G",
         "idade": 26,
         "universidade": "UTEP",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4241389",
@@ -135,6 +125,16 @@
         "posicao": "FB",
         "idade": 26,
         "universidade": "North Dakota State",
+        "experiencia": 4,
+        "lesao": null
+      },
+      {
+        "id": "4599739",
+        "nome": "Kendre Miller",
+        "camisa": "31",
+        "posicao": "RB",
+        "idade": 24,
+        "universidade": "TCU",
         "experiencia": 4,
         "lesao": null
       },
@@ -239,6 +239,16 @@
         "lesao": "Out"
       },
       {
+        "id": "3051738",
+        "nome": "Marquez Valdes-Scantling",
+        "camisa": null,
+        "posicao": "WR",
+        "idade": 32,
+        "universidade": "South Florida",
+        "experiencia": 9,
+        "lesao": null
+      },
+      {
         "id": "4361579",
         "nome": "Javonte Williams",
         "camisa": "33",
@@ -258,7 +268,7 @@
         "idade": 22,
         "universidade": "Michigan",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4429249",
@@ -391,6 +401,16 @@
         "lesao": null
       },
       {
+        "id": "4710067",
+        "nome": "Malachi Lawrence",
+        "camisa": "57",
+        "posicao": "LB",
+        "idade": 23,
+        "universidade": "UCF",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
         "id": "4427816",
         "nome": "Marist Liufau",
         "camisa": "35",
@@ -418,7 +438,7 @@
         "idade": 23,
         "universidade": "Florida",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4367210",
@@ -428,7 +448,7 @@
         "idade": 26,
         "universidade": "UCLA",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4362088",
@@ -439,16 +459,6 @@
         "universidade": "Texas",
         "experiencia": 4,
         "lesao": null
-      },
-      {
-        "id": "4870960",
-        "nome": "LT Overton",
-        "camisa": "99",
-        "posicao": "DT",
-        "idade": 22,
-        "universidade": "Alabama",
-        "experiencia": 0,
-        "lesao": "Out"
       },
       {
         "id": "4426506",
@@ -545,6 +555,16 @@
     ],
     "lesionados": [
       {
+        "id": "4685120",
+        "nome": "T.J. Bass",
+        "camisa": "66",
+        "posicao": "G",
+        "idade": 27,
+        "universidade": "Oregon",
+        "experiencia": 4,
+        "lesao": "Injured Reserve"
+      },
+      {
         "id": "4248911",
         "nome": "DaRon Bland",
         "camisa": "26",
@@ -605,12 +625,12 @@
         "lesao": "Injured Reserve"
       },
       {
-        "id": "4710067",
-        "nome": "Malachi Lawrence",
-        "camisa": "57",
-        "posicao": "LB",
-        "idade": 23,
-        "universidade": "UCF",
+        "id": "4870960",
+        "nome": "LT Overton",
+        "camisa": "99",
+        "posicao": "DT",
+        "idade": 22,
+        "universidade": "Alabama",
         "experiencia": 0,
         "lesao": "Injured Reserve"
       }
@@ -768,10 +788,10 @@
       "data_utc": "2026-12-08T01:15Z",
       "em_casa": false,
       "adversario": "SEA",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 10,
+      "placar_adv": 36,
+      "resultado": "D"
     },
     {
       "id": "401873136",
@@ -828,28 +848,28 @@
       "nome": "Dak Prescott",
       "camisa": "4",
       "posicao": "QB",
-      "valor": "295/448, 3340 jardas, 27 TD, 7 INT"
+      "valor": "311/472, 3533 jardas, 28 TD, 9 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Javonte Williams",
       "camisa": "33",
       "posicao": "RB",
-      "valor": "217 corridas, 860 jardas, 12 TD"
+      "valor": "231 corridas, 892 jardas, 12 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "CeeDee Lamb",
       "camisa": "88",
       "posicao": "WR",
-      "valor": "95 recepções, 1242 jardas, 9 TD"
+      "valor": "100 recepções, 1341 jardas, 10 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Caleb Downs",
       "camisa": "13",
       "posicao": "S",
-      "valor": "77"
+      "valor": "84"
     },
     {
       "categoria": "Sacks",

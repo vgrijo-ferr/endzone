@@ -26,7 +26,7 @@
         "idade": 27,
         "universidade": "Louisville",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4873706",
@@ -96,7 +96,7 @@
         "idade": 27,
         "universidade": "South Florida",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4819231",
@@ -126,7 +126,7 @@
         "idade": 25,
         "universidade": "USC",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4036378",
@@ -438,7 +438,7 @@
         "idade": 28,
         "universidade": "Oregon",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4426347",
@@ -468,7 +468,7 @@
         "idade": 29,
         "universidade": "Minnesota",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4430965",

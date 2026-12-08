@@ -56,7 +56,7 @@
         "idade": 23,
         "universidade": "Boston College",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4030899",
@@ -76,7 +76,7 @@
         "idade": 23,
         "universidade": "Florida State",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4379399",
@@ -153,7 +153,7 @@
         "nome": "Jackson Hawes",
         "camisa": "85",
         "posicao": "TE",
-        "idade": 25,
+        "idade": 26,
         "universidade": "Georgia Tech",
         "experiencia": 2,
         "lesao": null
@@ -328,7 +328,7 @@
         "idade": 29,
         "universidade": "Michigan",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4594321",
@@ -438,7 +438,7 @@
         "idade": 21,
         "universidade": "South Carolina",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4039303",
@@ -468,7 +468,7 @@
         "idade": 26,
         "universidade": "Miami",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4684527",

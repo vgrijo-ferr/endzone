@@ -46,7 +46,7 @@
         "idade": 25,
         "universidade": "Minnesota",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4367995",
@@ -56,7 +56,7 @@
         "idade": 27,
         "universidade": "Princeton",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "14880",
@@ -96,7 +96,7 @@
         "idade": 27,
         "universidade": "Virginia Tech",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4565185",
@@ -136,7 +136,7 @@
         "idade": 24,
         "universidade": "Wisconsin",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4262921",
@@ -246,7 +246,7 @@
         "idade": 33,
         "universidade": "North Dakota State",
         "experiencia": 11,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4241983",
@@ -308,7 +308,7 @@
         "idade": 23,
         "universidade": "Stephen F. Austin",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4574008",
@@ -582,7 +582,7 @@
         "idade": 24,
         "universidade": "USC",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4608794",
