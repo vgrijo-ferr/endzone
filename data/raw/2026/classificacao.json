@@ -251,14 +251,14 @@
       {
         "abrev": "DAL",
         "nome": "Dallas Cowboys",
-        "differential": "+24",
-        "losses": "7",
+        "differential": "-2",
+        "losses": "8",
         "playoffSeed": "11",
-        "pointsAgainst": "351",
-        "pointsFor": "375",
-        "streak": "L1",
+        "pointsAgainst": "387",
+        "pointsFor": "385",
+        "streak": "L2",
         "ties": "0",
-        "winPercent": ".417",
+        "winPercent": ".385",
         "wins": "5"
       },
       {
@@ -320,7 +320,7 @@
         "nome": "Green Bay Packers",
         "differential": "+5",
         "losses": "5",
-        "playoffSeed": "8",
+        "playoffSeed": "7",
         "pointsAgainst": "267",
         "pointsFor": "272",
         "streak": "W1",
@@ -385,6 +385,20 @@
     ],
     "NFC West": [
       {
+        "abrev": "ARI",
+        "nome": "Arizona Cardinals",
+        "clincher": "e",
+        "differential": "-141",
+        "losses": "9",
+        "playoffSeed": "14",
+        "pointsAgainst": "388",
+        "pointsFor": "247",
+        "streak": "W1",
+        "ties": "0",
+        "winPercent": ".308",
+        "wins": "4"
+      },
+      {
         "abrev": "SF",
         "nome": "San Francisco 49ers",
         "differential": "+123",
@@ -398,43 +412,30 @@
         "wins": "11"
       },
       {
+        "abrev": "SEA",
+        "nome": "Seattle Seahawks",
+        "differential": "+71",
+        "losses": "5",
+        "playoffSeed": "8",
+        "pointsAgainst": "205",
+        "pointsFor": "276",
+        "streak": "W1",
+        "ties": "0",
+        "winPercent": ".583",
+        "wins": "7"
+      },
+      {
         "abrev": "LAR",
         "nome": "Los Angeles Rams",
         "differential": "+67",
         "losses": "5",
-        "playoffSeed": "7",
+        "playoffSeed": "9",
         "pointsAgainst": "217",
         "pointsFor": "284",
         "streak": "L1",
         "ties": "0",
         "winPercent": ".583",
         "wins": "7"
-      },
-      {
-        "abrev": "SEA",
-        "nome": "Seattle Seahawks",
-        "differential": "+45",
-        "losses": "5",
-        "playoffSeed": "9",
-        "pointsAgainst": "195",
-        "pointsFor": "240",
-        "streak": "L1",
-        "ties": "0",
-        "winPercent": ".545",
-        "wins": "6"
-      },
-      {
-        "abrev": "ARI",
-        "nome": "Arizona Cardinals",
-        "differential": "-141",
-        "losses": "9",
-        "playoffSeed": "14",
-        "pointsAgainst": "388",
-        "pointsFor": "247",
-        "streak": "W1",
-        "ties": "0",
-        "winPercent": ".308",
-        "wins": "4"
       }
     ]
   }

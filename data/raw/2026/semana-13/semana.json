@@ -10,24 +10,6 @@
   ],
   "jogos": [
     {
-      "id": "401873108",
-      "data_utc": "2026-12-08T01:15Z",
-      "status": "STATUS_IN_PROGRESS",
-      "finalizado": false,
-      "casa": {
-        "abrev": "SEA",
-        "nome_curto": "Seahawks",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
-        "placar": 21
-      },
-      "visitante": {
-        "abrev": "DAL",
-        "nome_curto": "Cowboys",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
-        "placar": 10
-      }
-    },
-    {
       "id": "401873096",
       "data_utc": "2026-12-04T01:15Z",
       "status": "STATUS_FINAL",
@@ -258,6 +240,24 @@
         "abrev": "HOU",
         "nome_curto": "Texans",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+        "placar": 10
+      }
+    },
+    {
+      "id": "401873108",
+      "data_utc": "2026-12-08T01:15Z",
+      "status": "STATUS_FINAL",
+      "finalizado": true,
+      "casa": {
+        "abrev": "SEA",
+        "nome_curto": "Seahawks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+        "placar": 36
+      },
+      "visitante": {
+        "abrev": "DAL",
+        "nome_curto": "Cowboys",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
         "placar": 10
       }
     }
