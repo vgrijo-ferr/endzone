@@ -236,7 +236,7 @@
         "idade": 24,
         "universidade": "Arizona State",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "3049339",
@@ -318,7 +318,7 @@
         "idade": 23,
         "universidade": "Penn State",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4427207",
@@ -672,7 +672,7 @@
         "idade": 21,
         "universidade": "Miami",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4361266",
@@ -722,7 +722,7 @@
         "idade": 30,
         "universidade": "Ferris State",
         "experiencia": null,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4360516",

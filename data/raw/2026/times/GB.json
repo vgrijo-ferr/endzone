@@ -19,16 +19,6 @@
         "lesao": "Questionable"
       },
       {
-        "id": "4240090",
-        "nome": "Mekhi Becton",
-        "camisa": "74",
-        "posicao": "G",
-        "idade": 27,
-        "universidade": "Louisville",
-        "experiencia": 7,
-        "lesao": null
-      },
-      {
         "id": "4873706",
         "nome": "Anthony Belton",
         "camisa": "71",
@@ -266,7 +256,7 @@
         "idade": 36,
         "universidade": "Wisconsin",
         "experiencia": 14,
-        "lesao": "Out"
+        "lesao": "Questionable"
       }
     ],
     "defesa": [

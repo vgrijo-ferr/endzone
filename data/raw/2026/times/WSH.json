@@ -216,7 +216,7 @@
         "idade": 25,
         "universidade": "Rice",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4360635",
@@ -395,7 +395,7 @@
         "nome": "Joshua Josephs",
         "camisa": "48",
         "posicao": "LB",
-        "idade": 22,
+        "idade": 23,
         "universidade": "Tennessee",
         "experiencia": 0,
         "lesao": null
@@ -518,7 +518,7 @@
         "idade": 28,
         "universidade": "Louisiana Tech",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4428414",

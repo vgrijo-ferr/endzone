@@ -348,7 +348,7 @@
         "idade": 26,
         "universidade": "Washington",
         "experiencia": 5,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4365629",
@@ -481,16 +481,6 @@
         "lesao": null
       },
       {
-        "id": "4426374",
-        "nome": "Tyrique Stevenson Sr.",
-        "camisa": "29",
-        "posicao": "CB",
-        "idade": 26,
-        "universidade": "Miami",
-        "experiencia": 4,
-        "lesao": null
-      },
-      {
         "id": "3134690",
         "nome": "Montez Sweat",
         "camisa": "98",
@@ -538,6 +528,16 @@
         "idade": 24,
         "universidade": "Georgia Tech",
         "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "3122797",
+        "nome": "Isaac Yiadom",
+        "camisa": "16",
+        "posicao": "CB",
+        "idade": 30,
+        "universidade": "Boston College",
+        "experiencia": 9,
         "lesao": null
       }
     ],

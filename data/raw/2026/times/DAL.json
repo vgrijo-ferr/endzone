@@ -96,7 +96,7 @@
         "idade": 26,
         "universidade": "UTEP",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4241389",
@@ -106,7 +106,7 @@
         "idade": 27,
         "universidade": "Oklahoma",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3920591",
@@ -256,7 +256,7 @@
         "idade": 26,
         "universidade": "North Carolina",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "defesa": [
@@ -268,7 +268,7 @@
         "idade": 22,
         "universidade": "Michigan",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4429249",
@@ -438,7 +438,7 @@
         "idade": 23,
         "universidade": "Florida",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4367210",

@@ -109,6 +109,16 @@
         "lesao": null
       },
       {
+        "id": "4696488",
+        "nome": "Easton Kilty",
+        "camisa": null,
+        "posicao": "OT",
+        "idade": 24,
+        "universidade": "Kansas State",
+        "experiencia": 1,
+        "lesao": null
+      },
+      {
         "id": "4683423",
         "nome": "Riley Leonard",
         "camisa": "15",
@@ -126,7 +136,7 @@
         "idade": 27,
         "universidade": "Miami",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4686468",
@@ -136,7 +146,7 @@
         "idade": 25,
         "universidade": "Kentucky",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4570577",
@@ -206,7 +216,7 @@
         "idade": 24,
         "universidade": "Iowa State",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "3051889",
@@ -256,16 +266,6 @@
         "idade": 28,
         "universidade": "Southern Miss",
         "experiencia": 5,
-        "lesao": null
-      },
-      {
-        "id": "3929785",
-        "nome": "Nick Westbrook-Ikhine",
-        "camisa": "12",
-        "posicao": "WR",
-        "idade": 29,
-        "universidade": "Indiana",
-        "experiencia": 7,
         "lesao": null
       }
     ],
@@ -468,7 +468,7 @@
         "idade": 30,
         "universidade": "Notre Dame",
         "experiencia": 8,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4566154",
@@ -498,7 +498,7 @@
         "idade": 30,
         "universidade": "Middle Tennessee",
         "experiencia": 9,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4599160",

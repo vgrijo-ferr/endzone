@@ -106,7 +106,7 @@
         "idade": 31,
         "universidade": "South Dakota State",
         "experiencia": 9,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4567802",
@@ -338,7 +338,7 @@
         "idade": 30,
         "universidade": "Wyoming",
         "experiencia": 8,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "3916409",
@@ -348,16 +348,6 @@
         "idade": 29,
         "universidade": "Florida",
         "experiencia": 7,
-        "lesao": null
-      },
-      {
-        "id": "4429731",
-        "nome": "Gabe Hall",
-        "camisa": "96",
-        "posicao": "DT",
-        "idade": 25,
-        "universidade": "Baylor",
-        "experiencia": 1,
         "lesao": null
       },
       {
@@ -378,7 +368,7 @@
         "idade": 33,
         "universidade": "Auburn",
         "experiencia": 11,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4689651",

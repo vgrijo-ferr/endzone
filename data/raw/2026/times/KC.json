@@ -76,7 +76,7 @@
         "idade": 27,
         "universidade": "North Carolina",
         "experiencia": 5,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4362887",
@@ -166,7 +166,7 @@
         "idade": 28,
         "universidade": "Western Michigan",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4367645",
@@ -226,7 +226,7 @@
         "idade": 27,
         "universidade": "Tennessee",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4431595",
@@ -428,14 +428,14 @@
         "idade": 24,
         "universidade": "Tennessee",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4685491",
         "nome": "Xavier Nwankpa",
         "camisa": "29",
         "posicao": "S",
-        "idade": 22,
+        "idade": 23,
         "universidade": "Iowa",
         "experiencia": 0,
         "lesao": null
@@ -508,7 +508,7 @@
         "idade": 21,
         "universidade": "Clemson",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": "Questionable"
       }
     ],
     "especiais": [

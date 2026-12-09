@@ -278,7 +278,7 @@
         "idade": 27,
         "universidade": "Alabama",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4244310",
@@ -318,7 +318,7 @@
         "idade": 29,
         "universidade": "Auburn",
         "experiencia": 8,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4240042",
@@ -418,7 +418,7 @@
         "idade": 28,
         "universidade": "Houston",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4428072",

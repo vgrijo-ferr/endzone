@@ -186,7 +186,7 @@
         "idade": 31,
         "universidade": "Washington",
         "experiencia": 8,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4685522",
@@ -503,6 +503,16 @@
     ],
     "especiais": [
       {
+        "id": "4240545",
+        "nome": "Bryce Baringer",
+        "camisa": null,
+        "posicao": "P",
+        "idade": 27,
+        "universidade": "Michigan State",
+        "experiencia": 4,
+        "lesao": null
+      },
+      {
         "id": "2575907",
         "nome": "Joe Cardona",
         "camisa": "49",
@@ -511,16 +521,6 @@
         "universidade": "Navy",
         "experiencia": 12,
         "lesao": null
-      },
-      {
-        "id": "5125875",
-        "nome": "Ethan Evans",
-        "camisa": "42",
-        "posicao": "P",
-        "idade": 25,
-        "universidade": "Wingate",
-        "experiencia": 4,
-        "lesao": "Out"
       },
       {
         "id": "4566192",
@@ -582,6 +582,16 @@
         "idade": 23,
         "universidade": "Houston",
         "experiencia": 0,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "5125875",
+        "nome": "Ethan Evans",
+        "camisa": "42",
+        "posicao": "P",
+        "idade": 25,
+        "universidade": "Wingate",
+        "experiencia": 4,
         "lesao": "Injured Reserve"
       },
       {

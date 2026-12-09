@@ -348,7 +348,7 @@
         "idade": 29,
         "universidade": "Kentucky",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4685327",
@@ -358,16 +358,6 @@
         "idade": 22,
         "universidade": "Georgia",
         "experiencia": 0,
-        "lesao": null
-      },
-      {
-        "id": "4360308",
-        "nome": "KJ Henry",
-        "camisa": "57",
-        "posicao": "LB",
-        "idade": 27,
-        "universidade": "Clemson",
-        "experiencia": 3,
         "lesao": null
       },
       {
@@ -488,7 +478,7 @@
         "idade": 24,
         "universidade": "Ohio State",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4692628",

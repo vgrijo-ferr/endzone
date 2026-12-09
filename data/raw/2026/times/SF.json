@@ -186,7 +186,7 @@
         "idade": 26,
         "universidade": "Kansas",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4361741",
@@ -226,7 +226,7 @@
         "idade": 30,
         "universidade": "South Carolina",
         "experiencia": 8,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4431466",
@@ -399,16 +399,6 @@
         "universidade": "Oregon",
         "experiencia": 6,
         "lesao": null
-      },
-      {
-        "id": "4696211",
-        "nome": "Malik Mustapha",
-        "camisa": "6",
-        "posicao": "S",
-        "idade": 24,
-        "universidade": "Wake Forest",
-        "experiencia": 3,
-        "lesao": "Out"
       },
       {
         "id": "3057524",
@@ -662,6 +652,16 @@
         "idade": 30,
         "universidade": "West Virginia",
         "experiencia": 7,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4696211",
+        "nome": "Malik Mustapha",
+        "camisa": "6",
+        "posicao": "S",
+        "idade": 24,
+        "universidade": "Wake Forest",
+        "experiencia": 3,
         "lesao": "Injured Reserve"
       },
       {

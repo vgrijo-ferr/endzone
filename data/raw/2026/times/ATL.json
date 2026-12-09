@@ -76,7 +76,7 @@
         "idade": 26,
         "universidade": "Penn State",
         "experiencia": 5,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4035886",
@@ -298,7 +298,7 @@
         "idade": 23,
         "universidade": "Oklahoma",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4360386",
@@ -478,16 +478,6 @@
         "idade": 34,
         "universidade": "Kentucky",
         "experiencia": 11,
-        "lesao": null
-      },
-      {
-        "id": "4240849",
-        "nome": "Charles Snowden",
-        "camisa": "47",
-        "posicao": "LB",
-        "idade": 28,
-        "universidade": "Virginia",
-        "experiencia": 3,
         "lesao": null
       },
       {

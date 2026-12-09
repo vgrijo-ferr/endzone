@@ -46,7 +46,7 @@
         "idade": 22,
         "universidade": "Indiana",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4695404",
@@ -305,7 +305,7 @@
         "nome": "Dane Belton",
         "camisa": "6",
         "posicao": "S",
-        "idade": 25,
+        "idade": 26,
         "universidade": "Iowa",
         "experiencia": 5,
         "lesao": null
@@ -642,7 +642,7 @@
         "idade": 34,
         "universidade": "Manitoba",
         "experiencia": 11,
-        "lesao": "Injured Reserve"
+        "lesao": null
       },
       {
         "id": "4429105",

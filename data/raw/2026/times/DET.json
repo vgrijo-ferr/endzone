@@ -388,7 +388,7 @@
         "idade": 24,
         "universidade": "Michigan",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "5144894",
@@ -438,7 +438,7 @@
         "idade": 24,
         "universidade": "Missouri",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "3139387",
@@ -465,7 +465,7 @@
         "nome": "Tyrus Wheat",
         "camisa": "90",
         "posicao": "LB",
-        "idade": 26,
+        "idade": 27,
         "universidade": "Mississippi State",
         "experiencia": 4,
         "lesao": null
@@ -478,16 +478,6 @@
         "idade": 28,
         "universidade": "LSU",
         "experiencia": 8,
-        "lesao": null
-      },
-      {
-        "id": "5143915",
-        "nome": "Nick Whiteside",
-        "camisa": "38",
-        "posicao": "CB",
-        "idade": 26,
-        "universidade": "Saginaw Valley State",
-        "experiencia": 2,
         "lesao": null
       },
       {

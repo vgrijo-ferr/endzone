@@ -126,7 +126,7 @@
         "idade": 27,
         "universidade": "USC",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4912052",
@@ -229,16 +229,6 @@
         "lesao": null
       },
       {
-        "id": "4714379",
-        "nome": "Seydou Traore",
-        "camisa": "83",
-        "posicao": "TE",
-        "idade": 24,
-        "universidade": "Mississippi State",
-        "experiencia": 0,
-        "lesao": "Out"
-      },
-      {
         "id": "4426446",
         "nome": "Caedan Wallace",
         "camisa": "77",
@@ -266,7 +256,7 @@
         "idade": 26,
         "universidade": "Pittsburgh",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4682745",
@@ -318,7 +308,7 @@
         "idade": 26,
         "universidade": "Kansas State",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4043130",
@@ -368,7 +358,7 @@
         "idade": 28,
         "universidade": "Mississippi State",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4894654",
@@ -401,12 +391,12 @@
         "lesao": null
       },
       {
-        "id": "4869579",
-        "nome": "Chris Johnson",
-        "camisa": "3",
-        "posicao": "CB",
-        "idade": 22,
-        "universidade": "San Diego State",
+        "id": "4683101",
+        "nome": "Max Llewellyn",
+        "camisa": "57",
+        "posicao": "DE",
+        "idade": 24,
+        "universidade": "Iowa",
         "experiencia": 0,
         "lesao": null
       },
@@ -429,16 +419,6 @@
         "universidade": "Florida",
         "experiencia": 2,
         "lesao": null
-      },
-      {
-        "id": "4433974",
-        "nome": "Rodney McGraw",
-        "camisa": "59",
-        "posicao": "DE",
-        "idade": 24,
-        "universidade": "Western Michigan",
-        "experiencia": 0,
-        "lesao": "Out"
       },
       {
         "id": "4431586",
@@ -561,16 +541,6 @@
         "universidade": "Auburn",
         "experiencia": 9,
         "lesao": null
-      },
-      {
-        "id": "2977680",
-        "nome": "Bradley Pinion",
-        "camisa": "48",
-        "posicao": "P",
-        "idade": 32,
-        "universidade": "Clemson",
-        "experiencia": 12,
-        "lesao": "Out"
       }
     ],
     "lesionados": [
@@ -605,12 +575,32 @@
         "lesao": "Injured Reserve"
       },
       {
+        "id": "4869579",
+        "nome": "Chris Johnson",
+        "camisa": "3",
+        "posicao": "CB",
+        "idade": 22,
+        "universidade": "San Diego State",
+        "experiencia": 0,
+        "lesao": "Injured Reserve"
+      },
+      {
         "id": "4698109",
         "nome": "Rene Konga",
         "camisa": "95",
         "posicao": "DT",
         "idade": 24,
         "universidade": "Louisville",
+        "experiencia": 0,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4433974",
+        "nome": "Rodney McGraw",
+        "camisa": "59",
+        "posicao": "DE",
+        "idade": 24,
+        "universidade": "Western Michigan",
         "experiencia": 0,
         "lesao": "Injured Reserve"
       },
@@ -635,6 +625,16 @@
         "lesao": "Injured Reserve"
       },
       {
+        "id": "2977680",
+        "nome": "Bradley Pinion",
+        "camisa": "48",
+        "posicao": "P",
+        "idade": 32,
+        "universidade": "Clemson",
+        "experiencia": 12,
+        "lesao": "Injured Reserve"
+      },
+      {
         "id": "3057956",
         "nome": "Zach Sieler",
         "camisa": "92",
@@ -642,6 +642,16 @@
         "idade": 31,
         "universidade": "Ferris State",
         "experiencia": 9,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4714379",
+        "nome": "Seydou Traore",
+        "camisa": "83",
+        "posicao": "TE",
+        "idade": 24,
+        "universidade": "Mississippi State",
+        "experiencia": 0,
         "lesao": "Injured Reserve"
       },
       {

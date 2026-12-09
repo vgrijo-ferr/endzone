@@ -96,7 +96,7 @@
         "idade": 27,
         "universidade": "Virginia Tech",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4565185",
@@ -136,7 +136,7 @@
         "idade": 24,
         "universidade": "Wisconsin",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4262921",
@@ -216,7 +216,7 @@
         "idade": 24,
         "universidade": "Indiana",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4592836",
@@ -288,7 +288,7 @@
         "idade": 30,
         "universidade": "Minnesota",
         "experiencia": 8,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4431520",
@@ -308,7 +308,7 @@
         "idade": 23,
         "universidade": "Stephen F. Austin",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4574008",
@@ -418,7 +418,7 @@
         "idade": 28,
         "universidade": "Massachusetts",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "5093973",
@@ -469,16 +469,6 @@
         "universidade": "Alabama",
         "experiencia": 3,
         "lesao": null
-      },
-      {
-        "id": "3133487",
-        "nome": "Andrew Van Ginkel",
-        "camisa": "43",
-        "posicao": "LB",
-        "idade": 31,
-        "universidade": "Wisconsin",
-        "experiencia": 8,
-        "lesao": "Questionable"
       },
       {
         "id": "16772",
@@ -582,7 +572,7 @@
         "idade": 24,
         "universidade": "USC",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4608794",
@@ -653,6 +643,16 @@
         "universidade": "Michigan State",
         "experiencia": 3,
         "lesao": "Injured Reserve"
+      },
+      {
+        "id": "3133487",
+        "nome": "Andrew Van Ginkel",
+        "camisa": "43",
+        "posicao": "LB",
+        "idade": 31,
+        "universidade": "Wisconsin",
+        "experiencia": 8,
+        "lesao": "Out"
       }
     ]
   },

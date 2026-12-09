@@ -173,7 +173,7 @@
         "nome": "Jalen McMillan",
         "camisa": "11",
         "posicao": "WR",
-        "idade": 24,
+        "idade": 25,
         "universidade": "Washington",
         "experiencia": 3,
         "lesao": null
@@ -328,16 +328,6 @@
         "idade": 23,
         "universidade": "Arizona",
         "experiencia": 0,
-        "lesao": null
-      },
-      {
-        "id": "4248533",
-        "nome": "Josh Hayes",
-        "camisa": "32",
-        "posicao": "CB",
-        "idade": 27,
-        "universidade": "Kansas State",
-        "experiencia": 4,
         "lesao": null
       },
       {
@@ -528,7 +518,7 @@
         "idade": 28,
         "universidade": "Minnesota",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": "Questionable"
       }
     ],
     "especiais": [
