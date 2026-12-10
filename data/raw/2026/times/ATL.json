@@ -36,7 +36,7 @@
         "idade": 22,
         "universidade": "Georgia",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4431210",
@@ -106,7 +106,7 @@
         "idade": 32,
         "universidade": "Stanford",
         "experiencia": 11,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "2973637",
@@ -179,16 +179,6 @@
         "lesao": null
       },
       {
-        "id": "4360423",
-        "nome": "Michael Penix Jr.",
-        "camisa": "9",
-        "posicao": "QB",
-        "idade": 26,
-        "universidade": "Washington",
-        "experiencia": 3,
-        "lesao": "Out"
-      },
-      {
         "id": "4360248",
         "nome": "Kyle Pitts Sr.",
         "camisa": "8",
@@ -196,7 +186,7 @@
         "idade": 26,
         "universidade": "Florida",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4430807",
@@ -328,7 +318,7 @@
         "idade": 26,
         "universidade": "Florida",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4427090",
@@ -378,7 +368,7 @@
         "idade": 26,
         "universidade": "Alabama",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4240596",
@@ -388,6 +378,16 @@
         "idade": 28,
         "universidade": "Florida",
         "experiencia": 6,
+        "lesao": null
+      },
+      {
+        "id": "4427479",
+        "nome": "Jamal Hill",
+        "camisa": null,
+        "posicao": "LB",
+        "idade": 25,
+        "universidade": "Oregon",
+        "experiencia": 3,
         "lesao": null
       },
       {
@@ -408,7 +408,7 @@
         "idade": 29,
         "universidade": "Western Illinois",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4575860",
@@ -643,6 +643,16 @@
         "universidade": "Toledo",
         "experiencia": 7,
         "lesao": "Out"
+      },
+      {
+        "id": "4360423",
+        "nome": "Michael Penix Jr.",
+        "camisa": "9",
+        "posicao": "QB",
+        "idade": 26,
+        "universidade": "Washington",
+        "experiencia": 3,
+        "lesao": "Injured Reserve"
       },
       {
         "id": "4241474",

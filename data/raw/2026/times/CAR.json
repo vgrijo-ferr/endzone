@@ -126,7 +126,7 @@
         "idade": 30,
         "universidade": "Louisiana",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4428993",
@@ -146,7 +146,7 @@
         "idade": 29,
         "universidade": "LSU",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4685472",
@@ -256,7 +256,7 @@
         "idade": 34,
         "universidade": "Georgia Tech",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4685720",
@@ -388,7 +388,7 @@
         "idade": 28,
         "universidade": "Pittsburgh",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4875592",

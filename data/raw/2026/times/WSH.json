@@ -86,7 +86,7 @@
         "idade": 27,
         "universidade": "Texas",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4575131",
@@ -236,7 +236,7 @@
         "idade": 33,
         "universidade": "Duke",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4244615",
@@ -418,7 +418,7 @@
         "idade": 30,
         "universidade": "Washington State",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4568617",
@@ -428,7 +428,7 @@
         "idade": 25,
         "universidade": "Temple",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4360378",
@@ -587,7 +587,7 @@
         "nome": "Drew Stevens",
         "camisa": "19",
         "posicao": "PK",
-        "idade": 22,
+        "idade": 23,
         "universidade": "Iowa",
         "experiencia": 0,
         "lesao": null

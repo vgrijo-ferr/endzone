@@ -29,6 +29,16 @@
         "lesao": null
       },
       {
+        "id": "4035270",
+        "nome": "Devin Cochran",
+        "camisa": "77",
+        "posicao": "OT",
+        "idade": 28,
+        "universidade": "Georgia Tech",
+        "experiencia": 3,
+        "lesao": null
+      },
+      {
         "id": "3915486",
         "nome": "Tyler Conklin",
         "camisa": "83",
@@ -358,7 +368,7 @@
         "idade": 27,
         "universidade": "Oklahoma State",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4371973",

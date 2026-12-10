@@ -19,16 +19,6 @@
         "lesao": null
       },
       {
-        "id": "4429211",
-        "nome": "Anthony Bradford",
-        "camisa": "75",
-        "posicao": "G",
-        "idade": 25,
-        "universidade": "LSU",
-        "experiencia": 4,
-        "lesao": "Out"
-      },
-      {
         "id": "4426385",
         "nome": "Zach Charbonnet",
         "camisa": "26",
@@ -46,7 +36,7 @@
         "idade": 29,
         "universidade": "IU Pennsylvania",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4426376",
@@ -186,7 +176,7 @@
         "idade": 30,
         "universidade": "Notre Dame",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4370807",
@@ -197,16 +187,6 @@
         "universidade": "Michigan",
         "experiencia": 4,
         "lesao": null
-      },
-      {
-        "id": "4685512",
-        "nome": "Jadarian Price",
-        "camisa": "8",
-        "posicao": "RB",
-        "idade": 23,
-        "universidade": "Notre Dame",
-        "experiencia": 0,
-        "lesao": "Out"
       },
       {
         "id": "4243176",
@@ -276,7 +256,7 @@
         "idade": 27,
         "universidade": "Fort Valley State",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4693346",
@@ -308,6 +288,16 @@
         "idade": 28,
         "universidade": "Alabama",
         "experiencia": 6,
+        "lesao": null
+      },
+      {
+        "id": "4609203",
+        "nome": "Deven Eastern",
+        "camisa": "97",
+        "posicao": "DT",
+        "idade": 23,
+        "universidade": "Minnesota",
+        "experiencia": 0,
         "lesao": null
       },
       {
@@ -368,7 +358,7 @@
         "idade": 27,
         "universidade": "South Carolina",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4686540",
@@ -448,7 +438,7 @@
         "idade": 27,
         "universidade": "Montana",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4605491",
@@ -488,7 +478,7 @@
         "idade": 25,
         "universidade": "Auburn",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3115312",
@@ -498,7 +488,7 @@
         "idade": 33,
         "universidade": "Alabama",
         "experiencia": 11,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4037521",
@@ -605,6 +595,16 @@
         "lesao": "Injured Reserve"
       },
       {
+        "id": "4429211",
+        "nome": "Anthony Bradford",
+        "camisa": "75",
+        "posicao": "G",
+        "idade": 25,
+        "universidade": "LSU",
+        "experiencia": 4,
+        "lesao": "Injured Reserve"
+      },
+      {
         "id": "4430262",
         "nome": "Bud Clark",
         "camisa": "9",
@@ -652,6 +652,16 @@
         "idade": 24,
         "universidade": "Alabama",
         "experiencia": 2,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4685512",
+        "nome": "Jadarian Price",
+        "camisa": "8",
+        "posicao": "RB",
+        "idade": 23,
+        "universidade": "Notre Dame",
+        "experiencia": 0,
         "lesao": "Injured Reserve"
       },
       {

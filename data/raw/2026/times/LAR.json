@@ -16,7 +16,7 @@
         "idade": 27,
         "universidade": "Louisville",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4362474",
@@ -216,7 +216,7 @@
         "idade": 38,
         "universidade": "Georgia",
         "experiencia": 18,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4034862",
@@ -268,7 +268,7 @@
         "idade": 27,
         "universidade": "Arkansas",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4568217",

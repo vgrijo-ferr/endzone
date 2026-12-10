@@ -49,6 +49,16 @@
         "lesao": null
       },
       {
+        "id": "16731",
+        "nome": "Brandin Cooks",
+        "camisa": "84",
+        "posicao": "WR",
+        "idade": 33,
+        "universidade": "Oregon State",
+        "experiencia": 13,
+        "lesao": null
+      },
+      {
         "id": "4575665",
         "nome": "Jacob Cowing",
         "camisa": "4",
@@ -76,7 +86,7 @@
         "idade": 33,
         "universidade": "Texas A&M",
         "experiencia": 13,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4040612",
@@ -116,7 +126,7 @@
         "idade": 28,
         "universidade": "Alabama",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "16002",
@@ -408,7 +418,7 @@
         "idade": 32,
         "universidade": "Jacksonville State",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4035840",
@@ -458,7 +468,7 @@
         "idade": 24,
         "universidade": "Western Kentucky",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4693371",
@@ -499,16 +509,6 @@
         "universidade": "BYU",
         "experiencia": 9,
         "lesao": null
-      },
-      {
-        "id": "4686308",
-        "nome": "C.J. West",
-        "camisa": "90",
-        "posicao": "DT",
-        "idade": 24,
-        "universidade": "Indiana",
-        "experiencia": 2,
-        "lesao": "Out"
       },
       {
         "id": "4243493",
@@ -713,6 +713,16 @@
         "universidade": "Army",
         "experiencia": 7,
         "lesao": "Questionable"
+      },
+      {
+        "id": "4686308",
+        "nome": "C.J. West",
+        "camisa": "90",
+        "posicao": "DT",
+        "idade": 24,
+        "universidade": "Indiana",
+        "experiencia": 2,
+        "lesao": "Injured Reserve"
       },
       {
         "id": "4247590",

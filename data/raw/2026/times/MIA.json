@@ -288,7 +288,7 @@
         "idade": 29,
         "universidade": "BYU",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4036660",
@@ -468,7 +468,7 @@
         "idade": 23,
         "universidade": "Maryland",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4046528",
@@ -508,7 +508,7 @@
         "idade": 24,
         "universidade": "UNLV",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "especiais": [

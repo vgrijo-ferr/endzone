@@ -116,7 +116,7 @@
         "idade": 25,
         "universidade": "Boston College",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4582836",
@@ -146,7 +146,7 @@
         "idade": 29,
         "universidade": null,
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4685201",
@@ -176,7 +176,7 @@
         "idade": 26,
         "universidade": "Ole Miss",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4432738",
@@ -236,7 +236,7 @@
         "idade": 28,
         "universidade": "Alabama",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4362805",
@@ -278,7 +278,7 @@
         "idade": 22,
         "universidade": "Alabama",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4685759",
@@ -358,7 +358,7 @@
         "idade": 25,
         "universidade": "Houston Christian",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "2971027",
@@ -388,7 +388,7 @@
         "idade": 25,
         "universidade": "Toledo",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4431573",
@@ -408,7 +408,7 @@
         "idade": 31,
         "universidade": "Valdosta State",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4602197",
@@ -448,7 +448,7 @@
         "idade": 24,
         "universidade": "Georgia",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4569586",
@@ -508,7 +508,7 @@
         "idade": 26,
         "universidade": "Alabama",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "especiais": [
@@ -563,16 +563,6 @@
         "universidade": "Auburn",
         "experiencia": 4,
         "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4259590",
-        "nome": "Tariq Castro-Fields",
-        "camisa": "41",
-        "posicao": "CB",
-        "idade": 27,
-        "universidade": "Penn State",
-        "experiencia": 3,
-        "lesao": "Questionable"
       },
       {
         "id": "4040715",

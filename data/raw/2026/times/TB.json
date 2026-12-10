@@ -86,7 +86,7 @@
         "idade": 30,
         "universidade": "Penn State",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4380507",
@@ -156,7 +156,7 @@
         "idade": 27,
         "universidade": "North Dakota State",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3052587",
@@ -338,7 +338,7 @@
         "idade": 25,
         "universidade": "Pittsburgh",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "2575164",

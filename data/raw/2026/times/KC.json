@@ -43,7 +43,7 @@
         "nome": "Jake Briningstool",
         "camisa": "88",
         "posicao": "TE",
-        "idade": 23,
+        "idade": 24,
         "universidade": "Clemson",
         "experiencia": 2,
         "lesao": null
@@ -226,7 +226,7 @@
         "idade": 27,
         "universidade": "Tennessee",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4431595",
@@ -468,7 +468,7 @@
         "idade": 22,
         "universidade": "Oklahoma",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4256074",
@@ -508,7 +508,7 @@
         "idade": 21,
         "universidade": "Clemson",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       }
     ],
     "especiais": [

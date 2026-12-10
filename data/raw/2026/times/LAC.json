@@ -56,7 +56,7 @@
         "idade": 23,
         "universidade": "Memphis",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4362477",
@@ -106,7 +106,7 @@
         "idade": 24,
         "universidade": "Ole Miss",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4038941",
@@ -216,7 +216,7 @@
         "idade": 30,
         "universidade": "Miami",
         "experiencia": 12,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4411189",

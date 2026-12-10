@@ -288,7 +288,7 @@
         "idade": 27,
         "universidade": "Baylor",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4676004",
@@ -478,7 +478,7 @@
         "idade": 23,
         "universidade": "South Carolina",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4428548",

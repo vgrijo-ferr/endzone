@@ -216,7 +216,7 @@
         "idade": 30,
         "universidade": "Indiana",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4374187",
@@ -298,7 +298,7 @@
         "idade": 32,
         "universidade": "Vanderbilt",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4043169",
@@ -328,7 +328,7 @@
         "idade": 29,
         "universidade": "Eastern Michigan",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4426340",
@@ -378,7 +378,7 @@
         "idade": 25,
         "universidade": "South Carolina",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4682488",
@@ -498,7 +498,7 @@
         "idade": 25,
         "universidade": "Ole Miss",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4259632",
@@ -629,7 +629,7 @@
         "nome": "Tim Keenan III",
         "camisa": "91",
         "posicao": "DT",
-        "idade": 23,
+        "idade": 24,
         "universidade": "Alabama",
         "experiencia": 0,
         "lesao": "Injured Reserve"

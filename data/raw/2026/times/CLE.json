@@ -56,7 +56,7 @@
         "idade": 23,
         "universidade": "Washington",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4816090",
@@ -76,7 +76,7 @@
         "idade": 22,
         "universidade": "Texas A&M",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4613104",
@@ -96,7 +96,7 @@
         "idade": 22,
         "universidade": "Bowling Green",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4870723",
@@ -146,7 +146,7 @@
         "idade": 30,
         "universidade": "Alabama State",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3115485",
@@ -156,7 +156,7 @@
         "idade": 30,
         "universidade": "Mississippi State",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4241463",
@@ -166,7 +166,7 @@
         "idade": 27,
         "universidade": "Alabama",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4247347",
@@ -196,7 +196,7 @@
         "idade": 23,
         "universidade": "Ohio State",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4876006",
@@ -348,7 +348,7 @@
         "idade": 23,
         "universidade": "Michigan",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4600415",
@@ -358,7 +358,7 @@
         "idade": 23,
         "universidade": "Ohio State",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4695783",
@@ -518,7 +518,7 @@
         "idade": 30,
         "universidade": "Murray State",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4567242",

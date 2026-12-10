@@ -206,7 +206,7 @@
         "idade": 27,
         "universidade": "Georgia",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4869748",
@@ -256,7 +256,7 @@
         "idade": 25,
         "universidade": "USC",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4426358",
@@ -278,7 +278,7 @@
         "idade": 27,
         "universidade": "Duke",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4683553",
@@ -348,7 +348,7 @@
         "idade": 26,
         "universidade": "Washington",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4365629",

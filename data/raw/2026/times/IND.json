@@ -216,7 +216,7 @@
         "idade": 24,
         "universidade": "Iowa State",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3051889",
@@ -468,7 +468,7 @@
         "idade": 30,
         "universidade": "Notre Dame",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4566154",
@@ -498,14 +498,14 @@
         "idade": 30,
         "universidade": "Middle Tennessee",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4599160",
         "nome": "Trey Washington",
         "camisa": "41",
         "posicao": "S",
-        "idade": 23,
+        "idade": 24,
         "universidade": "Ole Miss",
         "experiencia": 1,
         "lesao": null

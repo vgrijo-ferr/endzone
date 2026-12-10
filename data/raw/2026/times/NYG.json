@@ -46,7 +46,7 @@
         "idade": 31,
         "universidade": "Texas A&M",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4590292",
@@ -186,7 +186,7 @@
         "idade": 23,
         "universidade": "LSU",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "2975417",
