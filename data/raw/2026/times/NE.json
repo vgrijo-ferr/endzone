@@ -26,7 +26,7 @@
         "idade": 24,
         "universidade": "Missouri",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4685298",
@@ -56,7 +56,7 @@
         "idade": 25,
         "universidade": "Texas A&M",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4240391",
@@ -156,7 +156,7 @@
         "idade": 21,
         "universidade": "Utah",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4431452",
@@ -256,7 +256,7 @@
         "idade": 24,
         "universidade": "Washington State",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4599198",
@@ -308,7 +308,7 @@
         "idade": 24,
         "universidade": "TCU",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3916923",
@@ -368,7 +368,7 @@
         "idade": 26,
         "universidade": "Arkansas",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4890074",
@@ -418,7 +418,7 @@
         "idade": 28,
         "universidade": "Houston",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4428072",
@@ -818,10 +818,10 @@
       "data_utc": "2026-12-11T01:15Z",
       "em_casa": true,
       "adversario": "MIN",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 9,
+      "placar_adv": 10,
+      "resultado": "D"
     },
     {
       "id": "401873139",
@@ -885,21 +885,21 @@
       "nome": "Rhamondre Stevenson",
       "camisa": "38",
       "posicao": "RB",
-      "valor": "143 corridas, 604 jardas, 5 TD"
+      "valor": "156 corridas, 638 jardas, 5 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "DeMario Douglas",
       "camisa": "3",
       "posicao": "WR",
-      "valor": "39 recepções, 532 jardas, 4 TD"
+      "valor": "42 recepções, 583 jardas, 4 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Christian Elliss",
       "camisa": "53",
       "posicao": "LB",
-      "valor": "94"
+      "valor": "103"
     },
     {
       "categoria": "Sacks",

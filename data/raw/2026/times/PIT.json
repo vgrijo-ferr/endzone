@@ -236,7 +236,7 @@
         "idade": 32,
         "universidade": "Indiana State",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4569987",
@@ -256,7 +256,7 @@
         "idade": 25,
         "universidade": "Georgia",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "5081338",

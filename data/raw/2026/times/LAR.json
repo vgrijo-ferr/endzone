@@ -16,7 +16,7 @@
         "idade": 27,
         "universidade": "Louisville",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4362474",
@@ -186,7 +186,7 @@
         "idade": 31,
         "universidade": "Washington",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4685522",
@@ -268,7 +268,7 @@
         "idade": 27,
         "universidade": "Arkansas",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4568217",
@@ -318,7 +318,7 @@
         "idade": 25,
         "universidade": "Mississippi State",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3122132",
@@ -448,7 +448,7 @@
         "idade": 25,
         "universidade": "LSU",
         "experiencia": 3,
-        "lesao": "Doubtful"
+        "lesao": "Questionable"
       },
       {
         "id": "4682983",
@@ -505,7 +505,7 @@
       {
         "id": "4240545",
         "nome": "Bryce Baringer",
-        "camisa": null,
+        "camisa": "38",
         "posicao": "P",
         "idade": 27,
         "universidade": "Michigan State",

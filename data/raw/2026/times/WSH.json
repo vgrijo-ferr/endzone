@@ -86,7 +86,7 @@
         "idade": 27,
         "universidade": "Texas",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4575131",
@@ -106,7 +106,7 @@
         "idade": 25,
         "universidade": "LSU",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4692796",
@@ -236,7 +236,7 @@
         "idade": 33,
         "universidade": "Duke",
         "experiencia": 10,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4244615",
@@ -478,7 +478,7 @@
         "idade": 29,
         "universidade": "Texas",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4361422",

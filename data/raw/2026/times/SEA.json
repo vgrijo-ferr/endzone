@@ -438,7 +438,7 @@
         "idade": 27,
         "universidade": "Montana",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4605491",
@@ -488,7 +488,7 @@
         "idade": 33,
         "universidade": "Alabama",
         "experiencia": 11,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4037521",

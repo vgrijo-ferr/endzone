@@ -156,7 +156,7 @@
         "idade": 30,
         "universidade": "NC State",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4431463",
@@ -166,7 +166,7 @@
         "idade": 24,
         "universidade": "West Virginia",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4430481",
@@ -186,7 +186,7 @@
         "idade": 27,
         "universidade": "Bowling Green",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4608929",
@@ -216,7 +216,7 @@
         "idade": 25,
         "universidade": "Penn State",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4432773",
@@ -388,7 +388,7 @@
         "idade": 25,
         "universidade": "Texas A&M",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4047655",
@@ -438,7 +438,7 @@
         "idade": 26,
         "universidade": "Iowa",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4240610",

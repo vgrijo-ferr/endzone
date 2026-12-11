@@ -23,7 +23,7 @@
         "nome": "Corey Bullock",
         "camisa": "67",
         "posicao": "C",
-        "idade": 24,
+        "idade": 25,
         "universidade": "Maryland",
         "experiencia": 2,
         "lesao": null
@@ -86,7 +86,7 @@
         "idade": 28,
         "universidade": "Arkansas",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4870694",
@@ -226,7 +226,7 @@
         "idade": 26,
         "universidade": "Notre Dame",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4709392",
@@ -418,7 +418,7 @@
         "idade": 28,
         "universidade": "Utah",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4880613",

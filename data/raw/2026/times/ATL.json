@@ -16,7 +16,7 @@
         "idade": 26,
         "universidade": "Syracuse",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4369886",
@@ -236,7 +236,7 @@
         "idade": 23,
         "universidade": "Texas",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4035020",
@@ -308,7 +308,7 @@
         "idade": 23,
         "universidade": "Oklahoma",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4429014",

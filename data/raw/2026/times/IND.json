@@ -111,8 +111,8 @@
       {
         "id": "4696488",
         "nome": "Easton Kilty",
-        "camisa": null,
-        "posicao": "OT",
+        "camisa": "64",
+        "posicao": "G",
         "idade": 24,
         "universidade": "Kansas State",
         "experiencia": 1,
@@ -166,7 +166,7 @@
         "idade": 28,
         "universidade": "Youngstown State",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4362580",

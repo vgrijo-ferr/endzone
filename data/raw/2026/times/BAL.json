@@ -136,7 +136,7 @@
         "idade": 22,
         "universidade": "Penn State",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4685736",
@@ -368,7 +368,7 @@
         "idade": 29,
         "universidade": "California",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3052743",
@@ -597,7 +597,7 @@
         "nome": "Nick Moore",
         "camisa": "46",
         "posicao": "LS",
-        "idade": 33,
+        "idade": 34,
         "universidade": "Georgia",
         "experiencia": 5,
         "lesao": null

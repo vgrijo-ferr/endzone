@@ -76,7 +76,7 @@
         "idade": 28,
         "universidade": "Alabama",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4239934",
@@ -146,7 +146,7 @@
         "idade": 29,
         "universidade": null,
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4685201",
@@ -176,7 +176,7 @@
         "idade": 26,
         "universidade": "Ole Miss",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4432738",
@@ -358,7 +358,7 @@
         "idade": 25,
         "universidade": "Houston Christian",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "2971027",

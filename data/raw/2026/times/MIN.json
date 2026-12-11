@@ -16,7 +16,7 @@
         "idade": 23,
         "universidade": "Pittsburgh",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3930270",
@@ -46,7 +46,7 @@
         "idade": 25,
         "universidade": "Minnesota",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4367995",
@@ -246,7 +246,7 @@
         "idade": 33,
         "universidade": "North Dakota State",
         "experiencia": 11,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4241983",
@@ -288,7 +288,7 @@
         "idade": 30,
         "universidade": "Minnesota",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4431520",
@@ -458,7 +458,7 @@
         "idade": 23,
         "universidade": "Miami",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4565190",
@@ -498,6 +498,16 @@
         "idade": 26,
         "universidade": "LSU",
         "experiencia": 4,
+        "lesao": null
+      },
+      {
+        "id": "3115914",
+        "nome": "Jihad Ward",
+        "camisa": "53",
+        "posicao": "LB",
+        "idade": 32,
+        "universidade": "Illinois",
+        "experiencia": 10,
         "lesao": null
       },
       {
@@ -808,10 +818,10 @@
       "data_utc": "2026-12-11T01:15Z",
       "em_casa": false,
       "adversario": "NE",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 10,
+      "placar_adv": 9,
+      "resultado": "V"
     },
     {
       "id": "401873138",
@@ -865,31 +875,31 @@
   "lideres": [
     {
       "categoria": "Passe",
-      "nome": "Kyler Murray",
-      "camisa": "1",
+      "nome": "Kirk Cousins",
+      "camisa": "8",
       "posicao": "QB",
-      "valor": "100/154, 1022 jardas, 5 TD, 3 INT"
+      "valor": "118/178, 1276 jardas, 5 TD, 6 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Aaron Jones Sr.",
       "camisa": "33",
       "posicao": "RB",
-      "valor": "154 corridas, 647 jardas, 5 TD"
+      "valor": "164 corridas, 681 jardas, 5 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Justin Jefferson",
       "camisa": "18",
       "posicao": "WR",
-      "valor": "68 recepções, 846 jardas, 5 TD"
+      "valor": "75 recepções, 929 jardas, 5 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Blake Cashman",
       "camisa": "51",
       "posicao": "LB",
-      "valor": "85"
+      "valor": "93"
     },
     {
       "categoria": "Sacks",
