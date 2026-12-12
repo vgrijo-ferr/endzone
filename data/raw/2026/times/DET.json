@@ -136,7 +136,7 @@
         "idade": 25,
         "universidade": "Ohio State",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "5081450",
@@ -258,7 +258,7 @@
         "idade": 28,
         "universidade": "Michigan State",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4260409",
@@ -368,7 +368,7 @@
         "idade": 27,
         "universidade": "Oklahoma State",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4371973",
@@ -468,6 +468,16 @@
         "idade": 29,
         "universidade": "Nebraska",
         "experiencia": 3,
+        "lesao": null
+      },
+      {
+        "id": "14979",
+        "nome": "Bobby Wagner",
+        "camisa": "52",
+        "posicao": "LB",
+        "idade": 36,
+        "universidade": "Utah State",
+        "experiencia": 15,
         "lesao": null
       },
       {

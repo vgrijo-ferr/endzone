@@ -166,7 +166,7 @@
         "idade": 28,
         "universidade": "Texas A&M",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4429121",
@@ -338,7 +338,7 @@
         "idade": 25,
         "universidade": "LSU",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3120464",
@@ -418,7 +418,7 @@
         "idade": 26,
         "universidade": "Harvard",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4373956",
@@ -445,7 +445,7 @@
         "nome": "Jacob Martin",
         "camisa": "57",
         "posicao": "DE",
-        "idade": 30,
+        "idade": 31,
         "universidade": "Temple",
         "experiencia": 9,
         "lesao": null
@@ -488,7 +488,7 @@
         "idade": 24,
         "universidade": "Tulane",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4429142",

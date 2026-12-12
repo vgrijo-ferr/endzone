@@ -271,16 +271,6 @@
     ],
     "defesa": [
       {
-        "id": "4240459",
-        "nome": "Josh Blackwell",
-        "camisa": "39",
-        "posicao": "CB",
-        "idade": 27,
-        "universidade": "Duke",
-        "experiencia": 5,
-        "lesao": "Out"
-      },
-      {
         "id": "4683553",
         "nome": "Austin Booker",
         "camisa": "94",
@@ -574,6 +564,16 @@
       }
     ],
     "lesionados": [
+      {
+        "id": "4240459",
+        "nome": "Josh Blackwell",
+        "camisa": "39",
+        "posicao": "CB",
+        "idade": 27,
+        "universidade": "Duke",
+        "experiencia": 5,
+        "lesao": "Injured Reserve"
+      },
       {
         "id": "4036032",
         "nome": "Brittain Brown",

@@ -216,7 +216,7 @@
         "idade": 30,
         "universidade": "Vanderbilt",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "3120590",
@@ -518,7 +518,7 @@
         "idade": 28,
         "universidade": "Minnesota",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": "Out"
       }
     ],
     "especiais": [

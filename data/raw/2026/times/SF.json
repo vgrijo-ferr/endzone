@@ -126,7 +126,7 @@
         "idade": 28,
         "universidade": "Alabama",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "16002",
@@ -428,7 +428,7 @@
         "idade": 32,
         "universidade": "Jacksonville State",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4035840",

@@ -328,7 +328,7 @@
         "idade": 29,
         "universidade": "Eastern Michigan",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4426340",
@@ -438,7 +438,7 @@
         "idade": 26,
         "universidade": "South Alabama",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4917354",
@@ -498,7 +498,7 @@
         "idade": 25,
         "universidade": "Ole Miss",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4259632",

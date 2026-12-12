@@ -216,7 +216,7 @@
         "idade": 25,
         "universidade": "Rice",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4360635",
@@ -418,7 +418,7 @@
         "idade": 30,
         "universidade": "Washington State",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4568617",
@@ -478,7 +478,7 @@
         "idade": 29,
         "universidade": "Texas",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4361422",
@@ -518,7 +518,7 @@
         "idade": 28,
         "universidade": "Louisiana Tech",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4428414",

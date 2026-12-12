@@ -66,7 +66,7 @@
         "idade": 23,
         "universidade": "Texas",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4047365",
@@ -146,7 +146,7 @@
         "idade": 26,
         "universidade": "Western Michigan",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "3821571",
@@ -176,7 +176,7 @@
         "idade": 26,
         "universidade": "UCLA",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3054212",
@@ -226,7 +226,7 @@
         "idade": 27,
         "universidade": "North Dakota State",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "2312707",
@@ -418,7 +418,7 @@
         "idade": 27,
         "universidade": "Penn State",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4240677",
@@ -478,7 +478,7 @@
         "idade": 25,
         "universidade": "Iowa",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4036153",

@@ -136,7 +136,7 @@
         "idade": 27,
         "universidade": "Miami",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4686468",
@@ -398,7 +398,7 @@
         "idade": 30,
         "universidade": "LSU",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4426473",
@@ -612,16 +612,6 @@
         "idade": 29,
         "universidade": "App State",
         "experiencia": 7,
-        "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4569607",
-        "nome": "Cameron Mitchell",
-        "camisa": "43",
-        "posicao": "CB",
-        "idade": 25,
-        "universidade": "Northwestern",
-        "experiencia": 4,
         "lesao": "Injured Reserve"
       },
       {

@@ -76,7 +76,7 @@
         "idade": 25,
         "universidade": "BYU",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4427366",
@@ -448,7 +448,7 @@
         "idade": 30,
         "universidade": "Stanford",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "5118340",

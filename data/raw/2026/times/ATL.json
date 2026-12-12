@@ -16,7 +16,7 @@
         "idade": 26,
         "universidade": "Syracuse",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4369886",
@@ -36,7 +36,7 @@
         "idade": 22,
         "universidade": "Georgia",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4431210",
@@ -46,7 +46,7 @@
         "idade": 23,
         "universidade": "Notre Dame",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "14012",
@@ -76,7 +76,7 @@
         "idade": 26,
         "universidade": "Penn State",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4035886",
@@ -288,7 +288,7 @@
         "idade": 23,
         "universidade": "Oklahoma",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4360386",
@@ -308,7 +308,7 @@
         "idade": 23,
         "universidade": "Oklahoma",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4429014",
@@ -368,7 +368,7 @@
         "idade": 26,
         "universidade": "Alabama",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4240596",
@@ -408,7 +408,7 @@
         "idade": 29,
         "universidade": "Western Illinois",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4575860",

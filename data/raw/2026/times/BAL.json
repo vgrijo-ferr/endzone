@@ -36,7 +36,7 @@
         "idade": 27,
         "universidade": "Minnesota",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": "Doubtful"
       },
       {
         "id": "2578570",
@@ -136,7 +136,7 @@
         "idade": 22,
         "universidade": "Penn State",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4685736",
@@ -378,7 +378,7 @@
         "idade": 32,
         "universidade": "Florida Atlantic",
         "experiencia": 10,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4565350",
@@ -458,7 +458,7 @@
         "idade": 29,
         "universidade": "Texas A&M",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4694334",

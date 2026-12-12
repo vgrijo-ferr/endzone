@@ -39,16 +39,6 @@
         "lesao": null
       },
       {
-        "id": "5081999",
-        "nome": "CJ Donaldson",
-        "camisa": "43",
-        "posicao": "RB",
-        "idade": 22,
-        "universidade": "Ohio State",
-        "experiencia": 0,
-        "lesao": "Questionable"
-      },
-      {
         "id": "3917660",
         "nome": "David Edwards",
         "camisa": "76",
@@ -235,7 +225,7 @@
         "posicao": "WR",
         "idade": 26,
         "universidade": "Tennessee",
-        "experiencia": 5,
+        "experiencia": 4,
         "lesao": null
       },
       {
@@ -358,7 +348,7 @@
         "idade": 26,
         "universidade": "Mississippi State",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4566088",
@@ -378,7 +368,7 @@
         "idade": 29,
         "universidade": "Wyoming",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4873075",
@@ -632,6 +622,16 @@
         "idade": 28,
         "universidade": "North Carolina",
         "experiencia": 5,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "5081999",
+        "nome": "CJ Donaldson",
+        "camisa": "43",
+        "posicao": "RB",
+        "idade": 22,
+        "universidade": "Ohio State",
+        "experiencia": 0,
         "lesao": "Injured Reserve"
       },
       {
