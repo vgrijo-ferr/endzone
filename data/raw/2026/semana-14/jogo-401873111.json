@@ -1,0 +1,581 @@
+{
+  "id": "401873111",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 14,
+  "data_utc": "2026-12-13T18:00Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Hard Rock Stadium",
+    "cidade": "Miami Gardens",
+    "estado": "FL",
+    "publico": 65999
+  },
+  "casa": {
+    "id": "15",
+    "abrev": "MIA",
+    "nome": "Miami Dolphins",
+    "nome_curto": "Dolphins",
+    "cor": "#008e97",
+    "cor_alt": "#fc4c02",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
+    "placar": 23,
+    "vencedor": false,
+    "parciais": [
+      3,
+      10,
+      7,
+      3
+    ],
+    "recorde": "1-12"
+  },
+  "visitante": {
+    "id": "3",
+    "abrev": "CHI",
+    "nome": "Chicago Bears",
+    "nome_curto": "Bears",
+    "cor": "#0b1c3a",
+    "cor_alt": "#e64100",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+    "placar": 29,
+    "vencedor": true,
+    "parciais": [
+      10,
+      9,
+      7,
+      3
+    ],
+    "recorde": "11-2"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "12:07",
+      "time": "CHI",
+      "tipo": "FG",
+      "texto": "Cairo Santos 41 Yd Field Goal",
+      "placar_casa": 0,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 1,
+      "relogio": "7:17",
+      "time": "MIA",
+      "tipo": "FG",
+      "texto": "Daniel Carlson 26 Yd Field Goal",
+      "placar_casa": 3,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 1,
+      "relogio": "4:36",
+      "time": "CHI",
+      "tipo": "TD",
+      "texto": "Kalif Raymond 30 Yd pass from Caleb Williams (Cairo Santos Kick)",
+      "placar_casa": 3,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 2,
+      "relogio": "12:30",
+      "time": "CHI",
+      "tipo": "TD",
+      "texto": "Kyle Monangai 1 Yd Rush (Cairo Santos PAT Failed)",
+      "placar_casa": 3,
+      "placar_visitante": 16
+    },
+    {
+      "quarto": 2,
+      "relogio": "3:43",
+      "time": "MIA",
+      "tipo": "TD",
+      "texto": "Jaylen Wright 6 Yd Rush (Daniel Carlson Kick)",
+      "placar_casa": 10,
+      "placar_visitante": 16
+    },
+    {
+      "quarto": 2,
+      "relogio": "1:14",
+      "time": "CHI",
+      "tipo": "FG",
+      "texto": "Cairo Santos 43 Yd Field Goal",
+      "placar_casa": 10,
+      "placar_visitante": 19
+    },
+    {
+      "quarto": 2,
+      "relogio": "0:00",
+      "time": "MIA",
+      "tipo": "FG",
+      "texto": "Daniel Carlson 52 Yd Field Goal",
+      "placar_casa": 13,
+      "placar_visitante": 19
+    },
+    {
+      "quarto": 3,
+      "relogio": "12:37",
+      "time": "CHI",
+      "tipo": "TD",
+      "texto": "Luther Burden III 58 Yd pass from Caleb Williams (Cairo Santos Kick)",
+      "placar_casa": 13,
+      "placar_visitante": 26
+    },
+    {
+      "quarto": 3,
+      "relogio": "8:46",
+      "time": "MIA",
+      "tipo": "TD",
+      "texto": "Caleb Douglas 17 Yd pass from Kyle McCord (Daniel Carlson Kick)",
+      "placar_casa": 20,
+      "placar_visitante": 26
+    },
+    {
+      "quarto": 4,
+      "relogio": "3:20",
+      "time": "CHI",
+      "tipo": "FG",
+      "texto": "Cairo Santos 40 Yd Field Goal ",
+      "placar_casa": 20,
+      "placar_visitante": 29
+    },
+    {
+      "quarto": 4,
+      "relogio": "1:13",
+      "time": "MIA",
+      "tipo": "FG",
+      "texto": "Daniel Carlson 26 Yd Field Goal",
+      "placar_casa": 23,
+      "placar_visitante": 29
+    }
+  ],
+  "jogadores": {
+    "CHI": {
+      "passe": [
+        {
+          "nome": "Caleb Williams",
+          "camisa": "18",
+          "stats": {
+            "C/ATT": "13/25",
+            "YDS": "222",
+            "AVG": "8.9",
+            "TD": "2",
+            "INT": "1",
+            "SACKS": "1-12",
+            "QBR": "72.2",
+            "RTG": "92.4"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Kyle Monangai",
+          "camisa": "25",
+          "stats": {
+            "CAR": "21",
+            "YDS": "82",
+            "AVG": "3.9",
+            "TD": "1",
+            "LONG": "13"
+          }
+        },
+        {
+          "nome": "Caleb Williams",
+          "camisa": "18",
+          "stats": {
+            "CAR": "5",
+            "YDS": "20",
+            "AVG": "4.0",
+            "TD": "0",
+            "LONG": "12"
+          }
+        },
+        {
+          "nome": "Salvon Ahmed",
+          "camisa": "36",
+          "stats": {
+            "CAR": "4",
+            "YDS": "15",
+            "AVG": "3.8",
+            "TD": "0",
+            "LONG": "4"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Rome Odunze",
+          "camisa": "15",
+          "stats": {
+            "REC": "4",
+            "YDS": "63",
+            "AVG": "15.8",
+            "TD": "0",
+            "LONG": "30",
+            "TGTS": "6"
+          }
+        },
+        {
+          "nome": "Luther Burden III",
+          "camisa": "10",
+          "stats": {
+            "REC": "2",
+            "YDS": "61",
+            "AVG": "30.5",
+            "TD": "1",
+            "LONG": "58",
+            "TGTS": "5"
+          }
+        },
+        {
+          "nome": "Kalif Raymond",
+          "camisa": "14",
+          "stats": {
+            "REC": "4",
+            "YDS": "55",
+            "AVG": "13.8",
+            "TD": "1",
+            "LONG": "30",
+            "TGTS": "7"
+          }
+        },
+        {
+          "nome": "Sam Roush",
+          "camisa": "87",
+          "stats": {
+            "REC": "1",
+            "YDS": "28",
+            "AVG": "28.0",
+            "TD": "0",
+            "LONG": "28",
+            "TGTS": "1"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Dillon Thieneman",
+          "camisa": "31",
+          "stats": {
+            "TOT": "11",
+            "SOLO": "8",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Malik Muhammad II",
+          "camisa": "24",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "3",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Noah Sewell",
+          "camisa": "44",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "3",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Elijah Hicks",
+          "camisa": "22",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Jeffery Simmons",
+          "camisa": "99",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "2",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Grady Jarrett",
+          "camisa": "50",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [],
+      "chutes": [
+        {
+          "nome": "Cairo Santos",
+          "camisa": "8",
+          "stats": {
+            "FG": "3/3",
+            "PCT": "100.0",
+            "LONG": "43",
+            "XP": "2/3",
+            "PTS": "11"
+          }
+        }
+      ]
+    },
+    "MIA": {
+      "passe": [
+        {
+          "nome": "Kyle McCord",
+          "camisa": "14",
+          "stats": {
+            "C/ATT": "24/44",
+            "YDS": "315",
+            "AVG": "7.2",
+            "TD": "1",
+            "INT": "0",
+            "SACKS": "2-7",
+            "QBR": "63.6",
+            "RTG": "84.9"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Kaytron Allen",
+          "camisa": "30",
+          "stats": {
+            "CAR": "15",
+            "YDS": "55",
+            "AVG": "3.7",
+            "TD": "0",
+            "LONG": "12"
+          }
+        },
+        {
+          "nome": "Jaylen Wright",
+          "camisa": "5",
+          "stats": {
+            "CAR": "9",
+            "YDS": "21",
+            "AVG": "2.3",
+            "TD": "1",
+            "LONG": "6"
+          }
+        },
+        {
+          "nome": "Kyle McCord",
+          "camisa": "14",
+          "stats": {
+            "CAR": "4",
+            "YDS": "15",
+            "AVG": "3.8",
+            "TD": "0",
+            "LONG": "10"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Kevin Coleman Jr.",
+          "camisa": "21",
+          "stats": {
+            "REC": "3",
+            "YDS": "70",
+            "AVG": "23.3",
+            "TD": "0",
+            "LONG": "43",
+            "TGTS": "4"
+          }
+        },
+        {
+          "nome": "Jalen Tolbert",
+          "camisa": "1",
+          "stats": {
+            "REC": "3",
+            "YDS": "66",
+            "AVG": "22.0",
+            "TD": "0",
+            "LONG": "38",
+            "TGTS": "6"
+          }
+        },
+        {
+          "nome": "Jaylen Wright",
+          "camisa": "5",
+          "stats": {
+            "REC": "3",
+            "YDS": "36",
+            "AVG": "12.0",
+            "TD": "0",
+            "LONG": "28",
+            "TGTS": "3"
+          }
+        },
+        {
+          "nome": "Chris Bell",
+          "camisa": "18",
+          "stats": {
+            "REC": "3",
+            "YDS": "36",
+            "AVG": "12.0",
+            "TD": "0",
+            "LONG": "16",
+            "TGTS": "8"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Jordyn Brooks",
+          "camisa": "20",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Josh Uche",
+          "camisa": "9",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Jacob Rodriguez",
+          "camisa": "10",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Chop Robinson",
+          "camisa": "44",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "2",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "1",
+            "QB HTS": "3",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "JuJu Brents",
+          "camisa": "8",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Keith Cooper Jr.",
+          "camisa": "97",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Jacob Rodriguez",
+          "camisa": "10",
+          "stats": {
+            "INT": "1",
+            "YDS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Daniel Carlson",
+          "camisa": "38",
+          "stats": {
+            "FG": "3/3",
+            "PCT": "100.0",
+            "LONG": "52",
+            "XP": "2/2",
+            "PTS": "11"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "CHI": {
+      "firstDowns": "18",
+      "thirdDownEff": "4-10",
+      "totalYards": "327",
+      "netPassingYards": "210",
+      "rushingYards": "117",
+      "turnovers": "1",
+      "possessionTime": "26:26"
+    },
+    "MIA": {
+      "firstDowns": "24",
+      "thirdDownEff": "5-17",
+      "totalYards": "405",
+      "netPassingYards": "308",
+      "rushingYards": "97",
+      "turnovers": "0",
+      "possessionTime": "33:34"
+    }
+  }
+}
