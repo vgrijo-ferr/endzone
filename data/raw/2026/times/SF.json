@@ -481,6 +481,16 @@
         "lesao": "Questionable"
       },
       {
+        "id": "4683155",
+        "nome": "Jalen Stroman",
+        "camisa": "38",
+        "posicao": "S",
+        "idade": 23,
+        "universidade": "Notre Dame",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
         "id": "4693371",
         "nome": "James Thompson Jr.",
         "camisa": "96",

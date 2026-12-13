@@ -109,6 +109,16 @@
         "lesao": null
       },
       {
+        "id": "3917792",
+        "nome": "Daniel Jones",
+        "camisa": "6",
+        "posicao": "QB",
+        "idade": 29,
+        "universidade": "Duke",
+        "experiencia": 8,
+        "lesao": null
+      },
+      {
         "id": "2973637",
         "nome": "Corey Levin",
         "camisa": "62",
@@ -331,6 +341,16 @@
         "lesao": null
       },
       {
+        "id": "3045527",
+        "nome": "Samson Ebukam",
+        "camisa": "52",
+        "posicao": "DE",
+        "idade": 31,
+        "universidade": "Eastern Washington",
+        "experiencia": 10,
+        "lesao": "Questionable"
+      },
+      {
         "id": "3050916",
         "nome": "Mike Ford Jr.",
         "camisa": "28",
@@ -438,6 +458,16 @@
         "idade": 22,
         "universidade": "LSU",
         "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "4426332",
+        "nome": "Zacch Pickens",
+        "camisa": null,
+        "posicao": "DT",
+        "idade": 26,
+        "universidade": "South Carolina",
+        "experiencia": 3,
         "lesao": null
       },
       {
@@ -592,16 +622,6 @@
         "idade": 28,
         "universidade": "Virginia Tech",
         "experiencia": 6,
-        "lesao": "Injured Reserve"
-      },
-      {
-        "id": "3045527",
-        "nome": "Samson Ebukam",
-        "camisa": "52",
-        "posicao": "DE",
-        "idade": 31,
-        "universidade": "Eastern Washington",
-        "experiencia": 10,
         "lesao": "Injured Reserve"
       },
       {

@@ -209,16 +209,6 @@
         "lesao": null
       },
       {
-        "id": "4426948",
-        "nome": "Luke McCaffrey",
-        "camisa": "15",
-        "posicao": "WR",
-        "idade": 25,
-        "universidade": "Rice",
-        "experiencia": 3,
-        "lesao": "Out"
-      },
-      {
         "id": "4360635",
         "nome": "Chig Okonkwo",
         "camisa": "85",
@@ -358,6 +348,16 @@
         "idade": 27,
         "universidade": "LSU",
         "experiencia": 7,
+        "lesao": null
+      },
+      {
+        "id": "3916922",
+        "nome": "Byron Cowart",
+        "camisa": "55",
+        "posicao": "DT",
+        "idade": 30,
+        "universidade": "Maryland",
+        "experiencia": 6,
         "lesao": null
       },
       {
@@ -632,6 +632,16 @@
         "idade": 29,
         "universidade": "South Carolina",
         "experiencia": 7,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4426948",
+        "nome": "Luke McCaffrey",
+        "camisa": "15",
+        "posicao": "WR",
+        "idade": 25,
+        "universidade": "Rice",
+        "experiencia": 3,
         "lesao": "Injured Reserve"
       },
       {

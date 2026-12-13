@@ -441,6 +441,16 @@
         "lesao": null
       },
       {
+        "id": "4258485",
+        "nome": "Jon Rhattigan",
+        "camisa": "58",
+        "posicao": "LB",
+        "idade": 27,
+        "universidade": "Army",
+        "experiencia": 6,
+        "lesao": null
+      },
+      {
         "id": "4428550",
         "nome": "Omar Speights",
         "camisa": "48",
@@ -489,6 +499,16 @@
         "universidade": "Michigan",
         "experiencia": 3,
         "lesao": "Doubtful"
+      },
+      {
+        "id": "4567480",
+        "nome": "Damarion Williams",
+        "camisa": "26",
+        "posicao": "CB",
+        "idade": 28,
+        "universidade": "Houston",
+        "experiencia": 3,
+        "lesao": null
       },
       {
         "id": "4875196",

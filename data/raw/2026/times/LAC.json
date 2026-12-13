@@ -79,6 +79,16 @@
         "lesao": null
       },
       {
+        "id": "4433830",
+        "nome": "Luke Grimm",
+        "camisa": "87",
+        "posicao": "WR",
+        "idade": 25,
+        "universidade": "Kansas",
+        "experiencia": 1,
+        "lesao": null
+      },
+      {
         "id": "4685382",
         "nome": "Omarion Hampton",
         "camisa": "8",
@@ -233,7 +243,7 @@
         "nome": "Jake Slaughter",
         "camisa": "66",
         "posicao": "C",
-        "idade": 23,
+        "idade": 24,
         "universidade": "Florida",
         "experiencia": 0,
         "lesao": null

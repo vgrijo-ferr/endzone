@@ -39,6 +39,16 @@
         "lesao": null
       },
       {
+        "id": "4040774",
+        "nome": "Harrison Bryant",
+        "camisa": "83",
+        "posicao": "TE",
+        "idade": 28,
+        "universidade": "Florida Atlantic",
+        "experiencia": 7,
+        "lesao": null
+      },
+      {
         "id": "4039034",
         "nome": "Shane Buechele",
         "camisa": "4",
@@ -146,7 +156,7 @@
         "idade": 25,
         "universidade": "Kentucky",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4570577",

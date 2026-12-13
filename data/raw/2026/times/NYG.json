@@ -29,16 +29,6 @@
         "lesao": null
       },
       {
-        "id": "4691889",
-        "nome": "Greg Desrosiers Jr.",
-        "camisa": "30",
-        "posicao": "RB",
-        "idade": 25,
-        "universidade": "Memphis",
-        "experiencia": 0,
-        "lesao": null
-      },
-      {
         "id": "3115303",
         "nome": "Jermaine Eluemunor",
         "camisa": "72",
@@ -257,6 +247,16 @@
         "universidade": "Georgia",
         "experiencia": 7,
         "lesao": null
+      },
+      {
+        "id": "4360516",
+        "nome": "Tyrone Tracy Jr.",
+        "camisa": "29",
+        "posicao": "RB",
+        "idade": 27,
+        "universidade": "Purdue",
+        "experiencia": 3,
+        "lesao": "Questionable"
       },
       {
         "id": "2969939",
@@ -723,16 +723,6 @@
         "universidade": "Ferris State",
         "experiencia": null,
         "lesao": null
-      },
-      {
-        "id": "4360516",
-        "nome": "Tyrone Tracy Jr.",
-        "camisa": "29",
-        "posicao": "RB",
-        "idade": 27,
-        "universidade": "Purdue",
-        "experiencia": 3,
-        "lesao": "Injured Reserve"
       }
     ]
   },

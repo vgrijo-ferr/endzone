@@ -539,6 +539,16 @@
         "universidade": "Michigan State",
         "experiencia": 2,
         "lesao": null
+      },
+      {
+        "id": "4066109",
+        "nome": "Eyioma Uwazurike",
+        "camisa": "96",
+        "posicao": "DE",
+        "idade": 28,
+        "universidade": "Iowa State",
+        "experiencia": 4,
+        "lesao": "Questionable"
       }
     ],
     "especiais": [
@@ -652,16 +662,6 @@
         "idade": 25,
         "universidade": "Utah",
         "experiencia": 1,
-        "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4066109",
-        "nome": "Eyioma Uwazurike",
-        "camisa": "96",
-        "posicao": "DE",
-        "idade": 28,
-        "universidade": "Iowa State",
-        "experiencia": 4,
         "lesao": "Injured Reserve"
       }
     ]

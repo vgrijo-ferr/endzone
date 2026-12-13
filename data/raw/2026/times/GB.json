@@ -139,6 +139,16 @@
         "lesao": null
       },
       {
+        "id": "4428037",
+        "nome": "Jacob Monk",
+        "camisa": "62",
+        "posicao": "C",
+        "idade": 25,
+        "universidade": "Duke",
+        "experiencia": 3,
+        "lesao": "Questionable"
+      },
+      {
         "id": "4430191",
         "nome": "Skyy Moore",
         "camisa": "23",
@@ -156,6 +166,16 @@
         "idade": 25,
         "universidade": "Arizona",
         "experiencia": 3,
+        "lesao": null
+      },
+      {
+        "id": "4578436",
+        "nome": "Coleman Owen",
+        "camisa": "13",
+        "posicao": "WR",
+        "idade": 25,
+        "universidade": "Ohio",
+        "experiencia": 1,
         "lesao": null
       },
       {
@@ -321,6 +341,16 @@
         "lesao": null
       },
       {
+        "id": "4259762",
+        "nome": "Jonathan Ford",
+        "camisa": "96",
+        "posicao": "DT",
+        "idade": 28,
+        "universidade": "Miami",
+        "experiencia": 4,
+        "lesao": "Questionable"
+      },
+      {
         "id": "3124005",
         "nome": "Zaire Franklin",
         "camisa": "44",
@@ -418,16 +448,6 @@
         "idade": 27,
         "universidade": "Penn State",
         "experiencia": 6,
-        "lesao": null
-      },
-      {
-        "id": "4240677",
-        "nome": "Jordon Riley",
-        "camisa": "97",
-        "posicao": "DT",
-        "idade": 28,
-        "universidade": "Oregon",
-        "experiencia": 3,
         "lesao": null
       },
       {
@@ -585,16 +605,6 @@
         "lesao": "Injured Reserve"
       },
       {
-        "id": "4259762",
-        "nome": "Jonathan Ford",
-        "camisa": "96",
-        "posicao": "DT",
-        "idade": 28,
-        "universidade": "Miami",
-        "experiencia": 4,
-        "lesao": "Injured Reserve"
-      },
-      {
         "id": "2983055",
         "nome": "Javon Hargrave",
         "camisa": "98",
@@ -602,16 +612,6 @@
         "idade": 33,
         "universidade": "South Carolina State",
         "experiencia": 11,
-        "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4428037",
-        "nome": "Jacob Monk",
-        "camisa": "62",
-        "posicao": "C",
-        "idade": 25,
-        "universidade": "Duke",
-        "experiencia": 3,
         "lesao": "Injured Reserve"
       },
       {

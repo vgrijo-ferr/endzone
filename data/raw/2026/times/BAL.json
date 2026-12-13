@@ -43,7 +43,7 @@
         "nome": "Jacoby Brissett",
         "camisa": "11",
         "posicao": "QB",
-        "idade": 33,
+        "idade": 34,
         "universidade": "NC State",
         "experiencia": 11,
         "lesao": null
@@ -501,6 +501,16 @@
         "lesao": null
       },
       {
+        "id": "4433904",
+        "nome": "Kaimon Rucker",
+        "camisa": "56",
+        "posicao": "LB",
+        "idade": 24,
+        "universidade": "North Carolina",
+        "experiencia": 1,
+        "lesao": null
+      },
+      {
         "id": "4430831",
         "nome": "Trenton Simpson",
         "camisa": "32",
@@ -538,16 +548,6 @@
         "idade": 24,
         "universidade": "Iowa State",
         "experiencia": 3,
-        "lesao": null
-      },
-      {
-        "id": "4035463",
-        "nome": "K'Von Wallace",
-        "camisa": "25",
-        "posicao": "CB",
-        "idade": 29,
-        "universidade": "Clemson",
-        "experiencia": 7,
         "lesao": null
       },
       {

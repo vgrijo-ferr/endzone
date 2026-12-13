@@ -26,7 +26,7 @@
         "idade": 33,
         "universidade": "Sacramento State",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4035270",
@@ -109,6 +109,16 @@
         "lesao": null
       },
       {
+        "id": "4596439",
+        "nome": "Dominic Lovett",
+        "camisa": "19",
+        "posicao": "WR",
+        "idade": 24,
+        "universidade": "Georgia",
+        "experiencia": 2,
+        "lesao": null
+      },
+      {
         "id": "4427864",
         "nome": "Christian Mahogany",
         "camisa": "73",
@@ -149,6 +159,26 @@
         "lesao": null
       },
       {
+        "id": "4046165",
+        "nome": "Jimmy Morrissey",
+        "camisa": "67",
+        "posicao": "C",
+        "idade": 28,
+        "universidade": "Pittsburgh",
+        "experiencia": 3,
+        "lesao": null
+      },
+      {
+        "id": "4361529",
+        "nome": "Isiah Pacheco",
+        "camisa": "10",
+        "posicao": "RB",
+        "idade": 27,
+        "universidade": "Rutgers",
+        "experiencia": 5,
+        "lesao": "Questionable"
+      },
+      {
         "id": "4429035",
         "nome": "Tate Ratledge",
         "camisa": "69",
@@ -177,16 +207,6 @@
         "universidade": "Penn State",
         "experiencia": 4,
         "lesao": null
-      },
-      {
-        "id": "4373825",
-        "nome": "Penei Sewell",
-        "camisa": "58",
-        "posicao": "OT",
-        "idade": 26,
-        "universidade": "Oregon",
-        "experiencia": 6,
-        "lesao": "Out"
       },
       {
         "id": "4374302",
@@ -249,16 +269,6 @@
         "universidade": "Arizona State",
         "experiencia": 0,
         "lesao": null
-      },
-      {
-        "id": "4036507",
-        "nome": "Joe Bachie",
-        "camisa": "35",
-        "posicao": "LB",
-        "idade": 28,
-        "universidade": "Michigan State",
-        "experiencia": 7,
-        "lesao": "Out"
       },
       {
         "id": "4260409",
@@ -575,6 +585,16 @@
     ],
     "lesionados": [
       {
+        "id": "4036507",
+        "nome": "Joe Bachie",
+        "camisa": "35",
+        "posicao": "LB",
+        "idade": 28,
+        "universidade": "Michigan State",
+        "experiencia": 7,
+        "lesao": "Injured Reserve"
+      },
+      {
         "id": "4611506",
         "nome": "Ben Bartch",
         "camisa": "78",
@@ -675,16 +695,6 @@
         "lesao": "Injured Reserve"
       },
       {
-        "id": "4361529",
-        "nome": "Isiah Pacheco",
-        "camisa": "10",
-        "posicao": "RB",
-        "idade": 27,
-        "universidade": "Rutgers",
-        "experiencia": 5,
-        "lesao": "Injured Reserve"
-      },
-      {
         "id": "4241411",
         "nome": "Malcolm Rodriguez",
         "camisa": "44",
@@ -702,6 +712,16 @@
         "idade": 22,
         "universidade": "Michigan",
         "experiencia": 0,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4373825",
+        "nome": "Penei Sewell",
+        "camisa": "58",
+        "posicao": "OT",
+        "idade": 26,
+        "universidade": "Oregon",
+        "experiencia": 6,
         "lesao": "Injured Reserve"
       },
       {

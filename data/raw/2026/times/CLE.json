@@ -129,6 +129,16 @@
         "lesao": null
       },
       {
+        "id": "4372071",
+        "nome": "Hassan Haskins",
+        "camisa": null,
+        "posicao": "RB",
+        "idade": 27,
+        "universidade": "Michigan",
+        "experiencia": 4,
+        "lesao": null
+      },
+      {
         "id": "4708486",
         "nome": "Jimmy Horn Jr.",
         "camisa": null,
@@ -290,6 +300,16 @@
       }
     ],
     "defesa": [
+      {
+        "id": "4035817",
+        "nome": "Krys Barnes",
+        "camisa": null,
+        "posicao": "LB",
+        "idade": 28,
+        "universidade": "UCLA",
+        "experiencia": 7,
+        "lesao": null
+      },
       {
         "id": "3115336",
         "nome": "Derek Barnett",
