@@ -16,7 +16,7 @@
         "idade": 29,
         "universidade": "Notre Dame",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4873706",
@@ -46,7 +46,7 @@
         "idade": 24,
         "universidade": "Kentucky",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4361904",
@@ -76,7 +76,7 @@
         "idade": 28,
         "universidade": "Alabama",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4360887",
@@ -86,7 +86,7 @@
         "idade": 27,
         "universidade": "South Florida",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4819231",
@@ -106,7 +106,7 @@
         "idade": 26,
         "universidade": "South Dakota State",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4429023",
@@ -116,7 +116,7 @@
         "idade": 25,
         "universidade": "USC",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4036378",
@@ -146,7 +146,7 @@
         "idade": 25,
         "universidade": "Duke",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4430191",
@@ -196,7 +196,7 @@
         "idade": 26,
         "universidade": "UCLA",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3054212",
@@ -288,7 +288,7 @@
         "idade": 26,
         "universidade": "Bowling Green",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4688930",
@@ -308,7 +308,7 @@
         "idade": 26,
         "universidade": "Miami",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "5076652",
@@ -318,7 +318,7 @@
         "idade": 21,
         "universidade": "South Carolina",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4361776",
@@ -348,7 +348,7 @@
         "idade": 28,
         "universidade": "Miami",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3124005",
@@ -478,7 +478,7 @@
         "idade": 29,
         "universidade": "Minnesota",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4430965",
@@ -818,10 +818,10 @@
       "data_utc": "2026-12-14T01:20Z",
       "em_casa": true,
       "adversario": "BUF",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 37,
+      "placar_adv": 40,
+      "resultado": "D"
     },
     {
       "id": "401873133",
@@ -878,7 +878,7 @@
       "nome": "Jordan Love",
       "camisa": "10",
       "posicao": "QB",
-      "valor": "268/428, 3380 jardas, 24 TD, 10 INT"
+      "valor": "293/463, 3662 jardas, 27 TD, 10 INT"
     },
     {
       "categoria": "Corrida",
@@ -892,14 +892,14 @@
       "nome": "Christian Watson",
       "camisa": "9",
       "posicao": "WR",
-      "valor": "60 recepções, 1084 jardas, 9 TD"
+      "valor": "66 recepções, 1132 jardas, 10 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Evan Williams",
       "camisa": "33",
       "posicao": "S",
-      "valor": "104"
+      "valor": "109"
     },
     {
       "categoria": "Sacks",
@@ -913,7 +913,7 @@
       "nome": "Xavier McKinney",
       "camisa": "29",
       "posicao": "S",
-      "valor": "7"
+      "valor": "8"
     }
   ],
   "fonte": "ESPN"

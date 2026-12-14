@@ -26,7 +26,7 @@
         "idade": 33,
         "universidade": "Sacramento State",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4035270",
@@ -76,7 +76,7 @@
         "idade": 24,
         "universidade": "Alabama",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "3046779",
@@ -146,7 +146,7 @@
         "idade": 25,
         "universidade": "Ohio State",
         "experiencia": 1,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "5081450",
@@ -156,7 +156,7 @@
         "idade": 22,
         "universidade": "Clemson",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4046165",
@@ -176,7 +176,7 @@
         "idade": 27,
         "universidade": "Rutgers",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4429035",
@@ -236,7 +236,7 @@
         "idade": 25,
         "universidade": "Utah",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4426388",
@@ -268,7 +268,7 @@
         "idade": 21,
         "universidade": "Arizona State",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4260409",
@@ -408,7 +408,7 @@
         "idade": 24,
         "universidade": "Michigan",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "5144894",
@@ -458,7 +458,7 @@
         "idade": 24,
         "universidade": "Missouri",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "3139387",
@@ -888,10 +888,10 @@
       "data_utc": "2026-12-13T18:00Z",
       "em_casa": true,
       "adversario": "TEN",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 31,
+      "placar_adv": 24,
+      "resultado": "V"
     },
     {
       "id": "401873138",
@@ -948,7 +948,7 @@
       "nome": "Jared Goff",
       "camisa": "16",
       "posicao": "QB",
-      "valor": "269/397, 3287 jardas, 22 TD, 5 INT"
+      "valor": "293/430, 3573 jardas, 24 TD, 5 INT"
     },
     {
       "categoria": "Corrida",
@@ -962,7 +962,7 @@
       "nome": "Amon-Ra St. Brown",
       "camisa": "14",
       "posicao": "WR",
-      "valor": "83 recepções, 999 jardas, 8 TD"
+      "valor": "93 recepções, 1091 jardas, 9 TD"
     },
     {
       "categoria": "Tackles",
@@ -973,10 +973,10 @@
     },
     {
       "categoria": "Sacks",
-      "nome": "Alim McNeill",
-      "camisa": "54",
-      "posicao": "DT",
-      "valor": "7.5"
+      "nome": "DJ Wonnum",
+      "camisa": "98",
+      "posicao": "LB",
+      "valor": "9"
     },
     {
       "categoria": "Interceptações",

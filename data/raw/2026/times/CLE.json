@@ -26,7 +26,7 @@
         "idade": 23,
         "universidade": "Georgia",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4430949",
@@ -46,7 +46,7 @@
         "idade": 22,
         "universidade": "Texas",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4832800",
@@ -56,7 +56,7 @@
         "idade": 23,
         "universidade": "Washington",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4816090",
@@ -66,7 +66,7 @@
         "idade": 23,
         "universidade": "Alabama",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4870653",
@@ -126,7 +126,7 @@
         "idade": 24,
         "universidade": "Arkansas",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4372071",
@@ -378,7 +378,7 @@
         "idade": 23,
         "universidade": "Ohio State",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4695783",
@@ -428,7 +428,7 @@
         "idade": 23,
         "universidade": "Alabama",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4033855",
@@ -488,7 +488,7 @@
         "idade": 22,
         "universidade": "Missouri",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4251125",
@@ -838,10 +838,10 @@
       "data_utc": "2026-12-13T18:00Z",
       "em_casa": true,
       "adversario": "ATL",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 27,
+      "placar_adv": 13,
+      "resultado": "V"
     },
     {
       "id": "401873130",
@@ -912,7 +912,7 @@
       "nome": "Harold Fannin Jr.",
       "camisa": "44",
       "posicao": "TE",
-      "valor": "55 recepções, 657 jardas, 4 TD"
+      "valor": "61 recepções, 702 jardas, 5 TD"
     },
     {
       "categoria": "Tackles",

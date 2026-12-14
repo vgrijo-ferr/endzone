@@ -176,7 +176,7 @@
         "idade": 21,
         "universidade": "Auburn",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4384852",
@@ -206,7 +206,7 @@
         "idade": 22,
         "universidade": "Duke",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3116389",
@@ -256,7 +256,7 @@
         "idade": 27,
         "universidade": "Penn State",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "5092508",
@@ -328,7 +328,7 @@
         "idade": 30,
         "universidade": "Utah State",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4726127",
@@ -498,7 +498,7 @@
         "idade": 23,
         "universidade": "Navy",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4240612",
@@ -768,10 +768,10 @@
       "data_utc": "2026-12-13T18:00Z",
       "em_casa": true,
       "adversario": "KC",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 30,
+      "placar_adv": 20,
+      "resultado": "V"
     },
     {
       "id": "401873129",
@@ -828,42 +828,42 @@
       "nome": "Joe Burrow",
       "camisa": "9",
       "posicao": "QB",
-      "valor": "317/445, 3542 jardas, 30 TD, 7 INT"
+      "valor": "337/476, 3759 jardas, 30 TD, 7 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Chase Brown",
       "camisa": "30",
       "posicao": "RB",
-      "valor": "135 corridas, 500 jardas, 1 TD"
+      "valor": "152 corridas, 580 jardas, 2 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Ja'Marr Chase",
       "camisa": "1",
       "posicao": "WR",
-      "valor": "82 recepções, 1096 jardas, 7 TD"
+      "valor": "89 recepções, 1176 jardas, 7 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Barrett Carter",
       "camisa": "49",
       "posicao": "LB",
-      "valor": "96"
+      "valor": "102"
     },
     {
       "categoria": "Sacks",
       "nome": "Boye Mafe",
       "camisa": "53",
       "posicao": "DE",
-      "valor": "12.5"
+      "valor": "13.5"
     },
     {
       "categoria": "Interceptações",
       "nome": "Jordan Battle",
       "camisa": "27",
       "posicao": "S",
-      "valor": "3"
+      "valor": "4"
     }
   ],
   "fonte": "ESPN"

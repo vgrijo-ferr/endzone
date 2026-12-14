@@ -86,7 +86,7 @@
         "idade": 30,
         "universidade": "Penn State",
         "experiencia": 10,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4380507",
@@ -156,7 +156,7 @@
         "idade": 27,
         "universidade": "North Dakota State",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3052587",
@@ -226,7 +226,7 @@
         "idade": 31,
         "universidade": "North Dakota State",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4430871",
@@ -288,7 +288,7 @@
         "idade": 24,
         "universidade": "Clemson",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4429511",
@@ -728,10 +728,10 @@
       "data_utc": "2026-12-13T18:00Z",
       "em_casa": false,
       "adversario": "BAL",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 33,
+      "placar_adv": 32,
+      "resultado": "V"
     },
     {
       "id": "401873134",
@@ -788,28 +788,28 @@
       "nome": "Baker Mayfield",
       "camisa": "6",
       "posicao": "QB",
-      "valor": "156/248, 1666 jardas, 7 TD, 7 INT"
+      "valor": "191/295, 1972 jardas, 11 TD, 7 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Bucky Irving",
       "camisa": "7",
       "posicao": "RB",
-      "valor": "230 corridas, 1122 jardas, 10 TD"
+      "valor": "247 corridas, 1170 jardas, 10 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Emeka Egbuka",
       "camisa": "2",
       "posicao": "WR",
-      "valor": "45 recepções, 427 jardas, 3 TD"
+      "valor": "50 recepções, 466 jardas, 3 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Josiah Trotter",
       "camisa": "45",
       "posicao": "LB",
-      "valor": "109"
+      "valor": "116"
     },
     {
       "categoria": "Sacks",

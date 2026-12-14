@@ -156,7 +156,7 @@
         "idade": 24,
         "universidade": "Oklahoma State",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "15946",
@@ -196,7 +196,7 @@
         "idade": 23,
         "universidade": "Alabama",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4386544",
@@ -236,7 +236,7 @@
         "idade": 25,
         "universidade": "Missouri",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4430737",
@@ -328,7 +328,7 @@
         "idade": 30,
         "universidade": "Texas A&M",
         "experiencia": 10,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4431118",
@@ -348,7 +348,7 @@
         "idade": 27,
         "universidade": "Toledo",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4596363",
@@ -418,7 +418,7 @@
         "idade": 29,
         "universidade": "NC State",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4598574",
@@ -498,7 +498,7 @@
         "idade": 26,
         "universidade": "Michigan",
         "experiencia": 3,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "4567480",
@@ -888,10 +888,10 @@
       "data_utc": "2026-12-13T21:25Z",
       "em_casa": false,
       "adversario": "SF",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 12,
+      "placar_adv": 27,
+      "resultado": "D"
     },
     {
       "id": "401873136",
@@ -948,14 +948,14 @@
       "nome": "Matthew Stafford",
       "camisa": "9",
       "posicao": "QB",
-      "valor": "278/417, 2889 jardas, 20 TD, 11 INT"
+      "valor": "298/451, 3125 jardas, 20 TD, 13 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Blake Corum",
       "camisa": "24",
       "posicao": "RB",
-      "valor": "154 corridas, 838 jardas, 6 TD"
+      "valor": "165 corridas, 931 jardas, 6 TD"
     },
     {
       "categoria": "Recepção",
@@ -969,7 +969,7 @@
       "nome": "Quentin Lake",
       "camisa": "37",
       "posicao": "S",
-      "valor": "82"
+      "valor": "91"
     },
     {
       "categoria": "Sacks",

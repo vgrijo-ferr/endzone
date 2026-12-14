@@ -86,7 +86,7 @@
         "idade": 28,
         "universidade": "Arkansas",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4870694",
@@ -106,7 +106,7 @@
         "idade": 23,
         "universidade": "Kansas State",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4241416",
@@ -136,7 +136,7 @@
         "idade": 25,
         "universidade": "Georgia Tech",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4362647",
@@ -256,7 +256,7 @@
         "idade": 34,
         "universidade": "Georgia Tech",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4685720",
@@ -318,7 +318,7 @@
         "idade": 25,
         "universidade": "Illinois",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3917016",
@@ -418,7 +418,7 @@
         "idade": 28,
         "universidade": "Utah",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4880613",
@@ -838,10 +838,10 @@
       "data_utc": "2026-12-13T18:00Z",
       "em_casa": true,
       "adversario": "NO",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 52,
+      "placar_adv": 35,
+      "resultado": "V"
     },
     {
       "id": "401873129",
@@ -898,35 +898,35 @@
       "nome": "Bryce Young",
       "camisa": "9",
       "posicao": "QB",
-      "valor": "270/435, 3210 jardas, 22 TD, 7 INT"
+      "valor": "293/465, 3522 jardas, 26 TD, 7 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Chuba Hubbard",
       "camisa": "30",
       "posicao": "RB",
-      "valor": "224 corridas, 1080 jardas, 12 TD"
+      "valor": "255 corridas, 1254 jardas, 15 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Tetairoa McMillan",
       "camisa": "4",
       "posicao": "WR",
-      "valor": "66 recepções, 902 jardas, 5 TD"
+      "valor": "71 recepções, 973 jardas, 6 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Devin Lloyd",
       "camisa": "55",
       "posicao": "LB",
-      "valor": "81"
+      "valor": "84"
     },
     {
       "categoria": "Sacks",
       "nome": "Princely Umanmielen",
       "camisa": "3",
       "posicao": "LB",
-      "valor": "5.5"
+      "valor": "6.5"
     },
     {
       "categoria": "Interceptações",

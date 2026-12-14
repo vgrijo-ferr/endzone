@@ -26,14 +26,14 @@
         "idade": 23,
         "universidade": "Illinois",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3115303",
         "nome": "Jermaine Eluemunor",
         "camisa": "72",
         "posicao": "OT",
-        "idade": 31,
+        "idade": 32,
         "universidade": "Texas A&M",
         "experiencia": 10,
         "lesao": null
@@ -106,7 +106,7 @@
         "idade": 25,
         "universidade": "Penn State",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4361050",
@@ -166,7 +166,7 @@
         "idade": 29,
         "universidade": "Tulane",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4595348",
@@ -236,7 +236,7 @@
         "idade": 32,
         "universidade": "James Madison",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4259566",
@@ -256,7 +256,7 @@
         "idade": 27,
         "universidade": "Purdue",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "2969939",
@@ -458,7 +458,7 @@
         "idade": 25,
         "universidade": null,
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4431321",
@@ -722,7 +722,7 @@
         "idade": 30,
         "universidade": "Ferris State",
         "experiencia": null,
-        "lesao": null
+        "lesao": "Out"
       }
     ]
   },
@@ -878,10 +878,10 @@
       "data_utc": "2026-12-13T21:25Z",
       "em_casa": false,
       "adversario": "SEA",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 10,
+      "placar_adv": 38,
+      "resultado": "D"
     },
     {
       "id": "401873130",
@@ -938,28 +938,28 @@
       "nome": "J.J. McCarthy",
       "camisa": "18",
       "posicao": "QB",
-      "valor": "116/198, 1594 jardas, 6 TD, 5 INT"
+      "valor": "133/228, 1760 jardas, 7 TD, 6 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Cam Skattebo",
       "camisa": "44",
       "posicao": "RB",
-      "valor": "143 corridas, 583 jardas, 4 TD"
+      "valor": "154 corridas, 628 jardas, 4 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Malik Nabers",
       "camisa": "1",
       "posicao": "WR",
-      "valor": "71 recepções, 851 jardas, 3 TD"
+      "valor": "78 recepções, 917 jardas, 3 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Arvell Reese",
       "camisa": "52",
       "posicao": "LB",
-      "valor": "103"
+      "valor": "113"
     },
     {
       "categoria": "Sacks",

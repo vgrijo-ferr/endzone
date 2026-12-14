@@ -63,10 +63,10 @@
         "nome": "Stephen Carlson",
         "camisa": "88",
         "posicao": "TE",
-        "idade": 29,
+        "idade": 30,
         "universidade": "Princeton",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4571810",
@@ -126,7 +126,7 @@
         "idade": 38,
         "universidade": "Houston",
         "experiencia": 14,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4723086",
@@ -146,7 +146,7 @@
         "idade": 27,
         "universidade": "Clemson",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4608686",
@@ -206,7 +206,7 @@
         "idade": 27,
         "universidade": "Georgia",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4869748",
@@ -278,7 +278,7 @@
         "idade": 23,
         "universidade": "Kansas",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4036261",
@@ -288,7 +288,7 @@
         "idade": 28,
         "universidade": "Michigan",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3124058",
@@ -318,7 +318,7 @@
         "idade": 23,
         "universidade": "Arizona State",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3892883",
@@ -398,7 +398,7 @@
         "idade": 29,
         "universidade": "Buffalo",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4877376",
@@ -858,10 +858,10 @@
       "data_utc": "2026-12-13T18:00Z",
       "em_casa": false,
       "adversario": "MIA",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 29,
+      "placar_adv": 23,
+      "resultado": "V"
     },
     {
       "id": "401873126",
@@ -918,7 +918,7 @@
       "nome": "Caleb Williams",
       "camisa": "18",
       "posicao": "QB",
-      "valor": "196/296, 2306 jardas, 15 TD, 6 INT"
+      "valor": "209/321, 2528 jardas, 17 TD, 7 INT"
     },
     {
       "categoria": "Corrida",
@@ -932,14 +932,14 @@
       "nome": "Rome Odunze",
       "camisa": "15",
       "posicao": "WR",
-      "valor": "47 recepções, 789 jardas, 5 TD"
+      "valor": "51 recepções, 852 jardas, 5 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Dillon Thieneman",
       "camisa": "31",
       "posicao": "S",
-      "valor": "81"
+      "valor": "92"
     },
     {
       "categoria": "Sacks",

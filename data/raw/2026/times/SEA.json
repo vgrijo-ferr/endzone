@@ -36,7 +36,7 @@
         "idade": 29,
         "universidade": "IU Pennsylvania",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4426376",
@@ -146,14 +146,14 @@
         "idade": 26,
         "universidade": "UConn",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4432734",
         "nome": "Jalen Milroe",
         "camisa": "6",
         "posicao": "QB",
-        "idade": 23,
+        "idade": 24,
         "universidade": "Alabama",
         "experiencia": 2,
         "lesao": null
@@ -166,7 +166,7 @@
         "idade": 31,
         "universidade": "Southern Miss",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3129308",
@@ -176,7 +176,7 @@
         "idade": 30,
         "universidade": "Notre Dame",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4370807",
@@ -308,7 +308,7 @@
         "idade": 23,
         "universidade": "Minnesota",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4869523",
@@ -468,7 +468,7 @@
         "idade": 27,
         "universidade": "Montana State",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4259651",
@@ -498,7 +498,7 @@
         "idade": 33,
         "universidade": "Alabama",
         "experiencia": 11,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "4037521",
@@ -570,7 +570,7 @@
         "idade": 30,
         "universidade": "Texas",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "2473037",
@@ -848,10 +848,10 @@
       "data_utc": "2026-12-13T21:25Z",
       "em_casa": true,
       "adversario": "NYG",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 38,
+      "placar_adv": 10,
+      "resultado": "V"
     },
     {
       "id": "401873125",
@@ -908,35 +908,35 @@
       "nome": "Sam Darnold",
       "camisa": "14",
       "posicao": "QB",
-      "valor": "156/252, 1826 jardas, 12 TD, 11 INT"
+      "valor": "170/270, 2060 jardas, 17 TD, 11 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Emanuel Wilson",
       "camisa": "23",
       "posicao": "RB",
-      "valor": "125 corridas, 490 jardas, 3 TD"
+      "valor": "135 corridas, 562 jardas, 3 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Jaxon Smith-Njigba",
       "camisa": "11",
       "posicao": "WR",
-      "valor": "88 recepções, 1377 jardas, 11 TD"
+      "valor": "95 recepções, 1548 jardas, 14 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Ernest Jones IV",
       "camisa": "13",
       "posicao": "LB",
-      "valor": "115"
+      "valor": "123"
     },
     {
       "categoria": "Sacks",
       "nome": "Byron Murphy II",
       "camisa": "91",
       "posicao": "DT",
-      "valor": "6"
+      "valor": "7"
     },
     {
       "categoria": "Interceptações",

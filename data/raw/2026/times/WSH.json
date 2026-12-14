@@ -46,7 +46,7 @@
         "idade": 27,
         "universidade": "North Carolina",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4567156",
@@ -86,7 +86,7 @@
         "idade": 27,
         "universidade": "Texas",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4575131",
@@ -156,7 +156,7 @@
         "idade": 24,
         "universidade": "UTSA",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3930066",
@@ -176,17 +176,7 @@
         "idade": 23,
         "universidade": "Rutgers",
         "experiencia": 0,
-        "lesao": null
-      },
-      {
-        "id": "2548591",
-        "nome": "Billy Kilmer",
-        "camisa": "17",
-        "posicao": "RB",
-        "idade": 87,
-        "universidade": "UCLA",
-        "experiencia": null,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4602667",
@@ -246,7 +236,7 @@
         "idade": 25,
         "universidade": "Washington State",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4690923",
@@ -266,7 +256,7 @@
         "idade": 25,
         "universidade": "Utah",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4697815",
@@ -428,7 +418,7 @@
         "idade": 25,
         "universidade": "Temple",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4360378",
@@ -458,7 +448,7 @@
         "idade": 32,
         "universidade": "UCLA",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4430560",
@@ -838,10 +828,10 @@
       "data_utc": "2026-12-13T18:00Z",
       "em_casa": true,
       "adversario": "HOU",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 22,
+      "placar_adv": 19,
+      "resultado": "V"
     },
     {
       "id": "401873127",
@@ -898,28 +888,28 @@
       "nome": "Jayden Daniels",
       "camisa": "5",
       "posicao": "QB",
-      "valor": "182/282, 1948 jardas, 10 TD, 3 INT"
+      "valor": "194/299, 2027 jardas, 11 TD, 3 INT"
     },
     {
       "categoria": "Corrida",
-      "nome": "Jayden Daniels",
-      "camisa": "5",
-      "posicao": "QB",
-      "valor": "54 corridas, 366 jardas, 2 TD"
+      "nome": "Jacory Croskey-Merritt",
+      "camisa": "22",
+      "posicao": "RB",
+      "valor": "123 corridas, 482 jardas, 6 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Stefon Diggs",
       "camisa": "3",
       "posicao": "WR",
-      "valor": "50 recepções, 527 jardas, 6 TD"
+      "valor": "54 recepções, 575 jardas, 6 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Sonny Styles",
       "camisa": "52",
       "posicao": "LB",
-      "valor": "102"
+      "valor": "110"
     },
     {
       "categoria": "Sacks",

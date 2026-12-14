@@ -16,7 +16,7 @@
         "idade": 23,
         "universidade": "TCU",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "5150247",
@@ -26,17 +26,17 @@
         "idade": 24,
         "universidade": "Oregon",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4432665",
         "nome": "Brock Bowers",
         "camisa": "89",
         "posicao": "TE",
-        "idade": 23,
+        "idade": 24,
         "universidade": "Georgia",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4362999",
@@ -46,7 +46,7 @@
         "idade": 26,
         "universidade": "UTSA",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4612077",
@@ -206,7 +206,7 @@
         "idade": 25,
         "universidade": "Towson",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4045305",
@@ -236,7 +236,7 @@
         "idade": 24,
         "universidade": "Tennessee",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4428718",
@@ -288,7 +288,7 @@
         "idade": 27,
         "universidade": "Stanford",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "2972342",
@@ -388,7 +388,7 @@
         "idade": 23,
         "universidade": "Arizona",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4243916",
@@ -808,10 +808,10 @@
       "data_utc": "2026-12-13T21:05Z",
       "em_casa": true,
       "adversario": "LAC",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 18,
+      "placar_adv": 41,
+      "resultado": "D"
     },
     {
       "id": "401873137",
@@ -868,21 +868,21 @@
       "nome": "Ashton Jeanty",
       "camisa": "2",
       "posicao": "RB",
-      "valor": "149 corridas, 501 jardas, 1 TD"
+      "valor": "165 corridas, 555 jardas, 1 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Brock Bowers",
       "camisa": "89",
       "posicao": "TE",
-      "valor": "50 recepções, 676 jardas, 6 TD"
+      "valor": "53 recepções, 731 jardas, 6 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Nakobe Dean",
       "camisa": "17",
       "posicao": "LB",
-      "valor": "129"
+      "valor": "139"
     },
     {
       "categoria": "Sacks",

@@ -56,7 +56,7 @@
         "idade": 28,
         "universidade": "SMU",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4683151",
@@ -76,7 +76,7 @@
         "idade": 29,
         "universidade": "Malone",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4838270",
@@ -126,7 +126,7 @@
         "idade": 24,
         "universidade": "Kansas State",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4683423",
@@ -161,12 +161,12 @@
       {
         "id": "4570577",
         "nome": "Wanya Morris",
-        "camisa": "69",
+        "camisa": "73",
         "posicao": "OT",
         "idade": 26,
         "universidade": "Oklahoma",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4722908",
@@ -176,7 +176,7 @@
         "idade": 28,
         "universidade": "Youngstown State",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4362580",
@@ -358,7 +358,7 @@
         "idade": 25,
         "universidade": "Cincinnati",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3929641",
@@ -388,7 +388,7 @@
         "idade": 24,
         "universidade": "Ole Miss",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4905664",
@@ -808,10 +808,10 @@
       "data_utc": "2026-12-13T18:00Z",
       "em_casa": false,
       "adversario": "PHI",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 27,
+      "placar_adv": 0,
+      "resultado": "V"
     },
     {
       "id": "401873131",
@@ -868,35 +868,35 @@
       "nome": "Jonathan Taylor",
       "camisa": "28",
       "posicao": "RB",
-      "valor": "209 corridas, 893 jardas, 10 TD"
+      "valor": "240 corridas, 1000 jardas, 10 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Tyler Warren",
       "camisa": "84",
       "posicao": "TE",
-      "valor": "47 recepções, 361 jardas, 2 TD"
+      "valor": "50 recepções, 395 jardas, 2 TD"
     },
     {
       "categoria": "Tackles",
-      "nome": "Akeem Davis-Gaither",
-      "camisa": "51",
+      "nome": "Bryce Boettcher",
+      "camisa": "50",
       "posicao": "LB",
-      "valor": "65"
+      "valor": "70"
     },
     {
       "categoria": "Sacks",
       "nome": "Adetomiwa Adebawore",
       "camisa": "95",
       "posicao": "DT",
-      "valor": "6"
+      "valor": "7"
     },
     {
       "categoria": "Interceptações",
       "nome": "A.J. Haulcy",
       "camisa": "25",
       "posicao": "S",
-      "valor": "2"
+      "valor": "3"
     }
   ],
   "fonte": "ESPN"

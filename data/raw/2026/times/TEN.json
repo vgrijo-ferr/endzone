@@ -86,7 +86,7 @@
         "idade": 24,
         "universidade": "LSU",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4431268",
@@ -136,7 +136,7 @@
         "idade": 23,
         "universidade": "Alabama",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4367202",
@@ -276,7 +276,7 @@
         "idade": 27,
         "universidade": "NC State",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       }
     ],
     "defesa": [
@@ -288,7 +288,7 @@
         "idade": 27,
         "universidade": "Illinois",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3926229",
@@ -348,7 +348,7 @@
         "idade": 30,
         "universidade": "Stephen F. Austin",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4429834",
@@ -368,7 +368,7 @@
         "idade": 26,
         "universidade": "Pittsburgh",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4570469",
@@ -418,7 +418,7 @@
         "idade": 24,
         "universidade": "Texas A&M",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4367828",
@@ -468,7 +468,7 @@
         "idade": 24,
         "universidade": "Auburn",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4876057",
@@ -498,7 +498,7 @@
         "idade": 24,
         "universidade": "Tulane",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4429142",
@@ -538,7 +538,7 @@
         "idade": 25,
         "universidade": "Louisville",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4917635",
@@ -838,10 +838,10 @@
       "data_utc": "2026-12-13T18:00Z",
       "em_casa": false,
       "adversario": "DET",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 24,
+      "placar_adv": 31,
+      "resultado": "D"
     },
     {
       "id": "401873131",
@@ -898,28 +898,28 @@
       "nome": "Cam Ward",
       "camisa": "1",
       "posicao": "QB",
-      "valor": "250/378, 2500 jardas, 13 TD, 6 INT"
+      "valor": "279/418, 2756 jardas, 15 TD, 6 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Tony Pollard",
       "camisa": "20",
       "posicao": "RB",
-      "valor": "220 corridas, 918 jardas, 6 TD"
+      "valor": "238 corridas, 980 jardas, 7 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Carnell Tate",
       "camisa": "14",
       "posicao": "WR",
-      "valor": "50 recepções, 799 jardas, 3 TD"
+      "valor": "56 recepções, 911 jardas, 4 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Anthony Hill Jr.",
       "camisa": "53",
       "posicao": "LB",
-      "valor": "111"
+      "valor": "122"
     },
     {
       "categoria": "Sacks",

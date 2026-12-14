@@ -96,7 +96,7 @@
         "idade": 23,
         "universidade": "Notre Dame",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4432708",
@@ -126,7 +126,7 @@
         "idade": 27,
         "universidade": "LSU",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4362504",
@@ -136,7 +136,7 @@
         "idade": 26,
         "universidade": "Miami",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4429939",
@@ -156,7 +156,7 @@
         "idade": 25,
         "universidade": "Texas Tech",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4695705",
@@ -166,7 +166,7 @@
         "idade": 24,
         "universidade": "Michigan",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4429059",
@@ -286,7 +286,7 @@
         "idade": 32,
         "universidade": "Virginia Tech",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4428656",
@@ -632,7 +632,7 @@
         "idade": 27,
         "universidade": "Houston",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "2969921",
@@ -888,10 +888,10 @@
       "data_utc": "2026-12-13T18:00Z",
       "em_casa": false,
       "adversario": "WSH",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 19,
+      "placar_adv": 22,
+      "resultado": "D"
     },
     {
       "id": "401873132",
@@ -948,28 +948,28 @@
       "nome": "C.J. Stroud",
       "camisa": "7",
       "posicao": "QB",
-      "valor": "273/428, 3240 jardas, 25 TD, 5 INT"
+      "valor": "305/478, 3494 jardas, 26 TD, 6 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Woody Marks",
       "camisa": "4",
       "posicao": "RB",
-      "valor": "124 corridas, 449 jardas, 2 TD"
+      "valor": "137 corridas, 489 jardas, 2 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Nico Collins",
       "camisa": "12",
       "posicao": "WR",
-      "valor": "49 recepções, 653 jardas, 6 TD"
+      "valor": "56 recepções, 736 jardas, 6 TD"
     },
     {
       "categoria": "Tackles",
-      "nome": "Azeez Al-Shaair",
-      "camisa": "0",
-      "posicao": "LB",
-      "valor": "68"
+      "nome": "Reed Blankenship",
+      "camisa": "6",
+      "posicao": "S",
+      "valor": "78"
     },
     {
       "categoria": "Sacks",

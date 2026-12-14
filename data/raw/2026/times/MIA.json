@@ -66,7 +66,7 @@
         "idade": 23,
         "universidade": "Texas Tech",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4367209",
@@ -86,7 +86,7 @@
         "idade": 26,
         "universidade": null,
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4711533",
@@ -96,7 +96,7 @@
         "idade": 22,
         "universidade": "Oklahoma State",
         "experiencia": 2,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "4362135",
@@ -106,7 +106,7 @@
         "idade": 26,
         "universidade": "UConn",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4685116",
@@ -126,7 +126,7 @@
         "idade": 27,
         "universidade": "USC",
         "experiencia": 7,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "4912052",
@@ -146,7 +146,7 @@
         "idade": 23,
         "universidade": "Ohio State",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4373474",
@@ -348,7 +348,7 @@
         "idade": 26,
         "universidade": "South Carolina",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4259804",
@@ -448,7 +448,7 @@
         "idade": 26,
         "universidade": "Auburn",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4426374",
@@ -478,7 +478,7 @@
         "idade": 23,
         "universidade": "Maryland",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4046528",
@@ -848,10 +848,10 @@
       "data_utc": "2026-12-13T18:00Z",
       "em_casa": true,
       "adversario": "CHI",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 23,
+      "placar_adv": 29,
+      "resultado": "D"
     },
     {
       "id": "401873133",
@@ -922,27 +922,27 @@
       "nome": "Caleb Douglas",
       "camisa": "7",
       "posicao": "WR",
-      "valor": "31 recepções, 516 jardas, 2 TD"
+      "valor": "34 recepções, 550 jardas, 3 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Jacob Rodriguez",
       "camisa": "10",
       "posicao": "LB",
-      "valor": "114"
+      "valor": "122"
     },
     {
       "categoria": "Sacks",
       "nome": "Chop Robinson",
       "camisa": "44",
       "posicao": "LB",
-      "valor": "6"
+      "valor": "7"
     },
     {
       "categoria": "Interceptações",
-      "nome": "Michael Taaffe",
-      "camisa": "16",
-      "posicao": "S",
+      "nome": "Jacob Rodriguez",
+      "camisa": "10",
+      "posicao": "LB",
       "valor": "3"
     }
   ],

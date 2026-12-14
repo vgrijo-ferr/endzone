@@ -196,7 +196,7 @@
         "idade": 26,
         "universidade": "Florida",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4430807",
@@ -216,7 +216,7 @@
         "idade": 22,
         "universidade": "Minnesota St Moorhead",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4034961",
@@ -246,7 +246,7 @@
         "idade": 23,
         "universidade": "Texas",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4035020",
@@ -308,7 +308,7 @@
         "idade": 26,
         "universidade": "Illinois",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4595343",
@@ -328,7 +328,7 @@
         "idade": 26,
         "universidade": "Florida",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4427090",
@@ -348,7 +348,7 @@
         "idade": 31,
         "universidade": "Eastern Washington",
         "experiencia": 10,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3050916",
@@ -408,7 +408,7 @@
         "idade": 25,
         "universidade": "Oregon",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3895841",
@@ -438,7 +438,7 @@
         "idade": 25,
         "universidade": "Rutgers",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "5081394",
@@ -563,7 +563,7 @@
       {
         "id": "3128303",
         "nome": "Josh Woods",
-        "camisa": "46",
+        "camisa": "42",
         "posicao": "LB",
         "idade": 30,
         "universidade": "Maryland",
@@ -868,10 +868,10 @@
       "data_utc": "2026-12-13T18:00Z",
       "em_casa": false,
       "adversario": "CLE",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 13,
+      "placar_adv": 27,
+      "resultado": "D"
     },
     {
       "id": "401873127",
@@ -935,21 +935,21 @@
       "nome": "Bijan Robinson",
       "camisa": "7",
       "posicao": "RB",
-      "valor": "227 corridas, 1120 jardas, 7 TD"
+      "valor": "235 corridas, 1151 jardas, 7 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Drake London",
       "camisa": "5",
       "posicao": "WR",
-      "valor": "64 recepções, 997 jardas, 2 TD"
+      "valor": "72 recepções, 1123 jardas, 3 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Kendal Daniels",
       "camisa": "53",
       "posicao": "LB",
-      "valor": "79"
+      "valor": "92"
     },
     {
       "categoria": "Sacks",

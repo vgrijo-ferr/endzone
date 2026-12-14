@@ -36,7 +36,7 @@
         "idade": 24,
         "universidade": "Auburn",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4241374",
@@ -66,7 +66,7 @@
         "idade": 24,
         "universidade": "Oregon",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3926231",
@@ -308,7 +308,7 @@
         "idade": 27,
         "universidade": "Duke",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4682618",
@@ -368,7 +368,7 @@
         "idade": 25,
         "universidade": "Houston Christian",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "2971027",
@@ -418,7 +418,7 @@
         "idade": 31,
         "universidade": "Valdosta State",
         "experiencia": 10,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4602197",
@@ -443,7 +443,7 @@
       {
         "id": "4691903",
         "nome": "Mason Reiger",
-        "camisa": "90",
+        "camisa": "43",
         "posicao": "LB",
         "idade": 24,
         "universidade": "Wisconsin",
@@ -503,7 +503,7 @@
       {
         "id": "4693345",
         "nome": "Cole Wisniewski",
-        "camisa": "21",
+        "camisa": "38",
         "posicao": "S",
         "idade": 24,
         "universidade": "Texas Tech",
@@ -778,10 +778,10 @@
       "data_utc": "2026-12-13T18:00Z",
       "em_casa": true,
       "adversario": "IND",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 0,
+      "placar_adv": 27,
+      "resultado": "D"
     },
     {
       "id": "401873125",
@@ -845,7 +845,7 @@
       "nome": "Saquon Barkley",
       "camisa": "26",
       "posicao": "RB",
-      "valor": "104 corridas, 478 jardas, 6 TD"
+      "valor": "114 corridas, 521 jardas, 6 TD"
     },
     {
       "categoria": "Recepção",
@@ -856,10 +856,10 @@
     },
     {
       "categoria": "Tackles",
-      "nome": "Jeremiah Trotter Jr.",
-      "camisa": "54",
+      "nome": "Jihaad Campbell",
+      "camisa": "11",
       "posicao": "LB",
-      "valor": "79"
+      "valor": "89"
     },
     {
       "categoria": "Sacks",

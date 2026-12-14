@@ -36,7 +36,7 @@
         "idade": 27,
         "universidade": "Minnesota",
         "experiencia": 6,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "2578570",
@@ -66,7 +66,7 @@
         "idade": 29,
         "universidade": "USC",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4429582",
@@ -136,7 +136,7 @@
         "idade": 22,
         "universidade": "Penn State",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4685736",
@@ -226,7 +226,7 @@
         "idade": 22,
         "universidade": "Clemson",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4430876",
@@ -296,7 +296,7 @@
         "idade": 25,
         "universidade": "North Carolina",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "defesa": [
@@ -428,7 +428,7 @@
         "idade": 37,
         "universidade": "Georgia",
         "experiencia": 14,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "2969961",
@@ -468,7 +468,7 @@
         "idade": 25,
         "universidade": "Louisiana",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "5211114",
@@ -488,7 +488,7 @@
         "idade": 25,
         "universidade": "Virginia Tech",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4702918",
@@ -498,7 +498,7 @@
         "idade": 23,
         "universidade": "Duke",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4433904",
@@ -568,7 +568,7 @@
         "idade": 23,
         "universidade": "Clemson",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4839501",
@@ -858,10 +858,10 @@
       "data_utc": "2026-12-13T18:00Z",
       "em_casa": true,
       "adversario": "TB",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 32,
+      "placar_adv": 33,
+      "resultado": "D"
     },
     {
       "id": "401873128",
@@ -915,31 +915,31 @@
   "lideres": [
     {
       "categoria": "Passe",
-      "nome": "Lamar Jackson",
-      "camisa": "8",
+      "nome": "Jacoby Brissett",
+      "camisa": "11",
       "posicao": "QB",
-      "valor": "68/97, 967 jardas, 6 TD, 1 INT"
+      "valor": "89/141, 1170 jardas, 5 TD, 3 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Derrick Henry",
       "camisa": "22",
       "posicao": "RB",
-      "valor": "218 corridas, 876 jardas, 11 TD"
+      "valor": "233 corridas, 902 jardas, 12 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Zay Flowers",
       "camisa": "4",
       "posicao": "WR",
-      "valor": "62 recepções, 895 jardas, 4 TD"
+      "valor": "66 recepções, 999 jardas, 5 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Roquan Smith",
       "camisa": "0",
       "posicao": "LB",
-      "valor": "100"
+      "valor": "104"
     },
     {
       "categoria": "Sacks",

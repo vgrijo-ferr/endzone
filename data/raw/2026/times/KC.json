@@ -36,7 +36,7 @@
         "idade": 24,
         "universidade": "Indiana",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4431196",
@@ -156,7 +156,7 @@
         "idade": 31,
         "universidade": "Texas Tech",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4043041",
@@ -186,7 +186,7 @@
         "idade": 24,
         "universidade": "LSU",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4685489",
@@ -206,7 +206,7 @@
         "idade": 24,
         "universidade": "Ole Miss",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4428331",
@@ -338,7 +338,7 @@
         "idade": 24,
         "universidade": "Tennessee",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4035433",
@@ -458,7 +458,7 @@
         "idade": 26,
         "universidade": "Ohio State",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "5278708",
@@ -540,12 +540,12 @@
         "idade": 31,
         "universidade": "Georgia Tech",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "15683",
         "nome": "Justin Tucker",
-        "camisa": "42",
+        "camisa": "25",
         "posicao": "PK",
         "idade": 37,
         "universidade": "Texas",
@@ -838,10 +838,10 @@
       "data_utc": "2026-12-13T18:00Z",
       "em_casa": false,
       "adversario": "CIN",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 20,
+      "placar_adv": 30,
+      "resultado": "D"
     },
     {
       "id": "401873139",
@@ -898,35 +898,35 @@
       "nome": "Patrick Mahomes",
       "camisa": "15",
       "posicao": "QB",
-      "valor": "270/409, 3198 jardas, 22 TD, 6 INT"
+      "valor": "289/443, 3441 jardas, 24 TD, 8 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Kenneth Walker III",
       "camisa": "9",
       "posicao": "RB",
-      "valor": "179 corridas, 932 jardas, 8 TD"
+      "valor": "198 corridas, 991 jardas, 8 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Travis Kelce",
       "camisa": "87",
       "posicao": "TE",
-      "valor": "48 recepções, 671 jardas, 4 TD"
+      "valor": "55 recepções, 771 jardas, 5 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Nick Bolton",
       "camisa": "32",
       "posicao": "LB",
-      "valor": "119"
+      "valor": "128"
     },
     {
       "categoria": "Sacks",
       "nome": "George Karlaftis",
       "camisa": "56",
       "posicao": "DE",
-      "valor": "9"
+      "valor": "9.5"
     },
     {
       "categoria": "Interceptações",

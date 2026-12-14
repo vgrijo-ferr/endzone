@@ -46,7 +46,7 @@
         "idade": 24,
         "universidade": "UConn",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4869533",
@@ -56,7 +56,7 @@
         "idade": 23,
         "universidade": "Boston College",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4030899",
@@ -258,7 +258,7 @@
         "idade": 29,
         "universidade": "Tusculum",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4366349",
@@ -428,7 +428,7 @@
         "idade": 23,
         "universidade": "Arkansas",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "5076951",
@@ -438,14 +438,14 @@
         "idade": 21,
         "universidade": "South Carolina",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4039303",
         "nome": "Ed Oliver",
         "camisa": "91",
         "posicao": "DT",
-        "idade": 28,
+        "idade": 29,
         "universidade": "Houston",
         "experiencia": 8,
         "lesao": null
@@ -758,10 +758,10 @@
       "data_utc": "2026-12-14T01:20Z",
       "em_casa": false,
       "adversario": "GB",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 40,
+      "placar_adv": 37,
+      "resultado": "V"
     },
     {
       "id": "401873126",
@@ -818,28 +818,28 @@
       "nome": "Josh Allen",
       "camisa": "17",
       "posicao": "QB",
-      "valor": "222/354, 2825 jardas, 16 TD, 12 INT"
+      "valor": "250/388, 3081 jardas, 20 TD, 13 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "James Cook III",
       "camisa": "4",
       "posicao": "RB",
-      "valor": "256 corridas, 1230 jardas, 12 TD"
+      "valor": "270 corridas, 1326 jardas, 13 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Khalil Shakir",
       "camisa": "10",
       "posicao": "WR",
-      "valor": "46 recepções, 662 jardas, 2 TD"
+      "valor": "55 recepções, 730 jardas, 3 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Terrel Bernard",
       "camisa": "8",
       "posicao": "LB",
-      "valor": "77"
+      "valor": "84"
     },
     {
       "categoria": "Sacks",
