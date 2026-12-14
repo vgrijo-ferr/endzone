@@ -1,0 +1,590 @@
+{
+  "id": "401873122",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 14,
+  "data_utc": "2026-12-14T01:20Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Lambeau Field",
+    "cidade": "Green Bay",
+    "estado": "WI",
+    "publico": 77957
+  },
+  "casa": {
+    "id": "9",
+    "abrev": "GB",
+    "nome": "Green Bay Packers",
+    "nome_curto": "Packers",
+    "cor": "#204e32",
+    "cor_alt": "#ffb612",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+    "placar": 37,
+    "vencedor": false,
+    "parciais": [
+      3,
+      20,
+      7,
+      7
+    ],
+    "recorde": "7-6"
+  },
+  "visitante": {
+    "id": "2",
+    "abrev": "BUF",
+    "nome": "Buffalo Bills",
+    "nome_curto": "Bills",
+    "cor": "#00338d",
+    "cor_alt": "#d50a0a",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
+    "placar": 40,
+    "vencedor": true,
+    "parciais": [
+      7,
+      6,
+      14,
+      13
+    ],
+    "recorde": "11-2"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "12:51",
+      "time": "GB",
+      "tipo": "FG",
+      "texto": "Trey Smack 33 Yd Field Goal ",
+      "placar_casa": 3,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 1,
+      "relogio": "10:17",
+      "time": "BUF",
+      "tipo": "TD",
+      "texto": "James Cook III 13 Yd pass from Josh Allen (Tyler Bass Kick)",
+      "placar_casa": 3,
+      "placar_visitante": 7
+    },
+    {
+      "quarto": 2,
+      "relogio": "14:57",
+      "time": "GB",
+      "tipo": "TD",
+      "texto": "Josh Jacobs 3 Yd Rush (Trey Smack Kick)",
+      "placar_casa": 10,
+      "placar_visitante": 7
+    },
+    {
+      "quarto": 2,
+      "relogio": "7:12",
+      "time": "GB",
+      "tipo": "TD",
+      "texto": "Jordan Love 1 Yd Rush (Trey Smack Kick)",
+      "placar_casa": 17,
+      "placar_visitante": 7
+    },
+    {
+      "quarto": 2,
+      "relogio": "2:49",
+      "time": "GB",
+      "tipo": "TD",
+      "texto": "Matthew Golden 38 Yd pass from Jordan Love (Trey Smack PAT Failed)",
+      "placar_casa": 23,
+      "placar_visitante": 7
+    },
+    {
+      "quarto": 2,
+      "relogio": "0:08",
+      "time": "BUF",
+      "tipo": "TD",
+      "texto": "Khalil Shakir 5 Yd pass from Josh Allen (Tyler Bass PAT Failed)",
+      "placar_casa": 23,
+      "placar_visitante": 13
+    },
+    {
+      "quarto": 3,
+      "relogio": "10:23",
+      "time": "GB",
+      "tipo": "TD",
+      "texto": "Christian Watson 9 Yd pass from Jordan Love (Trey Smack Kick)",
+      "placar_casa": 30,
+      "placar_visitante": 13
+    },
+    {
+      "quarto": 3,
+      "relogio": "6:13",
+      "time": "BUF",
+      "tipo": "TD",
+      "texto": "DJ Moore 9 Yd pass from Josh Allen (Tyler Bass Kick)",
+      "placar_casa": 30,
+      "placar_visitante": 20
+    },
+    {
+      "quarto": 3,
+      "relogio": "1:25",
+      "time": "BUF",
+      "tipo": "TD",
+      "texto": "James Cook III 34 Yd Rush (Tyler Bass Kick)",
+      "placar_casa": 30,
+      "placar_visitante": 27
+    },
+    {
+      "quarto": 4,
+      "relogio": "9:59",
+      "time": "GB",
+      "tipo": "TD",
+      "texto": "Matthew Golden 30 Yd pass from Jordan Love (Trey Smack Kick)",
+      "placar_casa": 37,
+      "placar_visitante": 27
+    },
+    {
+      "quarto": 4,
+      "relogio": "6:54",
+      "time": "BUF",
+      "tipo": "TD",
+      "texto": "Tyrell Shavers 10 Yd pass from Josh Allen (Tyler Bass Kick)",
+      "placar_casa": 37,
+      "placar_visitante": 34
+    },
+    {
+      "quarto": 4,
+      "relogio": "0:21",
+      "time": "BUF",
+      "tipo": "TD",
+      "texto": "Josh Allen 1 Yd Rush (Tyler Bass PAT Failed)",
+      "placar_casa": 37,
+      "placar_visitante": 40
+    }
+  ],
+  "jogadores": {
+    "BUF": {
+      "passe": [
+        {
+          "nome": "Josh Allen",
+          "camisa": "17",
+          "stats": {
+            "C/ATT": "28/34",
+            "YDS": "256",
+            "AVG": "7.5",
+            "TD": "4",
+            "INT": "1",
+            "SACKS": "0-0",
+            "QBR": "96.7",
+            "RTG": "125.0"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "James Cook III",
+          "camisa": "4",
+          "stats": {
+            "CAR": "14",
+            "YDS": "96",
+            "AVG": "6.9",
+            "TD": "1",
+            "LONG": "34"
+          }
+        },
+        {
+          "nome": "Josh Allen",
+          "camisa": "17",
+          "stats": {
+            "CAR": "10",
+            "YDS": "49",
+            "AVG": "4.9",
+            "TD": "1",
+            "LONG": "16"
+          }
+        },
+        {
+          "nome": "Ray Davis",
+          "camisa": "7",
+          "stats": {
+            "CAR": "1",
+            "YDS": "6",
+            "AVG": "6.0",
+            "TD": "0",
+            "LONG": "6"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "DJ Moore",
+          "camisa": "2",
+          "stats": {
+            "REC": "7",
+            "YDS": "98",
+            "AVG": "14.0",
+            "TD": "1",
+            "LONG": "18",
+            "TGTS": "8"
+          }
+        },
+        {
+          "nome": "Khalil Shakir",
+          "camisa": "10",
+          "stats": {
+            "REC": "9",
+            "YDS": "68",
+            "AVG": "7.6",
+            "TD": "1",
+            "LONG": "26",
+            "TGTS": "9"
+          }
+        },
+        {
+          "nome": "Dalton Kincaid",
+          "camisa": "86",
+          "stats": {
+            "REC": "4",
+            "YDS": "38",
+            "AVG": "9.5",
+            "TD": "0",
+            "LONG": "14",
+            "TGTS": "5"
+          }
+        },
+        {
+          "nome": "James Cook III",
+          "camisa": "4",
+          "stats": {
+            "REC": "3",
+            "YDS": "21",
+            "AVG": "7.0",
+            "TD": "1",
+            "LONG": "13",
+            "TGTS": "3"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Dorian Williams",
+          "camisa": "42",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Jordan Hancock",
+          "camisa": "37",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Terrel Bernard",
+          "camisa": "8",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Amani Hooker",
+          "camisa": "22",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Cole Bishop",
+          "camisa": "24",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "2",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Deone Walker",
+          "camisa": "96",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [],
+      "chutes": [
+        {
+          "nome": "Tyler Bass",
+          "camisa": "16",
+          "stats": {
+            "FG": "0/0",
+            "PCT": "0.0",
+            "LONG": "0",
+            "XP": "4/6",
+            "PTS": "4"
+          }
+        }
+      ]
+    },
+    "GB": {
+      "passe": [
+        {
+          "nome": "Jordan Love",
+          "camisa": "10",
+          "stats": {
+            "C/ATT": "25/35",
+            "YDS": "282",
+            "AVG": "8.1",
+            "TD": "3",
+            "INT": "0",
+            "SACKS": "0-0",
+            "QBR": "66.7",
+            "RTG": "123.8"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Josh Jacobs",
+          "camisa": "8",
+          "stats": {
+            "CAR": "19",
+            "YDS": "76",
+            "AVG": "4.0",
+            "TD": "1",
+            "LONG": "17"
+          }
+        },
+        {
+          "nome": "Savion Williams",
+          "camisa": "83",
+          "stats": {
+            "CAR": "3",
+            "YDS": "28",
+            "AVG": "9.3",
+            "TD": "0",
+            "LONG": "24"
+          }
+        },
+        {
+          "nome": "Bo Melton",
+          "camisa": "16",
+          "stats": {
+            "CAR": "1",
+            "YDS": "25",
+            "AVG": "25.0",
+            "TD": "0",
+            "LONG": "25"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Matthew Golden",
+          "camisa": "0",
+          "stats": {
+            "REC": "4",
+            "YDS": "94",
+            "AVG": "23.5",
+            "TD": "2",
+            "LONG": "38",
+            "TGTS": "6"
+          }
+        },
+        {
+          "nome": "Christian Watson",
+          "camisa": "9",
+          "stats": {
+            "REC": "6",
+            "YDS": "48",
+            "AVG": "8.0",
+            "TD": "1",
+            "LONG": "10",
+            "TGTS": "11"
+          }
+        },
+        {
+          "nome": "Tucker Kraft",
+          "camisa": "85",
+          "stats": {
+            "REC": "4",
+            "YDS": "47",
+            "AVG": "11.8",
+            "TD": "0",
+            "LONG": "18",
+            "TGTS": "4"
+          }
+        },
+        {
+          "nome": "Savion Williams",
+          "camisa": "83",
+          "stats": {
+            "REC": "3",
+            "YDS": "34",
+            "AVG": "11.3",
+            "TD": "0",
+            "LONG": "19",
+            "TGTS": "5"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Xavier McKinney",
+          "camisa": "29",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "6",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Javon Bullard",
+          "camisa": "7",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Keisean Nixon",
+          "camisa": "25",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Zaire Franklin",
+          "camisa": "44",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Evan Williams",
+          "camisa": "33",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Brenton Cox Jr.",
+          "camisa": "57",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Xavier McKinney",
+          "camisa": "29",
+          "stats": {
+            "INT": "1",
+            "YDS": "23",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Trey Smack",
+          "camisa": "28",
+          "stats": {
+            "FG": "1/2",
+            "PCT": "50.0",
+            "LONG": "33",
+            "XP": "4/5",
+            "PTS": "7"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "BUF": {
+      "firstDowns": "27",
+      "thirdDownEff": "6-9",
+      "totalYards": "395",
+      "netPassingYards": "256",
+      "rushingYards": "139",
+      "turnovers": "2",
+      "possessionTime": "27:58"
+    },
+    "GB": {
+      "firstDowns": "26",
+      "thirdDownEff": "6-11",
+      "totalYards": "420",
+      "netPassingYards": "282",
+      "rushingYards": "138",
+      "turnovers": "0",
+      "possessionTime": "32:02"
+    }
+  }
+}

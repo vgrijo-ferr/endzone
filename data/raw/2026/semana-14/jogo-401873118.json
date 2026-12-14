@@ -1,0 +1,609 @@
+{
+  "id": "401873118",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 14,
+  "data_utc": "2026-12-13T21:05Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Allegiant Stadium",
+    "cidade": "Las Vegas",
+    "estado": "NV",
+    "publico": 62411
+  },
+  "casa": {
+    "id": "13",
+    "abrev": "LV",
+    "nome": "Las Vegas Raiders",
+    "nome_curto": "Raiders",
+    "cor": "#000000",
+    "cor_alt": "#a5acaf",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
+    "placar": 18,
+    "vencedor": false,
+    "parciais": [
+      3,
+      3,
+      6,
+      6
+    ],
+    "recorde": "5-8"
+  },
+  "visitante": {
+    "id": "24",
+    "abrev": "LAC",
+    "nome": "Los Angeles Chargers",
+    "nome_curto": "Chargers",
+    "cor": "#0080c6",
+    "cor_alt": "#ffc20e",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+    "placar": 41,
+    "vencedor": true,
+    "parciais": [
+      14,
+      7,
+      0,
+      20
+    ],
+    "recorde": "2-11"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "8:45",
+      "time": "LAC",
+      "tipo": "TD",
+      "texto": "Ladd McConkey 19 Yd pass from Justin Herbert (Cameron Dicker Kick)",
+      "placar_casa": 0,
+      "placar_visitante": 7
+    },
+    {
+      "quarto": 1,
+      "relogio": "3:30",
+      "time": "LV",
+      "tipo": "FG",
+      "texto": "Matt Gay 38 Yd Field Goal",
+      "placar_casa": 3,
+      "placar_visitante": 7
+    },
+    {
+      "quarto": 1,
+      "relogio": "2:34",
+      "time": "LAC",
+      "tipo": "TD",
+      "texto": "Quentin Johnston 70 Yd pass from Justin Herbert (Cameron Dicker Kick)",
+      "placar_casa": 3,
+      "placar_visitante": 14
+    },
+    {
+      "quarto": 2,
+      "relogio": "13:07",
+      "time": "LV",
+      "tipo": "FG",
+      "texto": "Matt Gay 37 Yd Field Goal",
+      "placar_casa": 6,
+      "placar_visitante": 14
+    },
+    {
+      "quarto": 2,
+      "relogio": "8:19",
+      "time": "LAC",
+      "tipo": "TD",
+      "texto": "Justin Herbert 1 Yd Rush (Cameron Dicker Kick)",
+      "placar_casa": 6,
+      "placar_visitante": 21
+    },
+    {
+      "quarto": 3,
+      "relogio": "11:14",
+      "time": "LV",
+      "tipo": "FG",
+      "texto": "Matt Gay 34 Yd Field Goal",
+      "placar_casa": 9,
+      "placar_visitante": 21
+    },
+    {
+      "quarto": 3,
+      "relogio": "3:53",
+      "time": "LV",
+      "tipo": "FG",
+      "texto": "Matt Gay 54 Yd Field Goal",
+      "placar_casa": 12,
+      "placar_visitante": 21
+    },
+    {
+      "quarto": 4,
+      "relogio": "14:55",
+      "time": "LAC",
+      "tipo": "TD",
+      "texto": "Oronde Gadsden 17 Yd pass from Justin Herbert (Two-Point Pass Conversion Failed)",
+      "placar_casa": 12,
+      "placar_visitante": 27
+    },
+    {
+      "quarto": 4,
+      "relogio": "5:33",
+      "time": "LAC",
+      "tipo": "TD",
+      "texto": "Omarion Hampton 4 Yd Rush (Cameron Dicker Kick)",
+      "placar_casa": 12,
+      "placar_visitante": 34
+    },
+    {
+      "quarto": 4,
+      "relogio": "3:32",
+      "time": "LV",
+      "tipo": "TD",
+      "texto": "Tre Tucker 34 Yd pass from Aidan O'Connell (Two-Point Pass Conversion Failed)",
+      "placar_casa": 18,
+      "placar_visitante": 34
+    },
+    {
+      "quarto": 4,
+      "relogio": "3:27",
+      "time": "LAC",
+      "tipo": "TD",
+      "texto": "Troy Dye 38 Yd Kickoff Return (Cameron Dicker Kick)",
+      "placar_casa": 18,
+      "placar_visitante": 41
+    }
+  ],
+  "jogadores": {
+    "LAC": {
+      "passe": [
+        {
+          "nome": "Justin Herbert",
+          "camisa": "10",
+          "stats": {
+            "C/ATT": "18/26",
+            "YDS": "272",
+            "AVG": "10.5",
+            "TD": "3",
+            "INT": "1",
+            "SACKS": "3-13",
+            "QBR": "94.3",
+            "RTG": "125.8"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Justin Herbert",
+          "camisa": "10",
+          "stats": {
+            "CAR": "9",
+            "YDS": "57",
+            "AVG": "6.3",
+            "TD": "1",
+            "LONG": "20"
+          }
+        },
+        {
+          "nome": "Omarion Hampton",
+          "camisa": "8",
+          "stats": {
+            "CAR": "16",
+            "YDS": "52",
+            "AVG": "3.3",
+            "TD": "1",
+            "LONG": "8"
+          }
+        },
+        {
+          "nome": "Keaton Mitchell",
+          "camisa": "34",
+          "stats": {
+            "CAR": "1",
+            "YDS": "0",
+            "AVG": "0.0",
+            "TD": "0",
+            "LONG": "0"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Quentin Johnston",
+          "camisa": "1",
+          "stats": {
+            "REC": "5",
+            "YDS": "136",
+            "AVG": "27.2",
+            "TD": "1",
+            "LONG": "70",
+            "TGTS": "8"
+          }
+        },
+        {
+          "nome": "Ladd McConkey",
+          "camisa": "15",
+          "stats": {
+            "REC": "6",
+            "YDS": "60",
+            "AVG": "10.0",
+            "TD": "1",
+            "LONG": "23",
+            "TGTS": "7"
+          }
+        },
+        {
+          "nome": "David Njoku",
+          "camisa": "83",
+          "stats": {
+            "REC": "2",
+            "YDS": "24",
+            "AVG": "12.0",
+            "TD": "0",
+            "LONG": "19",
+            "TGTS": "3"
+          }
+        },
+        {
+          "nome": "Oronde Gadsden",
+          "camisa": "86",
+          "stats": {
+            "REC": "2",
+            "YDS": "23",
+            "AVG": "11.5",
+            "TD": "1",
+            "LONG": "17",
+            "TGTS": "2"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Del'Shawn Phillips",
+          "camisa": "53",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "6",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "2",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Elijah Molden",
+          "camisa": "2",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "3",
+            "SACKS": "0.5",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Tuli Tuipulotu",
+          "camisa": "45",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "2",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Tony Jefferson",
+          "camisa": "23",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "4",
+            "SACKS": "0.5",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Marlowe Wax",
+          "camisa": "58",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "2",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Genesis Smith",
+          "camisa": "22",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [],
+      "chutes": [
+        {
+          "nome": "Cameron Dicker",
+          "camisa": "11",
+          "stats": {
+            "FG": "0/0",
+            "PCT": "0.0",
+            "LONG": "0",
+            "XP": "5/5",
+            "PTS": "5"
+          }
+        }
+      ]
+    },
+    "LV": {
+      "passe": [
+        {
+          "nome": "Fernando Mendoza",
+          "camisa": "15",
+          "stats": {
+            "C/ATT": "17/33",
+            "YDS": "211",
+            "AVG": "6.4",
+            "TD": "0",
+            "INT": "0",
+            "SACKS": "5-26",
+            "QBR": "40.8",
+            "RTG": "71.7"
+          }
+        },
+        {
+          "nome": "Aidan O'Connell",
+          "camisa": "12",
+          "stats": {
+            "C/ATT": "6/12",
+            "YDS": "92",
+            "AVG": "7.7",
+            "TD": "1",
+            "INT": "0",
+            "SACKS": "2-15",
+            "QBR": "53.9",
+            "RTG": "103.5"
+          }
+        },
+        {
+          "nome": "Ashton Jeanty",
+          "camisa": "2",
+          "stats": {
+            "C/ATT": "1/1",
+            "YDS": "5",
+            "AVG": "5.0",
+            "TD": "0",
+            "INT": "0",
+            "SACKS": "0-0",
+            "QBR": "12.5",
+            "RTG": "87.5"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "nome": "Mike Washington Jr.",
+          "camisa": "4",
+          "stats": {
+            "CAR": "8",
+            "YDS": "58",
+            "AVG": "7.3",
+            "TD": "0",
+            "LONG": "21"
+          }
+        },
+        {
+          "nome": "Ashton Jeanty",
+          "camisa": "2",
+          "stats": {
+            "CAR": "16",
+            "YDS": "54",
+            "AVG": "3.4",
+            "TD": "0",
+            "LONG": "13"
+          }
+        },
+        {
+          "nome": "Fernando Mendoza",
+          "camisa": "15",
+          "stats": {
+            "CAR": "2",
+            "YDS": "19",
+            "AVG": "9.5",
+            "TD": "0",
+            "LONG": "10"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "nome": "Tre Tucker",
+          "camisa": "1",
+          "stats": {
+            "REC": "5",
+            "YDS": "87",
+            "AVG": "17.4",
+            "TD": "1",
+            "LONG": "34",
+            "TGTS": "7"
+          }
+        },
+        {
+          "nome": "Brock Bowers",
+          "camisa": "89",
+          "stats": {
+            "REC": "3",
+            "YDS": "55",
+            "AVG": "18.3",
+            "TD": "0",
+            "LONG": "34",
+            "TGTS": "7"
+          }
+        },
+        {
+          "nome": "Jack Bech",
+          "camisa": "18",
+          "stats": {
+            "REC": "2",
+            "YDS": "54",
+            "AVG": "27.0",
+            "TD": "0",
+            "LONG": "43",
+            "TGTS": "2"
+          }
+        },
+        {
+          "nome": "Ashton Jeanty",
+          "camisa": "2",
+          "stats": {
+            "REC": "4",
+            "YDS": "29",
+            "AVG": "7.3",
+            "TD": "0",
+            "LONG": "15",
+            "TGTS": "9"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "nome": "Nakobe Dean",
+          "camisa": "17",
+          "stats": {
+            "TOT": "10",
+            "SOLO": "8",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Taron Johnson",
+          "camisa": "3",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "8",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Jeremy Chinn",
+          "camisa": "11",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Eric Stokes",
+          "camisa": "5",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "4",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Quay Walker",
+          "camisa": "7",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "1",
+            "SACKS": "0.5",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "2",
+            "TD": "0"
+          }
+        },
+        {
+          "nome": "Treydan Stukes",
+          "camisa": "31",
+          "stats": {
+            "TOT": "3",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "nome": "Jermod McCoy",
+          "camisa": "28",
+          "stats": {
+            "INT": "1",
+            "YDS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "nome": "Matt Gay",
+          "camisa": "14",
+          "stats": {
+            "FG": "4/5",
+            "PCT": "80.0",
+            "LONG": "54",
+            "XP": "0/0",
+            "PTS": "12"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "LAC": {
+      "firstDowns": "20",
+      "thirdDownEff": "10-13",
+      "totalYards": "368",
+      "netPassingYards": "259",
+      "rushingYards": "109",
+      "turnovers": "1",
+      "possessionTime": "27:35"
+    },
+    "LV": {
+      "firstDowns": "25",
+      "thirdDownEff": "8-19",
+      "totalYards": "400",
+      "netPassingYards": "267",
+      "rushingYards": "133",
+      "turnovers": "0",
+      "possessionTime": "32:25"
+    }
+  }
+}
