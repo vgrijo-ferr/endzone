@@ -69,6 +69,16 @@
         "lesao": null
       },
       {
+        "id": "4366031",
+        "nome": "Tank Dell",
+        "camisa": "1",
+        "posicao": "WR",
+        "idade": 27,
+        "universidade": "Houston",
+        "experiencia": 4,
+        "lesao": null
+      },
+      {
         "id": "4362478",
         "nome": "Emari Demercado",
         "camisa": "21",
@@ -136,27 +146,7 @@
         "idade": 26,
         "universidade": "Miami",
         "experiencia": 6,
-        "lesao": "Out"
-      },
-      {
-        "id": "4429939",
-        "nome": "Jawhar Jordan",
-        "camisa": "25",
-        "posicao": "RB",
-        "idade": 27,
-        "universidade": "Louisville",
-        "experiencia": 1,
         "lesao": null
-      },
-      {
-        "id": "4575558",
-        "nome": "Josh Kelly",
-        "camisa": "85",
-        "posicao": "WR",
-        "idade": 25,
-        "universidade": "Texas Tech",
-        "experiencia": 1,
-        "lesao": "Out"
       },
       {
         "id": "4695705",
@@ -286,7 +276,7 @@
         "idade": 32,
         "universidade": "Virginia Tech",
         "experiencia": 9,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4428656",
@@ -623,16 +613,6 @@
         "universidade": "USC",
         "experiencia": 1,
         "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4366031",
-        "nome": "Tank Dell",
-        "camisa": "1",
-        "posicao": "WR",
-        "idade": 27,
-        "universidade": "Houston",
-        "experiencia": 4,
-        "lesao": null
       },
       {
         "id": "2969921",

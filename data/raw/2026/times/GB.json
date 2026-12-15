@@ -46,7 +46,7 @@
         "idade": 24,
         "universidade": "Kentucky",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4361904",
@@ -86,7 +86,7 @@
         "idade": 27,
         "universidade": "South Florida",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4819231",
@@ -106,7 +106,7 @@
         "idade": 26,
         "universidade": "South Dakota State",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4429023",
@@ -116,7 +116,7 @@
         "idade": 25,
         "universidade": "USC",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4036378",
@@ -166,16 +166,6 @@
         "idade": 25,
         "universidade": "Arizona",
         "experiencia": 3,
-        "lesao": null
-      },
-      {
-        "id": "4578436",
-        "nome": "Coleman Owen",
-        "camisa": "13",
-        "posicao": "WR",
-        "idade": 25,
-        "universidade": "Ohio",
-        "experiencia": 1,
         "lesao": null
       },
       {
@@ -288,7 +278,7 @@
         "idade": 26,
         "universidade": "Bowling Green",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Doubtful"
       },
       {
         "id": "4688930",
@@ -308,7 +298,7 @@
         "idade": 26,
         "universidade": "Miami",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "5076652",
@@ -318,7 +308,7 @@
         "idade": 21,
         "universidade": "South Carolina",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Doubtful"
       },
       {
         "id": "4361776",
@@ -451,16 +441,6 @@
         "lesao": null
       },
       {
-        "id": "4426347",
-        "nome": "Mazi Smith",
-        "camisa": "63",
-        "posicao": "DT",
-        "idade": 25,
-        "universidade": "Michigan",
-        "experiencia": 5,
-        "lesao": null
-      },
-      {
         "id": "4683643",
         "nome": "Barryn Sorrell",
         "camisa": "99",
@@ -478,7 +458,7 @@
         "idade": 29,
         "universidade": "Minnesota",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4430965",

@@ -126,7 +126,7 @@
         "idade": 25,
         "universidade": "Georgia",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4710855",
@@ -156,7 +156,7 @@
         "idade": 24,
         "universidade": "Oklahoma State",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "15946",
@@ -196,7 +196,7 @@
         "idade": 23,
         "universidade": "Alabama",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4386544",
@@ -236,7 +236,7 @@
         "idade": 25,
         "universidade": "Missouri",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4430737",
@@ -348,7 +348,7 @@
         "idade": 27,
         "universidade": "Toledo",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4596363",
@@ -418,7 +418,7 @@
         "idade": 29,
         "universidade": "NC State",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4598574",
@@ -438,16 +438,6 @@
         "idade": 24,
         "universidade": "Wofford",
         "experiencia": 0,
-        "lesao": null
-      },
-      {
-        "id": "4258485",
-        "nome": "Jon Rhattigan",
-        "camisa": "58",
-        "posicao": "LB",
-        "idade": 27,
-        "universidade": "Army",
-        "experiencia": 6,
         "lesao": null
       },
       {
@@ -499,16 +489,6 @@
         "universidade": "Michigan",
         "experiencia": 3,
         "lesao": "Out"
-      },
-      {
-        "id": "4567480",
-        "nome": "Damarion Williams",
-        "camisa": "26",
-        "posicao": "CB",
-        "idade": 28,
-        "universidade": "Houston",
-        "experiencia": 3,
-        "lesao": null
       },
       {
         "id": "4875196",

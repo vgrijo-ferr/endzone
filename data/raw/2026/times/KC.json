@@ -36,7 +36,7 @@
         "idade": 24,
         "universidade": "Indiana",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4431196",
@@ -186,7 +186,7 @@
         "idade": 24,
         "universidade": "LSU",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4685489",
@@ -206,7 +206,7 @@
         "idade": 24,
         "universidade": "Ole Miss",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4428331",
@@ -338,7 +338,7 @@
         "idade": 24,
         "universidade": "Tennessee",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4035433",
@@ -451,16 +451,6 @@
         "lesao": null
       },
       {
-        "id": "4361340",
-        "nome": "Tyreke Smith",
-        "camisa": "57",
-        "posicao": "DE",
-        "idade": 26,
-        "universidade": "Ohio State",
-        "experiencia": 3,
-        "lesao": "Out"
-      },
-      {
         "id": "5278708",
         "nome": "Melvin Smith Jr.",
         "camisa": "39",
@@ -540,16 +530,6 @@
         "idade": 31,
         "universidade": "Georgia Tech",
         "experiencia": 10,
-        "lesao": "Out"
-      },
-      {
-        "id": "15683",
-        "nome": "Justin Tucker",
-        "camisa": "25",
-        "posicao": "PK",
-        "idade": 37,
-        "universidade": "Texas",
-        "experiencia": 14,
         "lesao": null
       },
       {

@@ -9,16 +9,6 @@
   "elenco": {
     "ataque": [
       {
-        "id": "5153650",
-        "nome": "Davon Booth",
-        "camisa": "36",
-        "posicao": "RB",
-        "idade": 24,
-        "universidade": "Mississippi State",
-        "experiencia": 0,
-        "lesao": null
-      },
-      {
         "id": "4430957",
         "nome": "Tanor Bortolini",
         "camisa": "60",
@@ -39,16 +29,6 @@
         "lesao": null
       },
       {
-        "id": "4040774",
-        "nome": "Harrison Bryant",
-        "camisa": "83",
-        "posicao": "TE",
-        "idade": 28,
-        "universidade": "Florida Atlantic",
-        "experiencia": 7,
-        "lesao": null
-      },
-      {
         "id": "4039034",
         "nome": "Shane Buechele",
         "camisa": "4",
@@ -56,7 +36,7 @@
         "idade": 28,
         "universidade": "SMU",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4683151",
@@ -126,7 +106,7 @@
         "idade": 24,
         "universidade": "Kansas State",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4683423",
@@ -166,7 +146,7 @@
         "idade": 26,
         "universidade": "Oklahoma",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4722908",
@@ -358,7 +338,7 @@
         "idade": 25,
         "universidade": "Cincinnati",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "3929641",
@@ -388,7 +368,7 @@
         "idade": 24,
         "universidade": "Ole Miss",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4905664",
@@ -829,7 +809,7 @@
       "id": "401873145",
       "semana": 16,
       "tipo": 2,
-      "data_utc": "2026-12-27T05:00Z",
+      "data_utc": "2026-12-26T21:30Z",
       "em_casa": true,
       "adversario": "CIN",
       "finalizado": false,

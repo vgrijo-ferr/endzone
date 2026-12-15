@@ -56,7 +56,7 @@
         "idade": 33,
         "universidade": "Oregon State",
         "experiencia": 13,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4575665",
@@ -66,7 +66,7 @@
         "idade": 25,
         "universidade": "Arizona",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4691556",
@@ -76,7 +76,7 @@
         "idade": 23,
         "universidade": "Kansas",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "16737",
@@ -86,7 +86,7 @@
         "idade": 33,
         "universidade": "Texas A&M",
         "experiencia": 13,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4040612",
@@ -126,7 +126,7 @@
         "idade": 28,
         "universidade": "Alabama",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "16002",
@@ -196,7 +196,7 @@
         "idade": 26,
         "universidade": "Kansas",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4361741",
@@ -226,7 +226,7 @@
         "idade": 26,
         "universidade": "Indiana",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3126486",
@@ -236,7 +236,7 @@
         "idade": 30,
         "universidade": "South Carolina",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4431466",
@@ -338,7 +338,7 @@
         "idade": 31,
         "universidade": "Nebraska",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4570410",
@@ -368,7 +368,7 @@
         "idade": 29,
         "universidade": "Arkansas",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4432244",
@@ -408,7 +408,7 @@
         "idade": 28,
         "universidade": "Notre Dame",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4242488",
@@ -418,7 +418,7 @@
         "idade": 27,
         "universidade": "Oregon",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3057524",
@@ -428,7 +428,7 @@
         "idade": 32,
         "universidade": "Jacksonville State",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4035840",
@@ -458,7 +458,7 @@
         "idade": 23,
         "universidade": "Washington",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4693337",
@@ -478,17 +478,7 @@
         "idade": 24,
         "universidade": "Western Kentucky",
         "experiencia": 2,
-        "lesao": null
-      },
-      {
-        "id": "4683155",
-        "nome": "Jalen Stroman",
-        "camisa": "38",
-        "posicao": "S",
-        "idade": 23,
-        "universidade": "Notre Dame",
-        "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4693371",
@@ -518,7 +508,7 @@
         "idade": 27,
         "universidade": "TCU",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3138826",

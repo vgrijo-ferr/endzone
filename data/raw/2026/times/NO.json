@@ -116,7 +116,7 @@
         "idade": 24,
         "universidade": "North Dakota State",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3917331",
@@ -127,16 +127,6 @@
         "universidade": "Texas A&M",
         "experiencia": 8,
         "lesao": null
-      },
-      {
-        "id": "4426990",
-        "nome": "Jalen Moreno-Cropper",
-        "camisa": "85",
-        "posicao": "WR",
-        "idade": 25,
-        "universidade": "Fresno State",
-        "experiencia": 1,
-        "lesao": "Questionable"
       },
       {
         "id": "4682479",
@@ -176,7 +166,7 @@
         "idade": 26,
         "universidade": "North Carolina",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4258199",
@@ -318,7 +308,7 @@
         "idade": 27,
         "universidade": "Rutgers",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4429040",
@@ -421,16 +411,6 @@
         "lesao": null
       },
       {
-        "id": "4383391",
-        "nome": "Jayden Price",
-        "camisa": "38",
-        "posicao": "CB",
-        "idade": 26,
-        "universidade": "North Dakota State",
-        "experiencia": 1,
-        "lesao": null
-      },
-      {
         "id": "4775268",
         "nome": "Mike Reid",
         "camisa": "42",
@@ -498,7 +478,7 @@
         "idade": 33,
         "universidade": "Fort Hays",
         "experiencia": 9,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4361194",

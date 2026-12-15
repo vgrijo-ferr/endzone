@@ -26,7 +26,7 @@
         "idade": 24,
         "universidade": "Oregon",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4432665",
@@ -113,7 +113,7 @@
         "nome": "Dylan Laube",
         "camisa": "23",
         "posicao": "RB",
-        "idade": 26,
+        "idade": 27,
         "universidade": "New Hampshire",
         "experiencia": 3,
         "lesao": null
@@ -206,7 +206,7 @@
         "idade": 25,
         "universidade": "Towson",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4045305",
@@ -219,16 +219,6 @@
         "lesao": null
       },
       {
-        "id": "4374187",
-        "nome": "Deven Thompkins",
-        "camisa": "83",
-        "posicao": "WR",
-        "idade": 26,
-        "universidade": "Utah State",
-        "experiencia": 5,
-        "lesao": null
-      },
-      {
         "id": "4432775",
         "nome": "Dont'e Thornton Jr.",
         "camisa": "10",
@@ -236,7 +226,7 @@
         "idade": 24,
         "universidade": "Tennessee",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4428718",
@@ -288,7 +278,7 @@
         "idade": 27,
         "universidade": "Stanford",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "2972342",
@@ -311,16 +301,6 @@
         "lesao": null
       },
       {
-        "id": "4685305",
-        "nome": "Brandon Cleveland",
-        "camisa": "90",
-        "posicao": "DT",
-        "idade": 22,
-        "universidade": "NC State",
-        "experiencia": 0,
-        "lesao": null
-      },
-      {
         "id": "3916655",
         "nome": "Maxx Crosby",
         "camisa": "98",
@@ -335,7 +315,7 @@
         "nome": "Nakobe Dean",
         "camisa": "17",
         "posicao": "LB",
-        "idade": 25,
+        "idade": 26,
         "universidade": "Georgia",
         "experiencia": 5,
         "lesao": null
@@ -388,7 +368,7 @@
         "idade": 23,
         "universidade": "Arizona",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4243916",

@@ -226,7 +226,7 @@
         "idade": 22,
         "universidade": "Clemson",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4430876",
@@ -428,16 +428,6 @@
         "idade": 37,
         "universidade": "Georgia",
         "experiencia": 14,
-        "lesao": "Out"
-      },
-      {
-        "id": "2969961",
-        "nome": "Rayshawn Jenkins",
-        "camisa": "36",
-        "posicao": "S",
-        "idade": 32,
-        "universidade": "Miami",
-        "experiencia": 10,
         "lesao": null
       },
       {
@@ -488,7 +478,7 @@
         "idade": 25,
         "universidade": "Virginia Tech",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4702918",
@@ -498,16 +488,6 @@
         "idade": 23,
         "universidade": "Duke",
         "experiencia": 0,
-        "lesao": "Out"
-      },
-      {
-        "id": "4433904",
-        "nome": "Kaimon Rucker",
-        "camisa": "56",
-        "posicao": "LB",
-        "idade": 24,
-        "universidade": "North Carolina",
-        "experiencia": 1,
         "lesao": null
       },
       {

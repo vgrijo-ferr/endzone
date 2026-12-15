@@ -86,14 +86,14 @@
         "idade": 24,
         "universidade": "LSU",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4431268",
         "nome": "Chimere Dike",
         "camisa": "17",
         "posicao": "WR",
-        "idade": 23,
+        "idade": 24,
         "universidade": "Florida",
         "experiencia": 2,
         "lesao": "Injured Reserve"
@@ -176,16 +176,6 @@
         "idade": 24,
         "universidade": "Michigan",
         "experiencia": 2,
-        "lesao": null
-      },
-      {
-        "id": "3916566",
-        "nome": "K.J. Osborn",
-        "camisa": "85",
-        "posicao": "WR",
-        "idade": 29,
-        "universidade": "Miami",
-        "experiencia": 6,
         "lesao": null
       },
       {
@@ -368,7 +358,7 @@
         "idade": 26,
         "universidade": "Pittsburgh",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4570469",
@@ -391,16 +381,6 @@
         "lesao": null
       },
       {
-        "id": "3121414",
-        "nome": "Jalyn Holmes",
-        "camisa": "97",
-        "posicao": "DE",
-        "idade": 30,
-        "universidade": "Ohio State",
-        "experiencia": 7,
-        "lesao": null
-      },
-      {
         "id": "4567962",
         "nome": "Jermaine Johnson II",
         "camisa": "11",
@@ -418,7 +398,7 @@
         "idade": 24,
         "universidade": "Texas A&M",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4367828",
@@ -538,7 +518,7 @@
         "idade": 25,
         "universidade": "Louisville",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4917635",

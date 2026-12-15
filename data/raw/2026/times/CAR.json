@@ -106,7 +106,7 @@
         "idade": 23,
         "universidade": "Kansas State",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4241416",
@@ -136,7 +136,7 @@
         "idade": 25,
         "universidade": "Georgia Tech",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4362647",
@@ -318,7 +318,7 @@
         "idade": 25,
         "universidade": "Illinois",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3917016",
@@ -418,7 +418,7 @@
         "idade": 28,
         "universidade": "Utah",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4880613",
@@ -859,7 +859,7 @@
       "id": "401873144",
       "semana": 16,
       "tipo": 2,
-      "data_utc": "2026-12-27T05:00Z",
+      "data_utc": "2026-12-27T18:00Z",
       "em_casa": false,
       "adversario": "PIT",
       "finalizado": false,

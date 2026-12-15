@@ -9,6 +9,16 @@
   "elenco": {
     "ataque": [
       {
+        "id": "4429205",
+        "nome": "Jordan Addison",
+        "camisa": "3",
+        "posicao": "WR",
+        "idade": 24,
+        "universidade": "USC",
+        "experiencia": 4,
+        "lesao": null
+      },
+      {
         "id": "4708049",
         "nome": "Gavin Bartholomew",
         "camisa": "86",
@@ -46,7 +56,7 @@
         "idade": 25,
         "universidade": "Minnesota",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4367995",
@@ -246,7 +256,7 @@
         "idade": 33,
         "universidade": "North Dakota State",
         "experiencia": 11,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4241983",
@@ -458,7 +468,7 @@
         "idade": 23,
         "universidade": "Miami",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4565190",
@@ -573,16 +583,6 @@
         "universidade": "LSU",
         "experiencia": 10,
         "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4429205",
-        "nome": "Jordan Addison",
-        "camisa": "3",
-        "posicao": "WR",
-        "idade": 24,
-        "universidade": "USC",
-        "experiencia": 4,
-        "lesao": null
       },
       {
         "id": "4608794",
@@ -839,7 +839,7 @@
       "id": "401873147",
       "semana": 16,
       "tipo": 2,
-      "data_utc": "2026-12-27T05:00Z",
+      "data_utc": "2026-12-27T01:00Z",
       "em_casa": true,
       "adversario": "WSH",
       "finalizado": false,

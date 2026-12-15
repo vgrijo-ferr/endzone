@@ -16,7 +16,7 @@
         "idade": 22,
         "universidade": "Penn State",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4372056",
@@ -56,7 +56,7 @@
         "idade": 28,
         "universidade": "South Carolina",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4431258",
@@ -106,7 +106,7 @@
         "idade": 23,
         "universidade": "Navy",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4241087",
@@ -126,7 +126,7 @@
         "idade": 28,
         "universidade": "Miami",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4429955",
@@ -266,7 +266,7 @@
         "idade": 24,
         "universidade": "Iowa",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4431492",
@@ -418,7 +418,7 @@
         "idade": 29,
         "universidade": "Central Michigan",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4240759",
@@ -458,7 +458,7 @@
         "idade": 23,
         "universidade": "Notre Dame",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4363034",
@@ -818,10 +818,10 @@
       "data_utc": "2026-12-15T01:15Z",
       "em_casa": false,
       "adversario": "JAX",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 9,
+      "placar_adv": 27,
+      "resultado": "D"
     },
     {
       "id": "401873128",
@@ -839,7 +839,7 @@
       "id": "401873144",
       "semana": 16,
       "tipo": 2,
-      "data_utc": "2026-12-27T05:00Z",
+      "data_utc": "2026-12-27T18:00Z",
       "em_casa": true,
       "adversario": "CAR",
       "finalizado": false,
@@ -878,21 +878,21 @@
       "nome": "Jaylen Warren",
       "camisa": "30",
       "posicao": "RB",
-      "valor": "173 corridas, 856 jardas, 2 TD"
+      "valor": "186 corridas, 898 jardas, 2 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "DK Metcalf",
       "camisa": "4",
       "posicao": "WR",
-      "valor": "43 recepções, 529 jardas, 3 TD"
+      "valor": "46 recepções, 620 jardas, 3 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Payton Wilson",
       "camisa": "41",
       "posicao": "LB",
-      "valor": "111"
+      "valor": "118"
     },
     {
       "categoria": "Sacks",

@@ -226,7 +226,7 @@
         "idade": 31,
         "universidade": "North Dakota State",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4430871",
@@ -268,7 +268,7 @@
         "idade": 32,
         "universidade": "Florida",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4870617",
@@ -279,16 +279,6 @@
         "universidade": "Miami",
         "experiencia": 0,
         "lesao": null
-      },
-      {
-        "id": "4429007",
-        "nome": "DeMonte Capehart",
-        "camisa": "90",
-        "posicao": "DT",
-        "idade": 24,
-        "universidade": "Clemson",
-        "experiencia": 0,
-        "lesao": "Out"
       },
       {
         "id": "4429511",
@@ -749,7 +739,7 @@
       "id": "401873146",
       "semana": 16,
       "tipo": 2,
-      "data_utc": "2026-12-27T05:00Z",
+      "data_utc": "2026-12-27T18:00Z",
       "em_casa": false,
       "adversario": "ATL",
       "finalizado": false,

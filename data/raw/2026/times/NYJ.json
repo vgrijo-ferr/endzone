@@ -43,7 +43,7 @@
         "nome": "Omar Cooper Jr.",
         "camisa": "11",
         "posicao": "WR",
-        "idade": 22,
+        "idade": 23,
         "universidade": "Indiana",
         "experiencia": 0,
         "lesao": null
@@ -96,16 +96,6 @@
         "idade": 23,
         "universidade": "Clemson",
         "experiencia": 0,
-        "lesao": null
-      },
-      {
-        "id": "4373951",
-        "nome": "Kohl Levao",
-        "camisa": "60",
-        "posicao": "G",
-        "idade": 28,
-        "universidade": "Hawai'i",
-        "experiencia": 1,
         "lesao": null
       },
       {
@@ -206,7 +196,7 @@
         "idade": 33,
         "universidade": "Utah",
         "experiencia": 9,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4361372",
@@ -296,7 +286,7 @@
         "idade": 28,
         "universidade": "Virginia",
         "experiencia": 5,
-        "lesao": "Out"
+        "lesao": null
       }
     ],
     "defesa": [
@@ -338,7 +328,7 @@
         "idade": 25,
         "universidade": "Louisville",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "14958",
@@ -378,7 +368,7 @@
         "idade": 28,
         "universidade": "Iowa",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4612836",
@@ -428,6 +418,16 @@
         "idade": 25,
         "universidade": "Alabama",
         "experiencia": 2,
+        "lesao": null
+      },
+      {
+        "id": "4002046",
+        "nome": "David Onyemata",
+        "camisa": "93",
+        "posicao": "DT",
+        "idade": 34,
+        "universidade": "Manitoba",
+        "experiencia": 11,
         "lesao": null
       },
       {
@@ -538,7 +538,7 @@
         "idade": 23,
         "universidade": "Kentucky",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4570470",
@@ -643,16 +643,6 @@
         "universidade": "Louisiana",
         "experiencia": 5,
         "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4002046",
-        "nome": "David Onyemata",
-        "camisa": "93",
-        "posicao": "DT",
-        "idade": 34,
-        "universidade": "Manitoba",
-        "experiencia": 11,
-        "lesao": null
       },
       {
         "id": "4429105",

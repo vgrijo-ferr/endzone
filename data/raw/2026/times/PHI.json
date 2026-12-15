@@ -66,7 +66,7 @@
         "idade": 24,
         "universidade": "Oregon",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3926231",
@@ -351,16 +351,6 @@
         "lesao": null
       },
       {
-        "id": "4429731",
-        "nome": "Gabe Hall",
-        "camisa": "96",
-        "posicao": "DT",
-        "idade": 25,
-        "universidade": "Baylor",
-        "experiencia": 1,
-        "lesao": null
-      },
-      {
         "id": "4571162",
         "nome": "Jalyx Hunt",
         "camisa": "58",
@@ -489,16 +479,6 @@
         "universidade": "Clemson",
         "experiencia": 3,
         "lesao": "Out"
-      },
-      {
-        "id": "4241995",
-        "nome": "Shaun Wade",
-        "camisa": "30",
-        "posicao": "CB",
-        "idade": 28,
-        "universidade": "Ohio State",
-        "experiencia": 4,
-        "lesao": null
       },
       {
         "id": "4693345",

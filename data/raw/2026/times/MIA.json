@@ -79,16 +79,6 @@
         "lesao": null
       },
       {
-        "id": "5144457",
-        "nome": "Chukwuebuka Godrick",
-        "camisa": "79",
-        "posicao": "OT",
-        "idade": 26,
-        "universidade": null,
-        "experiencia": 1,
-        "lesao": "Questionable"
-      },
-      {
         "id": "4711533",
         "nome": "Ollie Gordon II",
         "camisa": "0",
@@ -106,7 +96,7 @@
         "idade": 26,
         "universidade": "UConn",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4685116",
@@ -239,16 +229,6 @@
         "lesao": null
       },
       {
-        "id": "4248425",
-        "nome": "Carlos Washington Jr.",
-        "camisa": "26",
-        "posicao": "RB",
-        "idade": 27,
-        "universidade": "SE Louisiana",
-        "experiencia": 0,
-        "lesao": null
-      },
-      {
         "id": "4430681",
         "nome": "Jared Wayne",
         "camisa": "86",
@@ -321,16 +301,6 @@
         "lesao": null
       },
       {
-        "id": "4242457",
-        "nome": "Matthew Butler",
-        "camisa": "91",
-        "posicao": "DT",
-        "idade": 27,
-        "universidade": "Tennessee",
-        "experiencia": 4,
-        "lesao": null
-      },
-      {
         "id": "4712462",
         "nome": "Keith Cooper Jr.",
         "camisa": "97",
@@ -348,7 +318,7 @@
         "idade": 26,
         "universidade": "South Carolina",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4259804",
@@ -449,16 +419,6 @@
         "universidade": "Auburn",
         "experiencia": 1,
         "lesao": "Questionable"
-      },
-      {
-        "id": "4426374",
-        "nome": "Tyrique Stevenson Sr.",
-        "camisa": null,
-        "posicao": "CB",
-        "idade": 26,
-        "universidade": "Miami",
-        "experiencia": null,
-        "lesao": null
       },
       {
         "id": "4880346",
@@ -572,6 +532,16 @@
         "idade": 23,
         "universidade": "Georgia Tech",
         "experiencia": 2,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "5144457",
+        "nome": "Chukwuebuka Godrick",
+        "camisa": "79",
+        "posicao": "OT",
+        "idade": 26,
+        "universidade": null,
+        "experiencia": 1,
         "lesao": "Injured Reserve"
       },
       {

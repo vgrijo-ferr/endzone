@@ -26,7 +26,7 @@
         "idade": 23,
         "universidade": "Illinois",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3115303",
@@ -86,7 +86,7 @@
         "idade": 25,
         "universidade": "Louisville",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4692590",
@@ -106,7 +106,7 @@
         "idade": 25,
         "universidade": "Penn State",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4361050",
@@ -136,6 +136,16 @@
         "idade": 34,
         "universidade": "Canisius",
         "experiencia": 11,
+        "lesao": null
+      },
+      {
+        "id": "4870914",
+        "nome": "Francis Mauigoa",
+        "camisa": "65",
+        "posicao": "OT",
+        "idade": 21,
+        "universidade": "Miami",
+        "experiencia": 0,
         "lesao": null
       },
       {
@@ -236,7 +246,7 @@
         "idade": 32,
         "universidade": "James Madison",
         "experiencia": 9,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4259566",
@@ -270,6 +280,16 @@
       }
     ],
     "defesa": [
+      {
+        "id": "4242547",
+        "nome": "Paulson Adebo",
+        "camisa": "21",
+        "posicao": "CB",
+        "idade": 27,
+        "universidade": "Stanford",
+        "experiencia": 6,
+        "lesao": null
+      },
       {
         "id": "4426542",
         "nome": "Darius Alexander",
@@ -358,7 +378,7 @@
         "idade": 26,
         "universidade": "Oregon",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4921249",
@@ -458,7 +478,7 @@
         "idade": 25,
         "universidade": null,
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4431321",
@@ -554,16 +574,6 @@
       }
     ],
     "lesionados": [
-      {
-        "id": "4242547",
-        "nome": "Paulson Adebo",
-        "camisa": "21",
-        "posicao": "CB",
-        "idade": 27,
-        "universidade": "Stanford",
-        "experiencia": 6,
-        "lesao": null
-      },
       {
         "id": "4243389",
         "nome": "Calvin Austin III",
@@ -665,16 +675,6 @@
         "lesao": "Questionable"
       },
       {
-        "id": "4870914",
-        "nome": "Francis Mauigoa",
-        "camisa": "65",
-        "posicao": "OT",
-        "idade": 21,
-        "universidade": "Miami",
-        "experiencia": 0,
-        "lesao": null
-      },
-      {
         "id": "4361266",
         "nome": "Greg Newsome II",
         "camisa": "20",
@@ -722,7 +722,7 @@
         "idade": 30,
         "universidade": "Ferris State",
         "experiencia": null,
-        "lesao": "Out"
+        "lesao": null
       }
     ]
   },
