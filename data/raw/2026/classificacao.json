@@ -61,7 +61,7 @@
         "nome": "Cincinnati Bengals",
         "differential": "+86",
         "losses": "4",
-        "playoffSeed": "3",
+        "playoffSeed": "4",
         "pointsAgainst": "271",
         "pointsFor": "357",
         "streak": "W1",
@@ -70,27 +70,27 @@
         "wins": "9"
       },
       {
-        "abrev": "PIT",
-        "nome": "Pittsburgh Steelers",
-        "differential": "+38",
-        "losses": "4",
-        "playoffSeed": "6",
-        "pointsAgainst": "216",
-        "pointsFor": "254",
-        "streak": "W2",
-        "ties": "0",
-        "winPercent": ".667",
-        "wins": "8"
-      },
-      {
         "abrev": "CLE",
         "nome": "Cleveland Browns",
         "differential": "-4",
         "losses": "5",
-        "playoffSeed": "7",
+        "playoffSeed": "6",
         "pointsAgainst": "259",
         "pointsFor": "255",
         "streak": "W2",
+        "ties": "0",
+        "winPercent": ".615",
+        "wins": "8"
+      },
+      {
+        "abrev": "PIT",
+        "nome": "Pittsburgh Steelers",
+        "differential": "+20",
+        "losses": "5",
+        "playoffSeed": "7",
+        "pointsAgainst": "243",
+        "pointsFor": "263",
+        "streak": "L1",
         "ties": "0",
         "winPercent": ".615",
         "wins": "8"
@@ -127,15 +127,15 @@
       {
         "abrev": "JAX",
         "nome": "Jacksonville Jaguars",
-        "differential": "+119",
+        "differential": "+137",
         "losses": "4",
-        "playoffSeed": "4",
-        "pointsAgainst": "214",
-        "pointsFor": "333",
-        "streak": "L1",
+        "playoffSeed": "3",
+        "pointsAgainst": "223",
+        "pointsFor": "360",
+        "streak": "W1",
         "ties": "0",
-        "winPercent": ".667",
-        "wins": "8"
+        "winPercent": ".692",
+        "wins": "9"
       },
       {
         "abrev": "HOU",
