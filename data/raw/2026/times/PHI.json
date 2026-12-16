@@ -56,7 +56,7 @@
         "idade": 25,
         "universidade": "Tarleton State",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4696203",
@@ -116,7 +116,7 @@
         "idade": 31,
         "universidade": "South Dakota State",
         "experiencia": 9,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4567802",
@@ -126,7 +126,7 @@
         "idade": 25,
         "universidade": "Boston College",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4582836",
@@ -288,7 +288,7 @@
         "idade": 22,
         "universidade": "Alabama",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4685759",
@@ -298,7 +298,7 @@
         "idade": 25,
         "universidade": "Georgia",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4240456",
@@ -331,6 +331,16 @@
         "lesao": null
       },
       {
+        "id": "4240585",
+        "nome": "A.J. Epenesa",
+        "camisa": "57",
+        "posicao": "DE",
+        "idade": 28,
+        "universidade": "Iowa",
+        "experiencia": 7,
+        "lesao": null
+      },
+      {
         "id": "3139368",
         "nome": "Marcus Epps",
         "camisa": "29",
@@ -341,26 +351,6 @@
         "lesao": null
       },
       {
-        "id": "3916409",
-        "nome": "Jonathan Greenard",
-        "camisa": "52",
-        "posicao": "LB",
-        "idade": 29,
-        "universidade": "Florida",
-        "experiencia": 7,
-        "lesao": null
-      },
-      {
-        "id": "4571162",
-        "nome": "Jalyx Hunt",
-        "camisa": "58",
-        "posicao": "LB",
-        "idade": 25,
-        "universidade": "Houston Christian",
-        "experiencia": 3,
-        "lesao": "Questionable"
-      },
-      {
         "id": "2971027",
         "nome": "Jonathan Jones",
         "camisa": "31",
@@ -368,7 +358,7 @@
         "idade": 33,
         "universidade": "Auburn",
         "experiencia": 11,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4689651",
@@ -448,7 +438,7 @@
         "idade": 24,
         "universidade": "Georgia",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4569586",
@@ -478,7 +468,7 @@
         "idade": 23,
         "universidade": "Clemson",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4693345",
@@ -498,7 +488,7 @@
         "idade": 27,
         "universidade": "UTSA",
         "experiencia": 5,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4567123",
@@ -552,6 +542,26 @@
         "idade": 29,
         "universidade": "Wisconsin",
         "experiencia": 7,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "3916409",
+        "nome": "Jonathan Greenard",
+        "camisa": "52",
+        "posicao": "LB",
+        "idade": 29,
+        "universidade": "Florida",
+        "experiencia": 7,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4571162",
+        "nome": "Jalyx Hunt",
+        "camisa": "58",
+        "posicao": "LB",
+        "idade": 25,
+        "universidade": "Houston Christian",
+        "experiencia": 3,
         "lesao": "Injured Reserve"
       },
       {

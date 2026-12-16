@@ -136,7 +136,7 @@
         "idade": 28,
         "universidade": "Washington State",
         "experiencia": 5,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4427843",
@@ -176,7 +176,7 @@
         "idade": 30,
         "universidade": "Notre Dame",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4370807",
@@ -216,7 +216,7 @@
         "idade": 28,
         "universidade": "Weber State",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4430878",
@@ -378,7 +378,7 @@
         "idade": 34,
         "universidade": "Boise State",
         "experiencia": 13,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4046675",
@@ -458,7 +458,7 @@
         "idade": 27,
         "universidade": "Montana State",
         "experiencia": 2,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "4259651",
@@ -478,7 +478,7 @@
         "idade": 25,
         "universidade": "Auburn",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "3115312",
@@ -488,7 +488,7 @@
         "idade": 33,
         "universidade": "Alabama",
         "experiencia": 11,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4037521",

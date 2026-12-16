@@ -196,7 +196,7 @@
         "idade": 24,
         "universidade": "Washington",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4033748",
@@ -250,16 +250,6 @@
       }
     ],
     "defesa": [
-      {
-        "id": "4401823",
-        "nome": "Dee Alford",
-        "camisa": "23",
-        "posicao": "CB",
-        "idade": 29,
-        "universidade": "Tusculum",
-        "experiencia": 5,
-        "lesao": "Out"
-      },
       {
         "id": "4366349",
         "nome": "Joe Andreessen",
@@ -318,6 +308,16 @@
         "idade": 30,
         "universidade": "NC State",
         "experiencia": 9,
+        "lesao": null
+      },
+      {
+        "id": "4427348",
+        "nome": "Te'Cory Couch",
+        "camisa": "33",
+        "posicao": "CB",
+        "idade": 27,
+        "universidade": "Miami",
+        "experiencia": 1,
         "lesao": null
       },
       {
@@ -468,7 +468,7 @@
         "idade": 26,
         "universidade": "Miami",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4684527",
@@ -564,6 +564,16 @@
       }
     ],
     "lesionados": [
+      {
+        "id": "4401823",
+        "nome": "Dee Alford",
+        "camisa": "23",
+        "posicao": "CB",
+        "idade": 29,
+        "universidade": "Tusculum",
+        "experiencia": 5,
+        "lesao": "Injured Reserve"
+      },
       {
         "id": "4685347",
         "nome": "Zane Durant",

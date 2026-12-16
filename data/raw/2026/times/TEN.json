@@ -166,7 +166,7 @@
         "idade": 28,
         "universidade": "Texas A&M",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4429121",
@@ -311,6 +311,16 @@
         "lesao": null
       },
       {
+        "id": "4429007",
+        "nome": "DeMonte Capehart",
+        "camisa": null,
+        "posicao": "DT",
+        "idade": 24,
+        "universidade": "Clemson",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
         "id": "4870707",
         "nome": "Keldric Faulk",
         "camisa": "15",
@@ -391,16 +401,6 @@
         "lesao": null
       },
       {
-        "id": "4685145",
-        "nome": "Jaylon Jones",
-        "camisa": "42",
-        "posicao": "CB",
-        "idade": 24,
-        "universidade": "Texas A&M",
-        "experiencia": 4,
-        "lesao": null
-      },
-      {
         "id": "4367828",
         "nome": "Truman Jones",
         "camisa": "56",
@@ -408,7 +408,7 @@
         "idade": 26,
         "universidade": "Harvard",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4373956",
@@ -448,7 +448,7 @@
         "idade": 24,
         "universidade": "Auburn",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4876057",

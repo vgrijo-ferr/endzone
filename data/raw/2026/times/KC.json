@@ -325,7 +325,7 @@
         "nome": "Mansoor Delane",
         "camisa": "5",
         "posicao": "CB",
-        "idade": 22,
+        "idade": 23,
         "universidade": "LSU",
         "experiencia": 0,
         "lesao": null
@@ -428,7 +428,7 @@
         "idade": 24,
         "universidade": "Tennessee",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4685491",
@@ -649,7 +649,7 @@
         "nome": "Matt Waletzko",
         "camisa": "73",
         "posicao": "OT",
-        "idade": 26,
+        "idade": 27,
         "universidade": "North Dakota",
         "experiencia": 4,
         "lesao": "Injured Reserve"

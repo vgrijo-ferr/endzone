@@ -266,7 +266,7 @@
         "idade": 22,
         "universidade": "Clemson",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "3042702",
@@ -448,14 +448,14 @@
         "idade": 29,
         "universidade": "Texas",
         "experiencia": 8,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4361422",
         "nome": "Odafe Oweh",
         "camisa": "98",
         "posicao": "LB",
-        "idade": 27,
+        "idade": 28,
         "universidade": "Penn State",
         "experiencia": 6,
         "lesao": null

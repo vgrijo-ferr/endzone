@@ -69,16 +69,6 @@
         "lesao": null
       },
       {
-        "id": "4429636",
-        "nome": "Blake Freeland",
-        "camisa": "76",
-        "posicao": "OL",
-        "idade": 25,
-        "universidade": "BYU",
-        "experiencia": 4,
-        "lesao": "Out"
-      },
-      {
         "id": "4427366",
         "nome": "Breece Hall",
         "camisa": "20",
@@ -317,16 +307,6 @@
         "posicao": "DT",
         "idade": 25,
         "universidade": "Cincinnati",
-        "experiencia": 3,
-        "lesao": null
-      },
-      {
-        "id": "4426817",
-        "nome": "Jarvis Brownlee Jr.",
-        "camisa": "2",
-        "posicao": "CB",
-        "idade": 25,
-        "universidade": "Louisville",
         "experiencia": 3,
         "lesao": null
       },
@@ -602,6 +582,16 @@
         "idade": 22,
         "universidade": "Miami",
         "experiencia": 0,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4429636",
+        "nome": "Blake Freeland",
+        "camisa": "76",
+        "posicao": "OL",
+        "idade": 25,
+        "universidade": "BYU",
+        "experiencia": 4,
         "lesao": "Injured Reserve"
       },
       {

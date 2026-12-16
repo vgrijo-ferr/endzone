@@ -16,7 +16,7 @@
         "idade": 29,
         "universidade": "Notre Dame",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4873706",
@@ -156,7 +156,7 @@
         "idade": 26,
         "universidade": "Western Michigan",
         "experiencia": 5,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "3821571",
@@ -308,7 +308,7 @@
         "idade": 21,
         "universidade": "South Carolina",
         "experiencia": 0,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "4361776",

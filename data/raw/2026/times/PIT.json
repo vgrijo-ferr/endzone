@@ -16,7 +16,7 @@
         "idade": 22,
         "universidade": "Penn State",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4372056",
@@ -106,7 +106,7 @@
         "idade": 23,
         "universidade": "Navy",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4241087",
@@ -173,7 +173,7 @@
         "nome": "DK Metcalf",
         "camisa": "4",
         "posicao": "WR",
-        "idade": 28,
+        "idade": 29,
         "universidade": "Ole Miss",
         "experiencia": 8,
         "lesao": null
@@ -266,7 +266,7 @@
         "idade": 24,
         "universidade": "Iowa",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4431492",
@@ -348,7 +348,7 @@
         "idade": 29,
         "universidade": "Kentucky",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4685327",
@@ -458,7 +458,7 @@
         "idade": 23,
         "universidade": "Notre Dame",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4363034",
@@ -478,7 +478,7 @@
         "idade": 24,
         "universidade": "Ohio State",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4692628",
@@ -518,16 +518,6 @@
         "idade": 26,
         "universidade": "NC State",
         "experiencia": 3,
-        "lesao": null
-      },
-      {
-        "id": "4428909",
-        "nome": "Jacoby Windmon",
-        "camisa": "53",
-        "posicao": "LB",
-        "idade": 25,
-        "universidade": "Michigan State",
-        "experiencia": 2,
         "lesao": null
       }
     ],

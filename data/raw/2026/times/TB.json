@@ -86,7 +86,7 @@
         "idade": 30,
         "universidade": "Penn State",
         "experiencia": 10,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4380507",
@@ -216,7 +216,7 @@
         "idade": 30,
         "universidade": "Vanderbilt",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "3120590",
@@ -508,7 +508,7 @@
         "idade": 28,
         "universidade": "Minnesota",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": "Questionable"
       }
     ],
     "especiais": [

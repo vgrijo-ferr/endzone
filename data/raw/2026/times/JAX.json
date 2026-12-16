@@ -206,7 +206,7 @@
         "idade": 27,
         "universidade": "Kentucky",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4430539",
@@ -226,16 +226,6 @@
         "idade": 24,
         "universidade": "LSU",
         "experiencia": 3,
-        "lesao": null
-      },
-      {
-        "id": "4244856",
-        "nome": "Austin Trammell",
-        "camisa": "81",
-        "posicao": "WR",
-        "idade": 28,
-        "universidade": "Rice",
-        "experiencia": 4,
         "lesao": null
       },
       {
@@ -266,7 +256,7 @@
         "idade": 24,
         "universidade": "Penn State",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "5085024",
@@ -276,7 +266,7 @@
         "idade": 24,
         "universidade": "Stanford",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       }
     ],
     "defesa": [
@@ -368,16 +358,6 @@
         "idade": 23,
         "universidade": "Maryland",
         "experiencia": 0,
-        "lesao": "Out"
-      },
-      {
-        "id": "4577494",
-        "nome": "Alijah Huzzie",
-        "camisa": "21",
-        "posicao": "CB",
-        "idade": 25,
-        "universidade": "North Carolina",
-        "experiencia": 1,
         "lesao": null
       },
       {
@@ -428,7 +408,7 @@
         "idade": 24,
         "universidade": "Auburn",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4360502",
@@ -438,7 +418,7 @@
         "idade": 26,
         "universidade": "Iowa",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4240610",
@@ -498,7 +478,7 @@
         "idade": 23,
         "universidade": "Texas A&M",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4877475",
@@ -538,7 +518,7 @@
         "idade": 22,
         "universidade": "South Carolina",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4426349",

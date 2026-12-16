@@ -59,16 +59,6 @@
         "lesao": null
       },
       {
-        "id": "3948283",
-        "nome": "Stephen Carlson",
-        "camisa": "88",
-        "posicao": "TE",
-        "idade": 30,
-        "universidade": "Princeton",
-        "experiencia": 4,
-        "lesao": "Out"
-      },
-      {
         "id": "4571810",
         "nome": "C.J. Hanson",
         "camisa": null,
@@ -206,7 +196,7 @@
         "idade": 27,
         "universidade": "Georgia",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4869748",
@@ -236,7 +226,7 @@
         "idade": 25,
         "universidade": "Boston College",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "5160110",
@@ -279,16 +269,6 @@
         "universidade": "Kansas",
         "experiencia": 3,
         "lesao": "Questionable"
-      },
-      {
-        "id": "4036261",
-        "nome": "Devin Bush",
-        "camisa": "12",
-        "posicao": "LB",
-        "idade": 28,
-        "universidade": "Michigan",
-        "experiencia": 8,
-        "lesao": "Out"
       },
       {
         "id": "3124058",
@@ -345,7 +325,7 @@
         "nome": "Daniel Hardy",
         "camisa": "92",
         "posicao": "DE",
-        "idade": 27,
+        "idade": 28,
         "universidade": "Montana State",
         "experiencia": 4,
         "lesao": null
@@ -378,6 +358,16 @@
         "idade": 33,
         "universidade": "Clemson",
         "experiencia": 12,
+        "lesao": null
+      },
+      {
+        "id": "4240900",
+        "nome": "Buddy Johnson",
+        "camisa": "47",
+        "posicao": "LB",
+        "idade": 27,
+        "universidade": "Texas A&M",
+        "experiencia": 5,
         "lesao": null
       },
       {
@@ -438,7 +428,7 @@
         "idade": 24,
         "universidade": "Utah",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4372576",
@@ -592,6 +582,26 @@
         "idade": 27,
         "universidade": "Cincinnati",
         "experiencia": 5,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4036261",
+        "nome": "Devin Bush",
+        "camisa": "12",
+        "posicao": "LB",
+        "idade": 28,
+        "universidade": "Michigan",
+        "experiencia": 8,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "3948283",
+        "nome": "Stephen Carlson",
+        "camisa": "88",
+        "posicao": "TE",
+        "idade": 30,
+        "universidade": "Princeton",
+        "experiencia": 4,
         "lesao": "Injured Reserve"
       },
       {

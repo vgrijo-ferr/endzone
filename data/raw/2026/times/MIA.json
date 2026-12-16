@@ -86,7 +86,7 @@
         "idade": 22,
         "universidade": "Oklahoma State",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Doubtful"
       },
       {
         "id": "4362135",
@@ -116,7 +116,7 @@
         "idade": 27,
         "universidade": "USC",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4912052",
@@ -227,16 +227,6 @@
         "universidade": "Penn State",
         "experiencia": 3,
         "lesao": null
-      },
-      {
-        "id": "4430681",
-        "nome": "Jared Wayne",
-        "camisa": "86",
-        "posicao": "WR",
-        "idade": 26,
-        "universidade": "Pittsburgh",
-        "experiencia": 1,
-        "lesao": "Out"
       },
       {
         "id": "4682745",
