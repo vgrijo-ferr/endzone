@@ -186,7 +186,7 @@
         "idade": 29,
         "universidade": "Memphis",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4431353",
@@ -348,7 +348,7 @@
         "idade": 30,
         "universidade": "Stephen F. Austin",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4429834",
@@ -448,7 +448,7 @@
         "idade": 24,
         "universidade": "Auburn",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4876057",
@@ -899,7 +899,7 @@
       "nome": "Anthony Hill Jr.",
       "camisa": "53",
       "posicao": "LB",
-      "valor": "122"
+      "valor": "123"
     },
     {
       "categoria": "Sacks",

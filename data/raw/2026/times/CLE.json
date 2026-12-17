@@ -96,7 +96,7 @@
         "idade": 22,
         "universidade": "Bowling Green",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4870723",
@@ -146,7 +146,7 @@
         "idade": 30,
         "universidade": "Alabama State",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3115485",
@@ -156,7 +156,7 @@
         "idade": 30,
         "universidade": "Mississippi State",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4241463",
@@ -328,7 +328,7 @@
         "idade": 31,
         "universidade": "Nebraska",
         "experiencia": 11,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4242208",
@@ -438,7 +438,7 @@
         "idade": 25,
         "universidade": "Missouri",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4686027",
@@ -498,7 +498,7 @@
         "idade": 26,
         "universidade": "Florida State",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3915535",

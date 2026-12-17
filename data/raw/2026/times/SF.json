@@ -126,7 +126,7 @@
         "idade": 28,
         "universidade": "Alabama",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "16002",
@@ -338,7 +338,7 @@
         "idade": 31,
         "universidade": "Nebraska",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4570410",
@@ -418,7 +418,7 @@
         "idade": 27,
         "universidade": "Oregon",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "3057524",
@@ -428,7 +428,7 @@
         "idade": 32,
         "universidade": "Jacksonville State",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4035840",
@@ -478,7 +478,7 @@
         "idade": 24,
         "universidade": "Western Kentucky",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4693371",
@@ -508,7 +508,7 @@
         "idade": 27,
         "universidade": "TCU",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3138826",

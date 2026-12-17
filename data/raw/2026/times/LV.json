@@ -36,7 +36,7 @@
         "idade": 24,
         "universidade": "Georgia",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4362999",
@@ -176,7 +176,7 @@
         "idade": 27,
         "universidade": "Michigan State",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4260394",
@@ -478,7 +478,7 @@
         "idade": 25,
         "universidade": "Ole Miss",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4259632",

@@ -9,6 +9,16 @@
   "elenco": {
     "ataque": [
       {
+        "id": "15035",
+        "nome": "Kelvin Beachum",
+        "camisa": null,
+        "posicao": "OT",
+        "idade": 37,
+        "universidade": "SMU",
+        "experiencia": 14,
+        "lesao": null
+      },
+      {
         "id": "4241217",
         "nome": "Larry Borom",
         "camisa": "79",
@@ -26,7 +36,7 @@
         "idade": 33,
         "universidade": "Sacramento State",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4035270",
@@ -86,6 +96,16 @@
         "idade": 32,
         "universidade": "California",
         "experiencia": 11,
+        "lesao": null
+      },
+      {
+        "id": "16076",
+        "nome": "Chris Hubbard",
+        "camisa": "64",
+        "posicao": "G",
+        "idade": 35,
+        "universidade": "UAB",
+        "experiencia": 12,
         "lesao": null
       },
       {

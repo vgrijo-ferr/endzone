@@ -126,7 +126,7 @@
         "idade": 25,
         "universidade": "Georgia",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": "Injured Reserve"
       },
       {
         "id": "4710855",
@@ -136,7 +136,7 @@
         "idade": 24,
         "universidade": "Pittsburgh",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4242557",
@@ -246,7 +246,7 @@
         "idade": 26,
         "universidade": "Notre Dame",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "defesa": [
@@ -328,7 +328,7 @@
         "idade": 30,
         "universidade": "Texas A&M",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4431118",
@@ -408,7 +408,7 @@
         "idade": 26,
         "universidade": "Washington",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4240123",

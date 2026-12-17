@@ -206,7 +206,7 @@
         "idade": 33,
         "universidade": "Duke",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4244615",
@@ -256,7 +256,7 @@
         "idade": 27,
         "universidade": "Arizona State",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "5081432",
@@ -286,7 +286,7 @@
         "idade": 26,
         "universidade": "UCLA",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "defesa": [
@@ -328,7 +328,7 @@
         "idade": 27,
         "universidade": "LSU",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4426403",
@@ -398,7 +398,7 @@
         "idade": 25,
         "universidade": "Temple",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4360378",
@@ -488,7 +488,7 @@
         "idade": 28,
         "universidade": "Louisiana Tech",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4428414",

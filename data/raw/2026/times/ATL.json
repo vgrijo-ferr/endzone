@@ -43,7 +43,7 @@
         "nome": "Beaux Collins",
         "camisa": "88",
         "posicao": "WR",
-        "idade": 23,
+        "idade": 24,
         "universidade": "Notre Dame",
         "experiencia": 2,
         "lesao": "Questionable"
@@ -186,7 +186,7 @@
         "idade": 26,
         "universidade": "Florida",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4430807",
@@ -236,7 +236,7 @@
         "idade": 23,
         "universidade": "Texas",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4035020",
@@ -305,7 +305,7 @@
         "nome": "Kendal Daniels",
         "camisa": "53",
         "posicao": "LB",
-        "idade": 23,
+        "idade": 24,
         "universidade": "Oklahoma",
         "experiencia": 0,
         "lesao": null
@@ -318,7 +318,7 @@
         "idade": 26,
         "universidade": "Florida",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4427090",
@@ -328,7 +328,7 @@
         "idade": 25,
         "universidade": "Oregon",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3045527",
@@ -388,7 +388,7 @@
         "idade": 28,
         "universidade": "Florida",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4427479",
@@ -689,7 +689,7 @@
         "nome": "Delarrin Turner-Yell",
         "camisa": "32",
         "posicao": "S",
-        "idade": 26,
+        "idade": 27,
         "universidade": "Oklahoma",
         "experiencia": 4,
         "lesao": "Injured Reserve"

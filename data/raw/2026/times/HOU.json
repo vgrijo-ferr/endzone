@@ -36,7 +36,7 @@
         "idade": 24,
         "universidade": "LSU",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3128412",
@@ -76,7 +76,7 @@
         "idade": 27,
         "universidade": "Houston",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4362478",
@@ -116,7 +116,7 @@
         "idade": 26,
         "universidade": "Iowa State",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4242227",
@@ -308,7 +308,7 @@
         "idade": 27,
         "universidade": "Middle Tennessee",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4431517",
@@ -348,7 +348,7 @@
         "idade": 26,
         "universidade": "Houston",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4033812",
@@ -388,7 +388,7 @@
         "idade": 28,
         "universidade": "Michigan State",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4602699",
@@ -632,7 +632,7 @@
         "idade": 23,
         "universidade": "Notre Dame",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": "Injured Reserve"
       },
       {
         "id": "4243321",
@@ -959,7 +959,7 @@
       "nome": "Reed Blankenship",
       "camisa": "6",
       "posicao": "S",
-      "valor": "78"
+      "valor": "77"
     },
     {
       "categoria": "Sacks",

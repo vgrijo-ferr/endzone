@@ -86,7 +86,7 @@
         "idade": 28,
         "universidade": "Arkansas",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4870694",
@@ -146,7 +146,7 @@
         "idade": 29,
         "universidade": "LSU",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4685472",
@@ -278,7 +278,7 @@
         "idade": 28,
         "universidade": "Auburn",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4372518",

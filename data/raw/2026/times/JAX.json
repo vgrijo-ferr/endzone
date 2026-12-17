@@ -236,7 +236,7 @@
         "idade": 23,
         "universidade": "Virginia Tech",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4035791",
@@ -328,7 +328,7 @@
         "idade": 32,
         "universidade": "Sioux Falls",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3115383",
@@ -368,7 +368,7 @@
         "idade": 25,
         "universidade": "Texas A&M",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4047655",

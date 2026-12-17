@@ -126,7 +126,7 @@
         "idade": 29,
         "universidade": "Iowa",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4690210",
@@ -418,7 +418,7 @@
         "idade": 28,
         "universidade": "Massachusetts",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "5093973",

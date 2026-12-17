@@ -408,7 +408,7 @@
         "idade": 29,
         "universidade": "Western Kentucky",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4567462",
@@ -899,7 +899,7 @@
       "nome": "Alex Singleton",
       "camisa": "49",
       "posicao": "LB",
-      "valor": "149"
+      "valor": "150"
     },
     {
       "categoria": "Sacks",

@@ -106,7 +106,7 @@
         "idade": 27,
         "universidade": "Oklahoma",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3920591",
@@ -256,7 +256,7 @@
         "idade": 26,
         "universidade": "North Carolina",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       }
     ],
     "defesa": [
@@ -448,7 +448,7 @@
         "idade": 26,
         "universidade": "UCLA",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4362088",

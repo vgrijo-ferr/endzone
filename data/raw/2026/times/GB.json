@@ -76,7 +76,7 @@
         "idade": 28,
         "universidade": "Alabama",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4360887",
@@ -106,7 +106,7 @@
         "idade": 26,
         "universidade": "South Dakota State",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": "Injured Reserve"
       },
       {
         "id": "4429023",
@@ -438,7 +438,7 @@
         "idade": 27,
         "universidade": "Penn State",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4683643",
@@ -478,7 +478,7 @@
         "idade": 25,
         "universidade": "Iowa",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4036153",

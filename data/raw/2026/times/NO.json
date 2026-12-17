@@ -16,7 +16,7 @@
         "idade": 22,
         "universidade": "Texas",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4698597",
@@ -199,16 +199,6 @@
         "lesao": "Out"
       },
       {
-        "id": "4367775",
-        "nome": "Colby Sorsdal",
-        "camisa": "67",
-        "posicao": "OT",
-        "idade": 26,
-        "universidade": "William & Mary",
-        "experiencia": 4,
-        "lesao": null
-      },
-      {
         "id": "4369863",
         "nome": "Cedric Tillman",
         "camisa": "13",
@@ -328,7 +318,7 @@
         "idade": 31,
         "universidade": "Idaho",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4429568",
@@ -448,7 +438,7 @@
         "idade": 25,
         "universidade": "Louisville",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4240475",
@@ -488,7 +478,7 @@
         "idade": 26,
         "universidade": "South Dakota State",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4683215",
@@ -560,7 +550,7 @@
         "idade": 25,
         "universidade": null,
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "2575788",

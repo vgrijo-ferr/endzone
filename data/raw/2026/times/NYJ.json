@@ -136,7 +136,7 @@
         "idade": 24,
         "universidade": "Texas",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4242000",
@@ -438,7 +438,7 @@
         "idade": 30,
         "universidade": "Stanford",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "5118340",

@@ -36,7 +36,7 @@
         "idade": 27,
         "universidade": "Minnesota",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "2578570",
@@ -86,7 +86,7 @@
         "idade": 26,
         "universidade": "Boston College",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4362845",
@@ -136,7 +136,7 @@
         "idade": 22,
         "universidade": "Penn State",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4685736",

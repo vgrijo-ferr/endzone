@@ -193,7 +193,7 @@
         "nome": "Jaydn Ott",
         "camisa": "34",
         "posicao": "RB",
-        "idade": 23,
+        "idade": 24,
         "universidade": "Oklahoma",
         "experiencia": 0,
         "lesao": null
@@ -458,7 +458,7 @@
         "idade": 24,
         "universidade": "Southern Arkansas",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Injured Reserve"
       },
       {
         "id": "5081927",
