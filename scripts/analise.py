@@ -41,7 +41,7 @@ def jogadores_do_jogo(jogo):
         for cat, lista in blocos.items():
             for a in lista:
                 p = por.setdefault((a["nome"], abrev), {
-                    "nome": a["nome"], "camisa": a.get("camisa"), "abrev": abrev,
+                    "nome": a["nome"], "camisa": a.get("camisa"), "abrev": abrev, "id": a.get("id"),
                     "time": time.get("nome_curto"), "cor": time.get("cor"), "cor_alt": time.get("cor_alt"),
                     "jogo_id": jogo["id"], "cats": {}, "ie": 0.0})
                 p["cats"][cat] = a["stats"]
