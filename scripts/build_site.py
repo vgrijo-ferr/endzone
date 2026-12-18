@@ -67,18 +67,38 @@ def corpo_html(texto):
     return "\n".join(blocos)
 
 
-def retrato(camisa, cor, cor_alt):
-    """Retrato padrão: silhueta com o número da camisa nas cores do time (sem fotos)."""
+FOTO_ESPN = "https://a.espncdn.com/combiner/i?img=/i/headshots/nfl/players/full/{id}.png&w=350&h=254"
+IDS_ATLETAS = {}  # (sigla, nome) -> id e nome -> id, montado a partir dos elencos coletados
+
+
+def id_do_atleta(nome, abrev=None, atleta_id=None):
+    if atleta_id:
+        return str(atleta_id)
+    return IDS_ATLETAS.get((abrev, nome)) or IDS_ATLETAS.get(nome)
+
+
+def retrato(camisa, cor, cor_alt, atleta_id=None, estilo="circulo"):
+    """Foto do jogador (ESPN). Por baixo fica o retrato padrão: se a foto não
+    carregar, ele aparece no lugar (silhueta + número da camisa nas cores do time)."""
     n = html.escape(str(camisa or ""))
     cor, cor_alt = cor or "#333333", cor_alt or "#ffffff"
-    return (
-        f'<svg class="retrato" viewBox="0 0 64 64" role="img" aria-label="Camisa {n}">'
+    svg = (
+        f'<svg viewBox="0 0 64 64" aria-hidden="true">'
         f'<circle cx="32" cy="32" r="30" fill="{cor}" stroke="{cor_alt}" stroke-width="3"/>'
         f'<circle cx="32" cy="22" r="10" fill="rgba(255,255,255,.22)"/>'
         f'<path d="M13 58c2-13 10-21 19-21s17 8 19 21" fill="rgba(255,255,255,.22)"/>'
         f'<text x="32" y="55" text-anchor="middle" font-size="14" font-weight="800" '
         f'fill="{cor_alt}" stroke="rgba(0,0,0,.35)" stroke-width=".6" '
         f'font-family="Anton,Impact,system-ui,sans-serif">{n}</text></svg>')
+    img = ""
+    if atleta_id:
+        url = html.escape(FOTO_ESPN.format(id=atleta_id))
+        img = (f'<img src="{url}" alt="" loading="lazy" decoding="async" '
+               f'onload="this.parentNode.classList.add(\'ok\')" onerror="this.remove()">')
+        if n:
+            img += f'<b class="foto-num">{n}</b>'
+    return (f'<span class="retrato foto {estilo}" style="--cor:{cor};--alt:{cor_alt}" '
+            f'role="img" aria-label="Camisa {n}">{svg}{img}</span>')
 
 
 def logo_escuro(url):
@@ -122,12 +142,12 @@ def montar_jogo(jogo, texto):
     for abrev, blocos in (jogo.get("jogadores") or {}).items():
         for lista in blocos.values():
             for a in lista:
-                camisas.setdefault(a["nome"], (a.get("camisa"), abrev))
+                camisas.setdefault(a["nome"], (a.get("camisa"), abrev, a.get("id")))
     if texto:
         for n in texto.get("notas") or []:
-            camisa, abrev = camisas.get(n.get("jogador"), ("", n.get("time")))
+            camisa, abrev, aid = camisas.get(n.get("jogador"), ("", n.get("time"), None))
             cor, alt = cores.get(abrev or n.get("time"), ("#333333", "#ffffff"))
-            n["retrato"] = retrato(camisa, cor, alt)
+            n["retrato"] = retrato(camisa, cor, alt, id_do_atleta(n.get("jogador"), abrev, aid))
     jogo["quando"] = quando(jogo["data_utc"])
     jogo["status_pt"] = status_pt(jogo)
     for p in jogo.get("pontuacoes") or []:
@@ -256,38 +276,127 @@ def montar_time(t, confs, ids_com_pagina, textos_por_time, times):
                                                   "logo_escuro": logo_escuro(logo_padrao(j["adversario"]))}
         j["pagina"] = j["id"] in ids_com_pagina
     for l in t.get("lideres") or []:
-        l["retrato"] = retrato(l.get("camisa"), t["cor"], t["cor_alt"])
+        l["retrato"] = retrato(l.get("camisa"), t["cor"], t["cor_alt"], id_do_atleta(l["nome"], t["abrev"]))
     for grupo in (t.get("elenco") or {}).values():
         for a in grupo:
-            a["retrato"] = retrato(a.get("camisa"), t["cor"], t["cor_alt"])
+            a["retrato"] = retrato(a.get("camisa"), t["cor"], t["cor_alt"], a.get("id"))
             a["lesao"] = lesao_pt(a.get("lesao"))
     t["textos"] = textos_por_time.get(t["abrev"], [])
     return t
 
 
-def montar_carrossel(semanas, ultimo_resumo, times):
-    """Destaques da rodada. Quando a Fase 2 existir, as notícias entram aqui."""
+def rodada_completa(semanas):
+    """Rodadas com todos os jogos encerrados, da mais nova para a mais antiga."""
+    return [s for s in semanas if s["jogos"] and all(j["finalizado"] for j in s["jogos"])]
+
+
+def lesoes_do_elenco(dados_times):
+    """Status de lesão de cada atleta, a partir dos elencos coletados (nome -> status em português)."""
+    out = {}
+    for t in (dados_times or {}).values():
+        for grupo in (t.get("elenco") or {}).values():
+            for a in grupo:
+                if a.get("lesao"):
+                    out[a["nome"]] = lesao_pt(a["lesao"])
+    return out
+
+
+def resumo_do_jogo(j, lesoes):
+    """Resumo curto, só com dados: placar, destaque, jogo pegado e lesão. Nada de texto escrito."""
+    venc = j["casa"] if j["casa"]["vencedor"] else j["visitante"]
+    perd = j["visitante"] if venc is j["casa"] else j["casa"]
+    partes = []
+    p = analise.destaque_do_jogo(j)
+    if p:
+        stats = [f"{v} {r.lower()}" for v, r in p.get("linha", []) if v not in (None, "", "0")][:2]
+        partes.append(f"Destaque: {p['nome']}" + (f" ({', '.join(stats)})" if stats else ""))
+    selos = analise.epico(j)
+    if selos:
+        partes.append("Jogo pegado: " + " · ".join(x.lower() for x in selos[:2]))
+    else:
+        margem = abs(int(venc["placar"]) - int(perd["placar"]))
+        partes.append(f"Vitória por {margem}")
+    lesionados = []
+    for jog in analise.jogadores_do_jogo(j):
+        if jog["nome"] in lesoes:
+            lesionados.append(f"{jog['nome']} ({lesoes[jog['nome']].lower()})")
+    if lesionados:
+        partes.append("Lesão: " + ", ".join(lesionados[:1]))
+    return venc, perd, " · ".join(partes)
+
+
+def slides_da_rodada(s, lesoes):
+    """Um slide por jogo da rodada, em ordem de horário. Tudo sai dos dados coletados."""
     slides = []
-    if ultimo_resumo:
-        r = ultimo_resumo["resumo"]
-        slides.append({"kicker": f"Resumo da {ultimo_resumo['nome']}", "titulo": r["titulo"],
-                       "sub": r.get("subtitulo"), "href": f"semana/{ultimo_resumo['chave']}.html",
-                       "cor1": "#0f3d2a", "cor2": "#121922", "status": r["status"]})
-    jogos = []
+    jogos = [c for c in s["cards"] if c["jogo"]]
+    jogos.sort(key=lambda c: c["agenda"]["data_utc"])
+    for c in jogos:
+        j = c["jogo"]
+        venc, perd, sub = resumo_do_jogo(j, lesoes)
+        slides.append({"kicker": f"{s['nome']} · Final", "titulo": f"{venc['nome_curto']} {venc['placar']} × {perd['placar']} {perd['nome_curto']}",
+                       "sub": sub, "href": f"jogo/{j['id']}.html", "cor1": venc["cor"], "cor2": perd["cor"],
+                       "status": "", "jogo": j})
+    return slides
+
+
+def montar_carrossel(semanas, dados_times=None):
+    """O carrossel mostra a última rodada com todos os jogos encerrados. Enquanto a rodada atual
+    não termina, continua mostrando a anterior."""
+    lesoes = lesoes_do_elenco(dados_times)
+    for s in rodada_completa(semanas):
+        slides = slides_da_rodada(s, lesoes)
+        if slides:
+            return slides
+    return []
+
+
+# Duplas clássicas (prioridade 3). Edite aqui para ajustar.
+RIVAIS = {frozenset(p) for p in [
+    ("GB", "CHI"), ("GB", "MIN"), ("CHI", "DET"), ("DAL", "PHI"), ("DAL", "WSH"), ("NYG", "PHI"),
+    ("NYG", "DAL"), ("PIT", "BAL"), ("PIT", "CLE"), ("NE", "NYJ"), ("NE", "BUF"), ("KC", "LV"),
+    ("KC", "DEN"), ("SF", "LAR"), ("SF", "SEA"), ("LAR", "SEA"), ("HOU", "TEN"),
+]}
+PRIO_ROTULOS = {0: "Seu time", 1: "Disputa pela liderança", 2: "Briga por vaga nos playoffs",
+                3: "Rivalidade histórica", 4: "Já se enfrentaram na temporada"}
+
+
+def info_times(confs):
+    """Por time: divisão, vitórias e posição de playoffs (seed), a partir da classificação."""
+    info = {}
+    for conf in confs or []:
+        for d in conf["divisoes"]:
+            linhas = d["linhas"]
+            venc = [int(float(l.get("wins") or 0)) for l in linhas]
+            lider = max(venc) if venc else 0
+            for l, v in zip(linhas, venc):
+                info[l["abrev"]] = {"div": (conf["nome"], d["nome"]), "vitorias": v,
+                                    "na_disputa": v >= lider - 1, "seed": l.get("seed", 99)}
+    return info
+
+
+def prioridade_jogo(vis, casa, info, passados):
+    """Prioridade do jogo (0 = seu time, decidido no navegador). 1 a 4 aqui; 9 = normal."""
+    a, b = info.get(vis, {}), info.get(casa, {})
+    if a.get("div") and a.get("div") == b.get("div") and a.get("na_disputa") and b.get("na_disputa"):
+        return 1
+    if any(7 <= x.get("seed", 99) <= 10 for x in (a, b)):
+        return 2
+    par = frozenset((vis, casa))
+    if par in RIVAIS:
+        return 3
+    if par in passados:
+        return 4
+    return 9
+
+
+def pares_passados(semanas):
+    pares = set()
     for s in semanas:
         for c in s["cards"]:
-            if c["texto"] and c["jogo"]:
-                jogos.append((s, c))
-    jogos.sort(key=lambda x: (x[0]["temporada"], x[0]["tipo_temporada"], x[0]["semana"],
-                              x[1]["texto"].get("importancia", 0), x[1]["agenda"]["data_utc"]), reverse=True)
-    for s, c in jogos[:6]:
-        j, t = c["jogo"], c["texto"]
-        venc = j["casa"] if j["casa"]["vencedor"] else j["visitante"]
-        perd = j["visitante"] if venc is j["casa"] else j["casa"]
-        slides.append({"kicker": f"{s['nome']} · Resenha", "titulo": t["titulo"], "sub": t.get("subtitulo"),
-                       "href": f"jogo/{j['id']}.html", "cor1": venc["cor"], "cor2": perd["cor"],
-                       "status": t["status"], "jogo": j})
-    return slides
+            j = c["jogo"]
+            if j and j.get("finalizado"):
+                pares.add(frozenset((j["visitante"]["abrev"], j["casa"]["abrev"])))
+    return pares
 
 
 def montar_hub(semanas, atual, times, dados_times, confs):
@@ -296,9 +405,10 @@ def montar_hub(semanas, atual, times, dados_times, confs):
         return None
     jogos_foco = [c["jogo"] for c in foco["cards"] if c["jogo"] and c["jogo"].get("finalizado")]
 
-    def com_retrato(p):
+    def com_retrato(p, estilo="recorte"):
         if p:
-            p["retrato"] = retrato(p.get("camisa"), p.get("cor") or "#333", p.get("cor_alt") or "#fff")
+            p["retrato"] = retrato(p.get("camisa"), p.get("cor") or "#333", p.get("cor_alt") or "#fff",
+                                   id_do_atleta(p["nome"], p.get("abrev"), p.get("id")), estilo)
         return p
 
     # cards de todos os jogos da rodada em foco
@@ -315,7 +425,7 @@ def montar_hub(semanas, atual, times, dados_times, confs):
     epicos.sort(key=lambda e: -len(e["selos"]))
 
     ultimo_resumo = next((x for x in semanas if x["resumo"]), None)
-    slides = montar_carrossel([foco] + [x for x in semanas if x is not foco], ultimo_resumo, times)
+    slides = montar_carrossel(semanas, dados_times)
 
     com_texto = sorted([c for c in foco["cards"] if c["texto"]],
                        key=lambda c: (-c["texto"].get("importancia", 0), c["agenda"]["data_utc"]))
@@ -323,16 +433,24 @@ def montar_hub(semanas, atual, times, dados_times, confs):
 
     decisivos = [com_retrato(p) for p in analise.decisivos(jogos_foco)]
 
-    # próxima rodada: jogos ainda por acontecer (na rodada atual ou na seguinte)
+    # próxima rodada: todos os jogos dela, com prioridade (1 a 4; o seu time vem por cima no navegador)
     proxima = None
     futuros = [(s, c) for s in reversed(semanas) for c in s["cards"] if not c["agenda"]["finalizado"]]
     if futuros:
         futuros.sort(key=lambda x: x[1]["agenda"]["data_utc"])
         sem = futuros[0][0]
         lista = [c for s, c in futuros if s is sem]
-        proxima = {"nome": sem["nome"], "restantes": len(lista),
-                   "jogos": [{"quando": c["quando"], "vis": c["agenda"]["visitante"], "casa": c["agenda"]["casa"]}
-                             for c in lista[:4]]}
+        info = info_times(confs)
+        passados = pares_passados(semanas)
+        itens = []
+        for c in lista:
+            a = c["agenda"]
+            pr = prioridade_jogo(a["visitante"]["abrev"], a["casa"]["abrev"], info, passados)
+            itens.append({"quando": c["quando"], "vis": a["visitante"], "casa": a["casa"], "prio": pr,
+                          "rotulo": PRIO_ROTULOS.get(pr, ""), "ord": a["data_utc"],
+                          "abrevs": f"{a['visitante']['abrev']} {a['casa']['abrev']}"})
+        itens.sort(key=lambda x: (x["prio"], x["ord"]))
+        proxima = {"nome": sem["nome"], "restantes": len(lista), "jogos": itens}
 
     # Monte o seu Endzone: resumo de cada time (vai embutido na página)
     resumo_times = {}
@@ -405,6 +523,14 @@ def main():
     SAIDA.mkdir(parents=True)
     shutil.copytree(SITE / "static", SAIDA / "static")
 
+    dados_times = carregar_times()
+    for ab, t in dados_times.items():
+        for grupo in (t.get("elenco") or {}).values():
+            for a in grupo:
+                if a.get("id"):
+                    IDS_ATLETAS[(ab, a["nome"])] = a["id"]
+                    IDS_ATLETAS.setdefault(a["nome"], a["id"])
+
     semanas = carregar_semanas()
     jogos_todos = []
     total = 0
@@ -460,7 +586,6 @@ def main():
         raiz="", aba="classificacao", confs=confs, titulo="Classificação"))
 
     # Times: grade e uma página por time (com elenco, calendário e líderes coletados)
-    dados_times = carregar_times()
     ids_com_pagina = {j["id"] for j in jogos_todos}
     textos_por_time = {}
     for s in semanas:
