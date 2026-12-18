@@ -1,0 +1,976 @@
+{
+  "dia": "2026-12-16",
+  "itens": [
+    {
+      "id": "a363174bec9f",
+      "titulo": "Titans lobbying for Carnell Tate to win OROY",
+      "descricao": "Turron Davenport explains how the Titans are campaigning for WR Carnell Tate to win the Offensive Rookie of the Year award.",
+      "link": "https://www.espn.com/video/clip/_/id/50804756/titans-lobbying-carnell-tate-win-oroy",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-17T02:03Z",
+      "autor": "",
+      "times": [
+        "TEN"
+      ],
+      "atletas": [
+        {
+          "id": "4871023",
+          "nome": "Carnell Tate",
+          "abrev": "TEN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3276a6b5d72d",
+      "titulo": "Antonio Williams returns to practice after surgery",
+      "descricao": "John Keim reports on Antonio Williams returning to Commanders' practice after surgery.",
+      "link": "https://www.espn.com/video/clip/_/id/50804214/antonio-williams-returns-practice-surgery",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-17T01:03Z",
+      "autor": "",
+      "times": [
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "5081432",
+          "nome": "Antonio Williams",
+          "abrev": "WSH",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8d171c86905d",
+      "titulo": "Why the Pats chose Henderson over Brown for final roster spot",
+      "descricao": "Mike Reiss details why the Patriots chose RB TreVeyon Henderson over WR A.J. Brown for their final return-from-IR roster spot.",
+      "link": "https://www.espn.com/video/clip/_/id/50803975/why-pats-chose-henderson-brown-final-roster-spot",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-17T00:41Z",
+      "autor": "",
+      "times": [
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4432710",
+          "nome": "TreVeyon Henderson",
+          "abrev": "NE",
+          "posicao": "RB"
+        },
+        {
+          "id": "4047646",
+          "nome": "A.J. Brown",
+          "abrev": "NE",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ce890309b23f",
+      "titulo": "NFL Week 15 injuries: Lions licking wounds; Bucky Irving excused from practice by Bucs",
+      "descricao": "Trevor Lawrence enters concussion protocol on a short week, Mike Evans and Deebo Samuel are questionable for Thursday night, and updates on every practice report",
+      "link": "https://www.cbssports.com/nfl/news/nfl-week-15-injuries-lions-bucky-irving-excused-from-practice/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-17T00:37Z",
+      "autor": "Jordan Dajani",
+      "times": [
+        "DET",
+        "TB",
+        "JAX",
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "4596448",
+          "nome": "Bucky Irving",
+          "abrev": "TB",
+          "posicao": "RB"
+        },
+        {
+          "id": "4360310",
+          "nome": "Trevor Lawrence",
+          "abrev": "JAX",
+          "posicao": "QB"
+        },
+        {
+          "id": "16737",
+          "nome": "Mike Evans",
+          "abrev": "SF",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "71e8c5a315fa",
+      "titulo": "How Monken and Sanders are gaining trust in each other",
+      "descricao": "Daniel Oyefusi discusses the relationship between Browns QB Shedeur Sanders and head coach Todd Monken.",
+      "link": "https://www.espn.com/video/clip/_/id/50803879/how-monken-sanders-gaining-trust-other",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-17T00:29Z",
+      "autor": "",
+      "times": [
+        "CLE"
+      ],
+      "atletas": [
+        {
+          "id": "4432762",
+          "nome": "Shedeur Sanders",
+          "abrev": "CLE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "fec704e8d55c",
+      "titulo": "Vikings WR Justin Jefferson hosts fashion show for local children's hospital",
+      "descricao": "Justin Jefferson returned to host the fashion show at the children's hospital for the second consecutive year.",
+      "link": "https://www.espn.com/nfl/story/_/id/50802795/justin-jefferson-fairview-masonic-childrens-hospital-fashion-show",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-16T23:52Z",
+      "autor": "Kalan Hooks",
+      "times": [
+        "MIN",
+        "CLE"
+      ],
+      "atletas": [
+        {
+          "id": "5150249",
+          "nome": "Justin Jefferson",
+          "abrev": "CLE",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "fc540c088438",
+      "titulo": "Why Colts' win over Eagles meant so much to Anthony Richardson",
+      "descricao": "Stephen Holder reports on new details about Anthony Richardson's recovery from an injury to his right eye.",
+      "link": "https://www.espn.com/video/clip/_/id/50803487/why-colts-win-eagles-meant-much-anthony-richardson",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-16T23:47Z",
+      "autor": "",
+      "times": [
+        "IND",
+        "PHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "15eee976f431",
+      "titulo": "Inside Garrett Wilson's constant change with the Jets",
+      "descricao": "Rich Cimini discusses Garrett Wilson's potential future with the Jets after a tumultuous start to his career.",
+      "link": "https://www.espn.com/video/clip/_/id/50803477/inside-garrett-wilson-constant-change-jets",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-16T23:38Z",
+      "autor": "",
+      "times": [
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "4569618",
+          "nome": "Garrett Wilson",
+          "abrev": "NYJ",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "72d18b9b98e7",
+      "titulo": "Jaguars' Parker Washington to return after 3-game absence",
+      "descricao": "Jaguars receiver Parker Washington will make his return from a shoulder injury on Sunday vs. the Texans as Jacksonville looks to potentially win the AFC South.",
+      "link": "https://www.espn.com/nfl/story/_/id/50803053/jaguars-parker-washington-return-3-game-absence",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-16T23:10Z",
+      "autor": "Michael Dirocco",
+      "times": [
+        "JAX",
+        "HOU"
+      ],
+      "atletas": [
+        {
+          "id": "4432620",
+          "nome": "Parker Washington",
+          "abrev": "JAX",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "5be6fb73a3a2",
+      "titulo": "Lions fan site concocts devious scheme to get rival QB Caleb Williams in Pro Bowl — at great cost to the Bears",
+      "descricao": "Detroit fans are putting their hatred of Chicago aside, hoping a Pro Bowl selection for Caleb Williams could create a costly problem for the Bears",
+      "link": "https://www.cbssports.com/nfl/news/caleb-williams-contract-bears-pro-bowl-lions-fan-site/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-16T22:50Z",
+      "autor": "Jordan Dajani",
+      "times": [
+        "CHI",
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "af54477606f4",
+      "titulo": "When will Jaycee Horn return to action?",
+      "descricao": "Mike Kaye reports on Jaycee Horn's return to Panthers practice following a quad injury in Week 3.",
+      "link": "https://www.espn.com/video/clip/_/id/50802492/when-jaycee-horn-return-action",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-16T22:03Z",
+      "autor": "",
+      "times": [
+        "CAR"
+      ],
+      "atletas": [
+        {
+          "id": "4362847",
+          "nome": "Jaycee Horn",
+          "abrev": "CAR",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "5dd6628d40be",
+      "titulo": "Will Blake Cashman be offered a new contract?",
+      "descricao": "Kevin Seifert reports on the upcoming contract situation with LB Blake Cashman.",
+      "link": "https://www.espn.com/video/clip/_/id/50802439/will-blake-cashman-offered-new-contract",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-16T21:53Z",
+      "autor": "",
+      "times": [
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "3728281",
+          "nome": "Blake Cashman",
+          "abrev": "MIN",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c728bca41dce",
+      "titulo": "Drake Maye to join Patriots on Kansas City trip in latest step in QB's recovery",
+      "descricao": "Drake Maye has taken a step forward in his recovery from a fractured right fibula and will join the Patriots on their road trip to face the Chiefs on Monday.",
+      "link": "https://www.espn.com/nfl/story/_/id/50801803/drake-maye-join-patriots-upcoming-kansas-city-trip",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-16T21:44Z",
+      "autor": "Mike Reiss",
+      "times": [
+        "NE",
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "4431452",
+          "nome": "Drake Maye",
+          "abrev": "NE",
+          "posicao": "QB"
+        },
+        {
+          "id": "4240391",
+          "nome": "Tommy DeVito",
+          "abrev": "NE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ec3af09f6c18",
+      "titulo": "Cardinals exec Ryan Gold expected to be charged with felony related to gambling, per report",
+      "descricao": "Arizona's director of college scouting is scheduled to plead guilty on Jan. 19 following an NFL investigation into leaked draft picks and prohibited bets",
+      "link": "https://www.cbssports.com/nfl/news/suspended-cardinals-executive-ryan-gold-charged-with-felony-gambling/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-16T21:04Z",
+      "autor": "Jordan Dajani",
+      "times": [
+        "ARI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "3903c2984e3e",
+      "titulo": "Agent's Take: NFL players making good use of a contract year with rising performances",
+      "descricao": "These six players have given themselves a chance at earning good money this offseason",
+      "link": "https://www.cbssports.com/nfl/news/agents-take-nfl-players-contract-years-parker-washington-geno-smith/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-16T20:59Z",
+      "autor": "Joel Corry",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d62ca991ea8f",
+      "titulo": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
+      "descricao": "Kedon Slovis will start at quarterback for the Cardinals for the second game in a row on Sunday.",
+      "link": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-16T20:46Z",
+      "autor": "Josh Weinfuss",
+      "times": [
+        "ARI"
+      ],
+      "atletas": [
+        {
+          "id": "4428512",
+          "nome": "Kedon Slovis",
+          "abrev": "ARI",
+          "posicao": "QB"
+        },
+        {
+          "id": "4430841",
+          "nome": "Carson Beck",
+          "abrev": "ARI",
+          "posicao": "QB"
+        },
+        {
+          "id": "4870808",
+          "nome": "Jeremiyah Love",
+          "abrev": "ARI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "419b846ee312",
+      "titulo": "Todd Monken doesn't want Cleveland Browns players to be like Patrick Star",
+      "descricao": "The Cleveland Browns coach made a pointed \"SpongeBob SquarePants\" reference in a news conference Wednesday.",
+      "link": "https://www.espn.com/nfl/story/_/id/50801246/todd-monken-cleveland-browns-spongebob",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-16T20:32Z",
+      "autor": "Daniel Oyefusi",
+      "times": [
+        "CLE"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "590a75fa52fb",
+      "titulo": "Buccaneers say Irving excused for 'personal reasons' amid RB's cryptic IG posts",
+      "descricao": "Buccaneers running back Bucky Irving has been excused from team activities Wednesday \"for personal reasons,\" coach Todd Bowles said.",
+      "link": "https://www.espn.com/nfl/story/_/id/50800472/buccaneers-say-bucky-irving-excused-personal-reasons",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-16T20:23Z",
+      "autor": "",
+      "times": [
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "4596448",
+          "nome": "Bucky Irving",
+          "abrev": "TB",
+          "posicao": "RB"
+        },
+        {
+          "id": "3052587",
+          "nome": "Baker Mayfield",
+          "abrev": "TB",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "20200b20e106",
+      "titulo": "Matt LaFleur disagrees with Bills player's take that Packers defense quit Sunday",
+      "descricao": "Packers coach Matt LaFleur does not think his defensive players quit during Sunday's loss to the Bills, as one Buffalo player suggested.",
+      "link": "https://www.espn.com/nfl/story/_/id/50801421/lafleur-packers-defense-quit-vs-bills",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-16T19:59Z",
+      "autor": "Rob Demovsky",
+      "times": [
+        "GB",
+        "BUF"
+      ],
+      "atletas": [
+        {
+          "id": "4367203",
+          "nome": "Alec Anderson",
+          "abrev": "BUF",
+          "posicao": "OT"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4f70e0e37fdd",
+      "titulo": "Colts' Gardner placed on IR with fractured vertebra in neck, won't need surgery",
+      "descricao": "Colts cornerback Sauce Gardner will finish the season on injured reserve after fracturing a vertebra in his neck during the first half of their game at Philadelphia.",
+      "link": "https://www.espn.com/nfl/story/_/id/50801277/colts-sauce-gardner-neck-placed-ir-need-surgery",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-16T19:47Z",
+      "autor": "",
+      "times": [
+        "IND"
+      ],
+      "atletas": [
+        {
+          "id": "4427250",
+          "nome": "Sauce Gardner",
+          "abrev": "IND",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "bb5c735a55ea",
+      "titulo": "Todd Bowles, Baker Mayfield address Bucky Irving's absence",
+      "descricao": "Todd Bowles, Baker Mayfield address Bucky Irving's absence",
+      "link": "https://www.espn.com/video/clip/_/id/50801312/todd-bowles-baker-mayfield-address-bucky-irving-absence",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-16T19:42Z",
+      "autor": "",
+      "times": [
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "3052587",
+          "nome": "Baker Mayfield",
+          "abrev": "TB",
+          "posicao": "QB"
+        },
+        {
+          "id": "4596448",
+          "nome": "Bucky Irving",
+          "abrev": "TB",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c884b8b65461",
+      "titulo": "'Freaky Friday' NFL-edition: Steelers are king of dumpster-fire losses, Ravens could further prove it",
+      "descricao": "You won't believe the Steelers' record in these types of games ... unless you're a Steelers fan",
+      "link": "https://www.cbssports.com/nfl/news/steelers-ravens-pittsburgh-nfls-king-dumpster-fire-losses-baltimore-could-further-prove-it/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-16T18:59Z",
+      "autor": "Douglas Clawson",
+      "times": [
+        "BAL",
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "88e65f871423",
+      "titulo": "Cardinals exec suspended for violating gambling policy to be charged",
+      "descricao": "In a filing Wednesday, federal prosecutors indicated that they intend to charge former Cardinals executive Ryan Gold with a felony.",
+      "link": "https://www.espn.com/nfl/story/_/id/50800048/cardinals-executive-ryan-gold-nfl-gambling-charged",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-16T18:22Z",
+      "autor": "Tisha Thompson",
+      "times": [
+        "ARI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f9cca852deed",
+      "titulo": "Cowboys' Jones on if coach's deal a factor when mulling change: 'Not at all'",
+      "descricao": "When asked by 105.3 The Fan in Dallas if a coach having years remaining on a contract would factor into his decision, Jerry Jones said, \"Not at all.",
+      "link": "https://www.espn.com/nfl/story/_/id/50799818/cowboys-jerry-jones-eying-final-four-games-progress",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-16T17:38Z",
+      "autor": "Todd Archer",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "d9be322c681b",
+      "titulo": "NFL Week 15 latest intel, buzz questions, news, fantasy tips: What we're hearing",
+      "descricao": "Will the Eagles really move on from Nick Sirianni? Which coordinators could get head coach interest? And could the Commanders jump the Giants?",
+      "link": "https://www.espn.com/nfl/story/_/id/50789628/week-15-buzz-fantasy-predictions-graziano-fowler-2026",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-16T17:36Z",
+      "autor": "Jeremy Fowler and Dan Graziano",
+      "times": [
+        "PHI",
+        "WSH",
+        "NYG",
+        "DET",
+        "SF",
+        "LAR",
+        "CIN",
+        "JAX",
+        "DEN",
+        "PIT",
+        "BAL",
+        "SEA",
+        "KC",
+        "TB",
+        "CAR",
+        "DAL",
+        "LAC",
+        "LV",
+        "IND",
+        "CLE",
+        "MIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "bc9a2b4550cb",
+      "titulo": "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
+      "descricao": "Odds, spreads, totals and FPI predictions for every NFL game in Week 15.",
+      "link": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-16T17:12Z",
+      "autor": "",
+      "times": [
+        "ARI",
+        "ATL",
+        "CAR",
+        "CHI",
+        "CIN",
+        "DAL",
+        "BAL",
+        "CLE",
+        "DEN",
+        "DET",
+        "GB",
+        "HOU",
+        "IND",
+        "JAX",
+        "KC",
+        "LV",
+        "LAC",
+        "LAR",
+        "MIA",
+        "MIN",
+        "NE",
+        "NO",
+        "NYG",
+        "NYJ",
+        "PHI",
+        "PIT",
+        "SF",
+        "SEA",
+        "TB",
+        "TEN",
+        "WSH",
+        "BUF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3a3d4ea2f940",
+      "titulo": "Why Stephen A. sees Rams as a bigger disappointment than the Cowboys",
+      "descricao": "Why Stephen A. sees Rams as a bigger disappointment than the Cowboys",
+      "link": "https://www.espn.com/video/clip/_/id/50799946/why-stephen-sees-rams-bigger-disappointment-cowboys",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-16T16:41Z",
+      "autor": "",
+      "times": [
+        "LAR",
+        "DAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "13512926f5d5",
+      "titulo": "2027 NFL mock draft: Yates predicts all 32 first-round picks, QB landing spots",
+      "descricao": "With the College Football Playoff on deck, Field Yates is projecting which NFL draft prospects could go in Round 1 -- including four QBs in the top 10.",
+      "link": "https://www.espn.com/nfl/draft2027/story/_/id/50792623/2027-nfl-mock-draft-yates-32-first-round-predictions",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-16T16:14Z",
+      "autor": "Field Yates",
+      "times": [
+        "ARI",
+        "ATL",
+        "BAL",
+        "BUF",
+        "CAR",
+        "CIN",
+        "CLE",
+        "DAL",
+        "DEN",
+        "DET",
+        "HOU",
+        "KC",
+        "LV",
+        "LAC",
+        "MIA",
+        "MIN",
+        "NE",
+        "NO",
+        "NYG",
+        "NYJ",
+        "PHI",
+        "PIT",
+        "SF",
+        "SEA",
+        "TB",
+        "TEN",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "c0a4b3142ac5",
+      "titulo": "Bucky Irving 'closing a chapter' in post; sources say RB not expected at facility",
+      "descricao": "Buccaneers running back Bucky Irving wrote that he is \"closing a chapter\" on social media, as sources told ESPN that he is not expected at the team facility as he deals with an ankle injury.",
+      "link": "https://www.espn.com/nfl/story/_/id/50798430/bucky-irving-closing-chapter-post-sources-say-rb-not-expected-facility",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-16T16:04Z",
+      "autor": "",
+      "times": [
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "4596448",
+          "nome": "Bucky Irving",
+          "abrev": "TB",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8fae45fca724",
+      "titulo": "How active NFL players continue to redefine all-time sack list",
+      "descricao": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+      "link": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-16T15:54Z",
+      "autor": "Sarah Barshop",
+      "times": [
+        "LAR",
+        "PIT",
+        "DAL",
+        "NO",
+        "BAL",
+        "ARI",
+        "ATL",
+        "BUF",
+        "CAR",
+        "CHI",
+        "CIN",
+        "CLE",
+        "DEN",
+        "DET",
+        "GB",
+        "HOU",
+        "IND",
+        "JAX",
+        "KC",
+        "LV",
+        "LAC",
+        "MIA",
+        "MIN",
+        "NE",
+        "NYG",
+        "NYJ",
+        "PHI",
+        "SF",
+        "SEA",
+        "TB",
+        "TEN",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "3122132",
+          "nome": "Myles Garrett",
+          "abrev": "LAR",
+          "posicao": "DE"
+        },
+        {
+          "id": "16716",
+          "nome": "Aaron Donald",
+          "abrev": "LAR",
+          "posicao": "DT"
+        },
+        {
+          "id": "13976",
+          "nome": "Von Miller",
+          "abrev": "NYG",
+          "posicao": "LB"
+        },
+        {
+          "id": "13971",
+          "nome": "Cameron Jordan",
+          "abrev": "NO",
+          "posicao": "DE"
+        },
+        {
+          "id": "11284",
+          "nome": "Calais Campbell",
+          "abrev": "BAL",
+          "posicao": "DE"
+        },
+        {
+          "id": "2976560",
+          "nome": "Danielle Hunter",
+          "abrev": "HOU",
+          "posicao": "DE"
+        },
+        {
+          "id": "16710",
+          "nome": "Khalil Mack",
+          "abrev": "LAC",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6e7af91e9771",
+      "titulo": "Why Stephen A. says Bears-Bills game is more important for Chicago",
+      "descricao": "Why Stephen A. says Bears-Bills game is more important for Chicago",
+      "link": "https://www.espn.com/video/clip/_/id/50799593/why-stephen-says-bears-bills-game-more-important-chicago",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-16T15:43Z",
+      "autor": "",
+      "times": [
+        "CHI",
+        "BUF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "00493ff64b8c",
+      "titulo": "Should the Browns look to build around Shedeur Sanders?",
+      "descricao": "Should the Browns look to build around Shedeur Sanders?",
+      "link": "https://www.espn.com/video/clip/_/id/50798710/should-browns-look-build-shedeur-sanders",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-16T14:48Z",
+      "autor": "",
+      "times": [
+        "CLE"
+      ],
+      "atletas": [
+        {
+          "id": "4432762",
+          "nome": "Shedeur Sanders",
+          "abrev": "CLE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "87fb7df1826a",
+      "titulo": "Ty Okada's injury status",
+      "descricao": "Brady Henderson discusses how the Seahawks will adapt without Ty Okada against the Eagles.",
+      "link": "https://www.espn.com/video/clip/_/id/50795181/ty-okada-injury-status",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-16T14:11Z",
+      "autor": "",
+      "times": [
+        "SEA",
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "4247808",
+          "nome": "Ty Okada",
+          "abrev": "SEA",
+          "posicao": "S"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "bda75c72be0c",
+      "titulo": "Rams need to fix mental errors if they hope to make playoff run",
+      "descricao": "Los Angeles knows it has to fix it -- and fast -- down the stretch before a playoff spot slips out of reach.",
+      "link": "https://www.espn.com/nfl/story/_/id/50790048/los-angeles-rams-fix-mental-errors-playoff-run",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-16T14:08Z",
+      "autor": "Sarah Barshop",
+      "times": [
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "12483",
+          "nome": "Matthew Stafford",
+          "abrev": "LAR",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "baee9b11627d",
+      "titulo": "Garafolo: Situation around Irving is 'fluid' after cryptic posts about future",
+      "descricao": "Garafolo: Situation around Irving is 'fluid' after cryptic posts about future",
+      "link": "https://www.espn.com/video/clip/_/id/50798676/situation-irving-fluid-cryptic-posts-future",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-16T13:50Z",
+      "autor": "",
+      "times": [
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "4596448",
+          "nome": "Bucky Irving",
+          "abrev": "TB",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8edf95b6c7fd",
+      "titulo": "Vikings optimistic that Myles Price, NFL's top return man, will play against the Lions",
+      "descricao": "In a season when the Vikings haven't made many big plays on offense, they have the best special teams playmaker in the NFL in Myles Price.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-optimistic-that-myles-price-nfls-top-return-man-will-play-against-the-lions",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-16T11:50Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "DET",
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "4430656",
+          "nome": "Myles Price",
+          "abrev": "MIN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e36259e00cd8",
+      "titulo": "Why was Caleb Williams upset over his wild TD to Burden?",
+      "descricao": "Courtney Cronin explains why Bears QB Caleb Williams wasn't happy about his highlight-reel touchdown pass in Week 14.",
+      "link": "https://www.espn.com/video/clip/_/id/50795745/why-was-caleb-williams-upset-wild-td-burden",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-16T04:56Z",
+      "autor": "",
+      "times": [
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    }
+  ]
+}

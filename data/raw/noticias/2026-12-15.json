@@ -1,0 +1,419 @@
+{
+  "dia": "2026-12-15",
+  "itens": [
+    {
+      "id": "141fe5d35af6",
+      "titulo": "Saints QB Tyler Shough says shoulder responding well, mum on return",
+      "descricao": "Saints QB Tyler Shough said his shoulder has been responding well to treatment but it's too early to say if he can avoid getting season-ending surgery.",
+      "link": "https://www.espn.com/nfl/story/_/id/50793791/saints-shough-says-shoulder-responding-well-mum-return",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-16T01:23Z",
+      "autor": "Katherine Terrell",
+      "times": [
+        "NO"
+      ],
+      "atletas": [
+        {
+          "id": "4360689",
+          "nome": "Tyler Shough",
+          "abrev": "NO",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "fe481d0d1f49",
+      "titulo": "Texans claim former Patriots DL Christian Barmore off waivers",
+      "descricao": "Defensive lineman Christian Barmore, who was released by the Patriots on Monday, has been claimed off waivers by the Texans.",
+      "link": "https://www.espn.com/nfl/story/_/id/50792168/texans-claim-former-patriots-dl-christian-barmore-waivers",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-16T00:51Z",
+      "autor": "",
+      "times": [
+        "NE",
+        "HOU"
+      ],
+      "atletas": [
+        {
+          "id": "4372030",
+          "nome": "Christian Barmore",
+          "abrev": "HOU",
+          "posicao": "DT"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "67e85ce99521",
+      "titulo": "Steelers' Mike McCarthy backs DK Metcalf after sideline spat with Mason Rudolph",
+      "descricao": "Steelers coach Mike McCarthy downplayed DK Metcalf's confrontations with Mason Rudolph and Travis Hunter, saying the receiver was competing.",
+      "link": "https://www.espn.com/nfl/story/_/id/50792891/steelers-mike-mccarthy-backs-dk-metcalf-spat-mason-rudolph",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-16T00:24Z",
+      "autor": "Brooke Pryor",
+      "times": [
+        "PIT",
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4047650",
+          "nome": "DK Metcalf",
+          "abrev": "PIT",
+          "posicao": "WR"
+        },
+        {
+          "id": "4685415",
+          "nome": "Travis Hunter",
+          "abrev": "JAX",
+          "posicao": "WR"
+        },
+        {
+          "id": "3116407",
+          "nome": "Mason Rudolph",
+          "abrev": "PIT",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4c2d0c7dd469",
+      "titulo": "Eagles place pass rushers Jonathan Greenard, Jalyx Hunt on IR",
+      "descricao": "The Eagles placed edge rushers Jonathan Greenard and Jalyx Hunt on injured reserve, ending their 2026 seasons.",
+      "link": "https://www.espn.com/nfl/story/_/id/50792551/eagles-put-jonathan-greenard-season-ending-ir",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-15T23:15Z",
+      "autor": "Tim McManus",
+      "times": [
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "3916409",
+          "nome": "Jonathan Greenard",
+          "abrev": "PHI",
+          "posicao": "LB"
+        },
+        {
+          "id": "4571162",
+          "nome": "Jalyx Hunt",
+          "abrev": "PHI",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6046d3a27465",
+      "titulo": "How Creed is taking over the Cincinnati Bengals' locker room",
+      "descricao": "Before and after Cincinnati's big Week 14 win over Kansas City, hit songs from the band who rose to prominence in the mid 2000s served as the Bengals' soundtrack.",
+      "link": "https://www.espn.com/nfl/story/_/id/50792345/cincinnati-bengals-creed-locker-room-anthem",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-15T22:57Z",
+      "autor": "Ben Baby",
+      "times": [
+        "CIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "07c23eaccfde",
+      "titulo": "Super Bowl LXI odds: All 32 teams' odds to win the championship",
+      "descricao": "Every NFL team's win total, as well as odds to win the division, the conference and Super Bowl LXI.",
+      "link": "https://www.espn.com/espn/betting/story/_/id/47809892/2026-super-bowl-lxi-odds-nfl-sports-betting-season-win-totals-playoffs",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-15T21:51Z",
+      "autor": "Doug Greenberg",
+      "times": [
+        "LAR",
+        "SF",
+        "BUF",
+        "CHI",
+        "JAX",
+        "KC",
+        "CIN",
+        "GB",
+        "MIN",
+        "DET"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "494550b115eb",
+      "titulo": "NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions",
+      "descricao": "The 49ers are the only team that has clinched a playoff spot so far. Here's how seven more can get into the postseason in Week 15.",
+      "link": "https://www.espn.com/nfl/story/_/id/50790629/nfl-playoff-picture-2026-clinching-scenarios-week-15",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-15T21:17Z",
+      "autor": "ESPN staff",
+      "times": [
+        "BUF",
+        "DEN",
+        "JAX",
+        "CAR",
+        "CHI",
+        "DET",
+        "MIN",
+        "SF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "12e57c8dfc07",
+      "titulo": "Jets release DB Jarvis Brownlee, a healthy scratch last 4 games",
+      "descricao": "Jarvis Brownlee Jr., who began the season as a starting nickel but was a healthy scratch in the last four games, was released by the Jets.",
+      "link": "https://www.espn.com/nfl/story/_/id/50791389/source-jets-release-ex-starting-db-jarvis-brownlee",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-15T21:16Z",
+      "autor": "Rich Cimini",
+      "times": [
+        "NYJ"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9c3c90b8c0a1",
+      "titulo": "Vanderbilt, Auburn to meet Sept. 4 in first college game at Titans' new stadium",
+      "descricao": "Vanderbilt and Auburn will square off next season on Sept. 4 in the first college football game to take place at the new home of the Tennessee Titans.",
+      "link": "https://www.espn.com/college-football/story/_/id/50791917/vanderbilt-auburn-meet-sept-4-titans-new-stadium",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-15T21:08Z",
+      "autor": "",
+      "times": [
+        "BUF",
+        "BUF",
+        "TEN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3145357b26c5",
+      "titulo": "Deion shreds Shedeur critics' predraft racial stereotypes after seeing son win",
+      "descricao": "Deion Sanders said on \"The Pivot Podcast\" that he was \"brought to tears\" watching his son Shedeur Sanders' latest winning performance with the Browns.",
+      "link": "https://www.espn.com/nfl/story/_/id/50790930/deion-sanders-brought-tears-watching-shedeur-sanders-win",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-15T19:33Z",
+      "autor": "Daniel Oyefusi",
+      "times": [
+        "CLE"
+      ],
+      "atletas": [
+        {
+          "id": "4432762",
+          "nome": "Shedeur Sanders",
+          "abrev": "CLE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "fe5f7830ecd4",
+      "titulo": "Sirianni rejects notion losing better for Eagles: 'We're fighting for our lives'",
+      "descricao": "Nick Sirianni gave a passionate response during a radio interview when asked about the sentiment that losing at this point would be better for the Eagles.",
+      "link": "https://www.espn.com/nfl/story/_/id/50790146/nick-sirianni-rejects-notion-losing-eagles-best-interest",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-15T17:11Z",
+      "autor": "Tim McManus",
+      "times": [
+        "PHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "c1ecff3aed8f",
+      "titulo": "NFL Power Rankings: Stacking 32 teams for Week 15, plus most shocking stats",
+      "descricao": "How does every NFL team stack up heading into Week 15? We made our 1-32 list and picked the most surprising statistical rankings for each squad.",
+      "link": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-15T16:43Z",
+      "autor": "NFL Nation",
+      "times": [
+        "KC",
+        "LAC",
+        "LV",
+        "DEN",
+        "NE",
+        "NYJ",
+        "MIA",
+        "BUF",
+        "BAL",
+        "PIT",
+        "CLE",
+        "CIN",
+        "HOU",
+        "IND",
+        "TEN",
+        "JAX",
+        "SEA",
+        "SF",
+        "LAR",
+        "ARI",
+        "PHI",
+        "WSH",
+        "NYG",
+        "DAL",
+        "DET",
+        "CHI",
+        "GB",
+        "MIN",
+        "TB",
+        "ATL",
+        "CAR",
+        "NO"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a71cedf7351b",
+      "titulo": "Seven things Solak thinks for NFL Week 15: Takes on Packers, Aaron Glenn, Chiefs",
+      "descricao": "Let's kick off Week 15 with takes on the Packers' postseason chances, two coaches and a GM on the hot seat, and Chuba Hubbard's breakout.",
+      "link": "https://www.espn.com/nfl/story/_/id/50783365/week-15-seven-things-solak-thinks-packers-jets-chiefs",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-15T15:49Z",
+      "autor": "Ben Solak",
+      "times": [
+        "SF",
+        "HOU",
+        "BAL",
+        "NYJ",
+        "CAR",
+        "GB",
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "4241416",
+          "nome": "Chuba Hubbard",
+          "abrev": "CAR",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7670c42925d2",
+      "titulo": "Steve Smith Sr.: JSN could be the Jerry Rice of our time",
+      "descricao": "Steve Smith Sr.: JSN could be the Jerry Rice of our time",
+      "link": "https://www.espn.com/video/clip/_/id/50789441/jsn-jerry-rice-our",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-15T15:09Z",
+      "autor": "",
+      "times": [
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "4430878",
+          "nome": "Jaxon Smith-Njigba",
+          "abrev": "SEA",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "260355f8e554",
+      "titulo": "2027 NFL draft order projections for Round 1, chances for top pick after Week 14",
+      "descricao": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 ahead of Week 15.",
+      "link": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-15T12:00Z",
+      "autor": "ESPN staff",
+      "times": [
+        "ARI",
+        "ATL",
+        "BAL",
+        "BUF",
+        "CAR",
+        "CIN",
+        "CLE",
+        "DAL",
+        "DEN",
+        "DET",
+        "HOU",
+        "KC",
+        "LV",
+        "LAC",
+        "MIA",
+        "MIN",
+        "NE",
+        "NO",
+        "NYG",
+        "NYJ",
+        "PHI",
+        "PIT",
+        "SF",
+        "SEA",
+        "TB",
+        "TEN",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "5ae6b84b79a2",
+      "titulo": "Who's catching 'em all? A look at the Pokémon craze that's taking over the NFL",
+      "descricao": "A dozen NFL players share how they've turned a hobby into a passion and, in some cases, a money-making obsession.",
+      "link": "https://www.espn.com/nfl/story/_/id/50781944/nfl-pokemon-trading-cards-collections-charizard-pikachu",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-15T11:33Z",
+      "autor": "Mike Kaye and Ryan McFadden",
+      "times": [
+        "CAR",
+        "ATL",
+        "ARI",
+        "LAR",
+        "CIN",
+        "LV",
+        "PIT",
+        "PHI",
+        "NE"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    }
+  ]
+}

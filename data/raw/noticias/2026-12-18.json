@@ -1,0 +1,2209 @@
+{
+  "dia": "2026-12-18",
+  "itens": [
+    {
+      "id": "b66a6231d878",
+      "titulo": "Jaguars rule out Trevor Lawrence, task Quinn Ewers with division-clinching shot",
+      "descricao": "Jaguars quarterback Trevor Lawrence will not play against the Texans as he remains in the concussion protocol, coach Liam Coen told reporters.",
+      "link": "https://www.espn.com/nfl/story/_/id/50818733/jaguars-rule-qb-trevor-lawrence-vs-texans",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T16:30Z",
+      "autor": "Michael Dirocco",
+      "times": [
+        "JAX",
+        "HOU"
+      ],
+      "atletas": [
+        {
+          "id": "4360310",
+          "nome": "Trevor Lawrence",
+          "abrev": "JAX",
+          "posicao": "QB"
+        },
+        {
+          "id": "4889929",
+          "nome": "Quinn Ewers",
+          "abrev": "JAX",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4e62006d87f9",
+      "titulo": "Could Harrison Wallace III be a fantasy 'hidden gem'?",
+      "descricao": "Could Harrison Wallace III be a fantasy 'hidden gem'?",
+      "link": "https://www.espn.com/video/clip/_/id/50818705/could-harrison-wallace-iii-fantasy-hidden-gem",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T16:23Z",
+      "autor": "",
+      "times": [
+        "ARI"
+      ],
+      "atletas": [
+        {
+          "id": "4699354",
+          "nome": "Harrison Wallace III",
+          "abrev": "ARI",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "542ca759faf4",
+      "titulo": "Mississippi State CB Kelley Jones to enter NFL draft",
+      "descricao": "Mississippi State CB Kelley Jones, a third-team All-America selection this season, is entering the NFL draft. He projects as a first-round pick by ESPN.",
+      "link": "https://www.espn.com/college-football/story/_/id/50818765/mississippi-state-cb-kelley-jones-enter-nfl-draft",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T16:12Z",
+      "autor": "Alex Scarborough",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a9a439c5deea",
+      "titulo": "Quinn Ewers to start for Jags after Trevor Lawrence is ruled out",
+      "descricao": "Quinn Ewers to start for Jags after Trevor Lawrence is ruled out",
+      "link": "https://www.espn.com/video/clip/_/id/50818758/quinn-ewers-start-jags-trevor-lawrence-ruled-out",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T16:05Z",
+      "autor": "",
+      "times": [
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4889929",
+          "nome": "Quinn Ewers",
+          "abrev": "JAX",
+          "posicao": "QB"
+        },
+        {
+          "id": "4360310",
+          "nome": "Trevor Lawrence",
+          "abrev": "JAX",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ee4cc2cd1fac",
+      "titulo": "Fantasy football flex and superflex rankings for Week 15",
+      "descricao": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/50790074/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T15:57Z",
+      "autor": "Eric Karabell",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "bb7955b7fea6",
+      "titulo": "Is Saquon Barkley a fantasy starter vs. the Seahawks?",
+      "descricao": "Is Saquon Barkley a fantasy starter vs. the Seahawks?",
+      "link": "https://www.espn.com/video/clip/_/id/50818673/is-saquon-barkley-fantasy-starter-vs-seahawks",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T15:57Z",
+      "autor": "",
+      "times": [
+        "SEA",
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "3929630",
+          "nome": "Saquon Barkley",
+          "abrev": "PHI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ec0faa454342",
+      "titulo": "Fantasy football matchup ranks: Temper expectations for Gibbs; Upgrade Richardson",
+      "descricao": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/50792718/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T15:55Z",
+      "autor": "Tristan H. Cockcroft",
+      "times": [
+        "SEA",
+        "BUF",
+        "DAL",
+        "WSH",
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "4426385",
+          "nome": "Zach Charbonnet",
+          "abrev": "SEA",
+          "posicao": "RB"
+        },
+        {
+          "id": "3915416",
+          "nome": "DJ Moore",
+          "abrev": "BUF",
+          "posicao": "WR"
+        },
+        {
+          "id": "2577417",
+          "nome": "Dak Prescott",
+          "abrev": "DAL",
+          "posicao": "QB"
+        },
+        {
+          "id": "4575131",
+          "nome": "Jacory Croskey-Merritt",
+          "abrev": "WSH",
+          "posicao": "RB"
+        },
+        {
+          "id": "4241478",
+          "nome": "DeVonta Smith",
+          "abrev": "PHI",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6a784c530022",
+      "titulo": "Eddy Piñeiro is the weak link in the 49ers' chain",
+      "descricao": "The 49ers feel like a team of destiny.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eddy-pineiro-is-the-weak-link-in-the-49ers-chain",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T15:50Z",
+      "autor": "Mike Florio",
+      "times": [
+        "SF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1ee840f4864d",
+      "titulo": "Trevor Lawrence ruled out for Week 15, Quinn Ewers to start vs. Texans",
+      "descricao": "After playing Monday night, Lawrence has not cleared concussion protocol in time to play against Houston.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-ruled-out-for-week-15-quinn-ewers-to-start-vs-texans",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T15:48Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "HOU",
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4360310",
+          "nome": "Trevor Lawrence",
+          "abrev": "JAX",
+          "posicao": "QB"
+        },
+        {
+          "id": "4889929",
+          "nome": "Quinn Ewers",
+          "abrev": "JAX",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "11e859031819",
+      "titulo": "Brandon Aiyuk likely won't make Commanders debut this week",
+      "descricao": "Commanders GM Adam Peters said he doesn't think wide receiver Brandon Aiyuk will make his season debut this week.",
+      "link": "https://www.espn.com/nfl/story/_/id/50818514/brandon-aiyuk-likely-make-commanders-debut-week",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T15:47Z",
+      "autor": "John Keim",
+      "times": [
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "fe806b9dd3fc",
+      "titulo": "Fantasy football rankings for Week 15: Running back",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785259/nfl-fantasy-football-rankings-2026-rb-running-back",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T15:44Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "14a5b5de9d29",
+      "titulo": "Fantasy football rankings for Week 15: Wide receiver",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785565/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T15:43Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ea2b5c297c3c",
+      "titulo": "Fantasy football rankings for Week 15: Quarterback",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785050/nfl-fantasy-football-rankings-2026-qb-quarterback",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T15:42Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "914dd95a5bd0",
+      "titulo": "Fantasy football rankings for Week 15: D/ST",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785986/nfl-fantasy-football-rankings-2026-dst-defense",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T15:42Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "5a764c62d9f6",
+      "titulo": "Fantasy football rankings for Week 15: Tight end",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785709/nfl-fantasy-football-rankings-2026-te-tight-end",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T15:42Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "382373a330e1",
+      "titulo": "Parlay special: Epic Saturday on Skydance networks includes UNC-Kentucky, Texas Tech-Miami and Bears-Bills",
+      "descricao": "CBS and TNT have an incredible lineup of big-time games Saturday, and I have a six-leg parlay to make it even more interesting",
+      "link": "https://www.cbssports.com/betting/news/parlay-special-epic-saturday-on-skydance-networks-includes-unc-kentucky-texas-tech-miami-and-bears-bills/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-18T15:40Z",
+      "autor": "Matt Severance",
+      "times": [
+        "BUF",
+        "CHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3289a5876ad3",
+      "titulo": "Fantasy football rankings for Week 15: IDP",
+      "descricao": "Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50786140/nfl-fantasy-football-rankings-2026-idp",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T15:40Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2883ffb02770",
+      "titulo": "Fantasy football rankings for Week 15: Kicker",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50786086/nfl-fantasy-football-rankings-2026-k-kicker",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T15:40Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c64bbf88c0c0",
+      "titulo": "Week 15 NFL odds, picks, predictions: Computer model backs Broncos and Colts",
+      "descricao": "SportsLine's advanced model has simulated every game on the Week 15 NFL schedule 10,000 times and locked in its NFL best bets today",
+      "link": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-lines-best-bets-week-15-2026/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-18T15:25Z",
+      "autor": "Ross Kelly",
+      "times": [
+        "DEN",
+        "IND"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d92bf84e5b50",
+      "titulo": "Niners lose Mike Evans to new Achilles injury, Deebo Samuel to shoulder issue",
+      "descricao": "Niners receivers Mike Evans (Achilles) and Deebo Samuel left with injuries in Thursday night's win over the Chargers as the team closes in on the NFC's No. 1 seed.",
+      "link": "https://www.espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T15:17Z",
+      "autor": "Nick Wagoner",
+      "times": [
+        "SF",
+        "LAC"
+      ],
+      "atletas": [
+        {
+          "id": "16737",
+          "nome": "Mike Evans",
+          "abrev": "SF",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c0ae8c7f3c94",
+      "titulo": "Are the 49ers the prohibitive favorites in the NFC?",
+      "descricao": "Are the 49ers the prohibitive favorites in the NFC?",
+      "link": "https://www.espn.com/video/clip/_/id/50818409/are-49ers-prohibitive-favorites-nfc",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T15:16Z",
+      "autor": "",
+      "times": [
+        "SF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a5368bb08fce",
+      "titulo": "49ers dealing with more injury concerns at wide receiver",
+      "descricao": "Nick Wagoner reports on the injuries to Mike Evans and Deebo Samuel and the potential return of rookie De'Zhaun Stribling.",
+      "link": "https://www.espn.com/video/clip/_/id/50818536/49ers-dealing-more-injury-concerns-wide-receiver",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T15:16Z",
+      "autor": "",
+      "times": [
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "16737",
+          "nome": "Mike Evans",
+          "abrev": "SF",
+          "posicao": "WR"
+        },
+        {
+          "id": "4710714",
+          "nome": "De'Zhaun Stribling",
+          "abrev": "SF",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "8e66d5a8a555",
+      "titulo": "Could Bill Belichick and the Bucs be a match?",
+      "descricao": "Seven years ago in March, the Buccaneers laid the foundation for an immediate Super Bowl run by signing long-time Patriots quarterback Tom Brady.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/could-bill-belichick-and-the-bucs-be-a-match",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T15:05Z",
+      "autor": "Mike Florio",
+      "times": [
+        "NE",
+        "TB"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "2f1e101f173c",
+      "titulo": "Playoff hero Jerome Harrison inducted into Fantasy Football Hall of Fame",
+      "descricao": "Harrison's historic 286-yard rushing game came at an opportune time in fantasy: the playoffs.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/50801797/fantasy-football-hall-fame-jerome-harrison",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T14:58Z",
+      "autor": "ESPN",
+      "times": [
+        "CLE"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c55f49235c08",
+      "titulo": "Brandon Aiyuk's Commanders debut remains on hold as Adam Peters addresses WR's status",
+      "descricao": "Commanders GM Adam Peters says the team has no timetable for Aiyuk's return as the former All-Pro continues working toward his first NFL appearance since 2024",
+      "link": "https://www.cbssports.com/nfl/news/brandon-aiyuks-commanders-debut-gm-adam-peters/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-18T14:50Z",
+      "autor": "Zachary Pereles",
+      "times": [
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "60806c5db462",
+      "titulo": "Dan Orlovsky calls for Malik Nabers to step up vs. Denzel Ward",
+      "descricao": "Dan Orlovsky calls for Malik Nabers to step up vs. Denzel Ward",
+      "link": "https://www.espn.com/video/clip/_/id/50818284/dan-orlovsky-calls-malik-nabers-step-vs-denzel-ward",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T14:48Z",
+      "autor": "",
+      "times": [
+        "CLE",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4595348",
+          "nome": "Malik Nabers",
+          "abrev": "NYG",
+          "posicao": "WR"
+        },
+        {
+          "id": "3915535",
+          "nome": "Denzel Ward",
+          "abrev": "CLE",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "446762db10d8",
+      "titulo": "Kyle Shanahan: Blocked field goal wasn't a miss by Eddy Pineiro, Chargers were offside",
+      "descricao": "San Francisco's Eddy Pineiro has been one of the worst kickers in the NFL this season, but coach Kyle Shanahan defended him after Thursday night's win over the Chargers.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-blocked-field-goal-wasnt-a-miss-by-eddy-pineiro-chargers-were-offside",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T14:42Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "LAC",
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "4034949",
+          "nome": "Eddy Pineiro",
+          "abrev": "SF",
+          "posicao": "PK"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "61f21e23590c",
+      "titulo": "Brandon Aiyuk is not expected to play against the Falcons",
+      "descricao": "It looks like wide receiver Brandon Aiyuk will not be in the Commanders lineup against the Falcons on Sunday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brandon-aiyuk-is-not-expected-to-play-against-the-falcons",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T14:31Z",
+      "autor": "Josh Alper",
+      "times": [
+        "ATL",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "ed8065d11b90",
+      "titulo": "Magicians at work: Josh Allen, Caleb Williams meet in showcase of NFL's most elusive star QBs",
+      "descricao": "Allen and Williams are as threatening with their legs as their arms, and Saturday's winner will take a step toward his first Super Bowl",
+      "link": "https://www.cbssports.com/nfl/news/josh-allen-caleb-williams-bears-bills-showcase-of-nfls-most-elusive-star-qbs/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-18T14:30Z",
+      "autor": "Carter Bahns",
+      "times": [
+        "BUF",
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "3918298",
+          "nome": "Josh Allen",
+          "abrev": "BUF",
+          "posicao": "QB"
+        },
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "31c70a88581b",
+      "titulo": "NFL Week 15 bold predictions: Patrick Mahomes makes unwanted history, Giants silence Shedeur Sanders",
+      "descricao": "Patrick Mahomes could make unwanted history, Shedeur Sanders faces a reality check and two rookies could deliver stunning performances in Week 15",
+      "link": "https://www.cbssports.com/nfl/news/nfl-week-15-bold-predictions-patrick-mahomes-shedeur-sanders/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-18T14:29Z",
+      "autor": "Garrett Podell",
+      "times": [
+        "NYG",
+        "KC",
+        "CLE"
+      ],
+      "atletas": [
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        },
+        {
+          "id": "4432762",
+          "nome": "Shedeur Sanders",
+          "abrev": "CLE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "81db86b78daa",
+      "titulo": "Week 15 ATS picks, best bets: Caleb Williams bests Josh Allen, Commanders keep rolling in NFC East",
+      "descricao": "Jordan Dajani gives his picks for this week's slate, including who takes Bengals at Panthers",
+      "link": "https://www.cbssports.com/nfl/news/nfl-week-15-picks-odds-best-bets-caleb-williams-josh-allen-commanders/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-18T13:51Z",
+      "autor": "Jordan Dajani",
+      "times": [
+        "CAR",
+        "CIN",
+        "WSH",
+        "CHI",
+        "BUF"
+      ],
+      "atletas": [
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        },
+        {
+          "id": "3918298",
+          "nome": "Josh Allen",
+          "abrev": "BUF",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "97e4a658839a",
+      "titulo": "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win",
+      "descricao": "Fantasy managers counting on 49ers players should start rooting for the Bears to keep winning.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T13:50Z",
+      "autor": "ESPN Fantasy",
+      "times": [
+        "SF",
+        "LAC",
+        "CHI",
+        "CIN",
+        "CLE",
+        "TEN",
+        "NYJ",
+        "DEN",
+        "PHI",
+        "HOU",
+        "WSH",
+        "NO",
+        "TB",
+        "LV",
+        "LAR",
+        "SEA",
+        "NYG",
+        "GB",
+        "BUF"
+      ],
+      "atletas": [
+        {
+          "id": "4362238",
+          "nome": "Chase Brown",
+          "abrev": "CIN",
+          "posicao": "RB"
+        },
+        {
+          "id": "4601080",
+          "nome": "Raheim Sanders",
+          "abrev": "CLE",
+          "posicao": "RB"
+        },
+        {
+          "id": "5081397",
+          "nome": "Dylan Sampson",
+          "abrev": "CLE",
+          "posicao": "RB"
+        },
+        {
+          "id": "3916148",
+          "nome": "Tony Pollard",
+          "abrev": "TEN",
+          "posicao": "RB"
+        },
+        {
+          "id": "4686728",
+          "nome": "Gunnar Helm",
+          "abrev": "TEN",
+          "posicao": "TE"
+        },
+        {
+          "id": "4608686",
+          "nome": "Kyle Monangai",
+          "abrev": "CHI",
+          "posicao": "RB"
+        },
+        {
+          "id": "4685278",
+          "nome": "Luther Burden III",
+          "abrev": "CHI",
+          "posicao": "WR"
+        },
+        {
+          "id": "4427366",
+          "nome": "Breece Hall",
+          "abrev": "NYJ",
+          "posicao": "RB"
+        },
+        {
+          "id": "4702555",
+          "nome": "Jonah Coleman",
+          "abrev": "DEN",
+          "posicao": "RB"
+        },
+        {
+          "id": "4568490",
+          "nome": "RJ Harvey",
+          "abrev": "DEN",
+          "posicao": "RB"
+        },
+        {
+          "id": "4600981",
+          "nome": "Pat Bryant",
+          "abrev": "DEN",
+          "posicao": "WR"
+        },
+        {
+          "id": "3929630",
+          "nome": "Saquon Barkley",
+          "abrev": "PHI",
+          "posicao": "RB"
+        },
+        {
+          "id": "4429013",
+          "nome": "Tank Bigsby",
+          "abrev": "PHI",
+          "posicao": "RB"
+        },
+        {
+          "id": "4429059",
+          "nome": "Woody Marks",
+          "abrev": "HOU",
+          "posicao": "RB"
+        },
+        {
+          "id": "4575131",
+          "nome": "Jacory Croskey-Merritt",
+          "abrev": "WSH",
+          "posicao": "RB"
+        },
+        {
+          "id": "3929645",
+          "nome": "Juwan Johnson",
+          "abrev": "NO",
+          "posicao": "TE"
+        },
+        {
+          "id": "5220680",
+          "nome": "Ted Hurst III",
+          "abrev": "TB",
+          "posicao": "WR"
+        },
+        {
+          "id": "4567750",
+          "nome": "Emeka Egbuka",
+          "abrev": "TB",
+          "posicao": "WR"
+        },
+        {
+          "id": "4243331",
+          "nome": "Cade Otton",
+          "abrev": "TB",
+          "posicao": "TE"
+        },
+        {
+          "id": "4685382",
+          "nome": "Omarion Hampton",
+          "abrev": "LAC",
+          "posicao": "RB"
+        },
+        {
+          "id": "4612826",
+          "nome": "Ladd McConkey",
+          "abrev": "LAC",
+          "posicao": "WR"
+        },
+        {
+          "id": "4429025",
+          "nome": "Quentin Johnston",
+          "abrev": "LAC",
+          "posicao": "WR"
+        },
+        {
+          "id": "4428718",
+          "nome": "Tre Tucker",
+          "abrev": "LV",
+          "posicao": "WR"
+        },
+        {
+          "id": "4429096",
+          "nome": "Blake Corum",
+          "abrev": "LAR",
+          "posicao": "RB"
+        },
+        {
+          "id": "4430737",
+          "nome": "Kyren Williams",
+          "abrev": "LAR",
+          "posicao": "RB"
+        },
+        {
+          "id": "4426385",
+          "nome": "Zach Charbonnet",
+          "abrev": "SEA",
+          "posicao": "RB"
+        },
+        {
+          "id": "4696981",
+          "nome": "Cam Skattebo",
+          "abrev": "NYG",
+          "posicao": "RB"
+        },
+        {
+          "id": "4047365",
+          "nome": "Josh Jacobs",
+          "abrev": "GB",
+          "posicao": "RB"
+        },
+        {
+          "id": "4373678",
+          "nome": "Khalil Shakir",
+          "abrev": "BUF",
+          "posicao": "WR"
+        },
+        {
+          "id": "4430871",
+          "nome": "Sean Tucker",
+          "abrev": "TB",
+          "posicao": "RB"
+        },
+        {
+          "id": "4596448",
+          "nome": "Bucky Irving",
+          "abrev": "TB",
+          "posicao": "RB"
+        },
+        {
+          "id": "4568024",
+          "nome": "Josh Williams",
+          "abrev": "TB",
+          "posicao": "RB"
+        },
+        {
+          "id": "4685702",
+          "nome": "Quinshon Judkins",
+          "abrev": "CLE",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7ae7e027c4e2",
+      "titulo": "Brock Purdy: Experience from 2023 helps me stay focused amid MVP talk",
+      "descricao": "49ers quarterback Brock Purdy helped his MVP case against the Chargers on Thursday night by throwing for 327 yards and three touchdowns in a 31-21 win and he addressed playing amid that chatter after the game.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdy-experience-from-2023-helps-me-stay-focused-amid-mvp-talk",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T13:48Z",
+      "autor": "Josh Alper",
+      "times": [
+        "LAC",
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "4361741",
+          "nome": "Brock Purdy",
+          "abrev": "SF",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "28ad1b2719f8",
+      "titulo": "College Football Playoff first-round picks; Thomas Castellanos cleared to play; Mike Evans injured",
+      "descricao": "Plus uncertainty around Kawhi Leonard and Bucky Irving",
+      "link": "https://www.cbssports.com/college-football/news/college-football-playoff-picks-cfp-thomas-castellanos-texas-tech-49ers-chargers-tnf-mike-evans-injury/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-18T13:46Z",
+      "autor": "Carter Bahns",
+      "times": [
+        "SF",
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "16737",
+          "nome": "Mike Evans",
+          "abrev": "SF",
+          "posicao": "WR"
+        },
+        {
+          "id": "4596448",
+          "nome": "Bucky Irving",
+          "abrev": "TB",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7d2e65c9080a",
+      "titulo": "Is Browns vs. Giants the biggest game at MetLife Stadium in a decade?",
+      "descricao": "Sunday's Week 15 game is at least playoff-like for New York, so let's look back at the biggest games at MetLife Stadium.",
+      "link": "https://www.espn.com/nfl/story/_/id/50799467/giants-browns-week-15-biggest-game-metlife-decade",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T13:40Z",
+      "autor": "Jordan Raanan",
+      "times": [
+        "NYG",
+        "CLE"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "875dc6396708",
+      "titulo": "Need fantasy football lineup advice? Join our live Q&A, noon ET",
+      "descricao": "ESPN fantasy football expert Eric Moody is here to answer your pressing questions live from noon to 1 p.m. ET.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/50808812/fantasy-football-start-sit-lineup-advice-week-15",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T13:39Z",
+      "autor": "Eric Moody",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "5f85558de487",
+      "titulo": "What to know for Week 15: Ride with Prescott and Bryant, Harvey impresses",
+      "descricao": "Adam Rank catches you up on the vital information and insight to make your toughest lineup decisions.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/50799342/fantasy-football-lineup-sit-start-nfl-week-15",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T13:32Z",
+      "autor": "Adam Rank",
+      "times": [
+        "DAL",
+        "GB",
+        "CHI",
+        "TEN",
+        "SEA",
+        "TB",
+        "KC",
+        "LAR",
+        "DEN",
+        "CAR"
+      ],
+      "atletas": [
+        {
+          "id": "2577417",
+          "nome": "Dak Prescott",
+          "abrev": "DAL",
+          "posicao": "QB"
+        },
+        {
+          "id": "4036378",
+          "nome": "Jordan Love",
+          "abrev": "GB",
+          "posicao": "QB"
+        },
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        },
+        {
+          "id": "4688380",
+          "nome": "Cam Ward",
+          "abrev": "TEN",
+          "posicao": "QB"
+        },
+        {
+          "id": "3912547",
+          "nome": "Sam Darnold",
+          "abrev": "SEA",
+          "posicao": "QB"
+        },
+        {
+          "id": "3052587",
+          "nome": "Baker Mayfield",
+          "abrev": "TB",
+          "posicao": "QB"
+        },
+        {
+          "id": "4567048",
+          "nome": "Kenneth Walker III",
+          "abrev": "KC",
+          "posicao": "RB"
+        },
+        {
+          "id": "4429096",
+          "nome": "Blake Corum",
+          "abrev": "LAR",
+          "posicao": "RB"
+        },
+        {
+          "id": "4568490",
+          "nome": "RJ Harvey",
+          "abrev": "DEN",
+          "posicao": "RB"
+        },
+        {
+          "id": "4600981",
+          "nome": "Pat Bryant",
+          "abrev": "DEN",
+          "posicao": "WR"
+        },
+        {
+          "id": "4426354",
+          "nome": "George Pickens",
+          "abrev": "DAL",
+          "posicao": "WR"
+        },
+        {
+          "id": "4710855",
+          "nome": "Konata Mumpfield",
+          "abrev": "LAR",
+          "posicao": "WR"
+        },
+        {
+          "id": "4372780",
+          "nome": "Tommy Tremble",
+          "abrev": "CAR",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "bc9a2b4550cb",
+      "titulo": "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
+      "descricao": "Odds, spreads, totals and FPI predictions for every NFL game in Week 15.",
+      "link": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T13:16Z",
+      "autor": "",
+      "times": [
+        "ARI",
+        "ATL",
+        "CAR",
+        "CHI",
+        "CIN",
+        "DAL",
+        "BAL",
+        "CLE",
+        "DEN",
+        "DET",
+        "GB",
+        "HOU",
+        "IND",
+        "JAX",
+        "KC",
+        "LV",
+        "LAR",
+        "MIA",
+        "MIN",
+        "NE",
+        "NO",
+        "NYG",
+        "NYJ",
+        "PHI",
+        "PIT",
+        "SEA",
+        "TB",
+        "TEN",
+        "WSH",
+        "BUF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "217f61c275d8",
+      "titulo": "Earthmovers and shakers: Jeffery Simmons and heavyweights leading a pass rush revolution",
+      "descricao": "Elite defensive tackles are the new championship blueprint the Bears and the rest of the league are following",
+      "link": "https://www.cbssports.com/nfl/news/defensive-tackles-bears-jeffery-simmons-leading-pass-rush-revolution/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-18T13:16Z",
+      "autor": "Douglas Clawson",
+      "times": [
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4035369",
+          "nome": "Jeffery Simmons",
+          "abrev": "CHI",
+          "posicao": "DT"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "114446d2afc3",
+      "titulo": "Should Dak Prescott consider his future with the Cowboys? What potential trades, landing spots look like",
+      "descricao": "Would Prescott consider following in Stafford's footsteps at 33-years-old?",
+      "link": "https://www.cbssports.com/nfl/news/should-dak-prescott-consider-future-with-cowboys-potential-trades-landing-spots/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-18T13:11Z",
+      "autor": "Garrett Podell",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "2577417",
+          "nome": "Dak Prescott",
+          "abrev": "DAL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "483c0c9ee251",
+      "titulo": "NFL Week 15 expert picks, best bets, odds: Bears or Bills in Buffalo? Can Vikings get revenge vs. Lions?",
+      "descricao": "CBSSports.com and SportsLine break down every single NFL game in Week 15 table",
+      "link": "https://www.cbssports.com/nfl/news/nfl-week-15-expert-picks-odds-best-bets-teasers-survivor-picks/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-18T12:51Z",
+      "autor": "Zachary Pereles",
+      "times": [
+        "BUF",
+        "CHI",
+        "DET",
+        "MIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7f16384d9c10",
+      "titulo": "NFL odds, picks, predictions: Bears, Rams part of Week 15 parlays for favorites, underdogs",
+      "descricao": "SportsLine football expert Mike Tierney breaks down his top parlays for Week 14 NFL games",
+      "link": "https://www.cbssports.com/nfl/news/nfl-odds-picks-predictions-bears-rams-part-of-week-15-parlays-for-favorites-underdogs/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-18T12:45Z",
+      "autor": "Chinmay Vaidya",
+      "times": [
+        "CHI",
+        "LAR"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1ed9e53af233",
+      "titulo": "NFL Week 15 best bets: Lots of points in Bills-Bears, Joe Burrow goes off as Bengals grab back-to-back wins",
+      "descricao": "Plus, picks for every game this week",
+      "link": "https://www.cbssports.com/nfl/news/nfl-week-15-best-bets-bills-bears-joe-burrow-bengals/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-18T12:40Z",
+      "autor": "Zachary Pereles",
+      "times": [
+        "BUF",
+        "CHI",
+        "CIN"
+      ],
+      "atletas": [
+        {
+          "id": "3915511",
+          "nome": "Joe Burrow",
+          "abrev": "CIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "941ba2128819",
+      "titulo": "Aaron Donald: Comeback hasn't been what I expected, just want to finish strong",
+      "descricao": "When Aaron Donald decided to come out of retirement this summer, there were a lot of predictions that his return and the addition of Myles Garrett would make the Rams the team to beat this season.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/aaron-donald-comeback-hasnt-been-what-i-expected-just-want-to-finish-strong",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T12:06Z",
+      "autor": "Josh Alper",
+      "times": [
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "16716",
+          "nome": "Aaron Donald",
+          "abrev": "LAR",
+          "posicao": "DT"
+        },
+        {
+          "id": "3122132",
+          "nome": "Myles Garrett",
+          "abrev": "LAR",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "9a42d23730b3",
+      "titulo": "Steelers' DK Metcalf explains root of MNF sideline frustration: 'I hate losing'",
+      "descricao": "Steelers wide receiver DK Metcalf on Thursday explained the root of his frustrations Monday night and downplayed the tense moment.",
+      "link": "https://www.espn.com/nfl/story/_/id/50811905/steelers-dk-metcalf-explains-root-mnf-sideline-frustration",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T12:01Z",
+      "autor": "Brooke Pryor",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4047650",
+          "nome": "DK Metcalf",
+          "abrev": "PIT",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "644d31462b5e",
+      "titulo": "Lions' Jahmyr Gibbs says ankle feels '90-95%,' trending toward return",
+      "descricao": "Lions star Jahmyr Gibbs is trending toward playing Sunday night against the Vikings after missing last week's win over the Titans due to a low ankle sprain.",
+      "link": "https://www.espn.com/nfl/story/_/id/50812796/lions-rb-jahmyr-gibbs-trending-return-vs-vikings",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T12:01Z",
+      "autor": "Eric Woodyard",
+      "times": [
+        "DET",
+        "MIN",
+        "TEN"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "544b5fc5509f",
+      "titulo": "Seahawks' Zach Charbonnet set to face Eagles as knee issue not deemed serious",
+      "descricao": "The Seahawks expect Zach Charbonnet to play against the Eagles on Saturday at Lincoln Financial Field despite listing the running back as questionable.",
+      "link": "https://www.espn.com/nfl/story/_/id/50812976/seahawks-zach-charbonnet-knee-set-face-eagles",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T12:00Z",
+      "autor": "Brady Henderson",
+      "times": [
+        "SEA",
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "4426385",
+          "nome": "Zach Charbonnet",
+          "abrev": "SEA",
+          "posicao": "RB"
+        },
+        {
+          "id": "16802",
+          "nome": "DeMarcus Lawrence",
+          "abrev": "SEA",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1cdb56428409",
+      "titulo": "Brandon Aiyuk, on comeback trail, misses 1st practice since joining Commanders",
+      "descricao": "Brandon Aiyuk didn't practice Thursday, the first time the WR has sat out since joining the Commanders three weeks ago.",
+      "link": "https://www.espn.com/nfl/story/_/id/50811924/brandon-aiyuk-misses-1st-practice-joining-commanders",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T12:00Z",
+      "autor": "John Keim",
+      "times": [
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d11cbb64fb9a",
+      "titulo": "NFL Week 15 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+      "descricao": "Get ready for Lions-Vikings, Browns-Giants, Bears-Bills, Cowboys-Rams and more. We have picks, predictions and more for 15 games this weekend.",
+      "link": "https://www.espn.com/nfl/story/_/id/50803269/week-15-picks-predictions-schedule-fantasy-odds-2026",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T11:57Z",
+      "autor": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
+      "times": [
+        "NYG",
+        "DET",
+        "TB",
+        "ATL",
+        "PIT",
+        "NYJ",
+        "BUF",
+        "CIN",
+        "CLE",
+        "MIA",
+        "IND",
+        "LV",
+        "NE",
+        "ARI",
+        "NO",
+        "CAR",
+        "JAX",
+        "TEN",
+        "DEN",
+        "SF",
+        "SEA",
+        "LAR",
+        "MIN",
+        "DAL",
+        "KC",
+        "CHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "881507a6f4a8",
+      "titulo": "Dak Prescott: I'll check other scores, but we have to focus on winning",
+      "descricao": "The Cowboys have done plenty of damage to their playoff hopes over their first 13 games and any remaining hope of advancing to the postseason could be snuffed out on Sunday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dak-prescott-ill-check-other-scores-but-we-have-to-focus-on-winning",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T11:44Z",
+      "autor": "Josh Alper",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "2577417",
+          "nome": "Dak Prescott",
+          "abrev": "DAL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "60542e0baf9f",
+      "titulo": "2027 NFL offseason: 10 players who could be surprise cuts, trade candidates",
+      "descricao": "Is DK Metcalf's time in Pittsburgh running out? Could the 49ers face salary cap decisions on Nick Bosa? Has Courtland Sutton become dispensable in Denver?",
+      "link": "https://www.espn.com/nfl/story/_/id/50809766/2027-offseason-surprise-cuts-trades-cap-move-graziano",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T11:29Z",
+      "autor": "Dan Graziano",
+      "times": [
+        "BAL",
+        "CHI",
+        "DAL",
+        "DEN",
+        "GB",
+        "IND",
+        "KC",
+        "PIT",
+        "SF",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "4047650",
+          "nome": "DK Metcalf",
+          "abrev": "PIT",
+          "posicao": "WR"
+        },
+        {
+          "id": "4040605",
+          "nome": "Nick Bosa",
+          "abrev": "SF",
+          "posicao": "DE"
+        },
+        {
+          "id": "3128429",
+          "nome": "Courtland Sutton",
+          "abrev": "DEN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "fd4c9948d62f",
+      "titulo": "Pancakes, a broken helmet and the art of being a physical WR",
+      "descricao": "Amon-Ra St. Brown and Cooper Kupp are elite pass catchers, and they're among a WR group that emphasizes physicality.",
+      "link": "https://www.espn.com/nfl/story/_/id/50792452/amon-ra-st-brown-blocking-wide-receivers-cooper-kupp",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T11:00Z",
+      "autor": "Marc Raimondi",
+      "times": [
+        "ATL",
+        "DET",
+        "SEA",
+        "JAX",
+        "CHI",
+        "CAR"
+      ],
+      "atletas": [
+        {
+          "id": "4426502",
+          "nome": "Drake London",
+          "abrev": "ATL",
+          "posicao": "WR"
+        },
+        {
+          "id": "2977187",
+          "nome": "Cooper Kupp",
+          "abrev": "SEA",
+          "posicao": "WR"
+        },
+        {
+          "id": "3916433",
+          "nome": "Jakobi Meyers",
+          "abrev": "JAX",
+          "posicao": "WR"
+        },
+        {
+          "id": "2973405",
+          "nome": "Kalif Raymond",
+          "abrev": "CHI",
+          "posicao": "WR"
+        },
+        {
+          "id": "4695883",
+          "nome": "Jalen Coker",
+          "abrev": "CAR",
+          "posicao": "WR"
+        },
+        {
+          "id": "4374302",
+          "nome": "Amon-Ra St. Brown",
+          "abrev": "DET",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "56f1b14271bd",
+      "titulo": "Inside Lions LB Bobby Wagner's pickup games with ex-NBAers Isaiah Thomas and Jamal Crawford",
+      "descricao": "Wagner's Seattle runs with former NBA stars Isaiah Thomas and Jamal Crawford helped keep him in shape for his opportunity in Detroit.",
+      "link": "https://www.espn.com/nfl/story/_/id/50811998/bobby-wagner-jamal-crawford-isaiah-thomas-pickup-basketball",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T11:00Z",
+      "autor": "Eric Woodyard",
+      "times": [
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "14979",
+          "nome": "Bobby Wagner",
+          "abrev": "DET",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "41f4a52e8e92",
+      "titulo": "If playoff push falters, Steelers need to test young QBs",
+      "descricao": "While Mason Rudolph might be the answer for now, Pittsburgh's future rests on the evaluation of its other rostered passers.",
+      "link": "https://www.espn.com/nfl/story/_/id/50813746/playoff-push-falters-pittsburgh-steelers-test-young-qbs",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T11:00Z",
+      "autor": "Brooke Pryor",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4714771",
+          "nome": "Drew Allar",
+          "abrev": "PIT",
+          "posicao": "QB"
+        },
+        {
+          "id": "4429955",
+          "nome": "Will Howard",
+          "abrev": "PIT",
+          "posicao": "QB"
+        },
+        {
+          "id": "3116407",
+          "nome": "Mason Rudolph",
+          "abrev": "PIT",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "40c3262cf04d",
+      "titulo": "Texans' run game has struggled to find its footing for a second straight season",
+      "descricao": "Houston traded for David Montgomery in the offseason to try to elevate its run, but the rushing attack has been worse.",
+      "link": "https://www.espn.com/nfl/story/_/id/50810492/texans-struggling-run-game-david-montgomery-woody-marks",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T11:00Z",
+      "autor": "DJ Bien-Aime",
+      "times": [
+        "HOU"
+      ],
+      "atletas": [
+        {
+          "id": "4035538",
+          "nome": "David Montgomery",
+          "abrev": "HOU",
+          "posicao": "RB"
+        },
+        {
+          "id": "4429059",
+          "nome": "Woody Marks",
+          "abrev": "HOU",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "04da32f916f9",
+      "titulo": "A look at Week 15's biggest games through the Next Gen lens",
+      "descricao": "Here's an advanced metrics look at Browns vs. Giants, Bears vs. Bills and Patriots vs. Chiefs.",
+      "link": "https://www.espn.com/nfl/story/_/id/50811996/next-gen-bears-bills-chiefs-patriots-browns-giants",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T11:00Z",
+      "autor": "Marc Raimondi",
+      "times": [
+        "KC",
+        "NE",
+        "CHI",
+        "BUF",
+        "NYG",
+        "CLE"
+      ],
+      "atletas": [
+        {
+          "id": "4432762",
+          "nome": "Shedeur Sanders",
+          "abrev": "CLE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "030c57dcb7f7",
+      "titulo": "Jaguars hope their rushing success continues with Bhayshul Tuten, J.K. Dobbins",
+      "descricao": "The Jaguars 1-2 punch at running back was on display vs. the Steelers. But can it continue vs. the Texans on Sunday -- and the rest of the way?",
+      "link": "https://www.espn.com/nfl/story/_/id/50802990/jaguars-run-game-success-rb-bhayshul-tuten-jk-dobbins",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T11:00Z",
+      "autor": "Michael DiRocco",
+      "times": [
+        "JAX",
+        "HOU",
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4882093",
+          "nome": "Bhayshul Tuten",
+          "abrev": "JAX",
+          "posicao": "RB"
+        },
+        {
+          "id": "4241985",
+          "nome": "J.K. Dobbins",
+          "abrev": "JAX",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "59bb13f1d069",
+      "titulo": "Deebo Samuel aggravated his shoulder injury late on Thursday night",
+      "descricao": "San Francisco 49ers wide receiver Deebo Samuel aggravated his shoulder injury in Thursday night's win over the Chargers.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deebo-samuel-aggravated-his-shoulder-injury-late-on-thursday-night",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T10:56Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "LAC",
+        "SF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "07688f5df1df",
+      "titulo": "Kyle Shanahan: I've never heard a stadium as loud for the road team as 49ers fans made SoFi",
+      "descricao": "The Chargers had to use silent counts all night on their home field because of the huge influx of 49ers fans in the stands.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-ive-never-heard-a-stadium-as-loud-for-the-road-team-as-49ers-fans-made-sofi",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T10:02Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "LAC",
+        "SF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c46f96a48b22",
+      "titulo": "Mike Evans could miss a couple weeks with another Achilles injury",
+      "descricao": "Evans had been dealing with tendinitis in his right Achilles, but hurt his left Achilles on Thursday night.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-could-miss-a-couple-weeks-with-another-achilles-injury",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T09:37Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "16737",
+          "nome": "Mike Evans",
+          "abrev": "SF",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "4405fba9793f",
+      "titulo": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 15",
+      "descricao": "The Bills, Jaguars, Broncos, Panthers, Bears, Lions and Vikings can all clinch playoff berths this week.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-15",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T09:00Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "BUF",
+        "CAR",
+        "CHI",
+        "DEN",
+        "DET",
+        "JAX",
+        "MIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d4b26e8c532b",
+      "titulo": "Week 15 TNF 49ers at Chargers: See the highlights, key plays",
+      "descricao": "Take a look back at the biggest plays from Thursday night's game between Los Angeles and San Francisco at SoFi Stadium.",
+      "link": "https://www.espn.com/nfl/story/_/id/50810635/nfl-thursday-night-football-49ers-chargers-purdy-herbert",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T05:44Z",
+      "autor": "Nick Wagoner and Alanis Thames",
+      "times": [
+        "LAC",
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "4361741",
+          "nome": "Brock Purdy",
+          "abrev": "SF",
+          "posicao": "QB"
+        },
+        {
+          "id": "4038941",
+          "nome": "Justin Herbert",
+          "abrev": "LAC",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0df51aacc07d",
+      "titulo": "Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start",
+      "descricao": "— Even two turnovers by MVP favorite Brock Purdy couldn't derail the NFC West champion",
+      "link": "http://www.espn.com/nfl/recap?gameId=401873124",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T05:40Z",
+      "autor": "",
+      "times": [
+        "LAC",
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "4361741",
+          "nome": "Brock Purdy",
+          "abrev": "SF",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d9ccac72d2d0",
+      "titulo": "MVP leader Brock Purdy, 49ers deliver jolt to Chargers",
+      "descricao": "San Francisco cruised to its seventh straight victory as the offense continued to roll vs. Chargers on Thursday.",
+      "link": "https://www.espn.com/nfl/story/_/id/50814226/49ers-chargers-brock-purdy-justin-herbert-tnf",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T05:30Z",
+      "autor": "Nick Wagoner and Alanis Thames",
+      "times": [
+        "SF",
+        "LAC"
+      ],
+      "atletas": [
+        {
+          "id": "4038941",
+          "nome": "Justin Herbert",
+          "abrev": "LAC",
+          "posicao": "QB"
+        },
+        {
+          "id": "4361741",
+          "nome": "Brock Purdy",
+          "abrev": "SF",
+          "posicao": "QB"
+        },
+        {
+          "id": "4693644",
+          "nome": "Ji'Ayir Brown",
+          "abrev": "SF",
+          "posicao": "S"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e569b1e8834c",
+      "titulo": "NFL Week 15 picks against the spread: Experts disagree on Bears-Bills, predict Chiefs rebound",
+      "descricao": "CBS Sports writers Jordan Dajani and Jared Dubin predict this weekend's top games",
+      "link": "https://www.cbssports.com/nfl/news/nfl-week-15-picks-experts-bears-bills-chiefs-2026/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-18T05:04Z",
+      "autor": "Jordan Dajani",
+      "times": [
+        "BUF",
+        "CHI",
+        "KC"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "687e0a5d3607",
+      "titulo": "Plenty of familiar faces returning to Lambeau Field as the Packers host the Dolphins",
+      "descricao": "— The stakes involved for the home team remove much of the sentiment from what amounts to a reunion weekend when the Miami Dolphins visit the Green Bay Packers.",
+      "link": "http://www.espn.com/nfl/preview?gameId=401873133",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T04:58Z",
+      "autor": "",
+      "times": [
+        "GB",
+        "MIA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ea1b83d038b0",
+      "titulo": "Mike Evans injury update: WR injures Achilles, 49ers to 'wait and see' on severity",
+      "descricao": "Evans dealt with Achilles tendinitis in his other leg earlier in the season",
+      "link": "https://www.cbssports.com/nfl/news/49ers-mike-evans-suffers-injury-update-achilles-chargers/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-18T04:53Z",
+      "autor": "Carter Bahns",
+      "times": [
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "16737",
+          "nome": "Mike Evans",
+          "abrev": "SF",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "eaeb3abb64de",
+      "titulo": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+      "descricao": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+      "link": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T04:32Z",
+      "autor": "ESPN",
+      "times": [
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4431452",
+          "nome": "Drake Maye",
+          "abrev": "NE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c5db9b508255",
+      "titulo": "Thursday Night Football: 49ers roll to 31-21 win over Chargers",
+      "descricao": "San Francisco is now 13-1 with the inside track to the NFC's No. 1 seed for the 2026 postseason.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-49ers-roll-to-31-21-win-over-chargers",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T04:31Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "LAC",
+        "SF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8e188b572f03",
+      "titulo": "49ers take down Chargers to improve to 13-1",
+      "descricao": "49ers take down Chargers to improve to 13-1",
+      "link": "https://www.espn.com/video/clip/_/id/50815370/49ers-take-chargers-improve-13-1",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T04:24Z",
+      "autor": "",
+      "times": [
+        "LAC",
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "4361741",
+          "nome": "Brock Purdy",
+          "abrev": "SF",
+          "posicao": "QB"
+        },
+        {
+          "id": "4038941",
+          "nome": "Justin Herbert",
+          "abrev": "LAC",
+          "posicao": "QB"
+        },
+        {
+          "id": "4696044",
+          "nome": "Kaelon Black",
+          "abrev": "SF",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8c301b6c87df",
+      "titulo": "DK Metcalf has nothing to say about his altercation with Travis Hunter",
+      "descricao": "Monday night's game between the Steelers and the Jaguars included the exchange of various pleasantries by Pittsburgh receiver DK Metcalf and Jacksonville cornerback Travis Hunter, both during and after the contest.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dk-metcalf-has-nothing-to-say-about-his-altercation-with-travis-hunter",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T04:14Z",
+      "autor": "Mike Florio",
+      "times": [
+        "JAX",
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4047650",
+          "nome": "DK Metcalf",
+          "abrev": "PIT",
+          "posicao": "WR"
+        },
+        {
+          "id": "4685415",
+          "nome": "Travis Hunter",
+          "abrev": "JAX",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a6942d14dd62",
+      "titulo": "Dak Prescott to check scoreboard as Cowboys need help to stay alive",
+      "descricao": "The Cowboys, at 5-8 and in third place in the NFC East, will need help from the Giants and Commanders if they want to win the division.",
+      "link": "https://www.espn.com/nfl/story/_/id/50812451/dak-prescott-check-scoreboard-cowboys-need-help",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T03:59Z",
+      "autor": "Todd Archer",
+      "times": [
+        "DAL",
+        "NYG",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "2577417",
+          "nome": "Dak Prescott",
+          "abrev": "DAL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d8983aec7c2c",
+      "titulo": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
+      "descricao": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
+      "link": "https://www.espn.com/nfl/story/_/id/50793237/nfl-week-15-uniforms",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T03:52Z",
+      "autor": "Anthony Gharib",
+      "times": [
+        "ARI",
+        "ATL",
+        "BAL",
+        "BUF",
+        "CAR",
+        "CHI",
+        "CIN",
+        "CLE",
+        "DAL",
+        "DEN",
+        "DET",
+        "GB",
+        "HOU",
+        "IND",
+        "JAX",
+        "KC",
+        "LV",
+        "LAC",
+        "LAR",
+        "MIA",
+        "MIN",
+        "NE",
+        "NO",
+        "NYG",
+        "NYJ",
+        "PHI",
+        "PIT",
+        "SF",
+        "SEA",
+        "TB",
+        "TEN",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "fd06535d28e3",
+      "titulo": "Mike Evans questionable to return with Achilles injury",
+      "descricao": "The 49ers are well on their way to their 13th victory of the season.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-questionable-to-return-with-achilles-injury",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T03:45Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "16737",
+          "nome": "Mike Evans",
+          "abrev": "SF",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "340607b8105c",
+      "titulo": "Texas judge issues TRO allowing Texas Tech QB Thomas Castellanos to play",
+      "descricao": "College football programs hate the chaos that comes from hand-picked judges who issue injunctions that subvert NCAA rules.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texas-judge-issues-tro-allowing-texas-tech-qb-thomas-castellanos-to-play",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T03:39Z",
+      "autor": "Mike Florio",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d13393977175",
+      "titulo": "Tee Higgins looks to continue stellar season",
+      "descricao": "Ben Baby reports on Tee Higgins having the best season of his career.",
+      "link": "https://www.espn.com/video/clip/_/id/50815009/tee-higgins-looks-continue-stellar-season",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T03:25Z",
+      "autor": "",
+      "times": [
+        "CIN"
+      ],
+      "atletas": [
+        {
+          "id": "4239993",
+          "nome": "Tee Higgins",
+          "abrev": "CIN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "974fa1b62f60",
+      "titulo": "Khalil Mack strip-sack ends 49ers red zone scoring streak",
+      "descricao": "San Francisco had scored on its first 49 red zone possessions this season, but a big play from Mack put an end to that streak.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/khalil-mack-strip-sack-ends-49ers-red-zone-scoring-streak",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T03:22Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "SF",
+        "LAC"
+      ],
+      "atletas": [
+        {
+          "id": "16710",
+          "nome": "Khalil Mack",
+          "abrev": "LAC",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "28b3b3dc5978",
+      "titulo": "C.J. Gardner-Johnson takes job as high-school defensive coordinator",
+      "descricao": "Free-agent safety C.J.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/c-j-gardner-johnson-takes-job-as-high-school-defensive-coordinator",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T03:18Z",
+      "autor": "Mike Florio",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "00278e3b0067",
+      "titulo": "Brock Purdy's third touchdown pass gives 49ers 28-7 lead over Chargers",
+      "descricao": "Purdy hit Mike Evans for a 42-yard gain before connecting with Kyle Juzczcyk for the score.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdys-third-touchdown-pass-gives-49ers-28-7-lead-over-chargers",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T03:08Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "LAC",
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "4361741",
+          "nome": "Brock Purdy",
+          "abrev": "SF",
+          "posicao": "QB"
+        },
+        {
+          "id": "16737",
+          "nome": "Mike Evans",
+          "abrev": "SF",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    }
+  ]
+}
