@@ -487,7 +487,6 @@ def montar_hub(semanas, atual, times, dados_times, confs, cards_noticias=()):
               for c in jogos if c["selos"] and c["jogo"]]
     epicos.sort(key=lambda e: -len(e["selos"]))
 
-    ultimo_resumo = next((x for x in semanas if x["resumo"]), None)
     slides = slides_de_noticias(cards_noticias, times) + montar_carrossel(semanas, dados_times)
 
     com_texto = sorted([c for c in foco["cards"] if c["texto"]],
@@ -545,7 +544,6 @@ def montar_hub(semanas, atual, times, dados_times, confs, cards_noticias=()):
         "ultimas": cards_noticias[:5],
         "destaque": decisivos[0] if decisivos else None, "proxima": proxima,
         "decisivos": decisivos, "formula": analise.FORMULA, "epicos": epicos[:6],
-        "resumo": ultimo_resumo["resumo"] if ultimo_resumo else None, "resumo_semana": ultimo_resumo,
         "jogos": jogos, "lideres": analise.lideres(jogos_foco),
         "anteriores": [x for x in semanas if x is not foco and x["finalizados"]],
         "times_lista": [{"abrev": ab, "nome": v["nome"]} for ab, v in resumo_times.items()],

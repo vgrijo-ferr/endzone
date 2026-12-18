@@ -464,16 +464,6 @@ a.time-tile:hover { border-color: var(--vermelho); border-left-color: var(--cor)
   .glossario { grid-template-columns: 1fr 1fr; align-items: start; }
 }
 
-/* Acordei e perdi: recolhido por padrão, com seta */
-.acordei { margin: 0 0 22px; }
-.ac-cab { display: flex; align-items: center; gap: 12px; list-style: none; cursor: pointer; padding: 14px 16px; border-radius: var(--raio); background: var(--card); border: 1px solid var(--linha); }
-.ac-cab::-webkit-details-marker { display: none; }
-.ac-txt { display: flex; flex-direction: column; min-width: 0; }
-.ac-txt b { font: 400 22px/1.1 var(--titulo); }
-.ac-txt small { color: var(--suave); font-size: 13px; }
-.ac-seta { margin-left: auto; font-size: 20px; color: var(--suave); transition: transform .2s; }
-.acordei[open] .ac-seta { transform: rotate(180deg); }
-.acordei[open] > .destaque { margin-top: 10px; }
 /* Vem aí: prioridades */
 .prox-jogo.do-time { border-color: var(--vermelho-2); box-shadow: 0 0 0 1px var(--vermelho-2) inset; }
 .prox-jogo .prio { font-style: normal; color: var(--suave); letter-spacing: 1px; }
