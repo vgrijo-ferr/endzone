@@ -116,6 +116,10 @@ h2.secao::before { content: ""; width: 6px; height: 24px; border-radius: 2px; ba
 .mt-bloco { display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border-radius: 10px; background: rgba(6,10,20,.45); border: 1px solid var(--linha); text-decoration: none; font-size: 14px; }
 .mt-bloco small { color: var(--suave); font-size: 11px; text-transform: uppercase; letter-spacing: 1px; font-weight: 700; }
 .mt-bloco span { color: var(--suave); font-size: 12px; }
+.mt-seta { margin-left: auto; align-self: flex-start; width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--linha); background: rgba(6,10,20,.45); color: var(--texto); font-size: 18px; line-height: 1; cursor: pointer; transition: transform .2s; }
+.mt-seta:hover { border-color: var(--vermelho-2); }
+.meu-time.recolhido .mt-seta { transform: rotate(-90deg); }
+.meu-time.recolhido .mt-grade, .meu-time.recolhido .mt-acoes { display: none; }
 .mt-acoes { display: flex; gap: 8px; flex-wrap: wrap; }
 
 /* ---------- carrossel ---------- */
