@@ -578,7 +578,11 @@ def escrever(caminho, html_txt):
 def main():
     env = Environment(loader=FileSystemLoader(SITE / "templates"),
                       autoescape=select_autoescape(["html"]))
-    env.globals.update(CATS=CATS, ROTULOS=ROTULOS, STATS_TIME=STATS_TIME,
+    # Versão do CSS no endereço: quando o estilo muda, o navegador baixa o novo em vez de usar o
+    # guardado (sem isso, HTML novo com CSS antigo quebra o layout por alguns minutos).
+    import hashlib
+    versao_css = hashlib.sha1((SITE / "static" / "estilo.css").read_bytes()).hexdigest()[:8]
+    env.globals.update(CATS=CATS, ROTULOS=ROTULOS, STATS_TIME=STATS_TIME, versao_css=versao_css,
                        atualizado=datetime.now(FUSO).strftime("%d/%m/%Y às %Hh%M"))
     if SAIDA.exists():
         shutil.rmtree(SAIDA)
