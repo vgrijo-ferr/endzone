@@ -29,11 +29,17 @@
       <svg class="marca-ico" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2l15 6v10c0 10-6.5 16.5-15 20C11.5 34.5 5 28 5 18V8z" fill="#013369"/><path d="M20 5l12 5v8c0 8.3-5.2 13.8-12 16.8C13.2 31.8 8 26.3 8 18v-8z" fill="#d50a0a"/><ellipse cx="20" cy="19" rx="8" ry="5" fill="#fff" transform="rotate(-30 20 19)"/><path d="M16.5 21l7-4M18 19.2l1 1.6M20 18l1 1.6" stroke="#d50a0a" stroke-width="1.3" stroke-linecap="round"/></svg>
       <span>END<b>ZONE</b></span>
     </a>
-    <nav class="abas" aria-label="Seções">
-      {% for id, rotulo, href in ABAS %}
-      <a href="{{ raiz }}{{ href }}" class="{{ 'ativa' if aba == id else '' }}" {% if aba == id %}aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true">{{ ICONES[id]|safe }}</svg>{{ rotulo }}</a>
-      {% endfor %}
-    </nav>
+    <div class="topo-dir">
+      <nav class="abas" aria-label="Seções">
+        {% for id, rotulo, href in ABAS %}
+        <a href="{{ raiz }}{{ href }}" class="{{ 'ativa' if aba == id else '' }}" {% if aba == id %}aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true">{{ ICONES[id]|safe }}</svg>{{ rotulo }}</a>
+        {% endfor %}
+      </nav>
+      <a class="atalho-irmao" href="https://jcastilho-droid.github.io/cestinha/times/index.html" target="_blank" rel="noopener" aria-label="Cestinha (abre em nova aba)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><circle cx="12" cy="12" r="6.5"/><path d="M5.5 12h13M12 5.5v13M7.4 7.4c1.6 1.6 1.6 7.6 0 9.2M16.6 7.4c-1.6 1.6-1.6 7.6 0 9.2"/></svg>
+        <span>Cestinha</span>
+      </a>
+    </div>
   </div>
   {% if faixa %}
   <nav class="faixa" aria-label="Placares da rodada">
