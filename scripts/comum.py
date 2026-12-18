@@ -50,7 +50,10 @@ def para_brasilia(iso_utc):
 
 
 def ler_processados():
-    return ler_json(PROCESSADOS, {"jogos": {}, "semanas": {}, "noticias": {}})
+    proc = ler_json(PROCESSADOS, {})
+    for chave in ("jogos", "semanas", "noticias"):
+        proc.setdefault(chave, {})
+    return proc
 
 
 def todos_os_jogos():

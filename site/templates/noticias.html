@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+{% import "macros.html" as m %}
+
+{% macro card(n, raiz) -%}
+<article class="noticia{{ ' ingles' if n.em_ingles }}" id="n-{{ n.id }}" data-times="{{ n.abrevs }}" data-tipo="{{ n.tipo }}" data-status="{{ n.status }}">
+  <div class="meta">
+    {{ m.selo(n.status) }}
+    <span class="not-tipo t-{{ n.tipo }}">{{ n.tipo_pt }}</span>
+    {% if n.em_ingles %}<span class="not-ingles" title="O Endzone ainda não escreveu esta notícia: título e resumo da fonte, em inglês">em inglês</span>{% endif %}
+    <time class="tag">{{ n.quando }}</time>
+  </div>
+  <h2 {% if n.em_ingles %}lang="en"{% endif %}>{{ n.titulo }}</h2>
+  {% if n.subtitulo %}<p class="sub">{{ n.subtitulo }}</p>{% endif %}
+  {% if n.corpo_html %}<div class="corpo">{{ n.corpo_html|safe }}</div>{% endif %}
+  {% if n.descricao %}<p class="not-desc" lang="en">{{ n.descricao }}</p>{% endif %}
+  {% if n.por_que_importa %}<p class="porque"><b>Por que importa:</b> {{ n.por_que_importa }}</p>{% endif %}
+  <div class="not-rodape">
+    <span class="not-times">{% for t in n.times %}<a href="{{ raiz }}time/{{ t.abrev|lower }}.html" title="{{ t.nome }}">{{ m.escudo(t, 'p') }}</a>{% endfor %}</span>
+    <span class="not-fontes">Fonte{{ 's' if n.links|length > 1 }}: {% for l in n.links %}<a href="{{ l.link }}" target="_blank" rel="noopener" title="{{ l.titulo }}">{{ l.fonte }} ↗</a>{{ ' · ' if not loop.last }}{% endfor %}</span>
+  </div>
+</article>
+{%- endmacro %}
+
+{% block conteudo %}
+<nav class="rodada">
+  <span class="rotulo">O que rola fora de campo</span>
+  <h1>Notícias</h1>
+  <span class="progresso">Lesões, transações e o que mais mexe com a liga. Notas marcadas "em inglês" ainda vão ganhar texto do Endzone.</span>
+</nav>
+
+{% if not noticias %}
+<p class="aviso">As notícias aparecem aqui depois da próxima coleta.</p>
+{% else %}
+<div class="not-filtros">
+  <label class="mt-sel"><span class="sr">Time</span>
+    <select id="f-time"><option value="">Todos os times</option><option value="__meu" hidden>★ Meu time</option>{% for t in times_lista %}<option value="{{ t.abrev }}">{{ t.nome }}</option>{% endfor %}</select></label>
+  <div class="filtros" role="group" aria-label="Tipo">
+    <button type="button" class="on" data-tipo="">Todas</button>
+    <button type="button" data-tipo="lesao">Lesões</button>
+    <button type="button" data-tipo="transacao">Transações</button>
+    <button type="button" data-tipo="noticia_geral">Geral</button>
+  </div>
+  <div class="filtros" role="group" aria-label="Status">
+    <button type="button" class="on" data-status="">Qualquer status</button>
+    <button type="button" data-status="CONFIRMADO">Confirmado</button>
+    <button type="button" data-status="REPORTADO">Reportado</button>
+    <button type="button" data-status="RUMOR">Rumor</button>
+  </div>
+</div>
+
+<div class="feed" id="feed">
+  {% for n in noticias %}{{ card(n, raiz) }}{% endfor %}
+</div>
+<p class="aviso" id="nada" hidden>Nenhuma notícia com esses filtros.</p>
+
+<script>
+(function () {
+  var sel = document.getElementById('f-time');
+  var filtro = { tipo: '', status: '' };
+  var meu = null;
+  try { meu = localStorage.getItem('endzone_time'); } catch (e) {}
+  var optMeu = sel.querySelector('option[value="__meu"]');
+  if (meu) { optMeu.hidden = false; optMeu.textContent = '★ Meu time (' + meu + ')'; }
+
+  function aplicar() {
+    var t = sel.value === '__meu' ? meu : sel.value, vis = 0;
+    document.querySelectorAll('#feed .noticia').forEach(function (el) {
+      var ok = (!t || (' ' + el.dataset.times + ' ').indexOf(' ' + t + ' ') >= 0) &&
+               (!filtro.tipo || el.dataset.tipo === filtro.tipo) &&
+               (!filtro.status || el.dataset.status === filtro.status);
+      el.hidden = !ok; if (ok) vis++;
+    });
+    document.getElementById('nada').hidden = vis > 0;
+  }
+  sel.addEventListener('change', aplicar);
+  ['tipo', 'status'].forEach(function (k) {
+    document.querySelectorAll('.filtros [data-' + k + ']').forEach(function (b) {
+      b.addEventListener('click', function () {
+        b.parentNode.querySelectorAll('button').forEach(function (x) { x.classList.remove('on'); });
+        b.classList.add('on'); filtro[k] = b.dataset[k]; aplicar();
+      });
+    });
+  });
+  var alvo = location.hash && document.querySelector(location.hash);
+  if (alvo) alvo.classList.add('alvo');
+})();
+</script>
+{% endif %}
+{% endblock %}

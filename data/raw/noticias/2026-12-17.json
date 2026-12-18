@@ -114,7 +114,7 @@
         }
       ],
       "tipo_provavel": "lesao",
-      "sinal_status": "RUMOR",
+      "sinal_status": "REPORTADO",
       "idioma": "en"
     },
     {
@@ -184,7 +184,7 @@
         }
       ],
       "tipo_provavel": "noticia_geral",
-      "sinal_status": "REPORTADO",
+      "sinal_status": "RUMOR",
       "idioma": "en"
     },
     {
@@ -259,23 +259,6 @@
       "idioma": "en"
     },
     {
-      "id": "f6ae2deac5b2",
-      "titulo": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for 49ers vs. Chargers, NFL Week 15 Thursday Night Football",
-      "descricao": "New Kalshi users can get a $55 bonus after making $25+ in trades and predictions on Week 15 Thursday Night Football",
-      "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-for-49ers-vs-chargers-nfl-week-15-thursday-night-football/",
-      "fonte": "CBS Sports",
-      "publicado_utc": "2026-12-18T00:14Z",
-      "autor": "James Holliman",
-      "times": [
-        "LAC",
-        "SF"
-      ],
-      "atletas": [],
-      "tipo_provavel": "transacao",
-      "sinal_status": "REPORTADO",
-      "idioma": "en"
-    },
-    {
       "id": "3a278fd06983",
       "titulo": "Aiyuk's health status remains uncertain",
       "descricao": "John Keim discusses Brandon Aiyuk's timeline for returning to the football field.",
@@ -305,7 +288,7 @@
       ],
       "atletas": [],
       "tipo_provavel": "noticia_geral",
-      "sinal_status": "REPORTADO",
+      "sinal_status": "RUMOR",
       "idioma": "en"
     },
     {
@@ -434,23 +417,6 @@
       "idioma": "en"
     },
     {
-      "id": "88a0d4595249",
-      "titulo": "Chargers vs. 49ers odds, prediction, betting preview, start time: Thursday Night Football picks, best bets",
-      "descricao": "Best bets and betting preview for Los Angeles Chargers vs. San Francisco 49ers on Thursday Night Football",
-      "link": "https://www.cbssports.com/betting/news/chargers-49ers-odds-prediction-betting-preview-start-time-thursday-night-football-picks-best-bets/",
-      "fonte": "CBS Sports",
-      "publicado_utc": "2026-12-17T23:08Z",
-      "autor": "Matt Fitzgerald",
-      "times": [
-        "LAC",
-        "SF"
-      ],
-      "atletas": [],
-      "tipo_provavel": "noticia_geral",
-      "sinal_status": "REPORTADO",
-      "idioma": "en"
-    },
-    {
       "id": "a038734e3927",
       "titulo": "Tommy DeVito limited to no throws in Thursday's practice",
       "descricao": "Mike Reiss reports on Tommy DeVito being limited in practice but still hopes to play against the Chiefs on MNF.",
@@ -470,66 +436,6 @@
           "posicao": "QB"
         }
       ],
-      "tipo_provavel": "noticia_geral",
-      "sinal_status": "REPORTADO",
-      "idioma": "en"
-    },
-    {
-      "id": "c7642ef1cc4d",
-      "titulo": "Week 15 NFL odds, lines, totals, spreads for every game, including Chargers-49ers, Bears-Bills, more",
-      "descricao": "Check out the latest Week 15 NFL odds, lines, and spreads for every matchup, including 49ers-Chargers and Bills-Bears.",
-      "link": "https://www.cbssports.com/betting/news/week-15-nfl-betting-lines-odds-totals-spreads/",
-      "fonte": "CBS Sports",
-      "publicado_utc": "2026-12-17T22:58Z",
-      "autor": "Dustin Baker",
-      "times": [
-        "BUF",
-        "CHI",
-        "LAC",
-        "SF"
-      ],
-      "atletas": [],
-      "tipo_provavel": "noticia_geral",
-      "sinal_status": "REPORTADO",
-      "idioma": "en"
-    },
-    {
-      "id": "2a9720d1d2b3",
-      "titulo": "Chargers vs. 49ers prediction: Can LA build off last week's strong showing as it faces NFC West champs?",
-      "descricao": "Justin Herbert looks to stay hot against the best team in the NFC.",
-      "link": "https://www.cbssports.com/nfl/news/chargers-49ers-prediction-justin-herbert-offense-best-performance-season/",
-      "fonte": "CBS Sports",
-      "publicado_utc": "2026-12-17T22:33Z",
-      "autor": "Jared Dubin",
-      "times": [
-        "LAC",
-        "SF"
-      ],
-      "atletas": [
-        {
-          "id": "4038941",
-          "nome": "Justin Herbert",
-          "abrev": "LAC",
-          "posicao": "QB"
-        }
-      ],
-      "tipo_provavel": "noticia_geral",
-      "sinal_status": "REPORTADO",
-      "idioma": "en"
-    },
-    {
-      "id": "885de1086a19",
-      "titulo": "49ers vs. Chargers odds, picks, prediction: NFL Week 15 best bets, player props for Thursday Night Football",
-      "descricao": "CBS Sports NFL expert Will Brinson shares his top picks and props for Thursday Night Football in NFL Week 15",
-      "link": "https://www.cbssports.com/betting/news/49ers-vs-chargers-odds-picks-prediction-nfl-week-15-best-bets-player-props-for-thursday-night-football/",
-      "fonte": "CBS Sports",
-      "publicado_utc": "2026-12-17T22:22Z",
-      "autor": "Will Brinson",
-      "times": [
-        "LAC",
-        "SF"
-      ],
-      "atletas": [],
       "tipo_provavel": "noticia_geral",
       "sinal_status": "REPORTADO",
       "idioma": "en"
@@ -641,7 +547,7 @@
       ],
       "atletas": [],
       "tipo_provavel": "lesao",
-      "sinal_status": "REPORTADO",
+      "sinal_status": "CONFIRMADO",
       "idioma": "en"
     },
     {
@@ -689,23 +595,6 @@
           "posicao": "RB"
         }
       ],
-      "tipo_provavel": "noticia_geral",
-      "sinal_status": "REPORTADO",
-      "idioma": "en"
-    },
-    {
-      "id": "b0891f19626d",
-      "titulo": "Today's top games to watch, best bets, odds: 49ers at Chargers NFL Week 15 TNF, Mavericks at 76ers and more",
-      "descricao": "Find best bets and props for the biggest games in sports on Thursday from the SportsLine Projection Model and top CBS Sports experts",
-      "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-49ers-at-chargers-nfl-week-15-tnf-mavericks-at-76ers-and-more/",
-      "fonte": "CBS Sports",
-      "publicado_utc": "2026-12-17T20:30Z",
-      "autor": "Gene Menez",
-      "times": [
-        "LAC",
-        "SF"
-      ],
-      "atletas": [],
       "tipo_provavel": "noticia_geral",
       "sinal_status": "REPORTADO",
       "idioma": "en"
@@ -797,23 +686,6 @@
       "publicado_utc": "2026-12-17T20:04Z",
       "autor": "Shanna McCarriston-Zukswert",
       "times": [],
-      "atletas": [],
-      "tipo_provavel": "noticia_geral",
-      "sinal_status": "RUMOR",
-      "idioma": "en"
-    },
-    {
-      "id": "f8c5862d22e5",
-      "titulo": "Pick Six: Full NFL Week 15 picks, plus playoff clinch scenarios and 49ers-Chargers predictions for TNF",
-      "descricao": "Here's everything you need to know about the NFL for Dec. 17",
-      "link": "https://www.cbssports.com/nfl/news/pick-six-full-nfl-week-15-picks-playoff-clinch-scenarios-49ers-chargers-predictions-tnf/",
-      "fonte": "CBS Sports",
-      "publicado_utc": "2026-12-17T18:38Z",
-      "autor": "John Breech",
-      "times": [
-        "LAC",
-        "SF"
-      ],
       "atletas": [],
       "tipo_provavel": "noticia_geral",
       "sinal_status": "REPORTADO",
@@ -926,7 +798,7 @@
       ],
       "atletas": [],
       "tipo_provavel": "noticia_geral",
-      "sinal_status": "REPORTADO",
+      "sinal_status": "RUMOR",
       "idioma": "en"
     },
     {
@@ -974,7 +846,7 @@
         }
       ],
       "tipo_provavel": "noticia_geral",
-      "sinal_status": "RUMOR",
+      "sinal_status": "REPORTADO",
       "idioma": "en"
     },
     {
@@ -1021,7 +893,7 @@
       ],
       "atletas": [],
       "tipo_provavel": "noticia_geral",
-      "sinal_status": "RUMOR",
+      "sinal_status": "REPORTADO",
       "idioma": "en"
     },
     {
@@ -1090,23 +962,6 @@
           "posicao": "RB"
         }
       ],
-      "tipo_provavel": "noticia_geral",
-      "sinal_status": "REPORTADO",
-      "idioma": "en"
-    },
-    {
-      "id": "20af9f2ea6fd",
-      "titulo": "How to bet 49ers-Chargers: Tips, analysis and our top prop plays",
-      "descricao": "Odds, analysis and recommended plays to help you bet Thursday's 49ers-Chargers game.",
-      "link": "https://www.espn.com/espn/betting/story/_/id/50444105/nfl-week-15-odds-49ers-chargers-betting-preview-props",
-      "fonte": "ESPN",
-      "publicado_utc": "2026-12-17T15:17Z",
-      "autor": "Eric Moody",
-      "times": [
-        "SF",
-        "LAC"
-      ],
-      "atletas": [],
       "tipo_provavel": "noticia_geral",
       "sinal_status": "REPORTADO",
       "idioma": "en"
@@ -1249,7 +1104,7 @@
         }
       ],
       "tipo_provavel": "noticia_geral",
-      "sinal_status": "REPORTADO",
+      "sinal_status": "RUMOR",
       "idioma": "en"
     },
     {
@@ -1398,7 +1253,7 @@
       ],
       "atletas": [],
       "tipo_provavel": "noticia_geral",
-      "sinal_status": "RUMOR",
+      "sinal_status": "REPORTADO",
       "idioma": "en"
     },
     {

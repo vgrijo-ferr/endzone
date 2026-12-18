@@ -14,6 +14,7 @@ Importância (1 a 5), seguindo prompts/endzone.md:
   +1 fato grave: ruptura, temporada encerrada, IR, troca, demissão, suspensão
   +1 duas fontes diferentes; +1 de novo com três ou mais
   +1 Super Bowl, playoffs ou recorde
+  resumão com mais de 3 times: no máximo 2
   +1 brasileiro na NFL (lista BRASILEIROS)
 """
 import argparse
@@ -57,16 +58,25 @@ def carregar(dias=3, agora=None):
     return sorted(itens.values(), key=lambda i: (i["publicado_utc"], i["id"]))
 
 
+def _no_titulo(it):
+    """Ids dos jogadores citados no título (a descrição de resumões cita muita gente)."""
+    return {a["id"] for a in it["atletas"] if a["nome"] in it["titulo"]}
+
+
 def _mesmo_assunto(a, grupo):
+    """Mesmo jogador no título e mesmo tipo que a notícia que abriu o assunto (sem
+    encadear de uma notícia para outra), ou título muito parecido com qualquer uma."""
+    semente = grupo["itens"][0]
+    if abs(_dt(a["publicado_utc"]) - _dt(semente["publicado_utc"])) <= JANELA \
+            and a["tipo_provavel"] != "noticia_geral" \
+            and a["tipo_provavel"] == semente["tipo_provavel"] \
+            and _no_titulo(a) & _no_titulo(semente):
+        return True
+    pa = _palavras(a["titulo"])
     for b in grupo["itens"]:
         if abs(_dt(a["publicado_utc"]) - _dt(b["publicado_utc"])) > JANELA:
             continue
-        ids_a = {x["id"] for x in a["atletas"]}
-        ids_b = {x["id"] for x in b["atletas"]}
-        if a["tipo_provavel"] != "noticia_geral" and a["tipo_provavel"] == b["tipo_provavel"] \
-                and ids_a & ids_b:
-            return True
-        pa, pb = _palavras(a["titulo"]), _palavras(b["titulo"])
+        pb = _palavras(b["titulo"])
         if pa and pb and len(pa & pb) / len(pa | pb) >= 0.5:
             return True
     return False
@@ -84,6 +94,8 @@ def importancia(grupo):
     n += (fontes >= 2) + (fontes >= 3)
     if GRANDE.search(texto):
         n += 1
+    if len(grupo["times"]) > 3:  # resumão com vários times (lista, ranking): no máximo 2
+        n = min(n, 2)
     if any(a["nome"] in BRASILEIROS for a in grupo["atletas"]) or \
             any(b in texto for b in BRASILEIROS):
         n += 1

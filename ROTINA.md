@@ -21,7 +21,8 @@ python3 scripts/pendentes.py
 ```
 
 - Se aparecer `NADA NOVO`, pare aqui: relate "nada novo" e **não faça commit**.
-- Por execução, escreva no máximo 16 jogos e 1 semana (os mais antigos primeiro).
+- Por execução, escreva no máximo 16 jogos e 1 semana (os mais antigos primeiro)
+  e as notícias listadas (no máximo 10, já vêm na ordem certa).
 
 ## 3. Ler as instruções de voz
 
@@ -46,6 +47,17 @@ Para cada jogo pendente:
    de times de folga) e os resumos de jogo já escritos em `content/jogos/`.
 2. Escreva o modo `resumo_semana` e salve em `content/semanas/<chave>.json`,
    onde `<chave>` é a que o `pendentes.py` mostrou (ex.: `2026-s12`).
+
+## 5b. Escrever as notícias (se houver)
+
+Para cada id em `NOTÍCIAS PENDENTES`:
+
+1. Veja o que as fontes dizem: `python3 scripts/pendentes.py --noticia <id>`.
+2. Escreva no modo `lesao`, `transacao` ou `noticia_geral` (regras em
+   `prompts/endzone.md`, seção "Notícias") e salve em `content/noticias/<id>.json`.
+3. Use só números e nomes que aparecem nos títulos e descrições mostrados. O status
+   não pode ser mais forte que o "status máximo"; as fontes são os nomes mostrados.
+4. Não abra os links nem busque nada na internet: escreva só com o que foi mostrado.
 
 ## 6. Conferir os próprios textos
 
@@ -80,6 +92,6 @@ Nunca use `git add .` ou `git add -A`. Nunca envie `data/raw/`, `scripts/`,
 ## 9. Relatório final
 
 Responda em português, curto:
-- quantos jogos e semanas foram escritos (com os placares);
+- quantos jogos e semanas foram escritos (com os placares) e quantas notícias;
 - o que foi para `content/revisao/` e por quê;
 - qualquer erro encontrado.

@@ -38,6 +38,14 @@
   </ul>
   {% endif %}
 
+  {% if t.noticias %}
+  <h2 class="secao">Últimas do {{ t.nome_curto or t.abrev }}</h2>
+  <ul class="rodadas lista-textos lista-noticias">
+    {% for n in t.noticias %}<li><a href="{{ raiz }}{{ n.href }}"><small>{{ n.quando }} · {{ n.tipo_pt }}</small> <span {% if n.em_ingles %}lang="en"{% endif %}>{{ n.titulo }}</span>{% if n.em_ingles %} <em class="not-ingles">em inglês</em>{% endif %}</a></li>{% endfor %}
+  </ul>
+  <a class="link-mais" href="{{ raiz }}noticias.html">Todas as notícias →</a>
+  {% endif %}
+
   {% if t.textos %}
   <h2 class="secao">No Endzone</h2>
   <ul class="rodadas lista-textos">

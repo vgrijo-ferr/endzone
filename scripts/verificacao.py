@@ -69,6 +69,50 @@ def contexto(jogos, extras=None):
     return {"pares": pares, "nums": nums, "nomes": nomes}
 
 
+TIPOS_NOTICIA = {"lesao", "transacao", "noticia_geral"}
+ORDEM_STATUS = {"RUMOR": 0, "REPORTADO": 1, "CONFIRMADO": 2}
+MAX_PALAVRAS_NOTICIA = 130
+RE_PLACAR_EN = re.compile(r"\b(\d{1,2})-(\d{1,2})\b")
+
+
+def contexto_noticia(grupo):
+    """Contexto de uma notícia: só vale o que está no título/descrição das fontes do assunto."""
+    from datetime import datetime
+
+    textos = [f"{i['titulo']} {i['descricao']}" for i in grupo["itens"]]
+    fonte = "\n".join(textos)
+    nums = set(SEMPRE_OK) | {n.replace(",", ".") for n in RE_NUMERO.findall(fonte)}
+    pares = {(int(a), int(b)) for a, b in RE_PLACAR_EN.findall(fonte)}
+    for a, b in pares:
+        nums.update({str(abs(a - b)), str(a + b)})
+    for i in grupo["itens"]:  # data de publicação (no horário de Brasília) pode aparecer
+        h = para_brasilia(i["publicado_utc"])
+        nums.update({str(h.day), f"{h.day:02d}", str(h.month), f"{h.month:02d}", str(h.year)})
+    nums.add(str(datetime.now().year))
+    nomes = {a["nome"] for a in grupo["atletas"]} | set(textos)
+    return {"pares": pares, "nums": nums, "nomes": nomes,
+            "status_max": grupo["sinal_status"], "fontes": set(grupo["fontes"]),
+            "times": set(grupo["times"])}
+
+
+def _verificar_noticia(item, ctx):
+    probs = []
+    if item.get("tipo") not in TIPOS_NOTICIA:
+        probs.append(f"tipo de notícia inválido: {item.get('tipo')} (use lesao, transacao ou noticia_geral)")
+    st = item.get("status")
+    if st in ORDEM_STATUS and ORDEM_STATUS[st] > ORDEM_STATUS[ctx["status_max"]]:
+        probs.append(f"status {st} mais forte que o das fontes ({ctx['status_max']}); só pode rebaixar")
+    fontes = set(item.get("fontes") or [])
+    if not fontes:
+        probs.append("fontes vazias: cite ao menos uma fonte do assunto")
+    elif not fontes <= ctx["fontes"]:
+        probs.append(f"fonte que não está no assunto: {sorted(fontes - ctx['fontes'])}")
+    palavras = len((item.get("corpo") or "").split())
+    if palavras > MAX_PALAVRAS_NOTICIA:
+        probs.append(f"corpo com {palavras} palavras (máximo {MAX_PALAVRAS_NOTICIA})")
+    return probs
+
+
 def _textos(item):
     partes = [item.get(k) or "" for k in ("titulo", "subtitulo", "corpo", "por_que_importa")]
     for n in item.get("notas") or []:
@@ -111,4 +155,6 @@ def verificar(item, ctx):
     for nome in item.get("jogadores") or []:
         if not any(nome in n for n in ctx["nomes"]):
             probs.append(f"jogador citado não aparece nos dados: {nome}")
+    if "status_max" in ctx:
+        probs += _verificar_noticia(item, ctx)
     return probs

@@ -36,8 +36,24 @@ Tom de voz:
 - Lista de jogos: placar + 1 linha cada, os 3 mais importantes primeiro.
 - "Destaque da semana": a melhor atuação individual.
 - Até 350 palavras.
-## transacao, lesao, playoffs, draft, power_ranking, jogo_da_semana, noticia_geral
-(mesmas regras do resumo_jogo: só dados da entrada; lesão em tom sério, sem piada)
+## Notícias: lesao, transacao, noticia_geral
+- Entrada: títulos e descrições curtas, em inglês, de uma ou mais fontes sobre o mesmo
+  assunto (python3 scripts/pendentes.py --noticia <id>). Você escreve a sua versão em
+  português; não traduza frase por frase nem copie o texto da fonte.
+- Título com o fato principal. Subtítulo com o contexto.
+- Corpo de 40 a 100 palavras (máximo 130): o fato, quem está envolvido, o que muda.
+  Só o que está na entrada; se a fonte não diz quanto tempo de afastamento, não diga.
+- status: CONFIRMADO (anúncio do time/liga, jogador descartado, contratação assinada),
+  REPORTADO (fontes, repórter, "reportedly") ou RUMOR (especulação, pergunta, "pode").
+  Nunca use status mais forte que o "status máximo" do assunto.
+- fontes: os nomes exatos que aparecem no assunto (ESPN, ProFootballTalk, CBS Sports).
+- tipo: lesao, transacao ou noticia_geral (o "tipo provável" é só uma sugestão).
+- Lesão: tom sério, sem piada, sem especular gravidade.
+- Assunto que é só aposta, fantasy, vídeo sem informação ou lista genérica: não escreva;
+  registre o arquivo com "alertas": ["sem conteúdo para notícia"] para ir à revisão.
+- Campos: os mesmos do formato de saída, com por_que_importa (1 frase) e notas: [].
+## playoffs, draft, power_ranking, jogo_da_semana
+(mesmas regras do resumo_jogo: só dados da entrada)
 # Importância (1 a 5)
 5: Super Bowl, troca de quarterback titular, lesão grave de estrela, recorde histórico.
 4: playoffs, rivalidade decisiva de divisão, marca pessoal relevante.

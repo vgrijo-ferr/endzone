@@ -1,4 +1,6 @@
-"""Fonte: notícias da NFL (JSON da ESPN e RSS da ESPN, ProFootballTalk e CBS).
+"""Fonte: notícias da NFL (JSON da ESPN e RSS do ProFootballTalk e da CBS).
+
+O RSS da ESPN volta vazio para o GitHub Actions; o JSON da ESPN cobre o mesmo conteúdo.
 
 Tudo que fala com os sites de notícia fica aqui. O resto do projeto lê o
 formato normalizado de `normalizar_*`:
@@ -25,7 +27,6 @@ from fontes.espn import USER_AGENT
 
 ESPN_NEWS = "https://site.api.espn.com/apis/site/v2/sports/football/nfl/news"
 RSS = {
-    "ESPN": "https://www.espn.com/espn/rss/nfl/news",
     "ProFootballTalk": "https://profootballtalk.nbcsports.com/feed/",
     "CBS Sports": "https://www.cbssports.com/rss/headlines/nfl/",
 }
@@ -53,9 +54,15 @@ CHAVES_REPORTADO = [
     r"\bsources?\b", r"reportedly", r"according to", r"\bper\b", r"told ESPN", r"\breports?\b",
     r"\binsider\b", r"\bSchefter\b", r"\bRapoport\b", r"\bPelissero\b", r"\bGarafolo\b",
 ]
+# Conteúdo de aposta fica de fora (regra 6 do prompt: não incentivar apostas).
+APOSTAS = re.compile(r"promo code|\bodds\b|\bbet(s|ting)?\b|sportsbook|kalshi|draftkings|"
+                     r"fanduel|bet365|caesars|betmgm|\bparlay|\bprops?\b|\bspread\b|"
+                     r"\bpicks?\b.*\b(against|vs\.?)\b|prediction|best bets|gambl", re.I)
+
 CHAVES_CONFIRMADO = [
     r"\bannounc(e|es|ed)\b", r"\bofficial(ly)?\b", r"team said", r"league said",
-    r"\bconfirm(s|ed)\b",
+    r"\bconfirm(s|ed)\b", r"ruled out", r"placed on", r"\bactivated\b", r"\bwaived\b",
+    r"\breleased\b", r"\bsigned\b", r"\bnamed\b",
 ]
 
 
@@ -108,23 +115,31 @@ def _tem(padroes, texto):
 
 
 def classificar(titulo, descricao):
-    """Tipo provável e sinal de status, só por palavras-chave (a rotina confere)."""
-    t = f"{titulo} {descricao}"
-    if _tem(CHAVES_LESAO, t):
-        tipo = "lesao"
-    elif _tem(CHAVES_TRANSACAO, t):
-        tipo = "transacao"
-    else:
-        tipo = "noticia_geral"
-    if _tem(CHAVES_RUMOR, t):
+    """Tipo provável e sinal de status, só por palavras-chave (a rotina confere).
+    O tipo vem do título; a descrição só decide quando o título não diz nada."""
+    tudo = f"{titulo} {descricao}"
+    tipo = "noticia_geral"
+    for texto in (titulo, descricao):
+        if _tem(CHAVES_LESAO, texto):
+            tipo = "lesao"
+        elif _tem(CHAVES_TRANSACAO, texto):
+            tipo = "transacao"
+        if tipo != "noticia_geral":
+            break
+    # Especulação conta só no título (perguntas, "could", "might"); "rumor" vale em qualquer parte.
+    if _tem(CHAVES_RUMOR, titulo) or titulo.rstrip().endswith("?") or _tem([r"\brumor"], tudo):
         status = "RUMOR"
-    elif _tem(CHAVES_REPORTADO, t):
+    elif _tem(CHAVES_REPORTADO, tudo):
         status = "REPORTADO"
-    elif _tem(CHAVES_CONFIRMADO, t):
+    elif _tem(CHAVES_CONFIRMADO, tudo):
         status = "CONFIRMADO"
     else:
         status = "REPORTADO"  # a fonte publicou, mas sem anúncio oficial no texto
     return tipo, status
+
+
+def aposta(titulo, descricao):
+    return bool(APOSTAS.search(f"{titulo} {descricao}"))
 
 
 class Marcador:
@@ -171,7 +186,7 @@ class Marcador:
 def _item(titulo, descricao, link, fonte, publicado, autor, marcador,
           times_extra=(), atletas_extra=()):
     titulo, descricao = _limpar(titulo, 200), _limpar(descricao)
-    if not titulo or not link:
+    if not titulo or not link or aposta(titulo, descricao):
         return None
     times, atletas = marcador.marcar(f"{titulo} {descricao}", times_extra, atletas_extra)
     tipo, status = classificar(titulo, descricao)

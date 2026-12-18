@@ -20,6 +20,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape  # noqa: E40
 from scripts.comum import (CONTENT, FUSO, RAIZ, RAW, chave_semana, ler_json,  # noqa: E402
                            para_brasilia)
 from scripts import analise  # noqa: E402
+from scripts import noticias as triagem  # noqa: E402
 from scripts.finalizar import contexto_para  # noqa: E402
 from scripts.verificacao import verificar  # noqa: E402
 
@@ -103,6 +104,68 @@ def retrato(camisa, cor, cor_alt, atleta_id=None, estilo="circulo"):
 
 def logo_escuro(url):
     return (url or "").replace("/teamlogos/nfl/500/", "/teamlogos/nfl/500-dark/")
+
+
+# ---------- notícias ----------
+
+TIPO_NOTICIA = {"lesao": "Lesão", "transacao": "Transação", "noticia_geral": "Geral"}
+DIAS_FEED = 7          # o feed mostra assuntos com notícia nos últimos 7 dias
+MAX_FEED = 80
+IMPORTANCIA_INGLES = 2  # assunto ainda sem texto só aparece (em inglês) a partir desta importância
+
+
+def quando_curto(iso):
+    d = para_brasilia(iso)
+    return f"{DIAS[d.weekday()]}, {d:%d/%m} · {d.hour}h{d:%M}"
+
+
+def montar_noticias(times):
+    """Cards do feed: textos do Endzone (português) e, enquanto a rotina não escreve,
+    o título original em inglês com o link da fonte."""
+    cards = []
+    for g in triagem.recentes(DIAS_FEED):
+        texto = carregar_texto("noticias", g["id"]) \
+            if (CONTENT / "noticias" / f"{g['id']}.json").exists() else None
+        if not texto and g["importancia"] < IMPORTANCIA_INGLES:
+            continue
+        abrevs = (texto or {}).get("times") or g["times"]
+        cards.append({
+            "id": g["id"], "em_ingles": not texto,
+            "titulo": texto["titulo"] if texto else g["titulo_original"],
+            "subtitulo": (texto or {}).get("subtitulo") or "",
+            "corpo_html": (texto or {}).get("corpo_html") or "",
+            "descricao": "" if texto else g["descricao_original"],
+            "por_que_importa": (texto or {}).get("por_que_importa") or "",
+            "tipo": (texto or {}).get("tipo") or g["tipo"],
+            "tipo_pt": TIPO_NOTICIA.get((texto or {}).get("tipo") or g["tipo"], "Geral"),
+            "status": (texto or {}).get("status") or g["sinal_status"],
+            "importancia": (texto or {}).get("importancia") or g["importancia"],
+            "times": [times[a] for a in abrevs if a in times][:4],
+            "abrevs": " ".join(abrevs),
+            "links": list({l["fonte"]: l for l in reversed(g["links"])}.values()),
+            "ultima_utc": g["ultima_utc"], "quando": quando_curto(g["ultima_utc"]),
+            "href": f"noticias.html#n-{g['id']}",
+        })
+    cards.sort(key=lambda c: c["ultima_utc"], reverse=True)
+    return cards[:MAX_FEED]
+
+
+def slides_de_noticias(cards, times, horas=48, maximo=2):
+    """1 ou 2 notícias escritas e importantes das últimas 48 h para o carrossel."""
+    from datetime import timedelta, timezone
+    corte = (datetime.now(timezone.utc) - timedelta(hours=horas)).strftime("%Y-%m-%dT%H:%MZ")
+    boas = [c for c in cards if not c["em_ingles"] and c["importancia"] >= 3
+            and c["ultima_utc"] >= corte]
+    boas.sort(key=lambda c: (c["importancia"], c["ultima_utc"]), reverse=True)
+    slides = []
+    for c in boas[:maximo]:
+        t1 = c["times"][0] if c["times"] else {}
+        t2 = c["times"][1] if len(c["times"]) > 1 else t1
+        slides.append({"kicker": f"Notícia · {c['tipo_pt']}", "titulo": c["titulo"],
+                       "sub": c["subtitulo"], "href": c["href"], "jogo": None,
+                       "cor1": t1.get("cor") or "#013369", "cor2": t2.get("cor") or "#d50a0a",
+                       "status": c["status"], "noticia": c})
+    return slides
 
 
 # ---------- dados ----------
@@ -399,7 +462,7 @@ def pares_passados(semanas):
     return pares
 
 
-def montar_hub(semanas, atual, times, dados_times, confs):
+def montar_hub(semanas, atual, times, dados_times, confs, cards_noticias=()):
     foco = analise.semana_foco(semanas)
     if not foco:
         return None
@@ -425,7 +488,7 @@ def montar_hub(semanas, atual, times, dados_times, confs):
     epicos.sort(key=lambda e: -len(e["selos"]))
 
     ultimo_resumo = next((x for x in semanas if x["resumo"]), None)
-    slides = montar_carrossel(semanas, dados_times)
+    slides = slides_de_noticias(cards_noticias, times) + montar_carrossel(semanas, dados_times)
 
     com_texto = sorted([c for c in foco["cards"] if c["texto"]],
                        key=lambda c: (-c["texto"].get("importancia", 0), c["agenda"]["data_utc"]))
@@ -479,6 +542,7 @@ def montar_hub(semanas, atual, times, dados_times, confs):
 
     return {
         "foco": foco, "slides": slides, "em30": em30,
+        "ultimas": cards_noticias[:5],
         "destaque": decisivos[0] if decisivos else None, "proxima": proxima,
         "decisivos": decisivos, "formula": analise.FORMULA, "epicos": epicos[:6],
         "resumo": ultimo_resumo["resumo"] if ultimo_resumo else None, "resumo_semana": ultimo_resumo,
@@ -601,16 +665,23 @@ def main():
         if t.get("logo"):
             base_t["logo"], base_t["logo_escuro"] = t["logo"], logo_escuro(t["logo"])
         base_t["tem_pagina"] = True
+    cards_noticias = montar_noticias(times)
     for ab, t in dados_times.items():
         montar_time(t, confs, ids_com_pagina, textos_por_time, times)
+        t["noticias"] = [c for c in cards_noticias if ab in c["abrevs"].split()][:5]
         escrever(SAIDA / "time" / f"{ab.lower()}.html", env.get_template("time.html").render(
             raiz="../", aba="times", t=t, titulo=t.get("nome") or ab))
     escrever(SAIDA / "times.html", env.get_template("times.html").render(
         raiz="", aba="times", confs=confs, times=times, titulo="Times"))
 
+    escrever(SAIDA / "noticias.html", env.get_template("noticias.html").render(
+        raiz="", aba="noticias", titulo="Notícias", noticias=cards_noticias,
+        times_lista=sorted(({"abrev": ab, "nome": v.get("nome") or ab} for ab, v in times.items()
+                            if v.get("tem_pagina")), key=lambda x: x["nome"])))
+
     escrever(SAIDA / "index.html", env.get_template("home.html").render(
         raiz="", aba="inicio", titulo="NFL para brasileiros",
-        hub=montar_hub(semanas, atual, times, dados_times, confs)))
+        hub=montar_hub(semanas, atual, times, dados_times, confs, cards_noticias)))
     escrever(SAIDA / "aprenda.html", env.get_template("aprenda.html").render(
         raiz="", aba="aprenda", titulo="Aprenda: o glossário da NFL",
         termos=ler_json(SITE / "glossario.json", [])))

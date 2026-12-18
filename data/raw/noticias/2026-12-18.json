@@ -94,7 +94,7 @@
         }
       ],
       "tipo_provavel": "lesao",
-      "sinal_status": "REPORTADO",
+      "sinal_status": "CONFIRMADO",
       "idioma": "en"
     },
     {
@@ -132,7 +132,7 @@
         }
       ],
       "tipo_provavel": "noticia_geral",
-      "sinal_status": "REPORTADO",
+      "sinal_status": "RUMOR",
       "idioma": "en"
     },
     {
@@ -229,7 +229,7 @@
         }
       ],
       "tipo_provavel": "lesao",
-      "sinal_status": "REPORTADO",
+      "sinal_status": "CONFIRMADO",
       "idioma": "en"
     },
     {
@@ -319,23 +319,6 @@
       "idioma": "en"
     },
     {
-      "id": "382373a330e1",
-      "titulo": "Parlay special: Epic Saturday on Skydance networks includes UNC-Kentucky, Texas Tech-Miami and Bears-Bills",
-      "descricao": "CBS and TNT have an incredible lineup of big-time games Saturday, and I have a six-leg parlay to make it even more interesting",
-      "link": "https://www.cbssports.com/betting/news/parlay-special-epic-saturday-on-skydance-networks-includes-unc-kentucky-texas-tech-miami-and-bears-bills/",
-      "fonte": "CBS Sports",
-      "publicado_utc": "2026-12-18T15:40Z",
-      "autor": "Matt Severance",
-      "times": [
-        "BUF",
-        "CHI"
-      ],
-      "atletas": [],
-      "tipo_provavel": "noticia_geral",
-      "sinal_status": "REPORTADO",
-      "idioma": "en"
-    },
-    {
       "id": "3289a5876ad3",
       "titulo": "Fantasy football rankings for Week 15: IDP",
       "descricao": "Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
@@ -358,23 +341,6 @@
       "publicado_utc": "2026-12-18T15:40Z",
       "autor": "ESPN Fantasy",
       "times": [],
-      "atletas": [],
-      "tipo_provavel": "noticia_geral",
-      "sinal_status": "REPORTADO",
-      "idioma": "en"
-    },
-    {
-      "id": "c64bbf88c0c0",
-      "titulo": "Week 15 NFL odds, picks, predictions: Computer model backs Broncos and Colts",
-      "descricao": "SportsLine's advanced model has simulated every game on the Week 15 NFL schedule 10,000 times and locked in its NFL best bets today",
-      "link": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-lines-best-bets-week-15-2026/",
-      "fonte": "CBS Sports",
-      "publicado_utc": "2026-12-18T15:25Z",
-      "autor": "Ross Kelly",
-      "times": [
-        "DEN",
-        "IND"
-      ],
       "atletas": [],
       "tipo_provavel": "noticia_geral",
       "sinal_status": "REPORTADO",
@@ -417,7 +383,7 @@
       ],
       "atletas": [],
       "tipo_provavel": "noticia_geral",
-      "sinal_status": "REPORTADO",
+      "sinal_status": "RUMOR",
       "idioma": "en"
     },
     {
@@ -446,7 +412,7 @@
         }
       ],
       "tipo_provavel": "lesao",
-      "sinal_status": "RUMOR",
+      "sinal_status": "REPORTADO",
       "idioma": "en"
     },
     {
@@ -592,70 +558,6 @@
           "id": "4431611",
           "nome": "Caleb Williams",
           "abrev": "CHI",
-          "posicao": "QB"
-        }
-      ],
-      "tipo_provavel": "noticia_geral",
-      "sinal_status": "REPORTADO",
-      "idioma": "en"
-    },
-    {
-      "id": "31c70a88581b",
-      "titulo": "NFL Week 15 bold predictions: Patrick Mahomes makes unwanted history, Giants silence Shedeur Sanders",
-      "descricao": "Patrick Mahomes could make unwanted history, Shedeur Sanders faces a reality check and two rookies could deliver stunning performances in Week 15",
-      "link": "https://www.cbssports.com/nfl/news/nfl-week-15-bold-predictions-patrick-mahomes-shedeur-sanders/",
-      "fonte": "CBS Sports",
-      "publicado_utc": "2026-12-18T14:29Z",
-      "autor": "Garrett Podell",
-      "times": [
-        "NYG",
-        "KC",
-        "CLE"
-      ],
-      "atletas": [
-        {
-          "id": "3139477",
-          "nome": "Patrick Mahomes",
-          "abrev": "KC",
-          "posicao": "QB"
-        },
-        {
-          "id": "4432762",
-          "nome": "Shedeur Sanders",
-          "abrev": "CLE",
-          "posicao": "QB"
-        }
-      ],
-      "tipo_provavel": "noticia_geral",
-      "sinal_status": "RUMOR",
-      "idioma": "en"
-    },
-    {
-      "id": "81db86b78daa",
-      "titulo": "Week 15 ATS picks, best bets: Caleb Williams bests Josh Allen, Commanders keep rolling in NFC East",
-      "descricao": "Jordan Dajani gives his picks for this week's slate, including who takes Bengals at Panthers",
-      "link": "https://www.cbssports.com/nfl/news/nfl-week-15-picks-odds-best-bets-caleb-williams-josh-allen-commanders/",
-      "fonte": "CBS Sports",
-      "publicado_utc": "2026-12-18T13:51Z",
-      "autor": "Jordan Dajani",
-      "times": [
-        "CAR",
-        "CIN",
-        "WSH",
-        "CHI",
-        "BUF"
-      ],
-      "atletas": [
-        {
-          "id": "4431611",
-          "nome": "Caleb Williams",
-          "abrev": "CHI",
-          "posicao": "QB"
-        },
-        {
-          "id": "3918298",
-          "nome": "Josh Allen",
-          "abrev": "BUF",
           "posicao": "QB"
         }
       ],
@@ -964,7 +866,7 @@
       ],
       "atletas": [],
       "tipo_provavel": "noticia_geral",
-      "sinal_status": "REPORTADO",
+      "sinal_status": "RUMOR",
       "idioma": "en"
     },
     {
@@ -1086,51 +988,6 @@
       "idioma": "en"
     },
     {
-      "id": "bc9a2b4550cb",
-      "titulo": "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
-      "descricao": "Odds, spreads, totals and FPI predictions for every NFL game in Week 15.",
-      "link": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals",
-      "fonte": "ESPN",
-      "publicado_utc": "2026-12-18T13:16Z",
-      "autor": "",
-      "times": [
-        "ARI",
-        "ATL",
-        "CAR",
-        "CHI",
-        "CIN",
-        "DAL",
-        "BAL",
-        "CLE",
-        "DEN",
-        "DET",
-        "GB",
-        "HOU",
-        "IND",
-        "JAX",
-        "KC",
-        "LV",
-        "LAR",
-        "MIA",
-        "MIN",
-        "NE",
-        "NO",
-        "NYG",
-        "NYJ",
-        "PHI",
-        "PIT",
-        "SEA",
-        "TB",
-        "TEN",
-        "WSH",
-        "BUF"
-      ],
-      "atletas": [],
-      "tipo_provavel": "noticia_geral",
-      "sinal_status": "REPORTADO",
-      "idioma": "en"
-    },
-    {
       "id": "217f61c275d8",
       "titulo": "Earthmovers and shakers: Jeffery Simmons and heavyweights leading a pass rush revolution",
       "descricao": "Elite defensive tackles are the new championship blueprint the Bears and the rest of the league are following",
@@ -1173,96 +1030,6 @@
         }
       ],
       "tipo_provavel": "transacao",
-      "sinal_status": "RUMOR",
-      "idioma": "en"
-    },
-    {
-      "id": "483c0c9ee251",
-      "titulo": "NFL Week 15 expert picks, best bets, odds: Bears or Bills in Buffalo? Can Vikings get revenge vs. Lions?",
-      "descricao": "CBSSports.com and SportsLine break down every single NFL game in Week 15 table",
-      "link": "https://www.cbssports.com/nfl/news/nfl-week-15-expert-picks-odds-best-bets-teasers-survivor-picks/",
-      "fonte": "CBS Sports",
-      "publicado_utc": "2026-12-18T12:51Z",
-      "autor": "Zachary Pereles",
-      "times": [
-        "BUF",
-        "CHI",
-        "DET",
-        "MIN"
-      ],
-      "atletas": [],
-      "tipo_provavel": "noticia_geral",
-      "sinal_status": "REPORTADO",
-      "idioma": "en"
-    },
-    {
-      "id": "7f16384d9c10",
-      "titulo": "NFL odds, picks, predictions: Bears, Rams part of Week 15 parlays for favorites, underdogs",
-      "descricao": "SportsLine football expert Mike Tierney breaks down his top parlays for Week 14 NFL games",
-      "link": "https://www.cbssports.com/nfl/news/nfl-odds-picks-predictions-bears-rams-part-of-week-15-parlays-for-favorites-underdogs/",
-      "fonte": "CBS Sports",
-      "publicado_utc": "2026-12-18T12:45Z",
-      "autor": "Chinmay Vaidya",
-      "times": [
-        "CHI",
-        "LAR"
-      ],
-      "atletas": [],
-      "tipo_provavel": "noticia_geral",
-      "sinal_status": "REPORTADO",
-      "idioma": "en"
-    },
-    {
-      "id": "1ed9e53af233",
-      "titulo": "NFL Week 15 best bets: Lots of points in Bills-Bears, Joe Burrow goes off as Bengals grab back-to-back wins",
-      "descricao": "Plus, picks for every game this week",
-      "link": "https://www.cbssports.com/nfl/news/nfl-week-15-best-bets-bills-bears-joe-burrow-bengals/",
-      "fonte": "CBS Sports",
-      "publicado_utc": "2026-12-18T12:40Z",
-      "autor": "Zachary Pereles",
-      "times": [
-        "BUF",
-        "CHI",
-        "CIN"
-      ],
-      "atletas": [
-        {
-          "id": "3915511",
-          "nome": "Joe Burrow",
-          "abrev": "CIN",
-          "posicao": "QB"
-        }
-      ],
-      "tipo_provavel": "noticia_geral",
-      "sinal_status": "REPORTADO",
-      "idioma": "en"
-    },
-    {
-      "id": "941ba2128819",
-      "titulo": "Aaron Donald: Comeback hasn't been what I expected, just want to finish strong",
-      "descricao": "When Aaron Donald decided to come out of retirement this summer, there were a lot of predictions that his return and the addition of Myles Garrett would make the Rams the team to beat this season.",
-      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/aaron-donald-comeback-hasnt-been-what-i-expected-just-want-to-finish-strong",
-      "fonte": "ProFootballTalk",
-      "publicado_utc": "2026-12-18T12:06Z",
-      "autor": "Josh Alper",
-      "times": [
-        "LAR"
-      ],
-      "atletas": [
-        {
-          "id": "16716",
-          "nome": "Aaron Donald",
-          "abrev": "LAR",
-          "posicao": "DT"
-        },
-        {
-          "id": "3122132",
-          "nome": "Myles Garrett",
-          "abrev": "LAR",
-          "posicao": "DE"
-        }
-      ],
-      "tipo_provavel": "noticia_geral",
       "sinal_status": "RUMOR",
       "idioma": "en"
     },
@@ -1361,47 +1128,6 @@
       "idioma": "en"
     },
     {
-      "id": "d11cbb64fb9a",
-      "titulo": "NFL Week 15 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "descricao": "Get ready for Lions-Vikings, Browns-Giants, Bears-Bills, Cowboys-Rams and more. We have picks, predictions and more for 15 games this weekend.",
-      "link": "https://www.espn.com/nfl/story/_/id/50803269/week-15-picks-predictions-schedule-fantasy-odds-2026",
-      "fonte": "ESPN",
-      "publicado_utc": "2026-12-18T11:57Z",
-      "autor": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
-      "times": [
-        "NYG",
-        "DET",
-        "TB",
-        "ATL",
-        "PIT",
-        "NYJ",
-        "BUF",
-        "CIN",
-        "CLE",
-        "MIA",
-        "IND",
-        "LV",
-        "NE",
-        "ARI",
-        "NO",
-        "CAR",
-        "JAX",
-        "TEN",
-        "DEN",
-        "SF",
-        "SEA",
-        "LAR",
-        "MIN",
-        "DAL",
-        "KC",
-        "CHI"
-      ],
-      "atletas": [],
-      "tipo_provavel": "noticia_geral",
-      "sinal_status": "REPORTADO",
-      "idioma": "en"
-    },
-    {
       "id": "881507a6f4a8",
       "titulo": "Dak Prescott: I'll check other scores, but we have to focus on winning",
       "descricao": "The Cowboys have done plenty of damage to their playoff hopes over their first 13 games and any remaining hope of advancing to the postseason could be snuffed out on Sunday.",
@@ -1421,7 +1147,7 @@
         }
       ],
       "tipo_provavel": "noticia_geral",
-      "sinal_status": "RUMOR",
+      "sinal_status": "REPORTADO",
       "idioma": "en"
     },
     {
@@ -1581,7 +1307,7 @@
         }
       ],
       "tipo_provavel": "noticia_geral",
-      "sinal_status": "RUMOR",
+      "sinal_status": "REPORTADO",
       "idioma": "en"
     },
     {
@@ -1837,24 +1563,6 @@
           "posicao": "S"
         }
       ],
-      "tipo_provavel": "noticia_geral",
-      "sinal_status": "REPORTADO",
-      "idioma": "en"
-    },
-    {
-      "id": "e569b1e8834c",
-      "titulo": "NFL Week 15 picks against the spread: Experts disagree on Bears-Bills, predict Chiefs rebound",
-      "descricao": "CBS Sports writers Jordan Dajani and Jared Dubin predict this weekend's top games",
-      "link": "https://www.cbssports.com/nfl/news/nfl-week-15-picks-experts-bears-bills-chiefs-2026/",
-      "fonte": "CBS Sports",
-      "publicado_utc": "2026-12-18T05:04Z",
-      "autor": "Jordan Dajani",
-      "times": [
-        "BUF",
-        "CHI",
-        "KC"
-      ],
-      "atletas": [],
       "tipo_provavel": "noticia_geral",
       "sinal_status": "REPORTADO",
       "idioma": "en"

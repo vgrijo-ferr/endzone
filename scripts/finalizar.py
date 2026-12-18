@@ -2,7 +2,7 @@
 
 Uso:
   python scripts/finalizar.py
-      Confere todo texto em content/jogos e content/semanas que ainda não está
+      Confere todo texto em content/jogos, content/semanas e content/noticias que ainda não está
       em data/processed.json. Aprovado: fica onde está e é registrado.
       Com alertas ou número que não bate: vai para content/revisao/ e é
       registrado como "revisao" (não será reescrito nem publicado).
@@ -21,11 +21,28 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from scripts.comum import (CONTENT, PROCESSADOS, RAIZ, RAW, REVISAO, agora_utc,  # noqa: E402
                            ler_json, ler_processados, salvar_json)
-from scripts.verificacao import contexto, verificar  # noqa: E402
+from scripts.verificacao import contexto, contexto_noticia, verificar  # noqa: E402
+from scripts import noticias  # noqa: E402
+
+SECOES = ("jogos", "semanas", "noticias")
+_ASSUNTOS = None
+
+
+def assuntos_por_id():
+    """Todos os assuntos de notícia guardados (14 dias), por id; calculado uma vez só."""
+    global _ASSUNTOS
+    if _ASSUNTOS is None:
+        _ASSUNTOS = {g["id"]: g for g in noticias.agrupar(noticias.carregar(14))}
+    return _ASSUNTOS
 
 
 def contexto_para(secao, ref):
     """Monta o contexto de checagem (dados permitidos) de um texto."""
+    if secao == "noticias":
+        g = assuntos_por_id().get(ref)
+        if not g:
+            return None, f"assunto {ref} não encontrado em data/raw/noticias/ (passou de 14 dias?)"
+        return contexto_noticia(g), None
     if secao == "jogos":
         achados = list(RAW.glob(f"*/*/jogo-{ref}.json"))
         if not achados:
@@ -56,7 +73,7 @@ def checar():
     """Só confere e mostra os problemas, sem mover nem registrar nada."""
     proc = ler_processados()
     total = 0
-    for secao in ("jogos", "semanas"):
+    for secao in SECOES:
         for arq in sorted((CONTENT / secao).glob("*.json")):
             if arq.stem in proc[secao]:
                 continue
@@ -71,7 +88,7 @@ def checar():
 def finalizar():
     proc = ler_processados()
     resumo = {"publicado": 0, "revisao": 0}
-    for secao, chave in (("jogos", "jogos"), ("semanas", "semanas")):
+    for secao, chave in ((s, s) for s in SECOES):
         for arq in sorted((CONTENT / secao).glob("*.json")):
             ref = arq.stem
             if ref in proc[chave]:
@@ -115,6 +132,7 @@ def aprovar(caminho):
         sys.exit(1)
     arq.unlink()
     proc = ler_processados()
+    proc.setdefault(secao, {})
     proc[secao][ref] = {"estado": "publicado", "em": agora_utc(),
                         "arquivo": str(destino.relative_to(RAIZ))}
     salvar_json(PROCESSADOS, proc)

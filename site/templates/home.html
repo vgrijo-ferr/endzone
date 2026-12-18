@@ -39,6 +39,9 @@
     <div class="trilho" tabindex="0">
       {% for s in hub.slides %}
       <a class="slide" href="{{ raiz }}{{ s.href }}" style="--c1: {{ s.cor1 }}; --c2: {{ s.cor2 }}">
+        {% if s.noticia and s.noticia.times %}
+        <div class="slide-arte" aria-hidden="true">{% for t in s.noticia.times[:2] %}<img src="{{ t.logo_escuro or t.logo }}" alt="" loading="lazy">{% endfor %}</div>
+        {% endif %}
         {% if s.jogo %}{% set j = s.jogo %}
         <div class="slide-arte" aria-hidden="true">
           <img src="{{ j.visitante.logo_escuro }}" alt="" loading="lazy"><img src="{{ j.casa.logo_escuro }}" alt="" loading="lazy">
@@ -48,7 +51,7 @@
         <h2>{{ s.titulo }}</h2>
         {% if s.sub %}<p>{{ s.sub }}</p>{% endif %}
         <div class="slide-rodape">
-          {% if s.jogo %}{% set j = s.jogo %}<span class="mini-placar">{{ m.escudo(j.visitante, 'p') }} {{ j.visitante.abrev }} {{ j.visitante.placar }} × {{ j.casa.placar }} {{ j.casa.abrev }} {{ m.escudo(j.casa, 'p') }}</span>{% else %}<span></span>{% endif %}
+          {% if s.jogo %}{% set j = s.jogo %}<span class="mini-placar">{{ m.escudo(j.visitante, 'p') }} {{ j.visitante.abrev }} {{ j.visitante.placar }} × {{ j.casa.placar }} {{ j.casa.abrev }} {{ m.escudo(j.casa, 'p') }}</span>{% elif s.noticia %}<span class="mini-placar">{{ m.selo(s.noticia.status) }}{% for t in s.noticia.times[:2] %} {{ m.escudo(t, 'p') }}{% endfor %}</span>{% else %}<span></span>{% endif %}
           <span class="botao-ler">Ler matéria ↗</span>
         </div>
       </a>
@@ -69,6 +72,19 @@
   {% if hub.destaque %}{% set p = hub.destaque %}
   <p class="em30-dest">Destaque: <b>{{ p.nome }}</b>, {{ p.time }}: {% for v, r in p.linha if v not in (none, '') %}{{ v }} {{ r|lower }}{{ ', ' if not loop.last }}{% endfor %}</p>
   {% endif %}
+</section>
+{% endif %}
+
+{# ---------- Últimas notícias ---------- #}
+{% if hub.ultimas %}
+<section class="ultimas">
+  <span class="kicker-sec">📰 Últimas notícias</span>
+  <ul>
+    {% for n in hub.ultimas %}
+    <li><a href="{{ raiz }}{{ n.href }}">{{ m.selo(n.status) }} <span {% if n.em_ingles %}lang="en"{% endif %}>{{ n.titulo }}</span>{% if n.em_ingles %} <em class="not-ingles">em inglês</em>{% endif %}</a></li>
+    {% endfor %}
+  </ul>
+  <a class="link-mais" href="{{ raiz }}noticias.html">Todas as notícias →</a>
 </section>
 {% endif %}
 

@@ -198,7 +198,7 @@
         }
       ],
       "tipo_provavel": "noticia_geral",
-      "sinal_status": "RUMOR",
+      "sinal_status": "REPORTADO",
       "idioma": "en"
     },
     {
@@ -246,7 +246,7 @@
         }
       ],
       "tipo_provavel": "noticia_geral",
-      "sinal_status": "RUMOR",
+      "sinal_status": "REPORTADO",
       "idioma": "en"
     },
     {
@@ -269,7 +269,7 @@
         }
       ],
       "tipo_provavel": "lesao",
-      "sinal_status": "REPORTADO",
+      "sinal_status": "RUMOR",
       "idioma": "en"
     },
     {
@@ -292,7 +292,7 @@
         }
       ],
       "tipo_provavel": "transacao",
-      "sinal_status": "REPORTADO",
+      "sinal_status": "RUMOR",
       "idioma": "en"
     },
     {
@@ -323,22 +323,6 @@
       ],
       "tipo_provavel": "lesao",
       "sinal_status": "REPORTADO",
-      "idioma": "en"
-    },
-    {
-      "id": "ec3af09f6c18",
-      "titulo": "Cardinals exec Ryan Gold expected to be charged with felony related to gambling, per report",
-      "descricao": "Arizona's director of college scouting is scheduled to plead guilty on Jan. 19 following an NFL investigation into leaked draft picks and prohibited bets",
-      "link": "https://www.cbssports.com/nfl/news/suspended-cardinals-executive-ryan-gold-charged-with-felony-gambling/",
-      "fonte": "CBS Sports",
-      "publicado_utc": "2026-12-16T21:04Z",
-      "autor": "Jordan Dajani",
-      "times": [
-        "ARI"
-      ],
-      "atletas": [],
-      "tipo_provavel": "noticia_geral",
-      "sinal_status": "RUMOR",
       "idioma": "en"
     },
     {
@@ -479,7 +463,7 @@
         }
       ],
       "tipo_provavel": "lesao",
-      "sinal_status": "REPORTADO",
+      "sinal_status": "CONFIRMADO",
       "idioma": "en"
     },
     {
@@ -529,22 +513,6 @@
       "idioma": "en"
     },
     {
-      "id": "88e65f871423",
-      "titulo": "Cardinals exec suspended for violating gambling policy to be charged",
-      "descricao": "In a filing Wednesday, federal prosecutors indicated that they intend to charge former Cardinals executive Ryan Gold with a felony.",
-      "link": "https://www.espn.com/nfl/story/_/id/50800048/cardinals-executive-ryan-gold-nfl-gambling-charged",
-      "fonte": "ESPN",
-      "publicado_utc": "2026-12-16T18:22Z",
-      "autor": "Tisha Thompson",
-      "times": [
-        "ARI"
-      ],
-      "atletas": [],
-      "tipo_provavel": "transacao",
-      "sinal_status": "REPORTADO",
-      "idioma": "en"
-    },
-    {
       "id": "f9cca852deed",
       "titulo": "Cowboys' Jones on if coach's deal a factor when mulling change: 'Not at all'",
       "descricao": "When asked by 105.3 The Fan in Dallas if a coach having years remaining on a contract would factor into his decision, Jerry Jones said, \"Not at all.",
@@ -557,7 +525,7 @@
       ],
       "atletas": [],
       "tipo_provavel": "transacao",
-      "sinal_status": "RUMOR",
+      "sinal_status": "REPORTADO",
       "idioma": "en"
     },
     {
@@ -590,53 +558,6 @@
         "IND",
         "CLE",
         "MIN"
-      ],
-      "atletas": [],
-      "tipo_provavel": "noticia_geral",
-      "sinal_status": "RUMOR",
-      "idioma": "en"
-    },
-    {
-      "id": "bc9a2b4550cb",
-      "titulo": "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
-      "descricao": "Odds, spreads, totals and FPI predictions for every NFL game in Week 15.",
-      "link": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals",
-      "fonte": "ESPN",
-      "publicado_utc": "2026-12-16T17:12Z",
-      "autor": "",
-      "times": [
-        "ARI",
-        "ATL",
-        "CAR",
-        "CHI",
-        "CIN",
-        "DAL",
-        "BAL",
-        "CLE",
-        "DEN",
-        "DET",
-        "GB",
-        "HOU",
-        "IND",
-        "JAX",
-        "KC",
-        "LV",
-        "LAC",
-        "LAR",
-        "MIA",
-        "MIN",
-        "NE",
-        "NO",
-        "NYG",
-        "NYJ",
-        "PHI",
-        "PIT",
-        "SF",
-        "SEA",
-        "TB",
-        "TEN",
-        "WSH",
-        "BUF"
       ],
       "atletas": [],
       "tipo_provavel": "noticia_geral",
@@ -699,7 +620,7 @@
       ],
       "atletas": [],
       "tipo_provavel": "noticia_geral",
-      "sinal_status": "RUMOR",
+      "sinal_status": "REPORTADO",
       "idioma": "en"
     },
     {
@@ -852,7 +773,7 @@
         }
       ],
       "tipo_provavel": "noticia_geral",
-      "sinal_status": "REPORTADO",
+      "sinal_status": "RUMOR",
       "idioma": "en"
     },
     {
@@ -969,7 +890,7 @@
         }
       ],
       "tipo_provavel": "noticia_geral",
-      "sinal_status": "REPORTADO",
+      "sinal_status": "RUMOR",
       "idioma": "en"
     }
   ]
