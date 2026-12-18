@@ -36,7 +36,7 @@
         "idade": 22,
         "universidade": "LSU",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4695193",
@@ -86,7 +86,7 @@
         "idade": 26,
         "universidade": "Liberty",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4039505",
@@ -96,7 +96,7 @@
         "idade": 29,
         "universidade": "Toledo",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3046439",
@@ -186,7 +186,7 @@
         "idade": 35,
         "universidade": "Virginia",
         "experiencia": 13,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3055886",
@@ -196,7 +196,7 @@
         "idade": 32,
         "universidade": "TCU",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4831959",
@@ -212,7 +212,7 @@
         "id": "4428394",
         "nome": "Walter Rouse",
         "camisa": "72",
-        "posicao": "OL",
+        "posicao": "OT",
         "idade": 25,
         "universidade": "Oklahoma",
         "experiencia": 3,
@@ -236,7 +236,7 @@
         "idade": 28,
         "universidade": "Oklahoma",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4259646",
@@ -318,7 +318,7 @@
         "idade": 27,
         "universidade": "NC State",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4245273",
@@ -418,7 +418,7 @@
         "idade": 25,
         "universidade": "UCLA",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "5085407",

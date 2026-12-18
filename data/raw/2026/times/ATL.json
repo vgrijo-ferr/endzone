@@ -36,7 +36,7 @@
         "idade": 22,
         "universidade": "Georgia",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4431210",
@@ -232,7 +232,7 @@
         "id": "4685590",
         "nome": "Cameron Williams",
         "camisa": "73",
-        "posicao": "OL",
+        "posicao": "OT",
         "idade": 23,
         "universidade": "Texas",
         "experiencia": 2,
@@ -298,7 +298,7 @@
         "idade": 26,
         "universidade": "Illinois",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4595343",
@@ -308,7 +308,7 @@
         "idade": 24,
         "universidade": "Oklahoma",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4429014",
@@ -353,7 +353,7 @@
       {
         "id": "4261606",
         "nome": "Darren Hall",
-        "camisa": "41",
+        "camisa": "35",
         "posicao": "S",
         "idade": 26,
         "universidade": "San Diego State",
@@ -368,7 +368,7 @@
         "idade": 25,
         "universidade": "Ohio State",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4567111",
@@ -378,7 +378,7 @@
         "idade": 26,
         "universidade": "Alabama",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4240596",
@@ -393,7 +393,7 @@
       {
         "id": "4427479",
         "nome": "Jamal Hill",
-        "camisa": null,
+        "camisa": "45",
         "posicao": "LB",
         "idade": 25,
         "universidade": "Oregon",
@@ -518,7 +518,7 @@
         "idade": 26,
         "universidade": "San Diego State",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4685597",
@@ -548,7 +548,7 @@
         "idade": 30,
         "universidade": "Maryland",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "especiais": [

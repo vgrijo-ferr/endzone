@@ -186,7 +186,7 @@
         "idade": 29,
         "universidade": "Memphis",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4431353",
@@ -278,7 +278,7 @@
         "idade": 27,
         "universidade": "Illinois",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3926229",
@@ -297,7 +297,7 @@
         "posicao": "LB",
         "idade": 25,
         "universidade": "Florida State",
-        "experiencia": null,
+        "experiencia": 3,
         "lesao": null
       },
       {
@@ -313,7 +313,7 @@
       {
         "id": "4429007",
         "nome": "DeMonte Capehart",
-        "camisa": null,
+        "camisa": "95",
         "posicao": "DT",
         "idade": 24,
         "universidade": "Clemson",
@@ -348,7 +348,7 @@
         "idade": 30,
         "universidade": "Stephen F. Austin",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4429834",

@@ -256,7 +256,7 @@
         "idade": 34,
         "universidade": "Georgia Tech",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": "Doubtful"
       },
       {
         "id": "4685720",
@@ -294,7 +294,7 @@
         "id": "5225251",
         "nome": "Malcolm DeWalt IV",
         "camisa": "36",
-        "posicao": "DB",
+        "posicao": "CB",
         "idade": 24,
         "universidade": "Akron",
         "experiencia": 0,
@@ -307,7 +307,7 @@
         "posicao": "LB",
         "idade": 28,
         "universidade": "Texas A&M",
-        "experiencia": null,
+        "experiencia": 7,
         "lesao": null
       },
       {

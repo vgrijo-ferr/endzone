@@ -293,12 +293,12 @@
       {
         "id": "4372030",
         "nome": "Christian Barmore",
-        "camisa": null,
+        "camisa": "58",
         "posicao": "DT",
         "idade": 27,
         "universidade": "Alabama",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4243956",
@@ -308,7 +308,7 @@
         "idade": 27,
         "universidade": "Middle Tennessee",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4431517",
@@ -528,7 +528,7 @@
         "idade": 25,
         "universidade": "Alabama",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4361366",

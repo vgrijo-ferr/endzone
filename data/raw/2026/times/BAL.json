@@ -348,7 +348,7 @@
         "idade": 23,
         "universidade": "Marshall",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4575517",
@@ -448,7 +448,7 @@
         "idade": 29,
         "universidade": "Texas A&M",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4694334",

@@ -201,7 +201,7 @@
       {
         "id": "4428512",
         "nome": "Kedon Slovis",
-        "camisa": null,
+        "camisa": "15",
         "posicao": "QB",
         "idade": 25,
         "universidade": "BYU",
@@ -508,7 +508,7 @@
         "idade": 23,
         "universidade": "Ole Miss",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4613029",

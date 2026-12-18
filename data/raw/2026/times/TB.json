@@ -388,7 +388,7 @@
         "idade": 29,
         "universidade": "Iowa",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "2575453",
@@ -417,6 +417,16 @@
         "posicao": "DE",
         "idade": 24,
         "universidade": "SMU",
+        "experiencia": 2,
+        "lesao": null
+      },
+      {
+        "id": "4566165",
+        "nome": "JJ Roberts",
+        "camisa": "36",
+        "posicao": "S",
+        "idade": 25,
+        "universidade": "Marshall",
         "experiencia": 2,
         "lesao": null
       },
@@ -468,7 +478,7 @@
         "idade": 25,
         "universidade": "Georgia",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4870998",

@@ -96,7 +96,7 @@
         "idade": 27,
         "universidade": "Michigan State",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4890973",
@@ -266,7 +266,7 @@
         "idade": 24,
         "universidade": "Texas A&M",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "defesa": [

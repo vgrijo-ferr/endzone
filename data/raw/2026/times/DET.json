@@ -11,7 +11,7 @@
       {
         "id": "15035",
         "nome": "Kelvin Beachum",
-        "camisa": null,
+        "camisa": "68",
         "posicao": "OT",
         "idade": 37,
         "universidade": "SMU",
@@ -36,7 +36,7 @@
         "idade": 33,
         "universidade": "Sacramento State",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4035270",
@@ -176,7 +176,7 @@
         "idade": 27,
         "universidade": "Rutgers",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4429035",

@@ -251,11 +251,11 @@
       {
         "id": "4241983",
         "nome": "Cody White",
-        "camisa": null,
+        "camisa": "14",
         "posicao": "WR",
         "idade": 28,
         "universidade": "Michigan State",
-        "experiencia": null,
+        "experiencia": 5,
         "lesao": null
       },
       {
@@ -433,7 +433,7 @@
       {
         "id": "4258198",
         "nome": "Josh Ross",
-        "camisa": "52",
+        "camisa": "56",
         "posicao": "LB",
         "idade": 27,
         "universidade": "Michigan",

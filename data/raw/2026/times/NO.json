@@ -106,7 +106,7 @@
         "idade": 31,
         "universidade": "Tennessee",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4879276",
@@ -293,7 +293,7 @@
       {
         "id": "4257580",
         "nome": "Christian Braswell",
-        "camisa": null,
+        "camisa": "21",
         "posicao": "CB",
         "idade": 27,
         "universidade": "Rutgers",

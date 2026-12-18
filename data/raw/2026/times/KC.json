@@ -156,7 +156,7 @@
         "idade": 31,
         "universidade": "Texas Tech",
         "experiencia": 10,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4043041",
@@ -278,7 +278,7 @@
         "idade": 24,
         "universidade": "Oregon",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4362759",
@@ -451,16 +451,6 @@
         "lesao": null
       },
       {
-        "id": "5278708",
-        "nome": "Melvin Smith Jr.",
-        "camisa": "39",
-        "posicao": "CB",
-        "idade": 24,
-        "universidade": "Southern Arkansas",
-        "experiencia": 1,
-        "lesao": "Injured Reserve"
-      },
-      {
         "id": "5081927",
         "nome": "R Mason Thomas",
         "camisa": "51",
@@ -530,6 +520,16 @@
         "idade": 31,
         "universidade": "Georgia Tech",
         "experiencia": 10,
+        "lesao": null
+      },
+      {
+        "id": "15683",
+        "nome": "Justin Tucker",
+        "camisa": "25",
+        "posicao": "PK",
+        "idade": 37,
+        "universidade": "Texas",
+        "experiencia": 14,
         "lesao": null
       },
       {
@@ -612,6 +612,16 @@
         "idade": 23,
         "universidade": "SMU",
         "experiencia": 2,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "5278708",
+        "nome": "Melvin Smith Jr.",
+        "camisa": "39",
+        "posicao": "CB",
+        "idade": 24,
+        "universidade": "Southern Arkansas",
+        "experiencia": 1,
         "lesao": "Injured Reserve"
       },
       {

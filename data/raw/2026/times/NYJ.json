@@ -136,7 +136,7 @@
         "idade": 24,
         "universidade": "Texas",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4242000",
@@ -588,7 +588,7 @@
         "id": "4429636",
         "nome": "Blake Freeland",
         "camisa": "76",
-        "posicao": "OL",
+        "posicao": "OT",
         "idade": 25,
         "universidade": "BYU",
         "experiencia": 4,

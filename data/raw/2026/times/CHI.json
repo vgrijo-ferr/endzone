@@ -61,7 +61,7 @@
       {
         "id": "4571810",
         "nome": "C.J. Hanson",
-        "camisa": null,
+        "camisa": "69",
         "posicao": "G",
         "idade": 25,
         "universidade": "Holy Cross",
@@ -226,7 +226,7 @@
         "idade": 25,
         "universidade": "Boston College",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "5160110",
@@ -388,7 +388,7 @@
         "idade": 29,
         "universidade": "Buffalo",
         "experiencia": 7,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "4877376",
@@ -428,7 +428,7 @@
         "idade": 24,
         "universidade": "Utah",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4372576",

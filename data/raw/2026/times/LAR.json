@@ -119,16 +119,6 @@
         "lesao": null
       },
       {
-        "id": "4426512",
-        "nome": "Warren McClendon Jr.",
-        "camisa": "71",
-        "posicao": "OT",
-        "idade": 25,
-        "universidade": "Georgia",
-        "experiencia": 4,
-        "lesao": "Injured Reserve"
-      },
-      {
         "id": "4710855",
         "nome": "Konata Mumpfield",
         "camisa": "4",
@@ -136,7 +126,7 @@
         "idade": 24,
         "universidade": "Pittsburgh",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4242557",
@@ -246,7 +236,7 @@
         "idade": 26,
         "universidade": "Notre Dame",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       }
     ],
     "defesa": [
@@ -491,6 +481,16 @@
         "lesao": "Questionable"
       },
       {
+        "id": "4567480",
+        "nome": "Damarion Williams",
+        "camisa": "26",
+        "posicao": "CB",
+        "idade": 28,
+        "universidade": "Houston",
+        "experiencia": 3,
+        "lesao": null
+      },
+      {
         "id": "4875196",
         "nome": "Byron Young",
         "camisa": "0",
@@ -621,6 +621,16 @@
         "posicao": "PK",
         "idade": 28,
         "universidade": "Notre Dame",
+        "experiencia": 4,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4426512",
+        "nome": "Warren McClendon Jr.",
+        "camisa": "71",
+        "posicao": "OT",
+        "idade": 25,
+        "universidade": "Georgia",
         "experiencia": 4,
         "lesao": "Injured Reserve"
       },

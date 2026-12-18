@@ -36,7 +36,7 @@
         "idade": 32,
         "universidade": "Texas A&M",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4590292",
@@ -69,6 +69,16 @@
         "lesao": "Questionable"
       },
       {
+        "id": "4240548",
+        "nome": "Kendrick Green",
+        "camisa": "73",
+        "posicao": "C",
+        "idade": 27,
+        "universidade": "Illinois",
+        "experiencia": 5,
+        "lesao": null
+      },
+      {
         "id": "4243322",
         "nome": "Jake Haener",
         "camisa": "13",
@@ -77,16 +87,6 @@
         "universidade": "Fresno State",
         "experiencia": 3,
         "lesao": null
-      },
-      {
-        "id": "4426489",
-        "nome": "Bryan Hudson",
-        "camisa": "60",
-        "posicao": "C",
-        "idade": 25,
-        "universidade": "Louisville",
-        "experiencia": 1,
-        "lesao": "Doubtful"
       },
       {
         "id": "4692590",
@@ -665,6 +665,16 @@
         "lesao": "Injured Reserve"
       },
       {
+        "id": "4426489",
+        "nome": "Bryan Hudson",
+        "camisa": "60",
+        "posicao": "C",
+        "idade": 25,
+        "universidade": "Louisville",
+        "experiencia": 1,
+        "lesao": "Injured Reserve"
+      },
+      {
         "id": "4429891",
         "nome": "DJ James",
         "camisa": "36",
@@ -721,7 +731,7 @@
         "posicao": "S",
         "idade": 30,
         "universidade": "Ferris State",
-        "experiencia": null,
+        "experiencia": 9,
         "lesao": null
       }
     ]

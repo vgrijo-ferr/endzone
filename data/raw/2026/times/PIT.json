@@ -86,7 +86,7 @@
         "idade": 25,
         "universidade": "West Virginia",
         "experiencia": 3,
-        "lesao": "Doubtful"
+        "lesao": "Questionable"
       },
       {
         "id": "4361411",
@@ -117,16 +117,6 @@
         "universidade": "Virginia Tech",
         "experiencia": 5,
         "lesao": null
-      },
-      {
-        "id": "4037457",
-        "nome": "Travis Homer",
-        "camisa": "21",
-        "posicao": "RB",
-        "idade": 28,
-        "universidade": "Miami",
-        "experiencia": 8,
-        "lesao": "Injured Reserve"
       },
       {
         "id": "4429955",
@@ -348,7 +338,7 @@
         "idade": 29,
         "universidade": "Kentucky",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4685327",
@@ -398,7 +388,7 @@
         "idade": 30,
         "universidade": "North Carolina",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "5084849",
@@ -519,6 +509,16 @@
         "universidade": "NC State",
         "experiencia": 3,
         "lesao": null
+      },
+      {
+        "id": "4428909",
+        "nome": "Jacoby Windmon",
+        "camisa": "53",
+        "posicao": "LB",
+        "idade": 25,
+        "universidade": "Michigan State",
+        "experiencia": 2,
+        "lesao": null
       }
     ],
     "especiais": [
@@ -602,6 +602,16 @@
         "idade": 23,
         "universidade": "Oregon",
         "experiencia": 2,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4037457",
+        "nome": "Travis Homer",
+        "camisa": "21",
+        "posicao": "RB",
+        "idade": 28,
+        "universidade": "Miami",
+        "experiencia": 8,
         "lesao": "Injured Reserve"
       },
       {
