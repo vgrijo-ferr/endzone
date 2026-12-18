@@ -116,8 +116,9 @@ h2.secao::before { content: ""; width: 6px; height: 24px; border-radius: 2px; ba
 .mt-bloco { display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border-radius: 10px; background: rgba(6,10,20,.45); border: 1px solid var(--linha); text-decoration: none; font-size: 14px; }
 .mt-bloco small { color: var(--suave); font-size: 11px; text-transform: uppercase; letter-spacing: 1px; font-weight: 700; }
 .mt-bloco span { color: var(--suave); font-size: 12px; }
-.mt-seta { margin-left: auto; align-self: flex-start; width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--linha); background: rgba(6,10,20,.45); color: var(--texto); font-size: 18px; line-height: 1; cursor: pointer; transition: transform .2s; }
-.mt-seta:hover { border-color: var(--vermelho-2); }
+.mt-seta { margin-left: auto; align-self: flex-start; width: 36px; height: 36px; display: grid; place-items: center; padding: 0; border: 0; border-radius: 50%; background: transparent; color: var(--suave); font-size: 22px; line-height: 1; cursor: pointer; transition: transform .2s, color .2s; }
+.mt-seta:hover, .mt-seta:focus-visible { color: var(--vermelho-2); outline: none; }
+.mt-seta i { display: block; }
 .meu-time.recolhido .mt-seta { transform: rotate(-90deg); }
 .meu-time.recolhido .mt-grade, .meu-time.recolhido .mt-acoes { display: none; }
 .mt-acoes { display: flex; gap: 8px; flex-wrap: wrap; }
@@ -402,6 +403,21 @@ a.time-tile:hover { border-color: var(--vermelho); border-left-color: var(--cor)
 .rodape-in nav a { text-decoration: none; font-weight: 600; }
 .rodape-in .mini { font-size: 12px; }
 
+/* ---------- fotos dos jogadores ---------- */
+.foto { position: relative; display: inline-block; flex: none; }
+.foto > svg, .foto > img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.foto.ok > svg { display: none; }
+.foto-num { display: none; }
+.foto.circulo { border-radius: 50%; overflow: hidden; }
+.foto.circulo.ok { background: radial-gradient(circle at 50% 35%, color-mix(in srgb, var(--cor) 75%, #fff 0%), var(--cor)); box-shadow: inset 0 0 0 2px var(--alt); }
+.foto.circulo > img { object-fit: cover; object-position: 50% 18%; transform: scale(1.25) translateY(8%); }
+.foto.recorte > img { object-fit: contain; object-position: 50% 100%; filter: drop-shadow(0 8px 16px rgba(0,0,0,.55)); }
+.foto.recorte.ok .foto-num { display: block; position: absolute; right: 2px; bottom: 4px; font: 400 18px/1 var(--titulo); color: var(--alt); text-shadow: 0 2px 6px rgba(0,0,0,.6); }
+.dec-retrato .foto.recorte { width: 100%; height: 118px; }
+.dec-retrato { width: 100%; }
+.jc-ret .foto.recorte { width: 170px; height: 124px; }
+.jc-ret { bottom: 0; right: 6px; }
+
 /* ============ telas maiores ============ */
 @media (min-width: 560px) {
   .decisivos { grid-template-columns: repeat(3, 1fr); }
@@ -447,3 +463,27 @@ a.time-tile:hover { border-color: var(--vermelho); border-left-color: var(--cor)
   .elenco { grid-template-columns: repeat(3, 1fr); }
   .glossario { grid-template-columns: 1fr 1fr; align-items: start; }
 }
+
+/* Acordei e perdi: recolhido por padrão, com seta */
+.acordei { margin: 0 0 22px; }
+.ac-cab { display: flex; align-items: center; gap: 12px; list-style: none; cursor: pointer; padding: 14px 16px; border-radius: var(--raio); background: var(--card); border: 1px solid var(--linha); }
+.ac-cab::-webkit-details-marker { display: none; }
+.ac-txt { display: flex; flex-direction: column; min-width: 0; }
+.ac-txt b { font: 400 22px/1.1 var(--titulo); }
+.ac-txt small { color: var(--suave); font-size: 13px; }
+.ac-seta { margin-left: auto; font-size: 20px; color: var(--suave); transition: transform .2s; }
+.acordei[open] .ac-seta { transform: rotate(180deg); }
+.acordei[open] > .destaque { margin-top: 10px; }
+/* Vem aí: prioridades */
+.prox-jogo.do-time { border-color: var(--vermelho-2); box-shadow: 0 0 0 1px var(--vermelho-2) inset; }
+.prox-jogo .prio { font-style: normal; color: var(--suave); letter-spacing: 1px; }
+.prox-jogo .prio:empty { display: none; }
+.prox-jogo.do-time .prio { color: var(--vermelho-2); font-weight: 700; }
+/* Épicos: rolagem arrastável, sem barra */
+.epicos { scrollbar-width: none; cursor: grab; scroll-snap-type: none; -webkit-overflow-scrolling: touch; }
+.epicos::-webkit-scrollbar { display: none; }
+.epicos.arrastando { cursor: grabbing; user-select: none; }
+.epicos.arrastando a { pointer-events: none; }
+/* Decisivos + líderes */
+.sub-bloco { margin-top: 22px; }
+.sub-tit { font: 400 20px var(--titulo); margin: 0 0 10px; }
