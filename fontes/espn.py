@@ -138,7 +138,8 @@ def normalizar_jogo(s):
             if cat["name"] not in LIMITES:
                 continue
             jogadores[abrev][CATEGORIAS[cat["name"]]] = [
-                {"nome": a["athlete"]["displayName"],
+                {"id": str(a["athlete"].get("id") or ""),
+                 "nome": a["athlete"]["displayName"],
                  "camisa": a["athlete"].get("jersey"),
                  "stats": dict(zip(cat["labels"], a["stats"]))}
                 for a in cat["athletes"][:LIMITES[cat["name"]]]
