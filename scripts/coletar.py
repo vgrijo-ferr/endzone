@@ -6,6 +6,7 @@ Uso:
   python scripts/coletar.py --semana 2 --tipo 3   # playoffs, rodada 2
   python scripts/coletar.py --modo times    # só elenco, calendário e líderes (05h)
   python scripts/coletar.py --modo jogos    # só placares, resumos e classificação (22h/19h e 03h)
+  python scripts/coletar.py --modo noticias # só notícias (de 3 em 3 horas)
 
 Só grava um arquivo quando o conteúdo muda, para não gerar commits à toa.
 """
@@ -84,6 +85,71 @@ def coletar_times():
     print(f"Times: {len(times)} consultados, {mudaram} atualizados")
 
 
+DIAS_NOTICIAS = 14  # quantos dias de notícias ficam guardados
+
+
+def coletar_noticias():
+    """Notícias das últimas horas em data/raw/noticias/<AAAA-MM-DD>.json (dia de Brasília)."""
+    from datetime import date, timedelta
+    from fontes import noticias
+    from scripts.comum import para_brasilia
+
+    times = [ler_json(p) for p in sorted(RAW.glob("*/times/*.json"))]
+    # Se houver mais de uma temporada coletada, fica a versão mais nova de cada time.
+    por_sigla = {t["abrev"]: t for t in times}
+    marcador = noticias.Marcador(list(por_sigla.values()))
+
+    itens, erros = [], 0
+    try:
+        itens += noticias.normalizar_espn(noticias.buscar_espn(limite=50), marcador)
+    except Exception as e:
+        erros += 1
+        print(f"  ! ESPN geral: {e}")
+    for t in por_sigla.values():
+        try:
+            itens += noticias.normalizar_espn(noticias.buscar_espn(t["id"], limite=10), marcador)
+        except Exception as e:
+            erros += 1
+            print(f"  ! ESPN {t['abrev']}: {e}")
+    for fonte in noticias.RSS:
+        try:
+            novos = noticias.normalizar_rss(noticias.buscar_rss(fonte), fonte, marcador)
+            print(f"  {fonte}: {len(novos)} itens")
+            itens += novos
+        except Exception as e:
+            erros += 1
+            print(f"  ! {fonte}: {e}")
+
+    pasta = RAW / "noticias"
+    por_dia = {}
+    for it in itens:
+        dia = para_brasilia(it["publicado_utc"]).date().isoformat()
+        por_dia.setdefault(dia, {})[it["id"]] = it
+    limite = (date.today() - timedelta(days=DIAS_NOTICIAS)).isoformat()
+    mudaram = 0
+    for dia, novos in por_dia.items():
+        if dia < limite:
+            continue
+        arq = pasta / f"{dia}.json"
+        atual = {i["id"]: i for i in (ler_json(arq, {}) or {}).get("itens", [])}
+        for i, it in novos.items():
+            if i in atual:  # mantém o que já existe; junta times/atletas de outra busca
+                for campo in ("times", "atletas"):
+                    for x in it[campo]:
+                        if x not in atual[i][campo]:
+                            atual[i][campo].append(x)
+            else:
+                atual[i] = it
+        lista = sorted(atual.values(), key=lambda x: (x["publicado_utc"], x["id"]), reverse=True)
+        if gravar_se_mudou(arq, {"dia": dia, "itens": lista}):
+            mudaram += 1
+    for arq in pasta.glob("*.json"):  # apaga o que passou do prazo
+        if arq.stem < limite:
+            arq.unlink()
+    print(f"Notícias: {len(itens)} lidas, {len({i['id'] for i in itens})} únicas, "
+          f"{mudaram} dia(s) atualizado(s), {erros} fonte(s) com erro")
+
+
 def semana_seguinte(tipo, semana):
     if tipo == 2 and semana < 18:
         return 2, semana + 1
@@ -96,12 +162,15 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--semana", type=int)
     ap.add_argument("--tipo", type=int, default=2, help="2 = temporada regular, 3 = playoffs")
-    ap.add_argument("--modo", choices=["tudo", "times", "jogos"], default="tudo",
-                    help="tudo (padrão), times (05h) ou jogos (22h/19h e 03h)")
+    ap.add_argument("--modo", choices=["tudo", "times", "jogos", "noticias"], default="tudo",
+                    help="tudo (padrão), times (05h), jogos (22h/19h e 03h) ou noticias")
     args = ap.parse_args()
 
     if args.modo == "times":
         coletar_times()
+        return
+    if args.modo == "noticias":
+        coletar_noticias()
         return
 
     if args.semana:
@@ -124,6 +193,7 @@ def main():
 
     if args.modo == "tudo":
         coletar_times()
+        coletar_noticias()
 
     try:
         sb = espn.buscar_placar()
