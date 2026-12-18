@@ -220,18 +220,27 @@
   var raiz = '{{ raiz }}';
   function ler() { try { return localStorage.getItem('endzone_time'); } catch (e) { return null; } }
   function grava(v) { try { v ? localStorage.setItem('endzone_time', v) : localStorage.removeItem('endzone_time'); } catch (e) {} }
+  function recolhido() { try { return localStorage.getItem('endzone_mt_recolhido') === '1'; } catch (e) { return false; } }
+  function grava_recolhido(r) { try { localStorage.setItem('endzone_mt_recolhido', r ? '1' : '0'); } catch (e) {} }
+  function aplica_recolhido() { box.classList.toggle('recolhido', recolhido()); }
   function el(tag, cls, txt) { var x = document.createElement(tag); if (cls) x.className = cls; if (txt != null) x.textContent = txt; return x; }
   function mostra() {
     var ab = ler(), t = ab && dados[ab];
     box.hidden = false;
     if (!t) { esc.hidden = false; card.hidden = true; box.style.removeProperty('--cor'); return; }
-    esc.hidden = true; card.hidden = false; card.textContent = '';
+    esc.hidden = true; card.hidden = false; card.textContent = ''; aplica_recolhido();
     box.style.setProperty('--cor', t.cor || '#013369');
     var topo = el('div', 'mt-topo');
     var img = el('img'); img.src = t.logo; img.alt = ''; img.width = 48; img.height = 48; topo.appendChild(img);
     var nm = el('div'); nm.appendChild(el('span', 'mt-rot', 'Seu time')); nm.appendChild(el('b', 'mt-nome', t.nome));
     if (t.campanha) nm.appendChild(el('span', 'mt-camp', t.campanha));
-    topo.appendChild(nm); card.appendChild(topo);
+    topo.appendChild(nm);
+    var seta = el('button', 'mt-seta', '\u25BE'); seta.type = 'button';
+    seta.setAttribute('aria-label', 'Recolher ou expandir Seu time');
+    seta.setAttribute('aria-expanded', String(!recolhido()));
+    seta.onclick = function () { var r = !recolhido(); grava_recolhido(r); aplica_recolhido(); seta.setAttribute('aria-expanded', String(!r)); };
+    topo.appendChild(seta);
+    card.appendChild(topo);
     var g = el('div', 'mt-grade');
     if (t.ultimo) { var u = el(t.ultimo.href ? 'a' : 'div', 'mt-bloco'); if (t.ultimo.href) u.href = raiz + t.ultimo.href;
       u.appendChild(el('small', null, 'Último jogo')); u.appendChild(el('b', 'res-' + t.ultimo.res, t.ultimo.texto)); g.appendChild(u); }
