@@ -2,6 +2,534 @@
   "dia": "2026-12-18",
   "itens": [
     {
+      "id": "97f3023bf34e",
+      "titulo": "Patriots vs. Chiefs: Where to watch 'Monday Night Football'",
+      "descricao": "Here's what to know about the Week 15 matchup.",
+      "link": "https://www.espn.com/nfl/story/_/id/50819656/patriots-vs-chiefs-watch-monday-night-football-week-15",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T19:06Z",
+      "autor": "ESPN",
+      "times": [
+        "KC",
+        "NE"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7802920e1b4c",
+      "titulo": "Browns RB Quinshon Judkins again ruled out after concussion",
+      "descricao": "The Browns ruled out RB Quinshon Judkins for Sunday's game at the Giants as he continues to recover from a concussion, while WR Denzel Boston is questionable.",
+      "link": "https://www.espn.com/nfl/story/_/id/50819938/browns-rb-quinshon-judkins-again-ruled-concussion",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T19:00Z",
+      "autor": "Daniel Oyefusi",
+      "times": [
+        "CLE",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4685702",
+          "nome": "Quinshon Judkins",
+          "abrev": "CLE",
+          "posicao": "RB"
+        },
+        {
+          "id": "4832800",
+          "nome": "Denzel Boston",
+          "abrev": "CLE",
+          "posicao": "WR"
+        },
+        {
+          "id": "5081397",
+          "nome": "Dylan Sampson",
+          "abrev": "CLE",
+          "posicao": "RB"
+        },
+        {
+          "id": "4601080",
+          "nome": "Raheim Sanders",
+          "abrev": "CLE",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c6b6846823b0",
+      "titulo": "Trey Hendrickson heads to IR with elbow injury, ending his season",
+      "descricao": "Trey Hendrickson’s first season with the Ravens has come to an early close.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trey-hendrickson-heads-to-ir-with-elbow-injury-ending-his-season",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T18:58Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "3052743",
+          "nome": "Trey Hendrickson",
+          "abrev": "BAL",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3c40f6c8564c",
+      "titulo": "NFL, Giants have no comment on latest reporting on Steve Tisch and Jeffrey Epstein",
+      "descricao": "Last weekend, the New York Times published a new report regarding Jeffrey Epstein.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-giants-have-no-comment-on-latest-reporting-on-steve-tisch-and-jeffrey-epstein",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T18:50Z",
+      "autor": "Mike Florio",
+      "times": [
+        "NYG"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "15f3f9db10f5",
+      "titulo": "Denzel Boston questionable, Quinshon Judkins out for Browns",
+      "descricao": "The Browns will remain without running back Quinshon Judkins in Sunday's game against the Giants, but they hope to have wide receiver Denzel Boston in the lineup.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/denzel-boston-questionable-quinshon-judkins-out-for-browns",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T18:27Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CLE",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4832800",
+          "nome": "Denzel Boston",
+          "abrev": "CLE",
+          "posicao": "WR"
+        },
+        {
+          "id": "4685702",
+          "nome": "Quinshon Judkins",
+          "abrev": "CLE",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d35a3518de14",
+      "titulo": "Dan Quinn confirms Brandon Aiyuk won't play in Week 15: \"The guy is working his ass off\"",
+      "descricao": "Brandon Aiyuk's Commanders debut won't happen in Week 15.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-quinn-confirms-brandon-aiyuk-wont-play-in-week-15-the-guy-is-working-his-ass-off",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T18:08Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3e27780e2b31",
+      "titulo": "Joe Burrow is good to go for Sunday",
+      "descricao": "Bengals quarterback Joe Burrow was limited in practice on Thursday, but the team doesn't expect him to have any limitations on Sunday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-is-good-to-go-for-sunday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T17:53Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CIN"
+      ],
+      "atletas": [
+        {
+          "id": "3915511",
+          "nome": "Joe Burrow",
+          "abrev": "CIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1f675a33cc5a",
+      "titulo": "Jahmyr Gibbs likely to return Sunday vs. Vikings, but Isiah Pacheco's ankle is a concern",
+      "descricao": "Head coach Dan Campbell told reporters on Friday that he doesn't foresee anything keeping Gibbs from playing in Week 15.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-likely-to-return-sunday-vs-vikings-but-isiah-pachecos-ankle-is-a-concern",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T17:46Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "MIN",
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        },
+        {
+          "id": "4361529",
+          "nome": "Isiah Pacheco",
+          "abrev": "DET",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7621eafbc8e5",
+      "titulo": "Christian McCaffrey had his eighth career 100-yard receiving game on Thursday night",
+      "descricao": "Christian McCaffrey was Thursday night's leading receiver, catching seven passes for 113 yards and a touchdown in the 49ers' win over the Chargers.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-mccaffrey-had-his-eighth-career-100-yard-receiving-game-on-thursday-night",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T17:34Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "LAC",
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "3117251",
+          "nome": "Christian McCaffrey",
+          "abrev": "SF",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "343a93f77533",
+      "titulo": "Panthers list Darren Waller as doubtful to face Bengals",
+      "descricao": "Panthers tight end Darren Waller is on track to miss his second straight game.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-list-darren-waller-as-doubtful-to-face-bengals",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T17:33Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CAR",
+        "CIN"
+      ],
+      "atletas": [
+        {
+          "id": "2576925",
+          "nome": "Darren Waller",
+          "abrev": "CAR",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1f77f340c807",
+      "titulo": "Tom Brady says one NFL team has a sneaky good home-field advantage late in the season and he might be right",
+      "descricao": "The seven-time Super Bowl champion explained why Miami's warm weather can be a nightmare for visiting teams late in the season",
+      "link": "https://www.cbssports.com/nfl/news/tom-brady-miami-dolphins-home-field-advantage/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-18T17:30Z",
+      "autor": "John Breech",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "dc27ab48c9b9",
+      "titulo": "NFLPA names Jeffery Simmons their Community MVP for Week 15",
+      "descricao": "The NFL Players Association announced on Friday that Bears defensive tackle Jeffery Simmons has been named their Community MVP for Week 15.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nflpa-names-jeffery-simmons-their-community-mvp-for-week-15",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T17:27Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4035369",
+          "nome": "Jeffery Simmons",
+          "abrev": "CHI",
+          "posicao": "DT"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7eda726669f3",
+      "titulo": "Cowboys facing must-win matchup against Rams",
+      "descricao": "Todd Archer reports on Dallas' playoff hopes and the challenge of stopping the Rams' running game.",
+      "link": "https://www.espn.com/video/clip/_/id/50819421/cowboys-facing-win-matchup-rams",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T17:24Z",
+      "autor": "",
+      "times": [
+        "DAL",
+        "LAR"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "24d0159d7b7d",
+      "titulo": "Mississippi State CB Kelley Jones declares for draft",
+      "descricao": "One of this year's top cornerback prospects has officially put his name into the 2027 NFL Draft pool.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mississippi-state-cb-kelley-jones-declares-for-draft",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T17:21Z",
+      "autor": "Josh Alper",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f27851de00c3",
+      "titulo": "Bucs rule RB Bucky Irving out with his 'safety and well-being' a priority",
+      "descricao": "Tampa Bay running back Bucky Irving has been ruled out for Sunday's game against the Saints, with the Bucs saying his \"safety and well-being\" are a priority.",
+      "link": "https://www.espn.com/nfl/story/_/id/50819146/bucs-bucky-irving-focus-safety-well-being",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T17:13Z",
+      "autor": "",
+      "times": [
+        "TB",
+        "NO"
+      ],
+      "atletas": [
+        {
+          "id": "4596448",
+          "nome": "Bucky Irving",
+          "abrev": "TB",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "bb5c735a55ea",
+      "titulo": "Todd Bowles, Baker Mayfield address Bucky Irving's absence",
+      "descricao": "Todd Bowles, Baker Mayfield address Bucky Irving's absence",
+      "link": "https://www.espn.com/video/clip/_/id/50801312/todd-bowles-baker-mayfield-address-bucky-irving-absence",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T17:06Z",
+      "autor": "",
+      "times": [
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "3052587",
+          "nome": "Baker Mayfield",
+          "abrev": "TB",
+          "posicao": "QB"
+        },
+        {
+          "id": "4596448",
+          "nome": "Bucky Irving",
+          "abrev": "TB",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "484d696ef447",
+      "titulo": "Vikings vs. Lions: How Jared Goff can overcome Brian Flores' blitz-heavy defense in pivotal NFC North clash",
+      "descricao": "Brian Flores' aggressive defense has increasingly frustrated Jared Goff, and Detroit must find answers with three starting offensive linemen sidelined for a pivotal NFC North matchup",
+      "link": "https://www.cbssports.com/nfl/news/vikings-vs-lions-jared-goff-brian-flores-blitz-nfc-north/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-18T17:00Z",
+      "autor": "Jared Dubin",
+      "times": [
+        "DET",
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "3046779",
+          "nome": "Jared Goff",
+          "abrev": "DET",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ec19cd6859a3",
+      "titulo": "Dopp: AJ Barner 'is no better than a dart throw' in fantasy",
+      "descricao": "Dopp: AJ Barner 'is no better than a dart throw' in fantasy",
+      "link": "https://www.espn.com/video/clip/_/id/50818772/aj-barner-no-better-dart-throw-fantasy",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T16:49Z",
+      "autor": "",
+      "times": [
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "4576297",
+          "nome": "AJ Barner",
+          "abrev": "SEA",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "085e3d35794e",
+      "titulo": "Buccaneers' Bucky Irving says he's 'not a football player no more,' will not play vs. Saints in Week 15",
+      "descricao": "The Buccaneers running back made his strongest statement yet about his NFL future during an Instagram Live on Thursday",
+      "link": "https://www.cbssports.com/nfl/news/buccaneers-bucky-irving-retirement-news-instagram-live-2026/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-18T16:46Z",
+      "autor": "Jordan Dajani",
+      "times": [
+        "NO",
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "4596448",
+          "nome": "Bucky Irving",
+          "abrev": "TB",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "477ecb60f519",
+      "titulo": "Todd Bowles: Bucky Irving won't play this weekend, his safety and well-being remain our top priority",
+      "descricao": "The Buccaneers issued a statement from Todd Bowles late Friday morning to rule out Irving for Week 15.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/todd-bowles-bucky-irving-wont-play-this-weekend-his-safety-and-well-being-remain-our-top-priority",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T16:41Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "4596448",
+          "nome": "Bucky Irving",
+          "abrev": "TB",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e1c6d3ffa31d",
+      "titulo": "How Denzel Boston's potential absence affects KC Concepcion",
+      "descricao": "How Denzel Boston's potential absence affects KC Concepcion",
+      "link": "https://www.espn.com/video/clip/_/id/50818728/how-denzel-boston-potential-absence-affects-kc-concepcion",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T16:40Z",
+      "autor": "",
+      "times": [
+        "CLE"
+      ],
+      "atletas": [
+        {
+          "id": "4870653",
+          "nome": "KC Concepcion",
+          "abrev": "CLE",
+          "posicao": "WR"
+        },
+        {
+          "id": "4832800",
+          "nome": "Denzel Boston",
+          "abrev": "CLE",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "6db185dbabc3",
+      "titulo": "Dolphins players dismiss talk of tanking",
+      "descricao": "The first rule of tank club is you do not talk about tank club.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-players-dismiss-talk-of-tanking",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T16:37Z",
+      "autor": "Mike Florio",
+      "times": [
+        "MIA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3a4bfe0ea399",
+      "titulo": "Should fantasy managers be out on Cam Skattebo?",
+      "descricao": "Should fantasy managers be out on Cam Skattebo?",
+      "link": "https://www.espn.com/video/clip/_/id/50818755/should-fantasy-managers-cam-skattebo",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T16:36Z",
+      "autor": "",
+      "times": [
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4696981",
+          "nome": "Cam Skattebo",
+          "abrev": "NYG",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
       "id": "b66a6231d878",
       "titulo": "Jaguars rule out Trevor Lawrence, task Quinn Ewers with division-clinching shot",
       "descricao": "Jaguars quarterback Trevor Lawrence will not play against the Texans as he remains in the concussion protocol, coach Liam Coen told reporters.",
@@ -29,6 +557,22 @@
       ],
       "tipo_provavel": "lesao",
       "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "336ae9bd8a8a",
+      "titulo": "Can the Texans keep their playoff hopes alive?",
+      "descricao": "DJ BienAime reports on the Texans slim playoff chances heading towards the end of the season.",
+      "link": "https://www.espn.com/video/clip/_/id/50818934/can-texans-keep-their-playoff-hopes-alive",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T16:30Z",
+      "autor": "",
+      "times": [
+        "HOU"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
       "idioma": "en"
     },
     {
@@ -133,6 +677,36 @@
       ],
       "tipo_provavel": "noticia_geral",
       "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "5f7cc356460c",
+      "titulo": "Trevor Lawrence injury update: Jaguars QB ruled out vs. Texans with concussion; Quinn Ewers to start",
+      "descricao": "Trevor Lawrence remains in concussion protocol and will miss Jacksonville's matchup with Houston, giving Quinn Ewers the start as the Jaguars look to clinch the AFC South",
+      "link": "https://www.cbssports.com/nfl/news/trevor-lawrence-injury-update-jaguars-qb-out-texans-concussion-quinn-ewers/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-18T15:57Z",
+      "autor": "Zachary Pereles",
+      "times": [
+        "HOU",
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4360310",
+          "nome": "Trevor Lawrence",
+          "abrev": "JAX",
+          "posicao": "QB"
+        },
+        {
+          "id": "4889929",
+          "nome": "Quinn Ewers",
+          "abrev": "JAX",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
       "idioma": "en"
     },
     {
