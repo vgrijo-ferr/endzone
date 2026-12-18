@@ -72,14 +72,32 @@
 </section>
 {% endif %}
 
+{# ---------- Acordei e perdi (resumo recolhido) ---------- #}
+{% if hub.resumo %}
+<details class="acordei">
+  <summary class="ac-cab">
+    <span class="tit-ico"><svg viewBox="0 0 24 24" aria-hidden="true">{{ I_CAFE|safe }}</svg></span>
+    <span class="ac-txt"><b>Acordei e perdi</b><small>o resumo da {{ hub.resumo_semana.nome }}</small></span>
+    <i class="fi fi-rr-angle-small-down ac-seta" aria-hidden="true"></i>
+  </summary>
+  <article class="destaque">
+    <div class="meta">{{ m.selo(hub.resumo.status) }} {{ m.importancia(hub.resumo.importancia) }}</div>
+    <h3>{{ hub.resumo.titulo }}</h3>
+    {% if hub.resumo.subtitulo %}<p class="sub">{{ hub.resumo.subtitulo }}</p>{% endif %}
+    <div class="corpo recolhe">{{ hub.resumo.corpo_html|safe }}</div>
+    <a class="botao sec ler-tudo" href="{{ raiz }}semana/{{ hub.resumo_semana.chave }}.html">Ler o resumo completo →</a>
+  </article>
+</details>
+{% endif %}
+
 {# ---------- Próxima rodada ---------- #}
 {% if hub.proxima %}{% set px = hub.proxima %}
 <section class="proxima">
   {{ titulo_secao(I_CAL, 'Vem aí', px.nome ~ ' · ' ~ px.restantes ~ ' jogos · horário de Brasília') }}
   <div class="prox-lista">
     {% for c in px.jogos %}
-    <a class="prox-jogo" href="{{ raiz }}agenda.html">
-      <span class="pq">{{ c.quando }}</span>
+    <a class="prox-jogo" href="{{ raiz }}agenda.html" data-times="{{ c.abrevs }}" data-prio="{{ c.prio }}" data-ord="{{ c.ord }}">
+      <span class="pq">{{ c.quando }} <em class="prio">{{ c.rotulo }}</em></span>
       <span class="pt pv">{{ c.vis.nome_curto }}{{ m.escudo(c.vis, 'p') }}</span>
       <span class="px">×</span>
       <span class="pt">{{ m.escudo(c.casa, 'p') }}{{ c.casa.nome_curto }}</span>
@@ -107,6 +125,22 @@
     {% endfor %}
   </div>
   <p class="nota-formula">{{ hub.formula }}</p>
+  {% if hub.lideres %}
+  <div class="sub-bloco">
+{# ---------- Líderes ---------- #}
+
+  <h3 class="sub-tit">Líderes da {{ hub.foco.nome }}</h3>
+  <div class="lideres-rodada">
+    {% for l in hub.lideres %}{% set p = l.p %}
+    <a class="lr" href="{{ raiz }}jogo/{{ p.jogo_id }}.html" style="--cor: {{ p.cor }}">
+      <span class="lr-cat">{{ l.rotulo }}</span>
+      <b class="lr-num">{{ l.valor }}</b>
+      <span class="lr-nome">{{ p.nome }} <small>{{ p.time }}</small></span>
+    </a>
+    {% endfor %}
+  </div>
+  </div>
+  {% endif %}
 </section>
 {% endif %}
 
@@ -120,66 +154,6 @@
       <div class="ep-selos">{% for s in e.selos %}<span>{{ s }}</span>{% endfor %}</div>
       <div class="ep-placar">{{ m.escudo(j.visitante, 'p') }}<b>{{ j.visitante.placar }}</b><i>×</i><b>{{ j.casa.placar }}</b>{{ m.escudo(j.casa, 'p') }}</div>
       <p>{{ e.titulo }}</p>
-    </a>
-    {% endfor %}
-  </div>
-</section>
-{% endif %}
-
-{# ---------- Acordei e perdi ---------- #}
-{% if hub.resumo %}
-<section class="acordei">
-  {{ titulo_secao(I_CAFE, 'Acordei e perdi', 'o resumo da ' ~ hub.resumo_semana.nome) }}
-  <article class="destaque">
-    <div class="meta">{{ m.selo(hub.resumo.status) }} {{ m.importancia(hub.resumo.importancia) }}</div>
-    <h3>{{ hub.resumo.titulo }}</h3>
-    {% if hub.resumo.subtitulo %}<p class="sub">{{ hub.resumo.subtitulo }}</p>{% endif %}
-    <div class="corpo recolhe">{{ hub.resumo.corpo_html|safe }}</div>
-    <a class="botao sec ler-tudo" href="{{ raiz }}semana/{{ hub.resumo_semana.chave }}.html">Ler o resumo completo →</a>
-  </article>
-</section>
-{% endif %}
-
-{# ---------- Todos os jogos ---------- #}
-<section>
-  {{ titulo_secao(I_BOLA, 'Todos os jogos', hub.foco.nome ~ ' · ' ~ hub.foco.finalizados ~ ' de ' ~ hub.foco.cards|length ~ ' encerrados') }}
-  <div class="jogos-grade">
-    {% for c in hub.jogos %}{% set j = c.jogo %}{% set a = c.agenda %}
-    {% if j %}<a class="jogo-card" href="{{ raiz }}jogo/{{ j.id }}.html">{% else %}<div class="jogo-card agendado">{% endif %}
-      {% if c.destaque %}{% set p = c.destaque %}
-      <div class="jc-topo" style="--cor: {{ p.cor }}">
-        <div class="jc-ret">{{ p.retrato|safe }}</div>
-        <span class="jc-dest">EM DESTAQUE · {{ p.nome }}</span>
-        {% if j.local.estadio %}<span class="jc-local">{{ j.local.estadio }}</span>{% endif %}
-      </div>
-      {% endif %}
-      <div class="jc-corpo">
-        <div class="jc-status"><span>{{ 'FINAL' if a.finalizado else 'AGENDADO' }} · {{ c.quando|upper }}</span>
-          {% for s in c.selos %}<span class="selo-ep">{{ s }}</span>{% endfor %}</div>
-        {% for lado in [(j.visitante if j else a.visitante), (j.casa if j else a.casa)] %}
-        <div class="jc-time {{ 'venceu' if j and lado.vencedor else '' }}">
-          {{ m.escudo(lado, 'p') }}
-          <span class="jc-nome">{{ lado.nome_curto }}{% if lado.recorde %}<small>{{ lado.recorde }}</small>{% endif %}</span>
-          {% if a.finalizado %}<b class="jc-pts">{{ lado.placar }}</b>{% if j and lado.vencedor %}<i class="seta-v">◀</i>{% endif %}{% endif %}
-        </div>
-        {% endfor %}
-        {% if c.texto %}<p class="jc-tit">{{ c.texto.titulo }}</p>{% elif j %}<p class="jc-tit sem">Resenha a caminho</p>{% endif %}
-      </div>
-    {% if j %}</a>{% else %}</div>{% endif %}
-    {% endfor %}
-  </div>
-</section>
-
-{# ---------- Líderes ---------- #}
-{% if hub.lideres %}
-<section>
-  {{ titulo_secao(I_GRAF, 'Líderes da ' ~ hub.foco.nome) }}
-  <div class="lideres-rodada">
-    {% for l in hub.lideres %}{% set p = l.p %}
-    <a class="lr" href="{{ raiz }}jogo/{{ p.jogo_id }}.html" style="--cor: {{ p.cor }}">
-      <span class="lr-cat">{{ l.rotulo }}</span>
-      <b class="lr-num">{{ l.valor }}</b>
-      <span class="lr-nome">{{ p.nome }} <small>{{ p.time }}</small></span>
     </a>
     {% endfor %}
   </div>
@@ -235,7 +209,7 @@
     var nm = el('div'); nm.appendChild(el('span', 'mt-rot', 'Seu time')); nm.appendChild(el('b', 'mt-nome', t.nome));
     if (t.campanha) nm.appendChild(el('span', 'mt-camp', t.campanha));
     topo.appendChild(nm);
-    var seta = el('button', 'mt-seta', '\u25BE'); seta.type = 'button';
+    var seta = el('button', 'mt-seta'); seta.type = 'button'; seta.innerHTML = '<i class="fi fi-rr-angle-small-down"></i>';
     seta.setAttribute('aria-label', 'Recolher ou expandir Seu time');
     seta.setAttribute('aria-expanded', String(!recolhido()));
     seta.onclick = function () { var r = !recolhido(); grava_recolhido(r); aplica_recolhido(); seta.setAttribute('aria-expanded', String(!r)); };
@@ -253,6 +227,41 @@
   }
   sel.onchange = function () { if (sel.value) { grava(sel.value); mostra(); } };
   mostra();
+
+  /* Vem aí: seu time primeiro (prioridade 0), depois as prioridades 1 a 4 */
+  var pl = document.querySelector('.prox-lista');
+  if (pl) {
+    var ab = ler(), itens = [].slice.call(pl.children);
+    itens.forEach(function (x) {
+      var meu = !!ab && (' ' + x.dataset.times + ' ').indexOf(' ' + ab + ' ') > -1, tag = x.querySelector('.prio');
+      x.classList.toggle('do-time', meu);
+      if (meu && tag) tag.textContent = 'Seu time';
+      x.dataset.k = meu ? -1 : Number(x.dataset.prio);
+    });
+    itens.sort(function (a, b) {
+      var d = Number(a.dataset.k) - Number(b.dataset.k);
+      return d || (a.dataset.ord < b.dataset.ord ? -1 : a.dataset.ord > b.dataset.ord ? 1 : 0);
+    });
+    itens.forEach(function (x) { pl.appendChild(x); });
+  }
+
+  /* Jogos épicos: arrastar com o mouse (no celular o dedo já rola) */
+  var ep = document.querySelector('.epicos');
+  if (ep) {
+    var x0 = 0, l0 = 0, em = false, andou = false;
+    ep.addEventListener('pointerdown', function (e) {
+      if (e.pointerType !== 'mouse') return;
+      em = true; andou = false; x0 = e.clientX; l0 = ep.scrollLeft; ep.classList.add('arrastando');
+    });
+    window.addEventListener('pointermove', function (e) {
+      if (!em) return;
+      var dx = e.clientX - x0;
+      if (Math.abs(dx) > 5) andou = true;
+      ep.scrollLeft = l0 - dx;
+    });
+    window.addEventListener('pointerup', function () { if (em) { em = false; ep.classList.remove('arrastando'); } });
+    ep.addEventListener('click', function (e) { if (andou) { e.preventDefault(); e.stopPropagation(); andou = false; } }, true);
+  }
 })();
 </script>
 {% endif %}
