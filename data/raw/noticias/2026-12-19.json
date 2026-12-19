@@ -2,6 +2,208 @@
   "dia": "2026-12-19",
   "itens": [
     {
+      "id": "01b042dfd22b",
+      "titulo": "Colts commit to kicker Spencer Shrader with multiyear extension",
+      "descricao": "The Colts have signed kicker Spencer Shrader to a multiyear contract extension, with a source telling ESPN the new deal runs through the 2029 season.",
+      "link": "https://www.espn.com/nfl/story/_/id/50828937/colts-sign-kicker-spencer-shrader-multiyear-extension",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-19T18:59Z",
+      "autor": "Stephen Holder",
+      "times": [
+        "IND"
+      ],
+      "atletas": [
+        {
+          "id": "4571557",
+          "nome": "Spencer Shrader",
+          "abrev": "IND",
+          "posicao": "PK"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b4318b5a4f4f",
+      "titulo": "Dolphins activate Malik Willis for Sunday vs. Packers",
+      "descricao": "Willis will be active against his former team on Sunday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-activate-malik-willis-for-sunday-vs-packers",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-19T18:51Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "GB",
+        "MIA"
+      ],
+      "atletas": [
+        {
+          "id": "4242512",
+          "nome": "Malik Willis",
+          "abrev": "MIA",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e99884de3c69",
+      "titulo": "Patriots QB Tommy DeVito (ribs) questionable for MNF",
+      "descricao": "Patriots quarterback Tommy DeVito is questionable for Monday night's game against the Chiefs with a rib injury.",
+      "link": "https://www.espn.com/nfl/story/_/id/50828840/patriots-qb-tommy-devito-ribs-questionable-mnf",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-19T18:47Z",
+      "autor": "Mike Reiss",
+      "times": [
+        "NE",
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "4240391",
+          "nome": "Tommy DeVito",
+          "abrev": "NE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "dedce84d9396",
+      "titulo": "Vikings vs. Lions: Minnesota aims to clinch playoff berth against ailing Detroit offense",
+      "descricao": "Injuries on the Lions' offensive line tilt the AFC North showdown in the Vikings' favor, but Jahmyr Gibbs will be back in action",
+      "link": "https://www.cbssports.com/nfl/news/vikings-vs-lions-minnesota-clinch-playoff-berth-ailing-detroit-offense/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-19T18:45Z",
+      "autor": "Carter Bahns",
+      "times": [
+        "DET",
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3c8fe721d4b3",
+      "titulo": "Colts sign kicker Spencer Shrader to contract extension",
+      "descricao": "The Colts have spent this season moving on from many of their veteran players, but kicker Spencer Shrader is one player they want to keep around.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-sign-kicker-spencer-shrader-to-contract-extension",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-19T18:39Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "IND"
+      ],
+      "atletas": [
+        {
+          "id": "4571557",
+          "nome": "Spencer Shrader",
+          "abrev": "IND",
+          "posicao": "PK"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "aff9b714fc53",
+      "titulo": "Patrick Mahomes, Josh Allen among NFL stars to never win a high school state title",
+      "descricao": "Many NFL players hoisted a state championship trophy, but these stars surprisingly never achieved the feat.",
+      "link": "https://www.espn.com/nfl/story/_/id/50821092/nfl-stars-high-school-state-title",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-19T16:10Z",
+      "autor": "Jason Jordan",
+      "times": [
+        "KC",
+        "BAL",
+        "BUF",
+        "LAR",
+        "PHI",
+        "CIN",
+        "NYG",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        },
+        {
+          "id": "3929630",
+          "nome": "Saquon Barkley",
+          "abrev": "PHI",
+          "posicao": "RB"
+        },
+        {
+          "id": "3918298",
+          "nome": "Josh Allen",
+          "abrev": "BUF",
+          "posicao": "QB"
+        },
+        {
+          "id": "3043078",
+          "nome": "Derrick Henry",
+          "abrev": "BAL",
+          "posicao": "RB"
+        },
+        {
+          "id": "16716",
+          "nome": "Aaron Donald",
+          "abrev": "LAR",
+          "posicao": "DT"
+        },
+        {
+          "id": "3916387",
+          "nome": "Lamar Jackson",
+          "abrev": "BAL",
+          "posicao": "QB"
+        },
+        {
+          "id": "3915511",
+          "nome": "Joe Burrow",
+          "abrev": "CIN",
+          "posicao": "QB"
+        },
+        {
+          "id": "13976",
+          "nome": "Von Miller",
+          "abrev": "NYG",
+          "posicao": "LB"
+        },
+        {
+          "id": "15847",
+          "nome": "Travis Kelce",
+          "abrev": "KC",
+          "posicao": "TE"
+        },
+        {
+          "id": "4361423",
+          "nome": "Micah Parsons",
+          "abrev": "GB",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "acfb5fc22b91",
       "titulo": "Eagles are set for three straight standalone games",
       "descricao": "The experiment (if it is one) to place teams in multiple consecutive standalone games will be tested over the next three weekends.",
