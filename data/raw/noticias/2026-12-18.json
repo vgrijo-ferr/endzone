@@ -2,6 +2,67 @@
   "dia": "2026-12-18",
   "itens": [
     {
+      "id": "a97e0cacd65f",
+      "titulo": "Jack Bech listed as questionable vs. Broncos",
+      "descricao": "Darren McFadden reports on the Raiders' options for wide receivers after listing Jack Bech as questionable.",
+      "link": "https://www.espn.com/video/clip/_/id/50822716/jack-bech-listed-questionable-vs-broncos",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-19T02:01Z",
+      "autor": "",
+      "times": [
+        "LV",
+        "DEN"
+      ],
+      "atletas": [
+        {
+          "id": "4603186",
+          "nome": "Jack Bech",
+          "abrev": "LV",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "92f184bef032",
+      "titulo": "NFL Week 15 injury report: Lions' Jahmyr Gibbs back in action, Rams' Myles Garrett questionable",
+      "descricao": "The Jacksonville Jaguars will be without quarterback Trevor Lawrence (concussion)",
+      "link": "https://www.cbssports.com/nfl/news/nfl-week-15-injury-report-lions-jahmyr-gibbs-back-rams-myles-garrett-questionable/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-19T02:00Z",
+      "autor": "Garrett Podell",
+      "times": [
+        "DET",
+        "JAX",
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        },
+        {
+          "id": "3122132",
+          "nome": "Myles Garrett",
+          "abrev": "LAR",
+          "posicao": "DE"
+        },
+        {
+          "id": "4360310",
+          "nome": "Trevor Lawrence",
+          "abrev": "JAX",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "8bb501a11fd2",
       "titulo": "Jaguars getting help back on special teams",
       "descricao": "Mike DiRocco explains the reinforcements the Jaguars are getting on special teams.",
