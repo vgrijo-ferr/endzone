@@ -56,7 +56,7 @@
         "idade": 30,
         "universidade": "LSU",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4362628",
@@ -368,7 +368,7 @@
         "idade": 31,
         "universidade": "NC State",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4426422",

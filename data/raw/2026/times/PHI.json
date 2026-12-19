@@ -109,6 +109,16 @@
         "lesao": null
       },
       {
+        "id": "4362186",
+        "nome": "Erik Ezukanma",
+        "camisa": "82",
+        "posicao": "WR",
+        "idade": 26,
+        "universidade": "Texas Tech",
+        "experiencia": 4,
+        "lesao": null
+      },
+      {
         "id": "3121023",
         "nome": "Dallas Goedert",
         "camisa": "88",
@@ -348,6 +358,26 @@
         "idade": 30,
         "universidade": "Wyoming",
         "experiencia": 8,
+        "lesao": null
+      },
+      {
+        "id": "4429731",
+        "nome": "Gabe Hall",
+        "camisa": "96",
+        "posicao": "DT",
+        "idade": 25,
+        "universidade": "Baylor",
+        "experiencia": 1,
+        "lesao": null
+      },
+      {
+        "id": "5165139",
+        "nome": "Keyshawn James-Newby",
+        "camisa": "50",
+        "posicao": "LB",
+        "idade": 24,
+        "universidade": "New Mexico",
+        "experiencia": 0,
         "lesao": null
       },
       {

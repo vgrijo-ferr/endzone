@@ -96,7 +96,7 @@
         "idade": 22,
         "universidade": "Bowling Green",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4870723",
@@ -146,7 +146,7 @@
         "idade": 30,
         "universidade": "Alabama State",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3115485",
@@ -156,7 +156,7 @@
         "idade": 30,
         "universidade": "Mississippi State",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4241463",
@@ -196,7 +196,7 @@
         "idade": 23,
         "universidade": "Ohio State",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4876006",
@@ -328,7 +328,7 @@
         "idade": 31,
         "universidade": "Nebraska",
         "experiencia": 11,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4242208",
@@ -358,7 +358,7 @@
         "idade": 23,
         "universidade": "Ohio State",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4695783",
@@ -465,7 +465,7 @@
         "nome": "Toriano Pride Jr.",
         "camisa": "35",
         "posicao": "CB",
-        "idade": 22,
+        "idade": 23,
         "universidade": "Missouri",
         "experiencia": 0,
         "lesao": null

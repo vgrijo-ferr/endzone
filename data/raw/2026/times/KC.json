@@ -166,7 +166,7 @@
         "idade": 28,
         "universidade": "Western Michigan",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4367645",
@@ -196,7 +196,7 @@
         "idade": 24,
         "universidade": "Oklahoma",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4602984",
@@ -579,7 +579,7 @@
         "nome": "Jimmy Holiday",
         "camisa": "82",
         "posicao": "WR",
-        "idade": 24,
+        "idade": 25,
         "universidade": "Louisiana Tech",
         "experiencia": 1,
         "lesao": "Injured Reserve"

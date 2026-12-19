@@ -13,7 +13,7 @@
         "nome": "Jack Bech",
         "camisa": "18",
         "posicao": "WR",
-        "idade": 23,
+        "idade": 24,
         "universidade": "TCU",
         "experiencia": 2,
         "lesao": "Questionable"
@@ -36,7 +36,7 @@
         "idade": 24,
         "universidade": "Georgia",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4362999",
@@ -46,7 +46,7 @@
         "idade": 26,
         "universidade": "UTSA",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4612077",
@@ -96,7 +96,7 @@
         "idade": 27,
         "universidade": "Michigan State",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4890973",
@@ -176,7 +176,7 @@
         "idade": 27,
         "universidade": "Michigan State",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4260394",
@@ -478,7 +478,7 @@
         "idade": 25,
         "universidade": "Ole Miss",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4259632",

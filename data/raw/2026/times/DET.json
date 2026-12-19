@@ -86,7 +86,7 @@
         "idade": 24,
         "universidade": "Alabama",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3046779",
@@ -156,7 +156,7 @@
         "idade": 25,
         "universidade": "Ohio State",
         "experiencia": 1,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "5081450",
@@ -176,7 +176,7 @@
         "idade": 27,
         "universidade": "Rutgers",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4429035",
@@ -236,7 +236,7 @@
         "idade": 25,
         "universidade": "Utah",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4426388",
@@ -378,7 +378,7 @@
         "idade": 27,
         "universidade": "Oklahoma State",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4371973",

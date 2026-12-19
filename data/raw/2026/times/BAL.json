@@ -66,7 +66,7 @@
         "idade": 29,
         "universidade": "USC",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4429582",
@@ -86,7 +86,7 @@
         "idade": 26,
         "universidade": "Boston College",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4362845",
@@ -296,7 +296,7 @@
         "idade": 25,
         "universidade": "North Carolina",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": "Out"
       }
     ],
     "defesa": [
@@ -371,16 +371,6 @@
         "lesao": null
       },
       {
-        "id": "3052743",
-        "nome": "Trey Hendrickson",
-        "camisa": "91",
-        "posicao": "LB",
-        "idade": 32,
-        "universidade": "Florida Atlantic",
-        "experiencia": 10,
-        "lesao": "Questionable"
-      },
-      {
         "id": "4565350",
         "nome": "Jay Higgins IV",
         "camisa": "49",
@@ -448,7 +438,7 @@
         "idade": 29,
         "universidade": "Texas A&M",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4694334",
@@ -458,7 +448,7 @@
         "idade": 25,
         "universidade": "Louisiana",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "5211114",
@@ -548,7 +538,7 @@
         "idade": 23,
         "universidade": "Clemson",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4839501",
@@ -594,6 +584,16 @@
       }
     ],
     "lesionados": [
+      {
+        "id": "3052743",
+        "nome": "Trey Hendrickson",
+        "camisa": "91",
+        "posicao": "LB",
+        "idade": 32,
+        "universidade": "Florida Atlantic",
+        "experiencia": 10,
+        "lesao": "Injured Reserve"
+      },
       {
         "id": "4035671",
         "nome": "Tyler Huntley",

@@ -86,7 +86,7 @@
         "idade": 28,
         "universidade": "Alabama",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4360887",
@@ -278,7 +278,7 @@
         "idade": 26,
         "universidade": "Bowling Green",
         "experiencia": 4,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "4688930",
@@ -358,7 +358,7 @@
         "idade": 25,
         "universidade": "Tennessee",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4567406",
@@ -438,7 +438,7 @@
         "idade": 27,
         "universidade": "Penn State",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4683643",
@@ -478,7 +478,7 @@
         "idade": 25,
         "universidade": "Iowa",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4036153",

@@ -86,7 +86,7 @@
         "idade": 25,
         "universidade": "West Virginia",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4361411",
@@ -408,7 +408,7 @@
         "idade": 29,
         "universidade": "Central Michigan",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4240759",
@@ -468,7 +468,7 @@
         "idade": 24,
         "universidade": "Ohio State",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4692628",

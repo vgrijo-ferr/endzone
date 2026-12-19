@@ -398,7 +398,7 @@
         "idade": 26,
         "universidade": "Washington",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4240123",
@@ -438,7 +438,7 @@
         "idade": 25,
         "universidade": "LSU",
         "experiencia": 3,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "4682983",
@@ -478,7 +478,7 @@
         "idade": 26,
         "universidade": "Michigan",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4567480",

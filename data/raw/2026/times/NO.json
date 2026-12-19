@@ -16,7 +16,7 @@
         "idade": 22,
         "universidade": "Texas",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4698597",
@@ -106,7 +106,7 @@
         "idade": 31,
         "universidade": "Tennessee",
         "experiencia": 10,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4879276",
@@ -328,7 +328,7 @@
         "idade": 26,
         "universidade": "Mississippi State",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4566088",
@@ -438,7 +438,7 @@
         "idade": 25,
         "universidade": "Louisville",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4240475",
@@ -508,7 +508,7 @@
         "idade": 27,
         "universidade": "Ohio State",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4372533",
@@ -550,7 +550,7 @@
         "idade": 25,
         "universidade": null,
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "2575788",

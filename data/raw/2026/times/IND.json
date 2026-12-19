@@ -136,7 +136,7 @@
         "idade": 27,
         "universidade": "Miami",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4686468",
@@ -166,7 +166,7 @@
         "idade": 28,
         "universidade": "Youngstown State",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4362580",
@@ -338,7 +338,7 @@
         "idade": 25,
         "universidade": "Tulane",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3929641",
@@ -388,7 +388,7 @@
         "idade": 30,
         "universidade": "LSU",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4426473",
@@ -478,7 +478,7 @@
         "idade": 24,
         "universidade": "Minnesota",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4037361",

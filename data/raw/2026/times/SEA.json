@@ -281,6 +281,16 @@
         "lesao": "Out"
       },
       {
+        "id": "2094390",
+        "nome": "Michael Dansby",
+        "camisa": "37",
+        "posicao": "CB",
+        "idade": 22,
+        "universidade": "Arizona",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
         "id": "4040966",
         "nome": "Trevon Diggs",
         "camisa": "16",
@@ -485,7 +495,7 @@
         "nome": "Jarran Reed",
         "camisa": "90",
         "posicao": "DT",
-        "idade": 33,
+        "idade": 34,
         "universidade": "Alabama",
         "experiencia": 11,
         "lesao": "Questionable"

@@ -76,7 +76,7 @@
         "idade": 26,
         "universidade": "UCLA",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4711533",
@@ -136,7 +136,7 @@
         "idade": 23,
         "universidade": "Ohio State",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4373474",
@@ -258,7 +258,7 @@
         "idade": 29,
         "universidade": "BYU",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4036660",
@@ -428,7 +428,7 @@
         "idade": 23,
         "universidade": "Maryland",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Doubtful"
       },
       {
         "id": "4046528",

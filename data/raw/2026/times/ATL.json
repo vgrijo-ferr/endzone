@@ -36,17 +36,7 @@
         "idade": 22,
         "universidade": "Georgia",
         "experiencia": 0,
-        "lesao": "Questionable"
-      },
-      {
-        "id": "4431210",
-        "nome": "Beaux Collins",
-        "camisa": "88",
-        "posicao": "WR",
-        "idade": 24,
-        "universidade": "Notre Dame",
-        "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "14012",
@@ -186,7 +176,7 @@
         "idade": 26,
         "universidade": "Florida",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4430807",
@@ -288,7 +278,7 @@
         "idade": 23,
         "universidade": "Oklahoma",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4360386",
@@ -298,7 +288,7 @@
         "idade": 26,
         "universidade": "Illinois",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4595343",
@@ -308,7 +298,7 @@
         "idade": 24,
         "universidade": "Oklahoma",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4429014",
@@ -318,7 +308,7 @@
         "idade": 26,
         "universidade": "Florida",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4427090",
@@ -328,7 +318,7 @@
         "idade": 25,
         "universidade": "Oregon",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3045527",
@@ -368,7 +358,7 @@
         "idade": 25,
         "universidade": "Ohio State",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4567111",
@@ -388,7 +378,7 @@
         "idade": 28,
         "universidade": "Florida",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4427479",
@@ -518,7 +508,7 @@
         "idade": 26,
         "universidade": "San Diego State",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4685597",

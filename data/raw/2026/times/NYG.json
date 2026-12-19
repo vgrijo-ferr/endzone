@@ -36,7 +36,7 @@
         "idade": 32,
         "universidade": "Texas A&M",
         "experiencia": 10,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4590292",
@@ -66,7 +66,7 @@
         "idade": 25,
         "universidade": "Stephen F. Austin",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4240548",
@@ -146,7 +146,7 @@
         "idade": 21,
         "universidade": "Miami",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4686362",
@@ -176,7 +176,7 @@
         "idade": 29,
         "universidade": "Tulane",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4595348",
@@ -378,7 +378,7 @@
         "idade": 26,
         "universidade": "Oregon",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4921249",

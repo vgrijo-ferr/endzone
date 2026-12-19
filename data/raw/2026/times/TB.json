@@ -116,7 +116,7 @@
         "idade": 24,
         "universidade": "Oregon",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "5097554",
@@ -216,7 +216,7 @@
         "idade": 30,
         "universidade": "Vanderbilt",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "3120590",
@@ -478,7 +478,7 @@
         "idade": 25,
         "universidade": "Georgia",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4870998",
@@ -518,7 +518,7 @@
         "idade": 28,
         "universidade": "Minnesota",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": "Out"
       }
     ],
     "especiais": [

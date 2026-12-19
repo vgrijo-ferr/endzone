@@ -213,10 +213,10 @@
         "nome": "Myles Price",
         "camisa": "4",
         "posicao": "WR",
-        "idade": 24,
+        "idade": 25,
         "universidade": "Indiana",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4592836",
@@ -385,7 +385,7 @@
         "nome": "Ivan Pace Jr.",
         "camisa": "0",
         "posicao": "LB",
-        "idade": 25,
+        "idade": 26,
         "universidade": "Cincinnati",
         "experiencia": 4,
         "lesao": null
