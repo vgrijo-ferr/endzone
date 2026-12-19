@@ -2,6 +2,552 @@
   "dia": "2026-12-18",
   "itens": [
     {
+      "id": "8bb501a11fd2",
+      "titulo": "Jaguars getting help back on special teams",
+      "descricao": "Mike DiRocco explains the reinforcements the Jaguars are getting on special teams.",
+      "link": "https://www.espn.com/video/clip/_/id/50822135/jaguars-getting-help-back-special-teams",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-19T01:02Z",
+      "autor": "",
+      "times": [
+        "JAX"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1165397b5616",
+      "titulo": "Fantasy football Week 15 inactives: Who's in and who's out?",
+      "descricao": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-19T00:56Z",
+      "autor": "Michael F. Florio",
+      "times": [
+        "TB",
+        "JAX",
+        "GB",
+        "CLE",
+        "NE",
+        "KC",
+        "DET",
+        "LV",
+        "DAL",
+        "ARI",
+        "WSH",
+        "PIT",
+        "MIA",
+        "CIN",
+        "CAR",
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "4596448",
+          "nome": "Bucky Irving",
+          "abrev": "TB",
+          "posicao": "RB"
+        },
+        {
+          "id": "4360310",
+          "nome": "Trevor Lawrence",
+          "abrev": "JAX",
+          "posicao": "QB"
+        },
+        {
+          "id": "4572680",
+          "nome": "Tucker Kraft",
+          "abrev": "GB",
+          "posicao": "TE"
+        },
+        {
+          "id": "4685702",
+          "nome": "Quinshon Judkins",
+          "abrev": "CLE",
+          "posicao": "RB"
+        },
+        {
+          "id": "4432710",
+          "nome": "TreVeyon Henderson",
+          "abrev": "NE",
+          "posicao": "RB"
+        },
+        {
+          "id": "4569173",
+          "nome": "Rhamondre Stevenson",
+          "abrev": "NE",
+          "posicao": "RB"
+        },
+        {
+          "id": "4240391",
+          "nome": "Tommy DeVito",
+          "abrev": "NE",
+          "posicao": "QB"
+        },
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        },
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        },
+        {
+          "id": "4432665",
+          "nome": "Brock Bowers",
+          "abrev": "LV",
+          "posicao": "TE"
+        },
+        {
+          "id": "4242355",
+          "nome": "Jake Ferguson",
+          "abrev": "DAL",
+          "posicao": "TE"
+        },
+        {
+          "id": "4870808",
+          "nome": "Jeremiyah Love",
+          "abrev": "ARI",
+          "posicao": "RB"
+        },
+        {
+          "id": "5081432",
+          "nome": "Antonio Williams",
+          "abrev": "WSH",
+          "posicao": "WR"
+        },
+        {
+          "id": "17372",
+          "nome": "Chris Boswell",
+          "abrev": "PIT",
+          "posicao": "PK"
+        },
+        {
+          "id": "4711533",
+          "nome": "Ollie Gordon II",
+          "abrev": "MIA",
+          "posicao": "RB"
+        },
+        {
+          "id": "4432620",
+          "nome": "Parker Washington",
+          "abrev": "JAX",
+          "posicao": "WR"
+        },
+        {
+          "id": "4882093",
+          "nome": "Bhayshul Tuten",
+          "abrev": "JAX",
+          "posicao": "RB"
+        },
+        {
+          "id": "4047365",
+          "nome": "Josh Jacobs",
+          "abrev": "GB",
+          "posicao": "RB"
+        },
+        {
+          "id": "4832800",
+          "nome": "Denzel Boston",
+          "abrev": "CLE",
+          "posicao": "WR"
+        },
+        {
+          "id": "3116389",
+          "nome": "Samaje Perine",
+          "abrev": "CIN",
+          "posicao": "RB"
+        },
+        {
+          "id": "3915511",
+          "nome": "Joe Burrow",
+          "abrev": "CIN",
+          "posicao": "QB"
+        },
+        {
+          "id": "2576925",
+          "nome": "Darren Waller",
+          "abrev": "CAR",
+          "posicao": "TE"
+        },
+        {
+          "id": "4426385",
+          "nome": "Zach Charbonnet",
+          "abrev": "SEA",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "cf1d9e14f009",
+      "titulo": "Kyle Shanahan opens the door to working out kickers",
+      "descricao": "After 49ers kicker Eddy Piñeiro missed two more kicks on Thursday night, the team has opened the door to potentially exploring alternatives.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-opens-the-door-to-working-out-kickers",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-19T00:28Z",
+      "autor": "Mike Florio",
+      "times": [
+        "SF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "58cd9040667b",
+      "titulo": "Raiders want QB Fernando Mendoza to be 'evergreen tree,' trust the process",
+      "descricao": "While the Raiders admire rookie Fernando Mendoza's determination to be great, they want him to allow a bit of grace for himself and trust the process. \"Rome wasn't built in a day,\" QB coach Mike Sullivan said. \"It's a process. There's no shortcut.\"",
+      "link": "https://www.espn.com/nfl/story/_/id/50821638/raiders-want-rookie-qb-fernando-mendoza-evergreen-tree-trust-process",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-19T00:27Z",
+      "autor": "Ryan McFadden",
+      "times": [
+        "LV"
+      ],
+      "atletas": [
+        {
+          "id": "4837248",
+          "nome": "Fernando Mendoza",
+          "abrev": "LV",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9bedd2885289",
+      "titulo": "NCAA loses appeal of Texas Tech QB Thomas Castellanos ruling",
+      "descricao": "Appeal denied.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ncaa-loses-appeal-of-texas-tech-qb-thomas-castellanos-ruling",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-19T00:16Z",
+      "autor": "Mike Florio",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7c17a60c2b2b",
+      "titulo": "Is Matt LaFleur on the hot seat?",
+      "descricao": "Rob Demovsky reports on how hot the seat can be for Matt LaFleur if the Packers lose to the Dolphins on Sunday.",
+      "link": "https://www.espn.com/video/clip/_/id/50821658/is-matt-lafleur-hot-seat",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T23:49Z",
+      "autor": "",
+      "times": [
+        "GB",
+        "MIA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "357e623929a4",
+      "titulo": "Micah Parsons gives Matt LaFleur a vote of confidence, says blame the players",
+      "descricao": "The Packers can't win for losing, literally.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/micah-parsons-gives-matt-lafleur-a-vote-of-confidence-says-blame-the-players",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T23:47Z",
+      "autor": "Charean Williams",
+      "times": [
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4361423",
+          "nome": "Micah Parsons",
+          "abrev": "GB",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0ec5d7c7e23e",
+      "titulo": "Commanders seek ground game success",
+      "descricao": "John Keim reports Antonio Williams is expected back as Washington looks to build on its 252-yard rushing performance against Houston.",
+      "link": "https://www.espn.com/video/clip/_/id/50821639/commanders-seek-ground-game-success",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T23:44Z",
+      "autor": "",
+      "times": [
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "5081432",
+          "nome": "Antonio Williams",
+          "abrev": "WSH",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b4d2a1e73ccc",
+      "titulo": "Commanders seek ground game success",
+      "descricao": "John Keim reports Antonio Williams is expected back as Washington looks to build on its 252-yard rushing performance against Houston.",
+      "link": "https://www.espn.com/video/clip/_/id/50821529/commanders-seek-ground-game-success",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T23:22Z",
+      "autor": "",
+      "times": [
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "5081432",
+          "nome": "Antonio Williams",
+          "abrev": "WSH",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0e37ec719d8b",
+      "titulo": "Arizona State receiver Reed Harris to enter NFL draft",
+      "descricao": "Arizona State's Reed Harris, rated as the 18th-best NFL prospect by ESPN's Mel Kiper, will enter the draft after leading the Big 12 with 1,332 receiving yards.",
+      "link": "https://www.espn.com/college-football/story/_/id/50821305/arizona-state-wide-receiver-reed-harris-enter-nfl-draft",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T23:17Z",
+      "autor": "Max Olson",
+      "times": [
+        "GB",
+        "GB"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ad37a539fce5",
+      "titulo": "What has gone wrong with the Steelers offense?",
+      "descricao": "What Brooke Pryor reports on the Steelers failing offense with Mason McCormick and Chris Boswell out on injury.",
+      "link": "https://www.espn.com/video/clip/_/id/50821430/what-gone-wrong-steelers-offense",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T23:03Z",
+      "autor": "",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4368304",
+          "nome": "Mason McCormick",
+          "abrev": "PIT",
+          "posicao": "G"
+        },
+        {
+          "id": "17372",
+          "nome": "Chris Boswell",
+          "abrev": "PIT",
+          "posicao": "PK"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "5dadce1ef36e",
+      "titulo": "Micah Parsons puts Packers' recent struggles on the players, not coaches",
+      "descricao": "Packers star Micah Parsons says coach Matt LaFleur and his staff are not to blame for team's recent struggles: \"It's not playcalls. It's players.\"",
+      "link": "https://www.espn.com/nfl/story/_/id/50821308/parsons-puts-packers-struggles-players-not-coaches",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T22:54Z",
+      "autor": "Rob Demovsky",
+      "times": [
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4361423",
+          "nome": "Micah Parsons",
+          "abrev": "GB",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "5230e970486b",
+      "titulo": "Will JJettas have a big game vs. the Lions?",
+      "descricao": "Kevin Seifert on Justin Jefferson being open in the last meeting vs. the Lions and how Minnesota plans to connect.",
+      "link": "https://www.espn.com/video/clip/_/id/50821267/will-jjettas-big-game-vs-lions",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T22:48Z",
+      "autor": "",
+      "times": [
+        "MIN",
+        "DET",
+        "CLE"
+      ],
+      "atletas": [
+        {
+          "id": "5150249",
+          "nome": "Justin Jefferson",
+          "abrev": "CLE",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "8cef5398a5fe",
+      "titulo": "Ravens cutting Riley Patterson, Tyler Loop will kick Sunday vs. Steelers",
+      "descricao": "The Ravens are making a change at kicker for Sunday's game against the Steelers.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-cutting-riley-patterson-tyler-loop-will-kick-sunday-vs-steelers",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T22:46Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "BAL",
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4243371",
+          "nome": "Riley Patterson",
+          "abrev": "BAL",
+          "posicao": "PK"
+        },
+        {
+          "id": "4697745",
+          "nome": "Tyler Loop",
+          "abrev": "BAL",
+          "posicao": "PK"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1ae733664575",
+      "titulo": "Lions draw inspiration from 2025 disappointing season",
+      "descricao": "Eric Woodyard previews the Lions' matchup vs. the Vikings in Week 15.",
+      "link": "https://www.espn.com/video/clip/_/id/50821353/lions-draw-inspiration-2025-disappointing-season",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T22:46Z",
+      "autor": "",
+      "times": [
+        "DET",
+        "MIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "62bab95258c6",
+      "titulo": "Texans rule out two, list six as questionable",
+      "descricao": "Unlike the Jaguars, the Texans will have their quarterback.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-rule-out-two-list-six-as-questionable",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T22:44Z",
+      "autor": "Charean Williams",
+      "times": [
+        "HOU",
+        "JAX"
+      ],
+      "atletas": [],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f2d6adc5240f",
+      "titulo": "Ravens place LB Trey Hendrickson on IR",
+      "descricao": "Jamison Hensley discusses Baltimore placing Hendrickson on IR with an elbow injury and his struggles closing out games.",
+      "link": "https://www.espn.com/video/clip/_/id/50821269/ravens-place-lb-trey-hendrickson-ir",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T22:38Z",
+      "autor": "",
+      "times": [
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "3052743",
+          "nome": "Trey Hendrickson",
+          "abrev": "BAL",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "228c231d8812",
+      "titulo": "Cardinals list Jeremiyah Love as questionable to face Jets",
+      "descricao": "Cardinals rookie running back Jeremiyah Love could make his return from injured reserve for this Sunday's game against the Jets.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-list-jeremiyah-love-as-questionable-to-face-jets",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-18T22:01Z",
+      "autor": "Josh Alper",
+      "times": [
+        "ARI",
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "4870808",
+          "nome": "Jeremiyah Love",
+          "abrev": "ARI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cdf47f20df1f",
+      "titulo": "Is Steichen coaching for his job?",
+      "descricao": "Stephen Holder reports on Anthony Richardson Sr.'s resurgence could spell relief for Shane Steichen.",
+      "link": "https://www.espn.com/video/clip/_/id/50820955/is-steichen-coaching-job",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-18T21:53Z",
+      "autor": "",
+      "times": [
+        "IND"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
       "id": "86613faa9aac",
       "titulo": "Seahawks elevate CB Michael Dansby, S Maxen Hook for Saturday's game",
       "descricao": "The Seahawks have added a pair of defensive backs to the roster for Saturday's game against the Eagles.",
