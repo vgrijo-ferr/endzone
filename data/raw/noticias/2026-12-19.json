@@ -1,0 +1,119 @@
+{
+  "dia": "2026-12-19",
+  "itens": [
+    {
+      "id": "ed8065d11b90",
+      "titulo": "Magicians at work: Josh Allen, Caleb Williams meet in showcase of NFL's most elusive star QBs",
+      "descricao": "Allen and Williams are as threatening with their legs as their arms, and Saturday's winner will take a step toward his first Super Bowl",
+      "link": "https://www.cbssports.com/nfl/news/josh-allen-caleb-williams-bears-bills-showcase-of-nfls-most-elusive-star-qbs/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-19T05:39Z",
+      "autor": "Carter Bahns",
+      "times": [
+        "BUF",
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "3918298",
+          "nome": "Josh Allen",
+          "abrev": "BUF",
+          "posicao": "QB"
+        },
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "92f184bef032",
+      "titulo": "NFL Week 15 injury report: Lions' Jahmyr Gibbs back in action, Rams' Myles Garrett questionable",
+      "descricao": "The Jacksonville Jaguars will be without quarterback Trevor Lawrence (concussion)",
+      "link": "https://www.cbssports.com/nfl/news/nfl-week-15-injury-report-lions-jahmyr-gibbs-back-rams-myles-garrett-questionable/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-19T05:29Z",
+      "autor": "Garrett Podell",
+      "times": [
+        "DET",
+        "JAX",
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        },
+        {
+          "id": "3122132",
+          "nome": "Myles Garrett",
+          "abrev": "LAR",
+          "posicao": "DE"
+        },
+        {
+          "id": "4360310",
+          "nome": "Trevor Lawrence",
+          "abrev": "JAX",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "716f955220ba",
+      "titulo": "In Week 14, Sam Darnold was third Seahawks quarterback with a perfect passer rating",
+      "descricao": "As the 8-5 Seahawks make the final push for a playoff berth, their starting quarterback has worked through his early-season struggles.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/in-week-14-sam-darnold-was-third-seahawks-quarterback-with-a-perfect-passer-rating",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-19T04:26Z",
+      "autor": "Mike Florio",
+      "times": [
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "3912547",
+          "nome": "Sam Darnold",
+          "abrev": "SEA",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a97e0cacd65f",
+      "titulo": "Jack Bech listed as questionable vs. Broncos",
+      "descricao": "Darren McFadden reports on the Raiders' options for wide receivers after listing Jack Bech as questionable.",
+      "link": "https://www.espn.com/video/clip/_/id/50822716/jack-bech-listed-questionable-vs-broncos",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-19T03:47Z",
+      "autor": "",
+      "times": [
+        "LV",
+        "DEN"
+      ],
+      "atletas": [
+        {
+          "id": "4603186",
+          "nome": "Jack Bech",
+          "abrev": "LV",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    }
+  ]
+}
