@@ -2,6 +2,29 @@
   "dia": "2026-12-19",
   "itens": [
     {
+      "id": "d0f37454790f",
+      "titulo": "Eric Bieniemy: Travis Kelce's sideline conduct was wrong, he needs to behave like a captain",
+      "descricao": "The Chiefs' offensive coordinator says the star tight end was out of line with his actions on the sideline on Sunday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eric-bieniemy-travis-kelces-sideline-conduct-was-wrong-he-needs-to-behave-like-a-captain",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-19T09:32Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "15847",
+          "nome": "Travis Kelce",
+          "abrev": "KC",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "ed8065d11b90",
       "titulo": "Magicians at work: Josh Allen, Caleb Williams meet in showcase of NFL's most elusive star QBs",
       "descricao": "Allen and Williams are as threatening with their legs as their arms, and Saturday's winner will take a step toward his first Super Bowl",
@@ -66,6 +89,45 @@
       ],
       "tipo_provavel": "lesao",
       "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "89461647cadd",
+      "titulo": "Should the Falcons draft another QB?",
+      "descricao": "Marc Raimondi reports on if the Falcons should draft another quarterback despite their depth for the upcoming season.",
+      "link": "https://www.espn.com/video/clip/_/id/50824328/should-falcons-draft-another-qb",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-19T04:38Z",
+      "autor": "",
+      "times": [
+        "ATL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "b2837793c58f",
+      "titulo": "Can David Bailey make history?",
+      "descricao": "Rich Cimini examines if David Bailey can set a defensive rookie record.",
+      "link": "https://www.espn.com/video/clip/_/id/50824190/can-david-bailey-make-history",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-19T04:29Z",
+      "autor": "",
+      "times": [
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "4685248",
+          "nome": "David Bailey",
+          "abrev": "NYJ",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
       "idioma": "en"
     },
     {
