@@ -2,6 +2,97 @@
   "dia": "2026-12-19",
   "itens": [
     {
+      "id": "acfb5fc22b91",
+      "titulo": "Eagles are set for three straight standalone games",
+      "descricao": "The experiment (if it is one) to place teams in multiple consecutive standalone games will be tested over the next three weekends.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-are-set-for-three-straight-standalone-games",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-19T15:45Z",
+      "autor": "Mike Florio",
+      "times": [
+        "PHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4234ac991788",
+      "titulo": "Scouts split on Arch Manning as first-round NFL draft pick if he leaves Texas",
+      "descricao": "With a decision about where he'll play next year still to be made, NFL scouts are split on if Texas QB Arch Manning would be a first-round draft pick if he went pro.",
+      "link": "https://www.espn.com/college-football/story/_/id/50827420/scouts-split-arch-manning-first-round-nfl-draft-pick",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-19T15:44Z",
+      "autor": "",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c7ac3e4212a8",
+      "titulo": "NFL Week 15 underrated games: Three games to add to your watchlist this weekend as playoff pushes intensify",
+      "descricao": "A divisional matchup, plus two key games with huge playoff implications make the list",
+      "link": "https://www.cbssports.com/nfl/news/nfl-week-15-underrated-games-watchlist-playoff-push/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-19T15:29Z",
+      "autor": "Shanna McCarriston-Zukswert",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6269bb113678",
+      "titulo": "Bears-Bills is only fourth game since 2000 with both teams nine games over .500",
+      "descricao": "When Bills quarterback Josh Allen runs out of the tunnel tonight at the team's new stadium (fortunately not in the hideous Nickel City Batman uniforms), he'll be preparing to lead his team to victory under rare circumstances.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-bills-is-only-fourth-game-since-2000-with-both-teams-nine-games-over-500",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-19T15:23Z",
+      "autor": "Mike Florio",
+      "times": [
+        "BUF",
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "3918298",
+          "nome": "Josh Allen",
+          "abrev": "BUF",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "426d6c42184b",
+      "titulo": "Jameson Williams avoided assault charge with evidence of extortion",
+      "descricao": "In September, a report surfaced that Lions receiver Jameson Williams would not be prosecuted following an allegation of assault.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jameson-williams-avoided-assault-charge-with-evidence-of-extortion",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-19T14:53Z",
+      "autor": "Mike Florio",
+      "times": [
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4426388",
+          "nome": "Jameson Williams",
+          "abrev": "DET",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "1a1decb323e0",
       "titulo": "Quarterback of the Future enters the home stretch",
       "descricao": "As Christmas week begins, which hopefully will see the world slow down a bit for most of you, it's a great time to take a look at Quarterback of the Future, my crappy football/time travel novel from 25 years ago, which has been rewritten in commemoration of the 25th anniversary of the launch of PFT.",
