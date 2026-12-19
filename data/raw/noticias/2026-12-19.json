@@ -2,6 +2,313 @@
   "dia": "2026-12-19",
   "itens": [
     {
+      "id": "0f13bf334f33",
+      "titulo": "Injury updates for the Patriots as they get set to face the Chiefs",
+      "descricao": "Mike Reiss breaks down the injury designations for TreVeyon Henderson and Tommy DeVito.",
+      "link": "https://www.espn.com/video/clip/_/id/50830398/injury-updates-patriots-get-set-face-chiefs",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-19T21:39Z",
+      "autor": "",
+      "times": [
+        "NE",
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "4432710",
+          "nome": "TreVeyon Henderson",
+          "abrev": "NE",
+          "posicao": "RB"
+        },
+        {
+          "id": "4240391",
+          "nome": "Tommy DeVito",
+          "abrev": "NE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "664b593c7cd1",
+      "titulo": "Jameson Williams to travel on his own to Minnesota, Lions rule out DeAndre Carter",
+      "descricao": "Lions wide receiver Jameson Williams didn't travel with the team to Minnesota for Sunday night's game against the Vikings, but there's no sign that his availability will be impacted.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jameson-williams-to-travel-on-his-own-to-minnesota-lions-rule-out-deandre-carter",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-19T21:20Z",
+      "autor": "Josh Alper",
+      "times": [
+        "DET",
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "4426388",
+          "nome": "Jameson Williams",
+          "abrev": "DET",
+          "posicao": "WR"
+        },
+        {
+          "id": "2580216",
+          "nome": "DeAndre Carter",
+          "abrev": "DET",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f328d6fedce4",
+      "titulo": "Browns WR Denzel Boston clears concussion protocol but still questionable",
+      "descricao": "Rookie wide receiver Denzel Boston remains questionable after clearing the concussion protocol for the Browns' game Sunday against the Giants.",
+      "link": "https://www.espn.com/nfl/story/_/id/50830022/browns-wr-boston-clears-concussion-protocol-questionable",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-19T21:12Z",
+      "autor": "Daniel Oyefusi",
+      "times": [
+        "CLE",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4832800",
+          "nome": "Denzel Boston",
+          "abrev": "CLE",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c0427386732d",
+      "titulo": "Cardinals do not activate Jeremiyah Love for Sunday's game",
+      "descricao": "The Cardinals will not have running back Jeremiyah Love in the lineup for Sunday's game against the Jets.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-do-not-activate-jeremiyah-love-for-sundays-game",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-19T21:09Z",
+      "autor": "Josh Alper",
+      "times": [
+        "ARI",
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "4870808",
+          "nome": "Jeremiyah Love",
+          "abrev": "ARI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3b02865a6470",
+      "titulo": "Zach Charbonnet is active for Seahawks-Eagles",
+      "descricao": "Seattle will have one of its top offensive players available for Saturday's game.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-charbonnet-is-active-for-seahawks-eagles",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-19T20:53Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "PHI",
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "4426385",
+          "nome": "Zach Charbonnet",
+          "abrev": "SEA",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "abb8cea687c8",
+      "titulo": "Report: Chiefs signed Justin Tucker to 53-man roster because Giants tried to sign him",
+      "descricao": "Signing with the Giants would have reunited Tucker with coach John Harbaugh",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-chiefs-signed-justin-tucker-to-53-man-roster-because-giants-tried-to-sign-him",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-19T20:30Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "KC",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "15683",
+          "nome": "Justin Tucker",
+          "abrev": "KC",
+          "posicao": "PK"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "bd8d11c1c1b7",
+      "titulo": "Sources: Falcons RB Brian Robinson Jr. to go off IR, play Sunday",
+      "descricao": "Falcons running back Brian Robinson Jr. will be activated off IR and is expected to play against the Commanders on Sunday.",
+      "link": "https://www.espn.com/nfl/story/_/id/50829576/sources-falcons-rb-brian-robinson-go-ir-play-sunday",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-19T20:29Z",
+      "autor": "Marc Raimondi",
+      "times": [
+        "ATL",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "056f6219324f",
+      "titulo": "James Cook III can set record for consecutive games with rushing TD",
+      "descricao": "Bills running back James Cook III doesn't get nearly the attention or praise he deserves.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-cook-iii-can-set-record-for-consecutive-games-with-rushing-td",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-19T20:26Z",
+      "autor": "Mike Florio",
+      "times": [
+        "BUF"
+      ],
+      "atletas": [
+        {
+          "id": "4379399",
+          "nome": "James Cook III",
+          "abrev": "BUF",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6123259a7454",
+      "titulo": "Dolphins QB Malik Willis returning to face Packers after IR activation",
+      "descricao": "Dolphins quarterback Malik Willis has been activated from injured reserve in time to face his former team, the Packers.",
+      "link": "https://www.espn.com/nfl/story/_/id/50829137/dolphins-activate-qb-malik-willis-injured-reserve",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-19T20:02Z",
+      "autor": "Marcel Louis-Jacques",
+      "times": [
+        "MIA",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4242512",
+          "nome": "Malik Willis",
+          "abrev": "MIA",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cf2b33eb231b",
+      "titulo": "Patriots QB Tommy DeVito (ribs) will be questionable for Monday night at Chiefs",
+      "descricao": "Patriots quarteback Tommy DeVito emerged from the Week 14 loss to the Vikings with a rib injury.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-qb-tommy-devito-ribs-will-be-questionable-for-monday-night-at-chiefs",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-19T19:51Z",
+      "autor": "Mike Florio",
+      "times": [
+        "KC",
+        "MIN",
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4240391",
+          "nome": "Tommy DeVito",
+          "abrev": "NE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b68b22f38ca1",
+      "titulo": "Dolphins elevate QB Malik Willis against his former team: How his performance could impact draft",
+      "descricao": "Willis sat out the last five games due to a groin injury",
+      "link": "https://www.cbssports.com/nfl/news/dolphins-elevate-qb-malik-willis-against-hformer-team-performance-impact-draft/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-19T19:49Z",
+      "autor": "Shanna McCarriston-Zukswert",
+      "times": [
+        "MIA"
+      ],
+      "atletas": [
+        {
+          "id": "4242512",
+          "nome": "Malik Willis",
+          "abrev": "MIA",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "f9b3d77f0f0a",
+      "titulo": "Bears go for their first nine-game winning streak since 1985-86",
+      "descricao": "The 11-2 Bears have won eight games in a row.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-go-for-their-first-nine-game-winning-streak-since-1985-86",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-19T19:24Z",
+      "autor": "Mike Florio",
+      "times": [
+        "CHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e2a52379a580",
+      "titulo": "Agent's Take: The economic fallout of a potential Bucky Irving retirement",
+      "descricao": "The fallout and potential retirement from the Bucky Irving situation could have financial implications for the Buccaneers going forward.",
+      "link": "https://www.cbssports.com/nfl/news/agents-take-economic-fallout-potential-bucky-irving-retirement/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-19T19:05Z",
+      "autor": "Joel Corry",
+      "times": [
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "4596448",
+          "nome": "Bucky Irving",
+          "abrev": "TB",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
       "id": "01b042dfd22b",
       "titulo": "Colts commit to kicker Spencer Shrader with multiyear extension",
       "descricao": "The Colts have signed kicker Spencer Shrader to a multiyear contract extension, with a source telling ESPN the new deal runs through the 2029 season.",
