@@ -1,0 +1,544 @@
+{
+  "id": "401873131",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 15,
+  "data_utc": "2026-12-20T18:00Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Nissan Stadium",
+    "cidade": "Nashville",
+    "estado": "TN",
+    "publico": 58076
+  },
+  "casa": {
+    "id": "10",
+    "abrev": "TEN",
+    "nome": "Tennessee Titans",
+    "nome_curto": "Titans",
+    "cor": "#4495d2",
+    "cor_alt": "#001532",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
+    "placar": 20,
+    "vencedor": true,
+    "parciais": [
+      14,
+      6,
+      0,
+      0
+    ],
+    "recorde": "3-11"
+  },
+  "visitante": {
+    "id": "11",
+    "abrev": "IND",
+    "nome": "Indianapolis Colts",
+    "nome_curto": "Colts",
+    "cor": "#003b75",
+    "cor_alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
+    "placar": 14,
+    "vencedor": false,
+    "parciais": [
+      0,
+      7,
+      7,
+      0
+    ],
+    "recorde": "4-10"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "10:33",
+      "time": "TEN",
+      "tipo": "TD",
+      "texto": "Elic Ayomanor 10 Yd pass from Cam Ward (Joey Slye Kick)",
+      "placar_casa": 7,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 1,
+      "relogio": "8:17",
+      "time": "TEN",
+      "tipo": "TD",
+      "texto": "Gunnar Helm 9 Yd pass from Cam Ward (Joey Slye Kick)",
+      "placar_casa": 14,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 2,
+      "relogio": "14:27",
+      "time": "TEN",
+      "tipo": "FG",
+      "texto": "Joey Slye 33 Yd Field Goal",
+      "placar_casa": 17,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 2,
+      "relogio": "6:47",
+      "time": "TEN",
+      "tipo": "FG",
+      "texto": "Joey Slye 23 Yd Field Goal ",
+      "placar_casa": 20,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 2,
+      "relogio": "1:03",
+      "time": "IND",
+      "tipo": "TD",
+      "texto": "Anthony Richardson Sr. 2 Yd Rush (Spencer Shrader Kick)",
+      "placar_casa": 20,
+      "placar_visitante": 7
+    },
+    {
+      "quarto": 3,
+      "relogio": "2:12",
+      "time": "IND",
+      "tipo": "TD",
+      "texto": "Seth McGowan 57 Yd Rush (Spencer Shrader Kick)",
+      "placar_casa": 20,
+      "placar_visitante": 14
+    }
+  ],
+  "jogadores": {
+    "IND": {
+      "passe": [
+        {
+          "id": "4429084",
+          "nome": "Anthony Richardson Sr.",
+          "camisa": "5",
+          "stats": {
+            "C/ATT": "18/32",
+            "YDS": "145",
+            "AVG": "4.5",
+            "TD": "0",
+            "INT": "0",
+            "SACKS": "2-10",
+            "QBR": "36.3",
+            "RTG": "67.8"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "id": "4686468",
+          "nome": "Seth McGowan",
+          "camisa": "20",
+          "stats": {
+            "CAR": "4",
+            "YDS": "55",
+            "AVG": "13.8",
+            "TD": "1",
+            "LONG": "57"
+          }
+        },
+        {
+          "id": "4429084",
+          "nome": "Anthony Richardson Sr.",
+          "camisa": "5",
+          "stats": {
+            "CAR": "8",
+            "YDS": "46",
+            "AVG": "5.8",
+            "TD": "1",
+            "LONG": "17"
+          }
+        },
+        {
+          "id": "4242335",
+          "nome": "Jonathan Taylor",
+          "camisa": "28",
+          "stats": {
+            "CAR": "11",
+            "YDS": "16",
+            "AVG": "1.5",
+            "TD": "0",
+            "LONG": "4"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "id": "4431459",
+          "nome": "Tyler Warren",
+          "camisa": "84",
+          "stats": {
+            "REC": "8",
+            "YDS": "65",
+            "AVG": "8.1",
+            "TD": "0",
+            "LONG": "19",
+            "TGTS": "10"
+          }
+        },
+        {
+          "id": "4242335",
+          "nome": "Jonathan Taylor",
+          "camisa": "28",
+          "stats": {
+            "REC": "5",
+            "YDS": "30",
+            "AVG": "6.0",
+            "TD": "0",
+            "LONG": "23",
+            "TGTS": "5"
+          }
+        },
+        {
+          "id": "4429684",
+          "nome": "Anthony Gould",
+          "camisa": "6",
+          "stats": {
+            "REC": "2",
+            "YDS": "26",
+            "AVG": "13.0",
+            "TD": "0",
+            "LONG": "24",
+            "TGTS": "6"
+          }
+        },
+        {
+          "id": "3051889",
+          "nome": "Laquon Treadwell",
+          "camisa": "13",
+          "stats": {
+            "REC": "1",
+            "YDS": "12",
+            "AVG": "12.0",
+            "TD": "0",
+            "LONG": "12",
+            "TGTS": "5"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "id": "4905664",
+          "nome": "A.J. Haulcy",
+          "camisa": "25",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "6",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "5088571",
+          "nome": "Bryce Boettcher",
+          "camisa": "50",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4426473",
+          "nome": "Laiatu Latu",
+          "camisa": "97",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "4",
+            "SACKS": "1",
+            "TFL": "2",
+            "PD": "1",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4035861",
+          "nome": "Cam Bynum",
+          "camisa": "0",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4361196",
+          "nome": "Cam Taylor-Britt",
+          "camisa": "29",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "3",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "1",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "5153072",
+          "nome": "Kapena Gushiken",
+          "camisa": "34",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [],
+      "chutes": [
+        {
+          "id": "4571557",
+          "nome": "Spencer Shrader",
+          "camisa": "3",
+          "stats": {
+            "FG": "0/0",
+            "PCT": "0.0",
+            "LONG": "0",
+            "XP": "2/2",
+            "PTS": "2"
+          }
+        }
+      ]
+    },
+    "TEN": {
+      "passe": [
+        {
+          "id": "4688380",
+          "nome": "Cam Ward",
+          "camisa": "1",
+          "stats": {
+            "C/ATT": "25/37",
+            "YDS": "249",
+            "AVG": "6.7",
+            "TD": "2",
+            "INT": "0",
+            "SACKS": "4-35",
+            "QBR": "67.5",
+            "RTG": "104.4"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "id": "3916148",
+          "nome": "Tony Pollard",
+          "camisa": "20",
+          "stats": {
+            "CAR": "25",
+            "YDS": "143",
+            "AVG": "5.7",
+            "TD": "0",
+            "LONG": "25"
+          }
+        },
+        {
+          "id": "4688380",
+          "nome": "Cam Ward",
+          "camisa": "1",
+          "stats": {
+            "CAR": "4",
+            "YDS": "8",
+            "AVG": "2.0",
+            "TD": "0",
+            "LONG": "8"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "id": "4883647",
+          "nome": "Elic Ayomanor",
+          "camisa": "5",
+          "stats": {
+            "REC": "6",
+            "YDS": "70",
+            "AVG": "11.7",
+            "TD": "1",
+            "LONG": "17",
+            "TGTS": "6"
+          }
+        },
+        {
+          "id": "4431353",
+          "nome": "Xavier Restrepo",
+          "camisa": "87",
+          "stats": {
+            "REC": "8",
+            "YDS": "66",
+            "AVG": "8.3",
+            "TD": "0",
+            "LONG": "15",
+            "TGTS": "10"
+          }
+        },
+        {
+          "id": "4686728",
+          "nome": "Gunnar Helm",
+          "camisa": "84",
+          "stats": {
+            "REC": "4",
+            "YDS": "56",
+            "AVG": "14.0",
+            "TD": "1",
+            "LONG": "25",
+            "TGTS": "7"
+          }
+        },
+        {
+          "id": "4871023",
+          "nome": "Carnell Tate",
+          "camisa": "14",
+          "stats": {
+            "REC": "3",
+            "YDS": "21",
+            "AVG": "7.0",
+            "TD": "0",
+            "LONG": "11",
+            "TGTS": "3"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "id": "4870805",
+          "nome": "Anthony Hill Jr.",
+          "camisa": "53",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4429834",
+          "nome": "Cedric Gray",
+          "camisa": "33",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4567962",
+          "nome": "Jermaine Johnson II",
+          "camisa": "11",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "4",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "2",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4570469",
+          "nome": "Marcus Harris",
+          "camisa": "26",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4685617",
+          "nome": "Kevin Winston Jr.",
+          "camisa": "23",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4870707",
+          "nome": "Keldric Faulk",
+          "camisa": "15",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "1",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [],
+      "chutes": [
+        {
+          "id": "3124084",
+          "nome": "Joey Slye",
+          "camisa": "6",
+          "stats": {
+            "FG": "2/2",
+            "PCT": "100.0",
+            "LONG": "33",
+            "XP": "2/2",
+            "PTS": "8"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "IND": {
+      "firstDowns": "14",
+      "thirdDownEff": "5-15",
+      "totalYards": "256",
+      "netPassingYards": "135",
+      "rushingYards": "121",
+      "turnovers": "1",
+      "possessionTime": "26:56"
+    },
+    "TEN": {
+      "firstDowns": "23",
+      "thirdDownEff": "6-14",
+      "totalYards": "365",
+      "netPassingYards": "214",
+      "rushingYards": "151",
+      "turnovers": "0",
+      "possessionTime": "33:04"
+    }
+  }
+}

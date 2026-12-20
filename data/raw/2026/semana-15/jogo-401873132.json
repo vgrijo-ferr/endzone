@@ -1,0 +1,588 @@
+{
+  "id": "401873132",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 15,
+  "data_utc": "2026-12-20T18:00Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Reliant Stadium",
+    "cidade": "Houston",
+    "estado": "TX",
+    "publico": 70730
+  },
+  "casa": {
+    "id": "34",
+    "abrev": "HOU",
+    "nome": "Houston Texans",
+    "nome_curto": "Texans",
+    "cor": "#021018",
+    "cor_alt": "#eb0028",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+    "placar": 10,
+    "vencedor": false,
+    "parciais": [
+      0,
+      3,
+      7,
+      0
+    ],
+    "recorde": "5-9"
+  },
+  "visitante": {
+    "id": "30",
+    "abrev": "JAX",
+    "nome": "Jacksonville Jaguars",
+    "nome_curto": "Jaguars",
+    "cor": "#007487",
+    "cor_alt": "#d7a22a",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
+    "placar": 16,
+    "vencedor": true,
+    "parciais": [
+      3,
+      10,
+      3,
+      0
+    ],
+    "recorde": "10-4"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "6:10",
+      "time": "JAX",
+      "tipo": "FG",
+      "texto": "Cam Little 47 Yd Field Goal",
+      "placar_casa": 0,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 2,
+      "relogio": "9:40",
+      "time": "JAX",
+      "tipo": "FG",
+      "texto": "Cam Little 23 Yd Field Goal",
+      "placar_casa": 0,
+      "placar_visitante": 6
+    },
+    {
+      "quarto": 2,
+      "relogio": "1:55",
+      "time": "JAX",
+      "tipo": "TD",
+      "texto": "Bhayshul Tuten 4 Yd Rush (Cam Little Kick)",
+      "placar_casa": 0,
+      "placar_visitante": 13
+    },
+    {
+      "quarto": 2,
+      "relogio": "0:11",
+      "time": "HOU",
+      "tipo": "FG",
+      "texto": "Ka'imi Fairbairn 59 Yd Field Goal",
+      "placar_casa": 3,
+      "placar_visitante": 13
+    },
+    {
+      "quarto": 3,
+      "relogio": "3:28",
+      "time": "JAX",
+      "tipo": "FG",
+      "texto": "Cam Little 42 Yd Field Goal",
+      "placar_casa": 3,
+      "placar_visitante": 16
+    },
+    {
+      "quarto": 3,
+      "relogio": "1:13",
+      "time": "HOU",
+      "tipo": "TD",
+      "texto": "Marvin Harrison Jr. 27 Yd pass from C.J. Stroud (Ka'imi Fairbairn Kick)",
+      "placar_casa": 10,
+      "placar_visitante": 16
+    }
+  ],
+  "jogadores": {
+    "JAX": {
+      "passe": [
+        {
+          "id": "4889929",
+          "nome": "Quinn Ewers",
+          "camisa": "10",
+          "stats": {
+            "C/ATT": "11/23",
+            "YDS": "80",
+            "AVG": "3.5",
+            "TD": "0",
+            "INT": "1",
+            "SACKS": "1-8",
+            "QBR": "11.8",
+            "RTG": "38.3"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "id": "4882093",
+          "nome": "Bhayshul Tuten",
+          "camisa": "33",
+          "stats": {
+            "CAR": "21",
+            "YDS": "70",
+            "AVG": "3.3",
+            "TD": "1",
+            "LONG": "9"
+          }
+        },
+        {
+          "id": "4241985",
+          "nome": "J.K. Dobbins",
+          "camisa": "17",
+          "stats": {
+            "CAR": "14",
+            "YDS": "53",
+            "AVG": "3.8",
+            "TD": "0",
+            "LONG": "13"
+          }
+        },
+        {
+          "id": "4685415",
+          "nome": "Travis Hunter",
+          "camisa": "12",
+          "stats": {
+            "CAR": "1",
+            "YDS": "16",
+            "AVG": "16.0",
+            "TD": "0",
+            "LONG": "16"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "id": "4432620",
+          "nome": "Parker Washington",
+          "camisa": "11",
+          "stats": {
+            "REC": "5",
+            "YDS": "33",
+            "AVG": "6.6",
+            "TD": "0",
+            "LONG": "16",
+            "TGTS": "8"
+          }
+        },
+        {
+          "id": "4879194",
+          "nome": "Josh Cameron",
+          "camisa": "19",
+          "stats": {
+            "REC": "2",
+            "YDS": "25",
+            "AVG": "12.5",
+            "TD": "0",
+            "LONG": "16",
+            "TGTS": "2"
+          }
+        },
+        {
+          "id": "4430539",
+          "nome": "Brenton Strange",
+          "camisa": "85",
+          "stats": {
+            "REC": "2",
+            "YDS": "20",
+            "AVG": "10.0",
+            "TD": "0",
+            "LONG": "10",
+            "TGTS": "2"
+          }
+        },
+        {
+          "id": "4241985",
+          "nome": "J.K. Dobbins",
+          "camisa": "17",
+          "stats": {
+            "REC": "1",
+            "YDS": "3",
+            "AVG": "3.0",
+            "TD": "0",
+            "LONG": "3",
+            "TGTS": "1"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "id": "4240610",
+          "nome": "Ventrell Miller",
+          "camisa": "51",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "6",
+            "SACKS": "0",
+            "TFL": "2",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4685415",
+          "nome": "Travis Hunter",
+          "camisa": "12",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "2",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "3050073",
+          "nome": "Foyesade Oluokun",
+          "camisa": "23",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "3915239",
+          "nome": "Josh Hines-Allen",
+          "camisa": "41",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "4",
+            "SACKS": "1",
+            "TFL": "2",
+            "PD": "0",
+            "QB HTS": "2",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4242149",
+          "nome": "Montaric Brown",
+          "camisa": "1",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4334300",
+          "nome": "Dennis Gardeck",
+          "camisa": "47",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "1",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "id": "4242149",
+          "nome": "Montaric Brown",
+          "camisa": "1",
+          "stats": {
+            "INT": "1",
+            "YDS": "27",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4685415",
+          "nome": "Travis Hunter",
+          "camisa": "12",
+          "stats": {
+            "INT": "1",
+            "YDS": "15",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "id": "4686361",
+          "nome": "Cam Little",
+          "camisa": "39",
+          "stats": {
+            "FG": "3/3",
+            "PCT": "100.0",
+            "LONG": "47",
+            "XP": "1/1",
+            "PTS": "10"
+          }
+        }
+      ]
+    },
+    "HOU": {
+      "passe": [
+        {
+          "id": "4432577",
+          "nome": "C.J. Stroud",
+          "camisa": "7",
+          "stats": {
+            "C/ATT": "27/45",
+            "YDS": "235",
+            "AVG": "5.2",
+            "TD": "1",
+            "INT": "2",
+            "SACKS": "2-16",
+            "QBR": "49.7",
+            "RTG": "62.7"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "id": "4432577",
+          "nome": "C.J. Stroud",
+          "camisa": "7",
+          "stats": {
+            "CAR": "3",
+            "YDS": "15",
+            "AVG": "5.0",
+            "TD": "0",
+            "LONG": "10"
+          }
+        },
+        {
+          "id": "4429059",
+          "nome": "Woody Marks",
+          "camisa": "4",
+          "stats": {
+            "CAR": "4",
+            "YDS": "7",
+            "AVG": "1.8",
+            "TD": "0",
+            "LONG": "6"
+          }
+        },
+        {
+          "id": "4429939",
+          "nome": "Jawhar Jordan",
+          "camisa": "25",
+          "stats": {
+            "CAR": "5",
+            "YDS": "7",
+            "AVG": "1.4",
+            "TD": "0",
+            "LONG": "5"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "id": "4366031",
+          "nome": "Tank Dell",
+          "camisa": "1",
+          "stats": {
+            "REC": "5",
+            "YDS": "68",
+            "AVG": "13.6",
+            "TD": "0",
+            "LONG": "24",
+            "TGTS": "7"
+          }
+        },
+        {
+          "id": "4432708",
+          "nome": "Marvin Harrison Jr.",
+          "camisa": "18",
+          "stats": {
+            "REC": "4",
+            "YDS": "58",
+            "AVG": "14.5",
+            "TD": "1",
+            "LONG": "27",
+            "TGTS": "5"
+          }
+        },
+        {
+          "id": "4258173",
+          "nome": "Nico Collins",
+          "camisa": "12",
+          "stats": {
+            "REC": "5",
+            "YDS": "37",
+            "AVG": "7.4",
+            "TD": "0",
+            "LONG": "14",
+            "TGTS": "7"
+          }
+        },
+        {
+          "id": "3117256",
+          "nome": "Dalton Schultz",
+          "camisa": "86",
+          "stats": {
+            "REC": "5",
+            "YDS": "36",
+            "AVG": "7.2",
+            "TD": "0",
+            "LONG": "11",
+            "TGTS": "8"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "id": "4837286",
+          "nome": "Wade Woodaz",
+          "camisa": "30",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "1",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4431517",
+          "nome": "Calen Bullock",
+          "camisa": "2",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4426350",
+          "nome": "Henry To'oTo'o",
+          "camisa": "39",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "4",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "2976560",
+          "nome": "Danielle Hunter",
+          "camisa": "55",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4243956",
+          "nome": "Reed Blankenship",
+          "camisa": "6",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4870893",
+          "nome": "Kayden McDonald",
+          "camisa": "93",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "1",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "id": "4431517",
+          "nome": "Calen Bullock",
+          "camisa": "2",
+          "stats": {
+            "INT": "1",
+            "YDS": "24",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "id": "2971573",
+          "nome": "Ka'imi Fairbairn",
+          "camisa": "15",
+          "stats": {
+            "FG": "1/1",
+            "PCT": "100.0",
+            "LONG": "59",
+            "XP": "1/1",
+            "PTS": "4"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "JAX": {
+      "firstDowns": "14",
+      "thirdDownEff": "7-18",
+      "totalYards": "233",
+      "netPassingYards": "72",
+      "rushingYards": "161",
+      "turnovers": "1",
+      "possessionTime": "34:29"
+    },
+    "HOU": {
+      "firstDowns": "12",
+      "thirdDownEff": "1-13",
+      "totalYards": "248",
+      "netPassingYards": "219",
+      "rushingYards": "29",
+      "turnovers": "3",
+      "possessionTime": "25:31"
+    }
+  }
+}
