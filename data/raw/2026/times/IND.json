@@ -129,16 +129,6 @@
         "lesao": null
       },
       {
-        "id": "4362523",
-        "nome": "Will Mallory",
-        "camisa": "86",
-        "posicao": "TE",
-        "idade": 27,
-        "universidade": "Miami",
-        "experiencia": 4,
-        "lesao": "Out"
-      },
-      {
         "id": "4686468",
         "nome": "Seth McGowan",
         "camisa": "20",
@@ -146,6 +136,16 @@
         "idade": 25,
         "universidade": "Kentucky",
         "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "4036275",
+        "nome": "Sean McKeon",
+        "camisa": "49",
+        "posicao": "TE",
+        "idade": 28,
+        "universidade": "Michigan",
+        "experiencia": 5,
         "lesao": null
       },
       {
@@ -401,16 +401,6 @@
         "lesao": null
       },
       {
-        "id": "3051911",
-        "nome": "Carl Lawson",
-        "camisa": "96",
-        "posicao": "DE",
-        "idade": 31,
-        "universidade": "Auburn",
-        "experiencia": 9,
-        "lesao": null
-      },
-      {
         "id": "4331768",
         "nome": "Jonathan Owens",
         "camisa": "38",
@@ -418,6 +408,16 @@
         "idade": 31,
         "universidade": "Missouri Western",
         "experiencia": 8,
+        "lesao": null
+      },
+      {
+        "id": "4243923",
+        "nome": "Cameron Sample",
+        "camisa": "69",
+        "posicao": "DE",
+        "idade": 27,
+        "universidade": "Tulane",
+        "experiencia": 5,
         "lesao": null
       },
       {
@@ -478,7 +478,7 @@
         "idade": 24,
         "universidade": "Minnesota",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4037361",
@@ -582,7 +582,7 @@
         "idade": 29,
         "universidade": "Texas A&M",
         "experiencia": 5,
-        "lesao": "Injured Reserve"
+        "lesao": null
       },
       {
         "id": "4685324",
@@ -612,6 +612,16 @@
         "idade": 25,
         "universidade": "Cincinnati",
         "experiencia": 5,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4362523",
+        "nome": "Will Mallory",
+        "camisa": "86",
+        "posicao": "TE",
+        "idade": 27,
+        "universidade": "Miami",
+        "experiencia": 4,
         "lesao": "Injured Reserve"
       },
       {

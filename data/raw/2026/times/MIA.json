@@ -229,6 +229,16 @@
         "lesao": null
       },
       {
+        "id": "4248425",
+        "nome": "Carlos Washington Jr.",
+        "camisa": "26",
+        "posicao": "RB",
+        "idade": 27,
+        "universidade": "SE Louisiana",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
         "id": "4682745",
         "nome": "Jaylen Wright",
         "camisa": "5",
@@ -288,6 +298,16 @@
         "idade": 29,
         "universidade": "Texas Tech",
         "experiencia": 7,
+        "lesao": null
+      },
+      {
+        "id": "4429036",
+        "nome": "Major Burns",
+        "camisa": "43",
+        "posicao": "S",
+        "idade": 24,
+        "universidade": "LSU",
+        "experiencia": 1,
         "lesao": null
       },
       {
@@ -652,7 +672,7 @@
         "idade": 27,
         "universidade": "Liberty",
         "experiencia": 5,
-        "lesao": "Injured Reserve"
+        "lesao": "Questionable"
       }
     ]
   },

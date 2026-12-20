@@ -99,6 +99,16 @@
         "lesao": null
       },
       {
+        "id": "3917792",
+        "nome": "Daniel Jones",
+        "camisa": "6",
+        "posicao": "QB",
+        "idade": 29,
+        "universidade": "Duke",
+        "experiencia": 8,
+        "lesao": null
+      },
+      {
         "id": "2973637",
         "nome": "Corey Levin",
         "camisa": "62",
@@ -652,7 +662,7 @@
         "idade": 27,
         "universidade": "Alabama",
         "experiencia": 5,
-        "lesao": "Injured Reserve"
+        "lesao": null
       },
       {
         "id": "4241401",

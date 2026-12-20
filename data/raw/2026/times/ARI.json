@@ -39,6 +39,16 @@
         "lesao": "Questionable"
       },
       {
+        "id": "4366910",
+        "nome": "Shawn Bowman",
+        "camisa": "44",
+        "posicao": "TE",
+        "idade": 26,
+        "universidade": "Rutgers",
+        "experiencia": 1,
+        "lesao": null
+      },
+      {
         "id": "4692835",
         "nome": "Jalen Brooks",
         "camisa": "86",

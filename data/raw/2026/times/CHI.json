@@ -16,7 +16,7 @@
         "idade": 27,
         "universidade": "Washington",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4434153",
@@ -116,7 +116,7 @@
         "idade": 38,
         "universidade": "Houston",
         "experiencia": 14,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4723086",
@@ -219,16 +219,6 @@
         "lesao": null
       },
       {
-        "id": "4432595",
-        "nome": "Ozzy Trapilo",
-        "camisa": "75",
-        "posicao": "OT",
-        "idade": 25,
-        "universidade": "Boston College",
-        "experiencia": 2,
-        "lesao": "Out"
-      },
-      {
         "id": "5160110",
         "nome": "Jahdae Walker",
         "camisa": "9",
@@ -268,7 +258,7 @@
         "idade": 24,
         "universidade": "Kansas",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "3124058",
@@ -318,7 +308,7 @@
         "idade": 27,
         "universidade": "Washington",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4365629",
@@ -338,7 +328,7 @@
         "idade": 27,
         "universidade": "California",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4241007",
@@ -378,6 +368,26 @@
         "idade": 27,
         "universidade": "Utah",
         "experiencia": 7,
+        "lesao": null
+      },
+      {
+        "id": "4360203",
+        "nome": "Elijah Jones",
+        "camisa": "37",
+        "posicao": "CB",
+        "idade": 26,
+        "universidade": "Boston College",
+        "experiencia": 3,
+        "lesao": null
+      },
+      {
+        "id": "4372463",
+        "nome": "Jamree Kromah",
+        "camisa": "59",
+        "posicao": "DE",
+        "idade": 26,
+        "universidade": "James Madison",
+        "experiencia": 1,
         "lesao": null
       },
       {
@@ -441,6 +451,16 @@
         "lesao": null
       },
       {
+        "id": "4682641",
+        "nome": "Marlen Sewell",
+        "camisa": "36",
+        "posicao": "S",
+        "idade": 23,
+        "universidade": "Vanderbilt",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
         "id": "4430822",
         "nome": "Noah Sewell",
         "camisa": "44",
@@ -478,7 +498,7 @@
         "idade": 22,
         "universidade": "Oregon",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4879561",
@@ -508,7 +528,7 @@
         "idade": 24,
         "universidade": "Georgia Tech",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3122797",
@@ -672,7 +692,7 @@
         "idade": 24,
         "universidade": "Iowa",
         "experiencia": 0,
-        "lesao": "Injured Reserve"
+        "lesao": null
       },
       {
         "id": "4242659",
@@ -699,7 +719,7 @@
         "nome": "Nephi Sewell",
         "camisa": "46",
         "posicao": "LB",
-        "idade": 27,
+        "idade": 28,
         "universidade": "Utah",
         "experiencia": 3,
         "lesao": "Injured Reserve"
@@ -712,6 +732,16 @@
         "idade": 30,
         "universidade": "NC State",
         "experiencia": 8,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4432595",
+        "nome": "Ozzy Trapilo",
+        "camisa": "75",
+        "posicao": "OT",
+        "idade": 25,
+        "universidade": "Boston College",
+        "experiencia": 2,
         "lesao": "Injured Reserve"
       }
     ]
@@ -880,10 +910,10 @@
       "data_utc": "2026-12-20T01:20Z",
       "em_casa": false,
       "adversario": "BUF",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 28,
+      "placar_adv": 34,
+      "resultado": "D"
     },
     {
       "id": "401873141",
@@ -928,42 +958,42 @@
       "nome": "Caleb Williams",
       "camisa": "18",
       "posicao": "QB",
-      "valor": "209/321, 2528 jardas, 17 TD, 7 INT"
+      "valor": "235/357, 2919 jardas, 18 TD, 7 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "D'Andre Swift",
       "camisa": "4",
       "posicao": "RB",
-      "valor": "189 corridas, 727 jardas, 11 TD"
+      "valor": "198 corridas, 752 jardas, 12 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Rome Odunze",
       "camisa": "15",
       "posicao": "WR",
-      "valor": "51 recepções, 852 jardas, 5 TD"
+      "valor": "56 recepções, 954 jardas, 5 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Dillon Thieneman",
       "camisa": "31",
       "posicao": "S",
-      "valor": "92"
+      "valor": "97"
     },
     {
       "categoria": "Sacks",
-      "nome": "Jeffery Simmons",
-      "camisa": "99",
-      "posicao": "DT",
+      "nome": "Montez Sweat",
+      "camisa": "98",
+      "posicao": "DE",
       "valor": "6"
     },
     {
       "categoria": "Interceptações",
-      "nome": "Jaylon Johnson",
-      "camisa": "1",
-      "posicao": "CB",
-      "valor": "3"
+      "nome": "Dillon Thieneman",
+      "camisa": "31",
+      "posicao": "S",
+      "valor": "4"
     }
   ],
   "fonte": "ESPN"

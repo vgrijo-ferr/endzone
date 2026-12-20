@@ -76,7 +76,7 @@
         "idade": 32,
         "universidade": "Florida State",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4597703",
@@ -146,7 +146,7 @@
         "idade": 26,
         "universidade": "UConn",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4432734",
@@ -166,7 +166,7 @@
         "idade": 31,
         "universidade": "Southern Miss",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3129308",
@@ -308,7 +308,7 @@
         "idade": 23,
         "universidade": "Minnesota",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4869523",
@@ -358,7 +358,7 @@
         "idade": 28,
         "universidade": "Alabama",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4362851",
@@ -378,7 +378,7 @@
         "idade": 25,
         "universidade": "UTEP",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "16802",
@@ -498,7 +498,7 @@
         "idade": 34,
         "universidade": "Alabama",
         "experiencia": 11,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4037521",
@@ -860,10 +860,10 @@
       "data_utc": "2026-12-19T22:00Z",
       "em_casa": false,
       "adversario": "PHI",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 25,
+      "placar_adv": 17,
+      "resultado": "V"
     },
     {
       "id": "401873143",
@@ -908,35 +908,35 @@
       "nome": "Sam Darnold",
       "camisa": "14",
       "posicao": "QB",
-      "valor": "170/270, 2060 jardas, 17 TD, 11 INT"
+      "valor": "191/298, 2281 jardas, 19 TD, 11 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Emanuel Wilson",
       "camisa": "23",
       "posicao": "RB",
-      "valor": "135 corridas, 562 jardas, 3 TD"
+      "valor": "144 corridas, 611 jardas, 3 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Jaxon Smith-Njigba",
       "camisa": "11",
       "posicao": "WR",
-      "valor": "95 recepções, 1548 jardas, 14 TD"
+      "valor": "100 recepções, 1613 jardas, 15 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Ernest Jones IV",
       "camisa": "13",
       "posicao": "LB",
-      "valor": "123"
+      "valor": "129"
     },
     {
       "categoria": "Sacks",
       "nome": "Byron Murphy II",
       "camisa": "91",
       "posicao": "DT",
-      "valor": "7"
+      "valor": "9"
     },
     {
       "categoria": "Interceptações",

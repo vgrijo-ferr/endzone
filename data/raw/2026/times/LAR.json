@@ -381,6 +381,16 @@
         "lesao": null
       },
       {
+        "id": "4046536",
+        "nome": "David Long Jr.",
+        "camisa": "22",
+        "posicao": "CB",
+        "idade": 28,
+        "universidade": "Michigan",
+        "experiencia": 4,
+        "lesao": null
+      },
+      {
         "id": "4427120",
         "nome": "Jaylen McCollough",
         "camisa": "2",
@@ -428,6 +438,16 @@
         "idade": 24,
         "universidade": "Wofford",
         "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "4258485",
+        "nome": "Jon Rhattigan",
+        "camisa": "58",
+        "posicao": "LB",
+        "idade": 27,
+        "universidade": "Army",
+        "experiencia": 6,
         "lesao": null
       },
       {

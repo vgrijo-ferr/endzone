@@ -39,6 +39,16 @@
         "lesao": null
       },
       {
+        "id": "4372519",
+        "nome": "Jashaun Corbin",
+        "camisa": "36",
+        "posicao": "RB",
+        "idade": 26,
+        "universidade": "Florida State",
+        "experiencia": 2,
+        "lesao": null
+      },
+      {
         "id": "4242355",
         "nome": "Jake Ferguson",
         "camisa": "87",
@@ -195,6 +205,16 @@
         "posicao": "OT",
         "idade": 22,
         "universidade": "Penn State",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "4685110",
+        "nome": "Anthony Smith",
+        "camisa": "83",
+        "posicao": "WR",
+        "idade": 24,
+        "universidade": "East Carolina",
         "experiencia": 0,
         "lesao": null
       },

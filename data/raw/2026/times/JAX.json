@@ -39,6 +39,16 @@
         "lesao": null
       },
       {
+        "id": "4362260",
+        "nome": "Carter Bradley",
+        "camisa": "10",
+        "posicao": "QB",
+        "idade": 26,
+        "universidade": "South Alabama",
+        "experiencia": 1,
+        "lesao": null
+      },
+      {
         "id": "4879194",
         "nome": "Josh Cameron",
         "camisa": "19",
@@ -511,6 +521,16 @@
         "lesao": null
       },
       {
+        "id": "4243332",
+        "nome": "Keith Taylor",
+        "camisa": "32",
+        "posicao": "CB",
+        "idade": 27,
+        "universidade": "Washington",
+        "experiencia": 4,
+        "lesao": null
+      },
+      {
         "id": "4836472",
         "nome": "Bryan Thomas Jr.",
         "camisa": "57",
@@ -525,7 +545,7 @@
         "nome": "Travon Walker",
         "camisa": "44",
         "posicao": "DE",
-        "idade": 25,
+        "idade": 26,
         "universidade": "Georgia",
         "experiencia": 5,
         "lesao": null

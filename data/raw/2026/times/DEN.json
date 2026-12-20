@@ -129,6 +129,16 @@
         "lesao": null
       },
       {
+        "id": "4039057",
+        "nome": "Lil'Jordan Humphrey",
+        "camisa": "5",
+        "posicao": "WR",
+        "idade": 28,
+        "universidade": "Texas",
+        "experiencia": 7,
+        "lesao": null
+      },
+      {
         "id": "5225419",
         "nome": "Kolbe Katsis",
         "camisa": "81",
@@ -315,7 +325,7 @@
         "nome": "Brent Austin",
         "camisa": "33",
         "posicao": "CB",
-        "idade": 22,
+        "idade": 23,
         "universidade": "California",
         "experiencia": 0,
         "lesao": null

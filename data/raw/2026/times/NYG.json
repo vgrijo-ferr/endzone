@@ -553,6 +553,16 @@
         "lesao": null
       },
       {
+        "id": "4566158",
+        "nome": "Ben Sauls",
+        "camisa": "30",
+        "posicao": "PK",
+        "idade": 25,
+        "universidade": "Pittsburgh",
+        "experiencia": 1,
+        "lesao": null
+      },
+      {
         "id": "4260224",
         "nome": "Jordan Stout",
         "camisa": "15",

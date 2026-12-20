@@ -36,7 +36,7 @@
         "idade": 33,
         "universidade": "Sacramento State",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4035270",
@@ -149,16 +149,6 @@
         "lesao": null
       },
       {
-        "id": "4429187",
-        "nome": "Seth McLaughlin",
-        "camisa": "65",
-        "posicao": "C",
-        "idade": 25,
-        "universidade": "Ohio State",
-        "experiencia": 1,
-        "lesao": null
-      },
-      {
         "id": "5081450",
         "nome": "Blake Miller",
         "camisa": "76",
@@ -167,6 +157,16 @@
         "universidade": "Clemson",
         "experiencia": 0,
         "lesao": "Out"
+      },
+      {
+        "id": "4046165",
+        "nome": "Jimmy Morrissey",
+        "camisa": "67",
+        "posicao": "C",
+        "idade": 28,
+        "universidade": "Pittsburgh",
+        "experiencia": 3,
+        "lesao": null
       },
       {
         "id": "4361529",
@@ -209,6 +209,16 @@
         "lesao": null
       },
       {
+        "id": "4432545",
+        "nome": "Jabari Small",
+        "camisa": "26",
+        "posicao": "RB",
+        "idade": 25,
+        "universidade": "Tennessee",
+        "experiencia": 1,
+        "lesao": null
+      },
+      {
         "id": "4374302",
         "nome": "Amon-Ra St. Brown",
         "camisa": "14",
@@ -246,6 +256,16 @@
         "idade": 25,
         "universidade": "Alabama",
         "experiencia": 5,
+        "lesao": null
+      },
+      {
+        "id": "4036335",
+        "nome": "Cedrick Wilson Jr.",
+        "camisa": "86",
+        "posicao": "WR",
+        "idade": 31,
+        "universidade": "Boise State",
+        "experiencia": 9,
         "lesao": null
       },
       {

@@ -219,6 +219,16 @@
         "lesao": null
       },
       {
+        "id": "4374187",
+        "nome": "Deven Thompkins",
+        "camisa": "83",
+        "posicao": "WR",
+        "idade": 26,
+        "universidade": "Utah State",
+        "experiencia": 5,
+        "lesao": null
+      },
+      {
         "id": "4432775",
         "nome": "Dont'e Thornton Jr.",
         "camisa": "10",
@@ -298,7 +308,7 @@
         "idade": 28,
         "universidade": "Southern Illinois",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3916655",

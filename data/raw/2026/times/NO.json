@@ -129,6 +129,16 @@
         "lesao": null
       },
       {
+        "id": "4426990",
+        "nome": "Jalen Moreno-Cropper",
+        "camisa": "85",
+        "posicao": "WR",
+        "idade": 25,
+        "universidade": "Fresno State",
+        "experiencia": 1,
+        "lesao": null
+      },
+      {
         "id": "4682479",
         "nome": "Mason Murphy",
         "camisa": "74",
@@ -345,7 +355,7 @@
         "nome": "Carl Granderson",
         "camisa": "96",
         "posicao": "DE",
-        "idade": 29,
+        "idade": 30,
         "universidade": "Wyoming",
         "experiencia": 8,
         "lesao": null

@@ -401,6 +401,16 @@
         "lesao": null
       },
       {
+        "id": "4248899",
+        "nome": "Marte Mapu",
+        "camisa": "48",
+        "posicao": "LB",
+        "idade": 27,
+        "universidade": "Sacramento State",
+        "experiencia": 4,
+        "lesao": null
+      },
+      {
         "id": "3932886",
         "nome": "Sean Murphy-Bunting",
         "camisa": "27",
@@ -522,6 +532,16 @@
       }
     ],
     "especiais": [
+      {
+        "id": "3123052",
+        "nome": "Michael Badgley",
+        "camisa": "32",
+        "posicao": "PK",
+        "idade": 31,
+        "universidade": "Miami",
+        "experiencia": 7,
+        "lesao": null
+      },
       {
         "id": "17372",
         "nome": "Chris Boswell",

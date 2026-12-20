@@ -79,16 +79,6 @@
         "lesao": null
       },
       {
-        "id": "4034948",
-        "nome": "Feleipe Franks",
-        "camisa": "81",
-        "posicao": "TE",
-        "idade": 28,
-        "universidade": "Arkansas",
-        "experiencia": 4,
-        "lesao": "Out"
-      },
-      {
         "id": "4870694",
         "nome": "Monroe Freeling",
         "camisa": "57",
@@ -166,6 +156,16 @@
         "idade": 26,
         "universidade": "Alabama",
         "experiencia": 4,
+        "lesao": null
+      },
+      {
+        "id": "4212909",
+        "nome": "David Moore",
+        "camisa": "83",
+        "posicao": "WR",
+        "idade": 31,
+        "universidade": "East Central",
+        "experiencia": 8,
         "lesao": null
       },
       {
@@ -622,6 +622,16 @@
         "idade": 27,
         "universidade": "Missouri",
         "experiencia": 5,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4034948",
+        "nome": "Feleipe Franks",
+        "camisa": "81",
+        "posicao": "TE",
+        "idade": 28,
+        "universidade": "Arkansas",
+        "experiencia": 4,
         "lesao": "Injured Reserve"
       },
       {

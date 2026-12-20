@@ -29,14 +29,14 @@
         "lesao": null
       },
       {
-        "id": "4361577",
-        "nome": "Dyami Brown",
-        "camisa": "6",
+        "id": "4683111",
+        "nome": "Jaden Bradley",
+        "camisa": "86",
         "posicao": "WR",
-        "idade": 27,
-        "universidade": "North Carolina",
-        "experiencia": 6,
-        "lesao": "Out"
+        "idade": 23,
+        "universidade": "UNLV",
+        "experiencia": 0,
+        "lesao": null
       },
       {
         "id": "4567156",
@@ -93,7 +93,7 @@
         "nome": "Jayden Daniels",
         "camisa": "5",
         "posicao": "QB",
-        "idade": 25,
+        "idade": 26,
         "universidade": "LSU",
         "experiencia": 3,
         "lesao": null
@@ -351,6 +351,16 @@
         "lesao": null
       },
       {
+        "id": "3052059",
+        "nome": "Daniel Ekuale",
+        "camisa": "93",
+        "posicao": "DT",
+        "idade": 32,
+        "universidade": "Washington State",
+        "experiencia": 7,
+        "lesao": null
+      },
+      {
         "id": "4361357",
         "nome": "Javontae Jean-Baptiste",
         "camisa": "41",
@@ -574,6 +584,16 @@
       }
     ],
     "lesionados": [
+      {
+        "id": "4361577",
+        "nome": "Dyami Brown",
+        "camisa": "6",
+        "posicao": "WR",
+        "idade": 27,
+        "universidade": "North Carolina",
+        "experiencia": 6,
+        "lesao": "Injured Reserve"
+      },
       {
         "id": "4426901",
         "nome": "Leo Chenal",

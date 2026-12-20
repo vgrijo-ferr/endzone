@@ -59,6 +59,16 @@
         "lesao": null
       },
       {
+        "id": "4039050",
+        "nome": "Devin Duvernay",
+        "camisa": null,
+        "posicao": "WR",
+        "idade": 29,
+        "universidade": "Texas",
+        "experiencia": 6,
+        "lesao": null
+      },
+      {
         "id": "3701582",
         "nome": "Chuma Edoga",
         "camisa": "62",
@@ -166,16 +176,6 @@
         "idade": 22,
         "universidade": "USC",
         "experiencia": 0,
-        "lesao": null
-      },
-      {
-        "id": "4877203",
-        "nome": "Gage Larvadain",
-        "camisa": "82",
-        "posicao": "WR",
-        "idade": 23,
-        "universidade": "South Carolina",
-        "experiencia": 2,
         "lesao": null
       },
       {
@@ -287,16 +287,6 @@
         "universidade": "Alabama A&M",
         "experiencia": 2,
         "lesao": null
-      },
-      {
-        "id": "4696882",
-        "nome": "Devontez Walker",
-        "camisa": "81",
-        "posicao": "WR",
-        "idade": 25,
-        "universidade": "North Carolina",
-        "experiencia": 3,
-        "lesao": "Out"
       }
     ],
     "defesa": [
@@ -398,7 +388,7 @@
         "idade": 25,
         "universidade": "Penn State",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4878287",
@@ -418,6 +408,16 @@
         "idade": 37,
         "universidade": "Georgia",
         "experiencia": 14,
+        "lesao": null
+      },
+      {
+        "id": "2969961",
+        "nome": "Rayshawn Jenkins",
+        "camisa": "36",
+        "posicao": "S",
+        "idade": 32,
+        "universidade": "Miami",
+        "experiencia": 10,
         "lesao": null
       },
       {
@@ -461,6 +461,16 @@
         "lesao": null
       },
       {
+        "id": "3116175",
+        "nome": "Amani Oruwariye",
+        "camisa": "25",
+        "posicao": "CB",
+        "idade": 30,
+        "universidade": "Penn State",
+        "experiencia": 6,
+        "lesao": null
+      },
+      {
         "id": "4565311",
         "nome": "Aeneas Peebles",
         "camisa": "90",
@@ -478,6 +488,16 @@
         "idade": 23,
         "universidade": "Duke",
         "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "4433904",
+        "nome": "Kaimon Rucker",
+        "camisa": "56",
+        "posicao": "LB",
+        "idade": 24,
+        "universidade": "North Carolina",
+        "experiencia": 1,
         "lesao": null
       },
       {
@@ -571,16 +591,6 @@
         "universidade": "Georgia",
         "experiencia": 5,
         "lesao": null
-      },
-      {
-        "id": "4243371",
-        "nome": "Riley Patterson",
-        "camisa": "35",
-        "posicao": "PK",
-        "idade": 27,
-        "universidade": "Memphis",
-        "experiencia": 6,
-        "lesao": null
       }
     ],
     "lesionados": [
@@ -632,7 +642,7 @@
         "idade": 25,
         "universidade": "Arizona",
         "experiencia": 2,
-        "lesao": "Injured Reserve"
+        "lesao": "Questionable"
       },
       {
         "id": "3915470",
@@ -682,6 +692,16 @@
         "idade": 29,
         "universidade": "Kansas State",
         "experiencia": 5,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4696882",
+        "nome": "Devontez Walker",
+        "camisa": "81",
+        "posicao": "WR",
+        "idade": 25,
+        "universidade": "North Carolina",
+        "experiencia": 3,
         "lesao": "Injured Reserve"
       }
     ]

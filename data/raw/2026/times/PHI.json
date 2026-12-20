@@ -16,7 +16,7 @@
         "idade": 29,
         "universidade": "Penn State",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "5219831",
@@ -66,7 +66,7 @@
         "idade": 24,
         "universidade": "Oregon",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3926231",
@@ -136,7 +136,7 @@
         "idade": 25,
         "universidade": "Boston College",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4582836",
@@ -186,7 +186,7 @@
         "idade": 26,
         "universidade": "Tennessee",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4372414",
@@ -236,7 +236,7 @@
         "idade": 24,
         "universidade": "North Dakota State",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4431545",
@@ -246,7 +246,7 @@
         "idade": 24,
         "universidade": "Clemson",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4241478",
@@ -388,7 +388,7 @@
         "idade": 33,
         "universidade": "Auburn",
         "experiencia": 11,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4689651",
@@ -398,7 +398,7 @@
         "idade": 25,
         "universidade": "UCF",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4686273",
@@ -488,7 +488,7 @@
         "idade": 25,
         "universidade": "Georgia",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4432777",
@@ -810,10 +810,10 @@
       "data_utc": "2026-12-19T22:00Z",
       "em_casa": true,
       "adversario": "SEA",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 17,
+      "placar_adv": 25,
+      "resultado": "D"
     },
     {
       "id": "401873140",
@@ -855,31 +855,31 @@
   "lideres": [
     {
       "categoria": "Passe",
-      "nome": "Jalen Hurts",
-      "camisa": "1",
+      "nome": "Joe Milton III",
+      "camisa": "14",
       "posicao": "QB",
-      "valor": "89/154, 933 jardas, 8 TD, 3 INT"
+      "valor": "91/156, 1100 jardas, 6 TD, 4 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Saquon Barkley",
       "camisa": "26",
       "posicao": "RB",
-      "valor": "114 corridas, 521 jardas, 6 TD"
+      "valor": "125 corridas, 558 jardas, 6 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "DeVonta Smith",
       "camisa": "6",
       "posicao": "WR",
-      "valor": "46 recepções, 611 jardas, 5 TD"
+      "valor": "50 recepções, 710 jardas, 6 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Jihaad Campbell",
       "camisa": "11",
       "posicao": "LB",
-      "valor": "89"
+      "valor": "98"
     },
     {
       "categoria": "Sacks",
