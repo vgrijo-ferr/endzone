@@ -5,27 +5,9 @@
   "folga": [],
   "jogos": [
     {
-      "id": "401873125",
-      "data_utc": "2026-12-19T22:00Z",
-      "status": "STATUS_SCHEDULED",
-      "finalizado": false,
-      "casa": {
-        "abrev": "PHI",
-        "nome_curto": "Eagles",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
-        "placar": 0
-      },
-      "visitante": {
-        "abrev": "SEA",
-        "nome_curto": "Seahawks",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
-        "placar": 0
-      }
-    },
-    {
       "id": "401873126",
       "data_utc": "2026-12-20T01:20Z",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "finalizado": false,
       "casa": {
         "abrev": "BUF",
@@ -37,7 +19,25 @@
         "abrev": "CHI",
         "nome_curto": "Bears",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
-        "placar": 0
+        "placar": 7
+      }
+    },
+    {
+      "id": "401873125",
+      "data_utc": "2026-12-19T22:00Z",
+      "status": "STATUS_FINAL",
+      "finalizado": true,
+      "casa": {
+        "abrev": "PHI",
+        "nome_curto": "Eagles",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
+        "placar": 17
+      },
+      "visitante": {
+        "abrev": "SEA",
+        "nome_curto": "Seahawks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+        "placar": 25
       }
     },
     {

@@ -223,6 +223,20 @@
   "NFC": {
     "NFC East": [
       {
+        "abrev": "PHI",
+        "nome": "Philadelphia Eagles",
+        "clincher": "e",
+        "differential": "-105",
+        "losses": "10",
+        "playoffSeed": "14",
+        "pointsAgainst": "366",
+        "pointsFor": "261",
+        "streak": "L3",
+        "ties": "0",
+        "winPercent": ".286",
+        "wins": "4"
+      },
+      {
         "abrev": "NYG",
         "nome": "New York Giants",
         "differential": "-22",
@@ -260,19 +274,6 @@
         "ties": "0",
         "winPercent": ".385",
         "wins": "5"
-      },
-      {
-        "abrev": "PHI",
-        "nome": "Philadelphia Eagles",
-        "differential": "-97",
-        "losses": "9",
-        "playoffSeed": "14",
-        "pointsAgainst": "341",
-        "pointsFor": "244",
-        "streak": "L2",
-        "ties": "0",
-        "winPercent": ".308",
-        "wins": "4"
       }
     ],
     "NFC North": [
@@ -417,15 +418,15 @@
       {
         "abrev": "SEA",
         "nome": "Seattle Seahawks",
-        "differential": "+99",
+        "differential": "+107",
         "losses": "5",
         "playoffSeed": "7",
-        "pointsAgainst": "215",
-        "pointsFor": "314",
-        "streak": "W2",
+        "pointsAgainst": "232",
+        "pointsFor": "339",
+        "streak": "W3",
         "ties": "0",
-        "winPercent": ".615",
-        "wins": "8"
+        "winPercent": ".643",
+        "wins": "9"
       },
       {
         "abrev": "LAR",

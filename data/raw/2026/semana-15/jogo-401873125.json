@@ -1,0 +1,609 @@
+{
+  "id": "401873125",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 15,
+  "data_utc": "2026-12-19T22:00Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Lincoln Financial Field",
+    "cidade": "Philadelphia",
+    "estado": "PA",
+    "publico": 69879
+  },
+  "casa": {
+    "id": "21",
+    "abrev": "PHI",
+    "nome": "Philadelphia Eagles",
+    "nome_curto": "Eagles",
+    "cor": "#06424d",
+    "cor_alt": "#000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
+    "placar": 17,
+    "vencedor": false,
+    "parciais": [
+      3,
+      7,
+      7,
+      0
+    ],
+    "recorde": "4-10"
+  },
+  "visitante": {
+    "id": "26",
+    "abrev": "SEA",
+    "nome": "Seattle Seahawks",
+    "nome_curto": "Seahawks",
+    "cor": "#002a5c",
+    "cor_alt": "#69be28",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+    "placar": 25,
+    "vencedor": true,
+    "parciais": [
+      3,
+      3,
+      9,
+      10
+    ],
+    "recorde": "9-5"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "8:50",
+      "time": "PHI",
+      "tipo": "FG",
+      "texto": "Jake Elliott 29 Yd Field Goal",
+      "placar_casa": 3,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 1,
+      "relogio": "4:00",
+      "time": "SEA",
+      "tipo": "FG",
+      "texto": "Jason Myers 45 Yd Field Goal",
+      "placar_casa": 3,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 2,
+      "relogio": "11:13",
+      "time": "PHI",
+      "tipo": "TD",
+      "texto": "Joe Milton III 16 Yd Rush (Jake Elliott Kick)",
+      "placar_casa": 10,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 2,
+      "relogio": "6:41",
+      "time": "SEA",
+      "tipo": "FG",
+      "texto": "Jason Myers 27 Yd Field Goal",
+      "placar_casa": 10,
+      "placar_visitante": 6
+    },
+    {
+      "quarto": 3,
+      "relogio": "8:06",
+      "time": "SEA",
+      "tipo": "FG",
+      "texto": "Jason Myers 44 Yd Field Goal",
+      "placar_casa": 10,
+      "placar_visitante": 9
+    },
+    {
+      "quarto": 3,
+      "relogio": "7:14",
+      "time": "PHI",
+      "tipo": "TD",
+      "texto": "DeVonta Smith 73 Yd pass from Joe Milton III (Jake Elliott Kick)",
+      "placar_casa": 17,
+      "placar_visitante": 9
+    },
+    {
+      "quarto": 3,
+      "relogio": "1:29",
+      "time": "SEA",
+      "tipo": "TD",
+      "texto": "Jaxon Smith-Njigba 15 Yd pass from Sam Darnold (Two-Point Pass Conversion Failed)",
+      "placar_casa": 17,
+      "placar_visitante": 15
+    },
+    {
+      "quarto": 4,
+      "relogio": "10:07",
+      "time": "SEA",
+      "tipo": "TD",
+      "texto": "Cooper Kupp 4 Yd pass from Sam Darnold (Jason Myers Kick)",
+      "placar_casa": 17,
+      "placar_visitante": 22
+    },
+    {
+      "quarto": 4,
+      "relogio": "1:14",
+      "time": "SEA",
+      "tipo": "FG",
+      "texto": "Jason Myers 25 Yd Field Goal",
+      "placar_casa": 17,
+      "placar_visitante": 25
+    }
+  ],
+  "jogadores": {
+    "SEA": {
+      "passe": [
+        {
+          "id": "3912547",
+          "nome": "Sam Darnold",
+          "camisa": "14",
+          "stats": {
+            "C/ATT": "21/28",
+            "YDS": "221",
+            "AVG": "7.9",
+            "TD": "2",
+            "INT": "0",
+            "SACKS": "2-17",
+            "QBR": "76.6",
+            "RTG": "121.3"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "id": "4426385",
+          "nome": "Zach Charbonnet",
+          "camisa": "26",
+          "stats": {
+            "CAR": "15",
+            "YDS": "60",
+            "AVG": "4.0",
+            "TD": "0",
+            "LONG": "15"
+          }
+        },
+        {
+          "id": "4887558",
+          "nome": "Emanuel Wilson",
+          "camisa": "23",
+          "stats": {
+            "CAR": "9",
+            "YDS": "49",
+            "AVG": "5.4",
+            "TD": "0",
+            "LONG": "12"
+          }
+        },
+        {
+          "id": "4032473",
+          "nome": "Rashid Shaheed",
+          "camisa": "22",
+          "stats": {
+            "CAR": "1",
+            "YDS": "18",
+            "AVG": "18.0",
+            "TD": "0",
+            "LONG": "18"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "id": "4430878",
+          "nome": "Jaxon Smith-Njigba",
+          "camisa": "11",
+          "stats": {
+            "REC": "5",
+            "YDS": "65",
+            "AVG": "13.0",
+            "TD": "1",
+            "LONG": "15",
+            "TGTS": "8"
+          }
+        },
+        {
+          "id": "4576297",
+          "nome": "AJ Barner",
+          "camisa": "88",
+          "stats": {
+            "REC": "3",
+            "YDS": "48",
+            "AVG": "16.0",
+            "TD": "0",
+            "LONG": "28",
+            "TGTS": "3"
+          }
+        },
+        {
+          "id": "2977187",
+          "nome": "Cooper Kupp",
+          "camisa": "10",
+          "stats": {
+            "REC": "6",
+            "YDS": "46",
+            "AVG": "7.7",
+            "TD": "1",
+            "LONG": "14",
+            "TGTS": "7"
+          }
+        },
+        {
+          "id": "4887558",
+          "nome": "Emanuel Wilson",
+          "camisa": "23",
+          "stats": {
+            "REC": "3",
+            "YDS": "37",
+            "AVG": "12.3",
+            "TD": "0",
+            "LONG": "16",
+            "TGTS": "4"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "id": "4428659",
+          "nome": "Drake Thomas",
+          "camisa": "32",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4570040",
+          "nome": "Byron Murphy II",
+          "camisa": "91",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "3",
+            "SACKS": "2",
+            "TFL": "2",
+            "PD": "0",
+            "QB HTS": "2",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4362851",
+          "nome": "Ernest Jones IV",
+          "camisa": "13",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4046675",
+          "nome": "Julian Love",
+          "camisa": "20",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4575431",
+          "nome": "Devon Witherspoon",
+          "camisa": "21",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "4",
+            "SACKS": "1",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4869523",
+          "nome": "Nick Emmanwori",
+          "camisa": "3",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "id": "4869523",
+          "nome": "Nick Emmanwori",
+          "camisa": "3",
+          "stats": {
+            "INT": "1",
+            "YDS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "id": "2473037",
+          "nome": "Jason Myers",
+          "camisa": "5",
+          "stats": {
+            "FG": "4/4",
+            "PCT": "100.0",
+            "LONG": "45",
+            "XP": "1/1",
+            "PTS": "13"
+          }
+        }
+      ]
+    },
+    "PHI": {
+      "passe": [
+        {
+          "id": "4360698",
+          "nome": "Joe Milton III",
+          "camisa": "14",
+          "stats": {
+            "C/ATT": "16/24",
+            "YDS": "235",
+            "AVG": "9.8",
+            "TD": "1",
+            "INT": "0",
+            "SACKS": "4-23",
+            "QBR": "91.1",
+            "RTG": "112.3"
+          }
+        },
+        {
+          "id": "4685201",
+          "nome": "Tanner McKee",
+          "camisa": "16",
+          "stats": {
+            "C/ATT": "2/6",
+            "YDS": "19",
+            "AVG": "3.2",
+            "TD": "0",
+            "INT": "1",
+            "SACKS": "0-0",
+            "QBR": "87.2",
+            "RTG": "3.5"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "id": "3929630",
+          "nome": "Saquon Barkley",
+          "camisa": "26",
+          "stats": {
+            "CAR": "11",
+            "YDS": "37",
+            "AVG": "3.4",
+            "TD": "0",
+            "LONG": "11"
+          }
+        },
+        {
+          "id": "4360698",
+          "nome": "Joe Milton III",
+          "camisa": "14",
+          "stats": {
+            "CAR": "3",
+            "YDS": "34",
+            "AVG": "11.3",
+            "TD": "1",
+            "LONG": "18"
+          }
+        },
+        {
+          "id": "4685201",
+          "nome": "Tanner McKee",
+          "camisa": "16",
+          "stats": {
+            "CAR": "2",
+            "YDS": "20",
+            "AVG": "10.0",
+            "TD": "0",
+            "LONG": "20"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "id": "4241478",
+          "nome": "DeVonta Smith",
+          "camisa": "6",
+          "stats": {
+            "REC": "4",
+            "YDS": "99",
+            "AVG": "24.8",
+            "TD": "1",
+            "LONG": "73",
+            "TGTS": "7"
+          }
+        },
+        {
+          "id": "4870795",
+          "nome": "Makai Lemon",
+          "camisa": "9",
+          "stats": {
+            "REC": "4",
+            "YDS": "64",
+            "AVG": "16.0",
+            "TD": "0",
+            "LONG": "29",
+            "TGTS": "5"
+          }
+        },
+        {
+          "id": "4431574",
+          "nome": "Eli Stowers",
+          "camisa": "87",
+          "stats": {
+            "REC": "4",
+            "YDS": "38",
+            "AVG": "9.5",
+            "TD": "0",
+            "LONG": "16",
+            "TGTS": "5"
+          }
+        },
+        {
+          "id": "4372414",
+          "nome": "Elijah Moore",
+          "camisa": "19",
+          "stats": {
+            "REC": "2",
+            "YDS": "22",
+            "AVG": "11.0",
+            "TD": "0",
+            "LONG": "16",
+            "TGTS": "2"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "id": "4432777",
+          "nome": "Jeremiah Trotter Jr.",
+          "camisa": "54",
+          "stats": {
+            "TOT": "16",
+            "SOLO": "11",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4686273",
+          "nome": "Quinyon Mitchell",
+          "camisa": "27",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "6",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4685287",
+          "nome": "Jihaad Campbell",
+          "camisa": "11",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4682618",
+          "nome": "Cooper DeJean",
+          "camisa": "33",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4602197",
+          "nome": "Andrew Mukuba",
+          "camisa": "24",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4362116",
+          "nome": "Moro Ojomo",
+          "camisa": "97",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "1",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "3",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [],
+      "chutes": [
+        {
+          "id": "3050478",
+          "nome": "Jake Elliott",
+          "camisa": "4",
+          "stats": {
+            "FG": "1/1",
+            "PCT": "100.0",
+            "LONG": "29",
+            "XP": "2/2",
+            "PTS": "5"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "SEA": {
+      "firstDowns": "21",
+      "thirdDownEff": "6-11",
+      "totalYards": "332",
+      "netPassingYards": "204",
+      "rushingYards": "128",
+      "turnovers": "0",
+      "possessionTime": "32:15"
+    },
+    "PHI": {
+      "firstDowns": "18",
+      "thirdDownEff": "4-11",
+      "totalYards": "363",
+      "netPassingYards": "231",
+      "rushingYards": "132",
+      "turnovers": "1",
+      "possessionTime": "27:45"
+    }
+  }
+}
