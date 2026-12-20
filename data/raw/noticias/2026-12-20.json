@@ -2,6 +2,739 @@
   "dia": "2026-12-20",
   "itens": [
     {
+      "id": "da582bf924b2",
+      "titulo": "Falcons WR Drake London suffers concussion against Commanders",
+      "descricao": "Falcons wide receiver Drake London was ruled out due to a concussion in the second quarter Sunday against the Commanders.",
+      "link": "https://www.espn.com/nfl/story/_/id/50839214/falcons-wr-drake-london-suffers-concussion-commanders",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T19:10Z",
+      "autor": "Marc Raimondi",
+      "times": [
+        "ATL",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "4426502",
+          "nome": "Drake London",
+          "abrev": "ATL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f02fe97e99e5",
+      "titulo": "Sean McVay's effort to be truthful about the future raised more questions",
+      "descricao": "Twenty years ago tomorrow, then-Dolphins coach Nick Saban was questioned about whether he may leave the NFL for Alabama.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-mcvays-effort-to-be-truthful-about-the-future-raised-more-questions",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T19:02Z",
+      "autor": "Mike Florio",
+      "times": [
+        "MIA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d0a079164829",
+      "titulo": "Raheim Sanders 1-yard touchdown gives Browns 10-0 lead over Giants",
+      "descricao": "The Browns are off to another good start, this time on the road.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/raheim-sanders-1-yard-touchdown-gives-browns-10-0-lead-over-giants",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T18:59Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "CLE",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4601080",
+          "nome": "Raheim Sanders",
+          "abrev": "CLE",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3bceef7cf741",
+      "titulo": "Sean Tucker scores Bucs TD, Kellen Moore sets NFL record by trailing in his first 31 games",
+      "descricao": "Saints head coach Kellen Moore has set an NFL record he'd prefer not to have.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-tucker-scores-bucs-td-kellen-moore-sets-nfl-record-by-trailing-in-his-first-31-games",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T18:57Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "NO",
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "4430871",
+          "nome": "Sean Tucker",
+          "abrev": "TB",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8456b51211df",
+      "titulo": "Commanders lead Falcons 7-0, Drake London to locker room for concussion evaluation",
+      "descricao": "The Commanders have the first points of Sunday's home game against the Falcons.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-lead-falcons-7-0-drake-london-to-locker-room-for-concussion-evaluation",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T18:56Z",
+      "autor": "Josh Alper",
+      "times": [
+        "ATL",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "4426502",
+          "nome": "Drake London",
+          "abrev": "ATL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "26e521dcf09f",
+      "titulo": "Titans' Carnell Tate heads to locker room after suffering ankle injury in first quarter vs. Colts",
+      "descricao": "The Offensive Rookie of the Year favorite walked to the locker room after catching three passes for 21 yards, leaving Tennessee without the NFL's rookie receiving leader",
+      "link": "https://www.cbssports.com/nfl/news/titans-carnell-tate-locker-room-ankle-injury-first-quarter-vs-colts/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-20T18:53Z",
+      "autor": "Jordan Dajani",
+      "times": [
+        "IND",
+        "TEN"
+      ],
+      "atletas": [
+        {
+          "id": "4871023",
+          "nome": "Carnell Tate",
+          "abrev": "TEN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0bfdc3070ef8",
+      "titulo": "Jordan Love rush TD gives Packers 7-0 lead over Dolphins",
+      "descricao": "The Packers' running game stinks, so Jordan Love is taking matters into his own hands.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jordan-love-rush-td-gives-packers-7-0-lead-over-dolphins",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T18:49Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "GB",
+        "MIA"
+      ],
+      "atletas": [
+        {
+          "id": "4036378",
+          "nome": "Jordan Love",
+          "abrev": "GB",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "07263ded5847",
+      "titulo": "Texans DE Dominique Robinson carted with knee injury",
+      "descricao": "The Texans lost a core special teams player in the first quarter when defensive end Dominique Robinson was carted to the training room.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-de-dominique-robinson-carted-with-knee-injury",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T18:45Z",
+      "autor": "Charean Williams",
+      "times": [
+        "HOU"
+      ],
+      "atletas": [
+        {
+          "id": "4244300",
+          "nome": "Dominique Robinson",
+          "abrev": "HOU",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "bc64e6aea58d",
+      "titulo": "Carnell Tate heads to locker room with ankle injury",
+      "descricao": "Tate was injured while making his third catch of the game.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carnell-tate-heads-to-locker-room-with-ankle-injury",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T18:38Z",
+      "autor": "Josh Alper",
+      "times": [
+        "TEN"
+      ],
+      "atletas": [
+        {
+          "id": "4871023",
+          "nome": "Carnell Tate",
+          "abrev": "TEN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0cdba6822cc8",
+      "titulo": "Tee Higgins, Bengals answer Panthers with long TD",
+      "descricao": "Tee Higgins answered Tetairoa McMillan with a long touchdown of his own.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tee-higgins-bengals-answer-panthers-with-long-td",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T18:29Z",
+      "autor": "Charean Williams",
+      "times": [
+        "CAR",
+        "CIN"
+      ],
+      "atletas": [
+        {
+          "id": "4239993",
+          "nome": "Tee Higgins",
+          "abrev": "CIN",
+          "posicao": "WR"
+        },
+        {
+          "id": "4685472",
+          "nome": "Tetairoa McMillan",
+          "abrev": "CAR",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6c7c6af00203",
+      "titulo": "Titans force fumble, increase lead to 14-0",
+      "descricao": "The Colts have run one offensive play in Nashville and find themselves down 14-0.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-force-fumble-increase-lead-to-14-0",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T18:22Z",
+      "autor": "Josh Alper",
+      "times": [
+        "IND",
+        "TEN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "11700faadbd9",
+      "titulo": "Panthers take early 7-0 lead on Bengals",
+      "descricao": "Panthers receiver Tetairoa McMillan has the longest catch of his career, and it likely was the easiest touchdown he's ever had.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-take-early-7-0-lead-on-bengals",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T18:21Z",
+      "autor": "Charean Williams",
+      "times": [
+        "CAR",
+        "CIN"
+      ],
+      "atletas": [
+        {
+          "id": "4685472",
+          "nome": "Tetairoa McMillan",
+          "abrev": "CAR",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d2b668a7e904",
+      "titulo": "Titans out to quick 7-0 lead over Colts",
+      "descricao": "The Titans got off to a fast start at home against the Colts.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-out-to-quick-7-0-lead-over-colts",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T18:13Z",
+      "autor": "Josh Alper",
+      "times": [
+        "IND",
+        "TEN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6902415877aa",
+      "titulo": "Kirk Cousins has a 117.5 career passer rating vs. the Lions",
+      "descricao": "The last time the Vikings played the Lions, Minnesota lost by four points with a quarterback who was unable to hit open receivers — and whom coach Kevin O'Connell didn't trust to convert a fourth-and-five play from the Vikings' 33 with 3:01 remaining.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-has-a-117-5-career-passer-rating-vs-the-lions",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T17:53Z",
+      "autor": "Mike Florio",
+      "times": [
+        "DET",
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "14880",
+          "nome": "Kirk Cousins",
+          "abrev": "MIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "043c7f1f7836",
+      "titulo": "Spencer Rattler risks starting his career 1-16, only the third QB to do that since 1950",
+      "descricao": "Last week, Saints quarterback Spencer Rattler became the fourth quarterback since 1950 to start his career at 1-15.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/spencer-rattler-risks-starting-his-career-1-16-only-the-third-qb-to-do-that-since-1950",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T17:27Z",
+      "autor": "Mike Florio",
+      "times": [
+        "NO"
+      ],
+      "atletas": [
+        {
+          "id": "4426339",
+          "nome": "Spencer Rattler",
+          "abrev": "NO",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e60984d3290e",
+      "titulo": "A must-listen: KC Concepcion's powerful message on stuttering",
+      "descricao": "There's more to the story for this Browns rookie receiver: \"Me being able to inspire people all over the world, it just means everything.\"",
+      "link": "https://www.espn.com/nfl/story/_/id/50608001/cleveland-browns-kc-concepcion-message-stuttering",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T17:15Z",
+      "autor": "Daniel Oyefusi",
+      "times": [
+        "CLE"
+      ],
+      "atletas": [
+        {
+          "id": "4870653",
+          "nome": "KC Concepcion",
+          "abrev": "CLE",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a4ff084d4f61",
+      "titulo": "Jordan Love is on pace for Packers' single-season passing yardage record",
+      "descricao": "The Packers have plenty of problems.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jordan-love-is-on-pace-for-packers-single-season-passing-yardage-record",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T17:14Z",
+      "autor": "Mike Florio",
+      "times": [
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4036378",
+          "nome": "Jordan Love",
+          "abrev": "GB",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "361269778992",
+      "titulo": "KC Concepción: Beyond the words",
+      "descricao": "KC Concepción: Beyond the words",
+      "link": "https://www.espn.com/video/clip/_/id/50837661/words",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T17:05Z",
+      "autor": "",
+      "times": [
+        "CLE"
+      ],
+      "atletas": [
+        {
+          "id": "4870653",
+          "nome": "KC Concepcion",
+          "abrev": "CLE",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7138cd85297e",
+      "titulo": "Giants make Von Miller a healthy scratch",
+      "descricao": "After linebacker Von Miller's debut with the Giants, he said he felt happy to be \"wanted and appreciated\" by his new team but he may be singing a different tune on Sunday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-make-von-miller-a-healthy-scratch",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T16:53Z",
+      "autor": "Josh Alper",
+      "times": [
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "13976",
+          "nome": "Von Miller",
+          "abrev": "NYG",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6522c702c989",
+      "titulo": "Steelers downgrade kicker Chris Boswell to out, heightening red zone concerns",
+      "descricao": "The Steelers have downgraded kicker Chris Boswell (back) to out for Sunday's game against the Ravens.",
+      "link": "https://www.espn.com/nfl/story/_/id/50838112/steelers-downgrade-kicker-chris-boswell-due-back",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T16:52Z",
+      "autor": "Brooke Pryor",
+      "times": [
+        "PIT",
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "17372",
+          "nome": "Chris Boswell",
+          "abrev": "PIT",
+          "posicao": "PK"
+        },
+        {
+          "id": "3123052",
+          "nome": "Michael Badgley",
+          "abrev": "PIT",
+          "posicao": "PK"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c574d21be13e",
+      "titulo": "Giants lineman CJ Okoye brings big coat energy to NFL Week 15 arrivals",
+      "descricao": "NFL players set the tone in Week 15 by arriving in style.",
+      "link": "https://www.espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T16:41Z",
+      "autor": "ESPN Staff",
+      "times": [
+        "SF",
+        "LAC",
+        "SEA",
+        "PHI",
+        "ARI",
+        "ATL",
+        "BAL",
+        "BUF",
+        "CAR",
+        "CHI",
+        "CIN",
+        "CLE",
+        "DAL",
+        "DEN",
+        "DET",
+        "GB",
+        "HOU",
+        "IND",
+        "JAX",
+        "KC",
+        "LV",
+        "LAR",
+        "MIA",
+        "MIN",
+        "NE",
+        "NO",
+        "NYG",
+        "NYJ",
+        "PIT",
+        "TB",
+        "TEN",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "5144942",
+          "nome": "CJ Okoye",
+          "abrev": "NYG",
+          "posicao": "DT"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "799d861a1417",
+      "titulo": "Denzel Boston will play against the Giants",
+      "descricao": "The Browns will have the rookie wideout in the lineup as they try for a third straight win.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/denzel-boston-will-play-against-the-giants",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T16:34Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CLE",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4832800",
+          "nome": "Denzel Boston",
+          "abrev": "CLE",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ad37a539fce5",
+      "titulo": "What has gone wrong with the Steelers offense?",
+      "descricao": "What Brooke Pryor reports on the Steelers failing offense with Mason McCormick and Chris Boswell out on injury.",
+      "link": "https://www.espn.com/video/clip/_/id/50821430/what-gone-wrong-steelers-offense",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T16:29Z",
+      "autor": "",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4368304",
+          "nome": "Mason McCormick",
+          "abrev": "PIT",
+          "posicao": "G"
+        },
+        {
+          "id": "17372",
+          "nome": "Chris Boswell",
+          "abrev": "PIT",
+          "posicao": "PK"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "10731aab4993",
+      "titulo": "Bo Nix surprises Broncos teammates with holiday reunions",
+      "descricao": "Bo Nix surprises Broncos teammates with holiday reunions",
+      "link": "https://www.espn.com/video/clip/_/id/50837310/bo-nix-surprises-broncos-teammates-holiday-reunions",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T16:20Z",
+      "autor": "",
+      "times": [
+        "DEN"
+      ],
+      "atletas": [
+        {
+          "id": "4426338",
+          "nome": "Bo Nix",
+          "abrev": "DEN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8f07a73f0eaf",
+      "titulo": "Rex appreciates support Bucs are giving Bucky Irving",
+      "descricao": "Rex appreciates support Bucs are giving Bucky Irving",
+      "link": "https://www.espn.com/video/clip/_/id/50838005/rex-appreciates-support-bucs-giving-bucky-irving",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T16:18Z",
+      "autor": "",
+      "times": [
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "4596448",
+          "nome": "Bucky Irving",
+          "abrev": "TB",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "41f381dd6993",
+      "titulo": "Should the Bears be worried after loss to Bills?",
+      "descricao": "Should the Bears be worried after loss to Bills?",
+      "link": "https://www.espn.com/video/clip/_/id/50837997/should-bears-worried-loss-bills",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T16:13Z",
+      "autor": "",
+      "times": [
+        "CHI",
+        "BUF"
+      ],
+      "atletas": [
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "e87cbfb7eb9a",
+      "titulo": "Steelers announce Chris Boswell will not play on Sunday",
+      "descricao": "The Steelers will have a new kicker on Sunday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-announce-chris-boswell-will-not-play-on-sunday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T16:12Z",
+      "autor": "Josh Alper",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "17372",
+          "nome": "Chris Boswell",
+          "abrev": "PIT",
+          "posicao": "PK"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a2359c0dd780",
+      "titulo": "Shakir and Moore shine in win over Bears",
+      "descricao": "Nick Suss discusses the recent uptick in production between DJ Moore and Khalil Shakir.",
+      "link": "https://www.espn.com/video/clip/_/id/50837908/shakir-moore-shine-win-bears",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T15:50Z",
+      "autor": "",
+      "times": [
+        "BUF",
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "3915416",
+          "nome": "DJ Moore",
+          "abrev": "BUF",
+          "posicao": "WR"
+        },
+        {
+          "id": "4373678",
+          "nome": "Khalil Shakir",
+          "abrev": "BUF",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1a5c6509b78a",
+      "titulo": "Tony Dorsett's 'I scored a touchdown' story: SB XII",
+      "descricao": "Tony Dorsett's 'I scored a touchdown' story: SB XII",
+      "link": "https://www.espn.com/video/clip/_/id/50822562/sb-xii",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T15:41Z",
+      "autor": "",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "094614e65f1d",
+      "titulo": "Murphy shines in Seahawks win",
+      "descricao": "Brady Henderson reports on Mike Macdonald's reaction to Byron Murphy II's big game against the Eagles.",
+      "link": "https://www.espn.com/video/clip/_/id/50837697/murphy-shines-seahawks-win",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T15:24Z",
+      "autor": "",
+      "times": [
+        "SEA",
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "4570040",
+          "nome": "Byron Murphy II",
+          "abrev": "SEA",
+          "posicao": "DT"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "0275f7121c24",
       "titulo": "T.J. Hockenson is expected to play on Sunday night",
       "descricao": "The Vikings came into the weekend with a key offensive player listed as questionable to face the Lions on Sunday night, but it looks like they will have tight end T.J.",
@@ -221,7 +954,8 @@
         "MIA",
         "CIN",
         "CAR",
-        "SEA"
+        "SEA",
+        "NYG"
       ],
       "atletas": [
         {
@@ -361,6 +1095,12 @@
           "nome": "Zach Charbonnet",
           "abrev": "SEA",
           "posicao": "RB"
+        },
+        {
+          "id": "5082424",
+          "nome": "Dominic Zvada",
+          "abrev": "NYG",
+          "posicao": "PK"
         }
       ],
       "tipo_provavel": "noticia_geral",
@@ -1063,7 +1803,31 @@
         "SEA",
         "PHI",
         "CHI",
-        "BUF"
+        "BUF",
+        "ATL",
+        "WSH",
+        "BAL",
+        "PIT",
+        "CIN",
+        "CAR",
+        "CLE",
+        "NYG",
+        "IND",
+        "TEN",
+        "JAX",
+        "HOU",
+        "MIA",
+        "GB",
+        "NO",
+        "TB",
+        "NYJ",
+        "ARI",
+        "DAL",
+        "LAR",
+        "DEN",
+        "LV",
+        "DET",
+        "MIN"
       ],
       "atletas": [],
       "tipo_provavel": "noticia_geral",
@@ -1126,7 +1890,9 @@
       "autor": "NFL Nation",
       "times": [
         "PHI",
-        "SEA"
+        "SEA",
+        "BUF",
+        "CHI"
       ],
       "atletas": [],
       "tipo_provavel": "noticia_geral",
