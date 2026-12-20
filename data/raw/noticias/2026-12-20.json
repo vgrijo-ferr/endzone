@@ -2,6 +2,42 @@
   "dia": "2026-12-20",
   "itens": [
     {
+      "id": "2472313e4c83",
+      "titulo": "Bears' injury woes mount in secondary as Bills snap eight-game winning streak",
+      "descricao": "Chicago lost defensive backs Kyler Gordon, Dillon Thieneman and Elijah Hicks to injuries as Buffalo snapped the Bears' eight-game winning streak Saturday night.",
+      "link": "https://www.espn.com/nfl/story/_/id/50835805/bears-secondary-takes-more-injury-hits-loss-bills",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T08:11Z",
+      "autor": "Courtney Cronin",
+      "times": [
+        "CHI",
+        "BUF"
+      ],
+      "atletas": [
+        {
+          "id": "4361093",
+          "nome": "Kyler Gordon",
+          "abrev": "CHI",
+          "posicao": "CB"
+        },
+        {
+          "id": "4954445",
+          "nome": "Dillon Thieneman",
+          "abrev": "CHI",
+          "posicao": "S"
+        },
+        {
+          "id": "4242402",
+          "nome": "Elijah Hicks",
+          "abrev": "CHI",
+          "posicao": "S"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "f7587bf569f4",
       "titulo": "Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North",
       "descricao": "With another imperfect performance that was simply strong enough to get the job done, the 12-2 Buffalo Bills posted a 34-28 victory over the Chicago Bears at Highmark Stadium on Saturday night, moving to 4-0 this season against the juggernaut NFC North.",

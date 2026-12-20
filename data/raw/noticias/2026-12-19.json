@@ -883,6 +883,12 @@
           "nome": "Trevor Lawrence",
           "abrev": "JAX",
           "posicao": "QB"
+        },
+        {
+          "id": "4362260",
+          "nome": "Carter Bradley",
+          "abrev": "JAX",
+          "posicao": "QB"
         }
       ],
       "tipo_provavel": "transacao",
