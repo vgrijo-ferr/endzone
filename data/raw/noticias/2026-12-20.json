@@ -2,6 +2,339 @@
   "dia": "2026-12-20",
   "itens": [
     {
+      "id": "f7587bf569f4",
+      "titulo": "Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North",
+      "descricao": "With another imperfect performance that was simply strong enough to get the job done, the 12-2 Buffalo Bills posted a 34-28 victory over the Chicago Bears at Highmark Stadium on Saturday night, moving to 4-0 this season against the juggernaut NFC North.",
+      "link": "https://www.espn.com/nfl/story/_/id/50835505/buffalo-bills-hold-outlast-chicago-bears-get-12-2",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T07:05Z",
+      "autor": "Nick Suss",
+      "times": [
+        "BUF",
+        "CHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "45495bf505fe",
+      "titulo": "Prisco's Week 15 NFL picks: Vikings tackle Lions in NFC North showdown, Rams edge Cowboys",
+      "descricao": "Pete Prisco reveals all of his Week 15 picks, including the Broncos to roll over the Raiders",
+      "link": "https://www.cbssports.com/nfl/news/priscos-week-15-nfl-picks-bills-bears-vikings-lions/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-20T06:00Z",
+      "autor": "Pete Prisco",
+      "times": [
+        "DAL",
+        "DEN",
+        "DET",
+        "LAR",
+        "LV",
+        "MIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3785d5b0c110",
+      "titulo": "Joe Milton on his ankle injury: \"I'm going to try my best to get back out there\"",
+      "descricao": "Eagles quarterback Joe Milton III exited Saturday's loss to the Seahawks in the fourth quarter, after being sacked on a fourth-down play by Seattle defensive tackle Byron Murphy II.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-milton-on-his-ankle-injury-im-going-to-try-my-best-to-get-back-out-there",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T05:59Z",
+      "autor": "Mike Florio",
+      "times": [
+        "PHI",
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "4360698",
+          "nome": "Joe Milton III",
+          "abrev": "PHI",
+          "posicao": "QB"
+        },
+        {
+          "id": "4570040",
+          "nome": "Byron Murphy II",
+          "abrev": "SEA",
+          "posicao": "DT"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "31698fc9d7ee",
+      "titulo": "Nick Sirianni on being eliminated: \"I fight until the very end\"",
+      "descricao": "The Eagles had qualified for the postseason in each of coach Nick Sirianni's first five seasons, with a pair of Super Bowl appearances and one NFL championship.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nick-sirianni-on-being-eliminated-i-fight-until-the-very-end",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T05:24Z",
+      "autor": "Mike Florio",
+      "times": [
+        "PHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4fcf2b720d6d",
+      "titulo": "Could this be the last time we see Joe Milton III this season?",
+      "descricao": "Tim McManus reacts to Joe Milton III's strong performance before exiting the game against the Seahawks with an ankle injury.",
+      "link": "https://www.espn.com/video/clip/_/id/50835024/could-last-see-joe-milton-iii-season",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T05:11Z",
+      "autor": "",
+      "times": [
+        "PHI",
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "4360698",
+          "nome": "Joe Milton III",
+          "abrev": "PHI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "0df51aacc07d",
+      "titulo": "Josh Allen throws 4 TD passes and Bills clinch AFC East with 34-28 win over Chicago Bears",
+      "descricao": "— Josh Allen threw four touchdown passes and the Bills rallied from a 14-point, first-half deficit to beat the Chicago Bears 34-28 on Saturday night and clinch Buffalo its sixth AFC East title in seven years.",
+      "link": "http://www.espn.com/nfl/recap?gameId=401873126",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T05:07Z",
+      "autor": "",
+      "times": [
+        "BUF",
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "3918298",
+          "nome": "Josh Allen",
+          "abrev": "BUF",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ea557526fb16",
+      "titulo": "Seahawks find 'ways to win,' take 1½-game lead over Rams in NFC wild-card chase",
+      "descricao": "Despite being heavily favored over the four-win Philadelphia Eagles, the Seattle Seahawks needed a second-half rally and an interception on a Hail Mary attempt in the closing seconds to escape Lincoln Financial Field with a 25-17 victory Saturday night.",
+      "link": "https://www.espn.com/nfl/story/_/id/50834582/seahawks-bypass-fancy-points-do-enough-outlast-eagles",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T05:06Z",
+      "autor": "Brady Henderson",
+      "times": [
+        "SEA",
+        "PHI",
+        "LAR"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "5f5a7036ae3f",
+      "titulo": "Chicago Bears vs. Buffalo Bills: Game Highlights",
+      "descricao": "Chicago Bears vs. Buffalo Bills: Game Highlights",
+      "link": "https://www.espn.com/video/clip/_/id/50834795/game-highlights",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T04:57Z",
+      "autor": "",
+      "times": [
+        "CHI",
+        "BUF"
+      ],
+      "atletas": [
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        },
+        {
+          "id": "4373678",
+          "nome": "Khalil Shakir",
+          "abrev": "BUF",
+          "posicao": "WR"
+        },
+        {
+          "id": "3918298",
+          "nome": "Josh Allen",
+          "abrev": "BUF",
+          "posicao": "QB"
+        },
+        {
+          "id": "4685278",
+          "nome": "Luther Burden III",
+          "abrev": "CHI",
+          "posicao": "WR"
+        },
+        {
+          "id": "3915416",
+          "nome": "DJ Moore",
+          "abrev": "BUF",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8fa091106cba",
+      "titulo": "Bills clinch AFC East with 34-28 win over Bears",
+      "descricao": "Bills wide receiver DJ Moore caught six passes for 113 yards and two touchdowns against his former team.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-clinch-afc-east-with-34-28-win-over-bears",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T04:44Z",
+      "autor": "Charean Williams",
+      "times": [
+        "BUF",
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "3915416",
+          "nome": "DJ Moore",
+          "abrev": "BUF",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "718040c772d7",
+      "titulo": "Josh Allen fires 4 TD passes, Bills edge Bears, win AFC East",
+      "descricao": "Ex-Bears WR DJ Moore had two TD catches for the Bills, who scored 24 unanswered after a slow start.",
+      "link": "https://www.espn.com/nfl/story/_/id/50832416/bears-bills-josh-allen-caleb-williams",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T04:35Z",
+      "autor": "Nick Suss and Courtney Cronin",
+      "times": [
+        "CHI",
+        "BUF"
+      ],
+      "atletas": [
+        {
+          "id": "3918298",
+          "nome": "Josh Allen",
+          "abrev": "BUF",
+          "posicao": "QB"
+        },
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        },
+        {
+          "id": "3915416",
+          "nome": "DJ Moore",
+          "abrev": "BUF",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4405fba9793f",
+      "titulo": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 15",
+      "descricao": "The Bills, Jaguars, Broncos, Panthers, Bears, Lions and Vikings can all clinch playoff berths this week.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-15",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T04:31Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "BUF",
+        "CAR",
+        "CHI",
+        "DEN",
+        "DET",
+        "JAX",
+        "MIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "02272547e189",
+      "titulo": "Josh Allen's fourth TD throw has Bills back up by 10",
+      "descricao": "Josh Allen threw his fourth touchdown pass, and Keon Coleman's 10-yard score with 4:48 remaining might be the death kneel for the Bears.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allens-fourth-td-throw-has-bills-back-up-by-10",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T04:15Z",
+      "autor": "Charean Williams",
+      "times": [
+        "BUF",
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "3918298",
+          "nome": "Josh Allen",
+          "abrev": "BUF",
+          "posicao": "QB"
+        },
+        {
+          "id": "4635008",
+          "nome": "Keon Coleman",
+          "abrev": "BUF",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cd9d5b11fef4",
+      "titulo": "D'Andre Swift's TD run has Bears back to within 24-21",
+      "descricao": "The Bears scored on their first two drives before going six drives without any points.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dandre-swifts-td-run-has-bears-back-to-within-24-21",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T04:07Z",
+      "autor": "Charean Williams",
+      "times": [
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4259545",
+          "nome": "D'Andre Swift",
+          "abrev": "CHI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "6f542320a1a5",
       "titulo": "Josh Allen throws third TD as Bills take 24-14 lead",
       "descricao": "The Bears might be in trouble.",

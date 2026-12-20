@@ -570,6 +570,12 @@
           "nome": "Cooper Kupp",
           "abrev": "SEA",
           "posicao": "WR"
+        },
+        {
+          "id": "4241478",
+          "nome": "DeVonta Smith",
+          "abrev": "PHI",
+          "posicao": "WR"
         }
       ],
       "tipo_provavel": "noticia_geral",
