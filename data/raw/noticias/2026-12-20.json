@@ -2,6 +2,414 @@
   "dia": "2026-12-20",
   "itens": [
     {
+      "id": "1165397b5616",
+      "titulo": "Fantasy football Week 15 inactives: Who's in and who's out?",
+      "descricao": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T13:15Z",
+      "autor": "Michael F. Florio",
+      "times": [
+        "TB",
+        "JAX",
+        "GB",
+        "CLE",
+        "NE",
+        "KC",
+        "DET",
+        "LV",
+        "DAL",
+        "ARI",
+        "WSH",
+        "PIT",
+        "MIA",
+        "CIN",
+        "CAR",
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "4596448",
+          "nome": "Bucky Irving",
+          "abrev": "TB",
+          "posicao": "RB"
+        },
+        {
+          "id": "4360310",
+          "nome": "Trevor Lawrence",
+          "abrev": "JAX",
+          "posicao": "QB"
+        },
+        {
+          "id": "4572680",
+          "nome": "Tucker Kraft",
+          "abrev": "GB",
+          "posicao": "TE"
+        },
+        {
+          "id": "4685702",
+          "nome": "Quinshon Judkins",
+          "abrev": "CLE",
+          "posicao": "RB"
+        },
+        {
+          "id": "4432710",
+          "nome": "TreVeyon Henderson",
+          "abrev": "NE",
+          "posicao": "RB"
+        },
+        {
+          "id": "4569173",
+          "nome": "Rhamondre Stevenson",
+          "abrev": "NE",
+          "posicao": "RB"
+        },
+        {
+          "id": "4240391",
+          "nome": "Tommy DeVito",
+          "abrev": "NE",
+          "posicao": "QB"
+        },
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        },
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        },
+        {
+          "id": "4432665",
+          "nome": "Brock Bowers",
+          "abrev": "LV",
+          "posicao": "TE"
+        },
+        {
+          "id": "4242355",
+          "nome": "Jake Ferguson",
+          "abrev": "DAL",
+          "posicao": "TE"
+        },
+        {
+          "id": "4870808",
+          "nome": "Jeremiyah Love",
+          "abrev": "ARI",
+          "posicao": "RB"
+        },
+        {
+          "id": "5081432",
+          "nome": "Antonio Williams",
+          "abrev": "WSH",
+          "posicao": "WR"
+        },
+        {
+          "id": "17372",
+          "nome": "Chris Boswell",
+          "abrev": "PIT",
+          "posicao": "PK"
+        },
+        {
+          "id": "4711533",
+          "nome": "Ollie Gordon II",
+          "abrev": "MIA",
+          "posicao": "RB"
+        },
+        {
+          "id": "4432620",
+          "nome": "Parker Washington",
+          "abrev": "JAX",
+          "posicao": "WR"
+        },
+        {
+          "id": "4882093",
+          "nome": "Bhayshul Tuten",
+          "abrev": "JAX",
+          "posicao": "RB"
+        },
+        {
+          "id": "4047365",
+          "nome": "Josh Jacobs",
+          "abrev": "GB",
+          "posicao": "RB"
+        },
+        {
+          "id": "4832800",
+          "nome": "Denzel Boston",
+          "abrev": "CLE",
+          "posicao": "WR"
+        },
+        {
+          "id": "3116389",
+          "nome": "Samaje Perine",
+          "abrev": "CIN",
+          "posicao": "RB"
+        },
+        {
+          "id": "3915511",
+          "nome": "Joe Burrow",
+          "abrev": "CIN",
+          "posicao": "QB"
+        },
+        {
+          "id": "2576925",
+          "nome": "Darren Waller",
+          "abrev": "CAR",
+          "posicao": "TE"
+        },
+        {
+          "id": "4426385",
+          "nome": "Zach Charbonnet",
+          "abrev": "SEA",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "9a98466d646b",
+      "titulo": "Sources: Buccaneers focused on supporting Bucky Irving, not RB's football future",
+      "descricao": "The Buccaneers are focused on supporting Bucky Irving and making sure the RB receives the care he needs, according to sources.",
+      "link": "https://www.espn.com/nfl/story/_/id/50834001/sources-buccaneers-focused-supporting-bucky-irving",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T13:00Z",
+      "autor": "Adam Schefter and Ian Rapoport",
+      "times": [
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "4596448",
+          "nome": "Bucky Irving",
+          "abrev": "TB",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6123259a7454",
+      "titulo": "Dolphins QB Malik Willis returning to face Packers after IR activation",
+      "descricao": "Dolphins quarterback Malik Willis has been activated from injured reserve in time to face his former team, the Packers.",
+      "link": "https://www.espn.com/nfl/story/_/id/50829137/dolphins-activate-qb-malik-willis-injured-reserve",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T12:42Z",
+      "autor": "Marcel Louis-Jacques",
+      "times": [
+        "MIA",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4242512",
+          "nome": "Malik Willis",
+          "abrev": "MIA",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e5d7cddb084f",
+      "titulo": "Sources: Lions expected to start Chris Hubbard at LT in SNF showdown vs. Vikings",
+      "descricao": "Chris Hubbard, who wasn't on an NFL roster less than a month ago, will start at left tackle for the Lions on Sunday against the Vikings, sources told ESPN.",
+      "link": "https://www.espn.com/nfl/story/_/id/50834837/sources-lions-expected-start-chris-hubbard-lt",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T12:30Z",
+      "autor": "Adam Schefter",
+      "times": [
+        "DET",
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "16076",
+          "nome": "Chris Hubbard",
+          "abrev": "DET",
+          "posicao": "G"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "e99884de3c69",
+      "titulo": "Patriots QB Tommy DeVito (ribs) questionable for MNF",
+      "descricao": "Patriots quarterback Tommy DeVito is questionable for Monday night's game against the Chiefs with a rib injury.",
+      "link": "https://www.espn.com/nfl/story/_/id/50828840/patriots-qb-tommy-devito-ribs-questionable-mnf",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T12:20Z",
+      "autor": "Mike Reiss",
+      "times": [
+        "NE",
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "4240391",
+          "nome": "Tommy DeVito",
+          "abrev": "NE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7a5c479675ea",
+      "titulo": "Sources: Packers brass not focused on Matt LaFleur, still eying playoff spot",
+      "descricao": "The Packers are not focused on coach Matt LaFleur's job status and will table any organizational analysis until after the season, according to sources.",
+      "link": "https://www.espn.com/nfl/story/_/id/50834602/sources-packers-not-focused-matt-lafleur-job-status",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T12:01Z",
+      "autor": "Ian Rapoport",
+      "times": [
+        "GB"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4f48eeba9c59",
+      "titulo": "Bills finish 4-0 against the NFC North, rest of NFL is 4-31",
+      "descricao": "The NFC North is the best division in the NFL.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-finish-4-0-against-the-nfc-north-rest-of-nfl-is-4-31",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T11:29Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "BUF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ae16ce11e481",
+      "titulo": "2026 NFL playoff picture: Chances to make it, risers and fallers for Week 15",
+      "descricao": "With Week 15 underway, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
+      "link": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T11:00Z",
+      "autor": "ESPN staff",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8da7989200dc",
+      "titulo": "Patriots notebook: QB Behren Morton's relationship with mentor Patrick Mahomes",
+      "descricao": "Morton, who attended Texas Tech like Mahomes, has developed a mentorship with the Chiefs star quarterback. And they could be facing each other on Monday night.",
+      "link": "https://www.espn.com/nfl/story/_/id/50820408/new-england-patriots-notebook-qb-morton-patrick-mahomes",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T11:00Z",
+      "autor": "Mike Reiss",
+      "times": [
+        "NE",
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "4431465",
+          "nome": "Behren Morton",
+          "abrev": "NE",
+          "posicao": "QB"
+        },
+        {
+          "id": "4240391",
+          "nome": "Tommy DeVito",
+          "abrev": "NE",
+          "posicao": "QB"
+        },
+        {
+          "id": "4431452",
+          "nome": "Drake Maye",
+          "abrev": "NE",
+          "posicao": "QB"
+        },
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "46f3d4665ec1",
+      "titulo": "Will Aaron Glenn's record overshadow Jets' recent progress, cost him his job?",
+      "descricao": "There are cases to be made on both sides with New York being more competitive, even as the losses pile up.",
+      "link": "https://www.espn.com/nfl/story/_/id/50821272/new-york-jets-aaron-glenn-future",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T11:00Z",
+      "autor": "Rich Cimini",
+      "times": [
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "4569618",
+          "nome": "Garrett Wilson",
+          "abrev": "NYJ",
+          "posicao": "WR"
+        },
+        {
+          "id": "15864",
+          "nome": "Geno Smith",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        },
+        {
+          "id": "4685248",
+          "nome": "David Bailey",
+          "abrev": "NYJ",
+          "posicao": "LB"
+        },
+        {
+          "id": "4362840",
+          "nome": "Kingsley Enagbare",
+          "abrev": "NYJ",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "5d1a087cb0c6",
+      "titulo": "Ben Johnson defends onside kick decision: Gave us the opportunity to control the game",
+      "descricao": "Less than 10 percent of onside kicks are recovered in the NFL, which makes them a last-gasp, desperation play.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-johnson-defends-onside-kick-decision-gave-us-the-opportunity-to-control-the-game",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T10:26Z",
+      "autor": "Michael David Smith",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "2472313e4c83",
       "titulo": "Bears' injury woes mount in secondary as Bills snap eight-game winning streak",
       "descricao": "Chicago lost defensive backs Kyler Gordon, Dillon Thieneman and Elijah Hicks to injuries as Buffalo snapped the Bears' eight-game winning streak Saturday night.",
