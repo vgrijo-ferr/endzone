@@ -2,6 +2,451 @@
   "dia": "2026-12-19",
   "itens": [
     {
+      "id": "fc7407096c22",
+      "titulo": "Bears dominate first half but lead Bills only 14-9 at halftime",
+      "descricao": "The Bears outgained the Bills 307 to 151, but failed to score on drives to the Buffalo 34, 42 and 34.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-dominate-first-half-but-lead-bills-only-14-9-at-halftime",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T02:56Z",
+      "autor": "Charean Williams",
+      "times": [
+        "BUF",
+        "CHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2fc52ae796d4",
+      "titulo": "There's an easy fix for the annual NFL vs. CFP Saturday showdown",
+      "descricao": "The expansion of the College Football Playoff has created an unfortunate (for college football) dynamic in the first round of action.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/theres-an-easy-fix-for-the-annual-nfl-vs-cfp-saturday-showdown",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T02:49Z",
+      "autor": "Mike Florio",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4080d527d949",
+      "titulo": "Seahawks CB Josh Jobe has sprained MCL",
+      "descricao": "Seahawks cornerback Josh Jobe left Saturday's game late in the first half, and he did not return due to a knee injury.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-cb-josh-jobe-has-sprained-mcl",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T02:40Z",
+      "autor": "Charean Williams",
+      "times": [
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "4372020",
+          "nome": "Josh Jobe",
+          "abrev": "SEA",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a305afd50941",
+      "titulo": "Bills DL Landon Jackson exits vs. Bears due to concussion",
+      "descricao": "The Bills have ruled defensive lineman Landon Jackson out for the remainder of Saturday's game against the Bears with a concussion.",
+      "link": "https://www.espn.com/nfl/story/_/id/50833543/bills-dl-landon-jackson-exits-vs-bears-due-concussion",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T02:39Z",
+      "autor": "Nick Suss",
+      "times": [
+        "BUF",
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4432715",
+          "nome": "Landon Jackson",
+          "abrev": "BUF",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1165397b5616",
+      "titulo": "Fantasy football Week 15 inactives: Who's in and who's out?",
+      "descricao": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T02:31Z",
+      "autor": "Michael F. Florio",
+      "times": [
+        "TB",
+        "JAX",
+        "GB",
+        "CLE",
+        "NE",
+        "KC",
+        "DET",
+        "LV",
+        "DAL",
+        "ARI",
+        "WSH",
+        "PIT",
+        "MIA",
+        "CIN",
+        "CAR",
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "4596448",
+          "nome": "Bucky Irving",
+          "abrev": "TB",
+          "posicao": "RB"
+        },
+        {
+          "id": "4360310",
+          "nome": "Trevor Lawrence",
+          "abrev": "JAX",
+          "posicao": "QB"
+        },
+        {
+          "id": "4572680",
+          "nome": "Tucker Kraft",
+          "abrev": "GB",
+          "posicao": "TE"
+        },
+        {
+          "id": "4685702",
+          "nome": "Quinshon Judkins",
+          "abrev": "CLE",
+          "posicao": "RB"
+        },
+        {
+          "id": "4432710",
+          "nome": "TreVeyon Henderson",
+          "abrev": "NE",
+          "posicao": "RB"
+        },
+        {
+          "id": "4569173",
+          "nome": "Rhamondre Stevenson",
+          "abrev": "NE",
+          "posicao": "RB"
+        },
+        {
+          "id": "4240391",
+          "nome": "Tommy DeVito",
+          "abrev": "NE",
+          "posicao": "QB"
+        },
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        },
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        },
+        {
+          "id": "4432665",
+          "nome": "Brock Bowers",
+          "abrev": "LV",
+          "posicao": "TE"
+        },
+        {
+          "id": "4242355",
+          "nome": "Jake Ferguson",
+          "abrev": "DAL",
+          "posicao": "TE"
+        },
+        {
+          "id": "4870808",
+          "nome": "Jeremiyah Love",
+          "abrev": "ARI",
+          "posicao": "RB"
+        },
+        {
+          "id": "5081432",
+          "nome": "Antonio Williams",
+          "abrev": "WSH",
+          "posicao": "WR"
+        },
+        {
+          "id": "17372",
+          "nome": "Chris Boswell",
+          "abrev": "PIT",
+          "posicao": "PK"
+        },
+        {
+          "id": "4711533",
+          "nome": "Ollie Gordon II",
+          "abrev": "MIA",
+          "posicao": "RB"
+        },
+        {
+          "id": "4432620",
+          "nome": "Parker Washington",
+          "abrev": "JAX",
+          "posicao": "WR"
+        },
+        {
+          "id": "4882093",
+          "nome": "Bhayshul Tuten",
+          "abrev": "JAX",
+          "posicao": "RB"
+        },
+        {
+          "id": "4047365",
+          "nome": "Josh Jacobs",
+          "abrev": "GB",
+          "posicao": "RB"
+        },
+        {
+          "id": "4832800",
+          "nome": "Denzel Boston",
+          "abrev": "CLE",
+          "posicao": "WR"
+        },
+        {
+          "id": "3116389",
+          "nome": "Samaje Perine",
+          "abrev": "CIN",
+          "posicao": "RB"
+        },
+        {
+          "id": "3915511",
+          "nome": "Joe Burrow",
+          "abrev": "CIN",
+          "posicao": "QB"
+        },
+        {
+          "id": "2576925",
+          "nome": "Darren Waller",
+          "abrev": "CAR",
+          "posicao": "TE"
+        },
+        {
+          "id": "4426385",
+          "nome": "Zach Charbonnet",
+          "abrev": "SEA",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "db80acc4f9c6",
+      "titulo": "Bears CB Kyler Gordon scratched after injuring hamstring in pregame warmups",
+      "descricao": "Bears cornerback Kyler Gordon was downgraded to out after a hamstring injury during warmups before Saturday's game against the Bills.",
+      "link": "https://www.espn.com/nfl/story/_/id/50833526/bears-kyler-gordon-late-scratch-vs-bills-hamstring-injury",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T02:21Z",
+      "autor": "Courtney Cronin",
+      "times": [
+        "CHI",
+        "BUF"
+      ],
+      "atletas": [
+        {
+          "id": "4361093",
+          "nome": "Kyler Gordon",
+          "abrev": "CHI",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "49936df3bfd1",
+      "titulo": "Arch Manning, Texas make easy work of Boise State in CFP",
+      "descricao": "Arch Manning has a decision to make, sooner than later.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/arch-manning-texas-make-easy-work-of-boise-state-in-cfp",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T02:14Z",
+      "autor": "Mike Florio",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b6ad944145d7",
+      "titulo": "DJ Moore scores TD vs. his former team as Bills pull to within 14-6 of Bears",
+      "descricao": "DJ Moore spent three seasons in Chicago and caught 244 passes for 3,012 yards and 20 touchdowns.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dj-moore-scores-td-vs-his-former-team-as-bills-pull-to-within-14-6-of-bears",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T02:04Z",
+      "autor": "Charean Williams",
+      "times": [
+        "BUF",
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "3915416",
+          "nome": "DJ Moore",
+          "abrev": "BUF",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b3a038ee8d05",
+      "titulo": "NFL Week 15: Big takeaways, questions and fantasy spin from Saturday's games",
+      "descricao": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Saturday game.",
+      "link": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T01:57Z",
+      "autor": "NFL Nation",
+      "times": [
+        "PHI",
+        "SEA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "35a88021646c",
+      "titulo": "DK Metcalf, Travis Hunter draw no fines for their Monday night altercation",
+      "descricao": "On Monday night, Steelers receiver DK Metcalf and Jaguars cornerback Travis Hunter had an on-field scuffle.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dk-metcalf-travis-hunter-draw-no-fines-for-their-monday-night-altercation",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T01:54Z",
+      "autor": "Mike Florio",
+      "times": [
+        "JAX",
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4047650",
+          "nome": "DK Metcalf",
+          "abrev": "PIT",
+          "posicao": "WR"
+        },
+        {
+          "id": "4685415",
+          "nome": "Travis Hunter",
+          "abrev": "JAX",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "477cfaefaf6d",
+      "titulo": "Bears lead 14-0 after Caleb Williams' first rushing TD since Week 1",
+      "descricao": "Caleb Williams had two rushing touchdowns in the season opener against the Panthers.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-lead-14-0-after-caleb-williams-first-rushing-td-since-week-1",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T01:53Z",
+      "autor": "Charean Williams",
+      "times": [
+        "CAR",
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a4b2018da6fb",
+      "titulo": "Bears DB Kyler Gordon ruled out after injuring hamstring in pregame warmups",
+      "descricao": "Bears defensive back Kyler Gordon was not among the team's inactives, but he will not play tonight.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-db-kyler-gordon-ruled-out-after-being-injured-in-pregame-warmups",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T01:41Z",
+      "autor": "Charean Williams",
+      "times": [
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4361093",
+          "nome": "Kyler Gordon",
+          "abrev": "CHI",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "282268631d16",
+      "titulo": "Patrick Mahomes has no injury designation for Monday night",
+      "descricao": "Late in Kansas City's Week 14 loss to the Bengals, Chiefs quarterback Patrick Mahomes grabbed at his hamstring.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patrick-mahomes-has-no-injury-designation-for-monday-night",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T01:39Z",
+      "autor": "Mike Florio",
+      "times": [
+        "CIN",
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "02aaa0eff2bc",
+      "titulo": "Bears go 70 yards on opening drive for 7-0 lead",
+      "descricao": "The Bills opened the game with a kickoff for the first time all season.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-go-70-yards-on-opening-drive-for-7-0-lead",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T01:34Z",
+      "autor": "Charean Williams",
+      "times": [
+        "BUF",
+        "CHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "d8983aec7c2c",
       "titulo": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
       "descricao": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
@@ -524,7 +969,9 @@
       "autor": "NFL Nation",
       "times": [
         "SEA",
-        "PHI"
+        "PHI",
+        "CHI",
+        "BUF"
       ],
       "atletas": [],
       "tipo_provavel": "noticia_geral",

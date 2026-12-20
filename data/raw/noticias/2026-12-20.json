@@ -1,0 +1,164 @@
+{
+  "dia": "2026-12-20",
+  "itens": [
+    {
+      "id": "6f542320a1a5",
+      "titulo": "Josh Allen throws third TD as Bills take 24-14 lead",
+      "descricao": "The Bears might be in trouble.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-throws-third-td-as-bills-take-24-14-lead",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T03:59Z",
+      "autor": "Charean Williams",
+      "times": [
+        "BUF",
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "3918298",
+          "nome": "Josh Allen",
+          "abrev": "BUF",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "166c601c19a2",
+      "titulo": "Eagles' Saquon Barkley suffers another stinger, Joe Milton carted off in loss",
+      "descricao": "Eagles running back Saquon Barkley exited with another stinger in the first half, and quarterback Joe Milton III was carted off with an ankle injury in the fourth quarter of Saturday's 25-17 loss to the Seahawks.",
+      "link": "https://www.espn.com/nfl/story/_/id/50832077/eagles-saquon-barkley-game-suffering-stinger",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T03:46Z",
+      "autor": "Tim McManus",
+      "times": [
+        "PHI",
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "3929630",
+          "nome": "Saquon Barkley",
+          "abrev": "PHI",
+          "posicao": "RB"
+        },
+        {
+          "id": "4360698",
+          "nome": "Joe Milton III",
+          "abrev": "PHI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3f2c0a9b3edb",
+      "titulo": "DJ Moore's second TD gives Bills 17-14 lead",
+      "descricao": "Bills wide receiver DJ Moore is having a day against his former team.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dj-moores-second-td-gives-bills-17-14-lead",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T03:34Z",
+      "autor": "Charean Williams",
+      "times": [
+        "BUF"
+      ],
+      "atletas": [
+        {
+          "id": "3915416",
+          "nome": "DJ Moore",
+          "abrev": "BUF",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2c0fceb203a8",
+      "titulo": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
+      "descricao": "Check here for Saturday's top moments and TDs as the Bears and Bills battle it out.",
+      "link": "https://www.espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T03:30Z",
+      "autor": "NFL Nation",
+      "times": [
+        "SEA",
+        "PHI",
+        "CHI",
+        "BUF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6180e6b43e28",
+      "titulo": "Bears have five healthy DBs remaining in second half",
+      "descricao": "The Bears have only five healthy defensive backs available for the rest of the second half tonight.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-have-five-healthy-dbs-remaining-in-second-half",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T03:26Z",
+      "autor": "Charean Williams",
+      "times": [
+        "CHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "db80acc4f9c6",
+      "titulo": "Bears lose Kyler Gordon in warmups, Dillon Thieneman to concussion against Bills",
+      "descricao": "Bears cornerback Kyler Gordon was scratched after suffering a hamstring injury during warmups, and safety Dillon Thieneman was ruled out with a concussion Saturday against the Bills.",
+      "link": "https://www.espn.com/nfl/story/_/id/50833526/bears-kyler-gordon-late-scratch-vs-bills-hamstring-injury",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T03:22Z",
+      "autor": "Courtney Cronin",
+      "times": [
+        "CHI",
+        "BUF"
+      ],
+      "atletas": [
+        {
+          "id": "4361093",
+          "nome": "Kyler Gordon",
+          "abrev": "CHI",
+          "posicao": "CB"
+        },
+        {
+          "id": "4954445",
+          "nome": "Dillon Thieneman",
+          "abrev": "CHI",
+          "posicao": "S"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b3a038ee8d05",
+      "titulo": "NFL Week 15: Big takeaways, questions and fantasy spin from Saturday's games",
+      "descricao": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Saturday game.",
+      "link": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T03:05Z",
+      "autor": "NFL Nation",
+      "times": [
+        "PHI",
+        "SEA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    }
+  ]
+}
