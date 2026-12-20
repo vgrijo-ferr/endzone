@@ -1,0 +1,603 @@
+{
+  "id": "401873126",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 15,
+  "data_utc": "2026-12-20T01:20Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Highmark Stadium",
+    "cidade": "Orchard Park",
+    "estado": "NY",
+    "publico": 60754
+  },
+  "casa": {
+    "id": "2",
+    "abrev": "BUF",
+    "nome": "Buffalo Bills",
+    "nome_curto": "Bills",
+    "cor": "#00338d",
+    "cor_alt": "#d50a0a",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
+    "placar": 34,
+    "vencedor": true,
+    "parciais": [
+      6,
+      3,
+      8,
+      17
+    ],
+    "recorde": "12-2"
+  },
+  "visitante": {
+    "id": "3",
+    "abrev": "CHI",
+    "nome": "Chicago Bears",
+    "nome_curto": "Bears",
+    "cor": "#0b1c3a",
+    "cor_alt": "#e64100",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+    "placar": 28,
+    "vencedor": false,
+    "parciais": [
+      14,
+      0,
+      0,
+      14
+    ],
+    "recorde": "11-3"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "11:20",
+      "time": "CHI",
+      "tipo": "TD",
+      "texto": "Kyle Monangai 18 Yd Rush (Cairo Santos Kick)",
+      "placar_casa": 0,
+      "placar_visitante": 7
+    },
+    {
+      "quarto": 1,
+      "relogio": "4:42",
+      "time": "CHI",
+      "tipo": "TD",
+      "texto": "Caleb Williams 24 Yd Rush (Cairo Santos Kick)",
+      "placar_casa": 0,
+      "placar_visitante": 14
+    },
+    {
+      "quarto": 1,
+      "relogio": "2:10",
+      "time": "BUF",
+      "tipo": "TD",
+      "texto": "DJ Moore 22 Yd pass from Josh Allen (Tyler Bass PAT Failed)",
+      "placar_casa": 6,
+      "placar_visitante": 14
+    },
+    {
+      "quarto": 2,
+      "relogio": "10:43",
+      "time": "BUF",
+      "tipo": "FG",
+      "texto": "Tyler Bass 37 Yd Field Goal",
+      "placar_casa": 9,
+      "placar_visitante": 14
+    },
+    {
+      "quarto": 3,
+      "relogio": "1:13",
+      "time": "BUF",
+      "tipo": "TD",
+      "texto": "DJ Moore 4 Yd pass from Josh Allen (Josh Allen Run for Two-Point Conversion)",
+      "placar_casa": 17,
+      "placar_visitante": 14
+    },
+    {
+      "quarto": 4,
+      "relogio": "11:22",
+      "time": "BUF",
+      "tipo": "TD",
+      "texto": "Khalil Shakir 36 Yd pass from Josh Allen (Tyler Bass Kick)",
+      "placar_casa": 24,
+      "placar_visitante": 14
+    },
+    {
+      "quarto": 4,
+      "relogio": "7:58",
+      "time": "CHI",
+      "tipo": "TD",
+      "texto": "D'Andre Swift 2 Yd Rush (Cairo Santos Kick)",
+      "placar_casa": 24,
+      "placar_visitante": 21
+    },
+    {
+      "quarto": 4,
+      "relogio": "4:48",
+      "time": "BUF",
+      "tipo": "TD",
+      "texto": "Keon Coleman 10 Yd pass from Josh Allen (Tyler Bass Kick)",
+      "placar_casa": 31,
+      "placar_visitante": 21
+    },
+    {
+      "quarto": 4,
+      "relogio": "2:42",
+      "time": "CHI",
+      "tipo": "TD",
+      "texto": "Luther Burden III 7 Yd pass from Caleb Williams (Cairo Santos Kick)",
+      "placar_casa": 31,
+      "placar_visitante": 28
+    },
+    {
+      "quarto": 4,
+      "relogio": "0:23",
+      "time": "BUF",
+      "tipo": "FG",
+      "texto": "Tyler Bass 45 Yd Field Goal",
+      "placar_casa": 34,
+      "placar_visitante": 28
+    }
+  ],
+  "jogadores": {
+    "CHI": {
+      "passe": [
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "camisa": "18",
+          "stats": {
+            "C/ATT": "26/36",
+            "YDS": "391",
+            "AVG": "10.9",
+            "TD": "1",
+            "INT": "0",
+            "SACKS": "5-41",
+            "QBR": "79.2",
+            "RTG": "116.8"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "camisa": "18",
+          "stats": {
+            "CAR": "5",
+            "YDS": "48",
+            "AVG": "9.6",
+            "TD": "1",
+            "LONG": "24"
+          }
+        },
+        {
+          "id": "4608686",
+          "nome": "Kyle Monangai",
+          "camisa": "25",
+          "stats": {
+            "CAR": "9",
+            "YDS": "42",
+            "AVG": "4.7",
+            "TD": "1",
+            "LONG": "18"
+          }
+        },
+        {
+          "id": "4259545",
+          "nome": "D'Andre Swift",
+          "camisa": "4",
+          "stats": {
+            "CAR": "9",
+            "YDS": "25",
+            "AVG": "2.8",
+            "TD": "1",
+            "LONG": "10"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "id": "4431299",
+          "nome": "Rome Odunze",
+          "camisa": "15",
+          "stats": {
+            "REC": "5",
+            "YDS": "102",
+            "AVG": "20.4",
+            "TD": "0",
+            "LONG": "27",
+            "TGTS": "6"
+          }
+        },
+        {
+          "id": "4685278",
+          "nome": "Luther Burden III",
+          "camisa": "10",
+          "stats": {
+            "REC": "6",
+            "YDS": "92",
+            "AVG": "15.3",
+            "TD": "1",
+            "LONG": "33",
+            "TGTS": "8"
+          }
+        },
+        {
+          "id": "2973405",
+          "nome": "Kalif Raymond",
+          "camisa": "14",
+          "stats": {
+            "REC": "3",
+            "YDS": "46",
+            "AVG": "15.3",
+            "TD": "0",
+            "LONG": "18",
+            "TGTS": "6"
+          }
+        },
+        {
+          "id": "4259545",
+          "nome": "D'Andre Swift",
+          "camisa": "4",
+          "stats": {
+            "REC": "4",
+            "YDS": "40",
+            "AVG": "10.0",
+            "TD": "0",
+            "LONG": "15",
+            "TGTS": "4"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "id": "4241007",
+          "nome": "D'Marco Jackson",
+          "camisa": "48",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4682641",
+          "nome": "Marlen Sewell",
+          "camisa": "27",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4879561",
+          "nome": "Skyler Thomas",
+          "camisa": "38",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4954445",
+          "nome": "Dillon Thieneman",
+          "camisa": "31",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "3121544",
+          "nome": "T.J. Edwards",
+          "camisa": "53",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "2576492",
+          "nome": "Grady Jarrett",
+          "camisa": "50",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "2",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "2",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "id": "4954445",
+          "nome": "Dillon Thieneman",
+          "camisa": "31",
+          "stats": {
+            "INT": "1",
+            "YDS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "id": "17427",
+          "nome": "Cairo Santos",
+          "camisa": "8",
+          "stats": {
+            "FG": "0/1",
+            "PCT": "0.0",
+            "LONG": "0",
+            "XP": "4/4",
+            "PTS": "4"
+          }
+        }
+      ]
+    },
+    "BUF": {
+      "passe": [
+        {
+          "id": "3918298",
+          "nome": "Josh Allen",
+          "camisa": "17",
+          "stats": {
+            "C/ATT": "17/28",
+            "YDS": "296",
+            "AVG": "10.6",
+            "TD": "4",
+            "INT": "1",
+            "SACKS": "3-21",
+            "QBR": "89.0",
+            "RTG": "121.4"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "id": "4379399",
+          "nome": "James Cook III",
+          "camisa": "4",
+          "stats": {
+            "CAR": "20",
+            "YDS": "115",
+            "AVG": "5.8",
+            "TD": "0",
+            "LONG": "48"
+          }
+        },
+        {
+          "id": "3918298",
+          "nome": "Josh Allen",
+          "camisa": "17",
+          "stats": {
+            "CAR": "7",
+            "YDS": "47",
+            "AVG": "6.7",
+            "TD": "0",
+            "LONG": "21"
+          }
+        },
+        {
+          "id": "4373678",
+          "nome": "Khalil Shakir",
+          "camisa": "10",
+          "stats": {
+            "CAR": "1",
+            "YDS": "10",
+            "AVG": "10.0",
+            "TD": "0",
+            "LONG": "10"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "id": "4373678",
+          "nome": "Khalil Shakir",
+          "camisa": "10",
+          "stats": {
+            "REC": "5",
+            "YDS": "130",
+            "AVG": "26.0",
+            "TD": "1",
+            "LONG": "50",
+            "TGTS": "5"
+          }
+        },
+        {
+          "id": "3915416",
+          "nome": "DJ Moore",
+          "camisa": "2",
+          "stats": {
+            "REC": "6",
+            "YDS": "113",
+            "AVG": "18.8",
+            "TD": "2",
+            "LONG": "42",
+            "TGTS": "8"
+          }
+        },
+        {
+          "id": "3915411",
+          "nome": "Ty Johnson",
+          "camisa": "26",
+          "stats": {
+            "REC": "2",
+            "YDS": "24",
+            "AVG": "12.0",
+            "TD": "0",
+            "LONG": "15",
+            "TGTS": "2"
+          }
+        },
+        {
+          "id": "4635008",
+          "nome": "Keon Coleman",
+          "camisa": "0",
+          "stats": {
+            "REC": "3",
+            "YDS": "23",
+            "AVG": "7.7",
+            "TD": "1",
+            "LONG": "10",
+            "TGTS": "6"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "id": "4259166",
+          "nome": "Terrel Bernard",
+          "camisa": "8",
+          "stats": {
+            "TOT": "10",
+            "SOLO": "6",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4676004",
+          "nome": "Cole Bishop",
+          "camisa": "24",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "7",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4427348",
+          "nome": "Te'Cory Couch",
+          "camisa": "33",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "6",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "1",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4568624",
+          "nome": "Dorian Williams",
+          "camisa": "42",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4832035",
+          "nome": "Davison Igbinosun",
+          "camisa": "21",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4036060",
+          "nome": "Damar Hamlin",
+          "camisa": "3",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [],
+      "chutes": [
+        {
+          "id": "3917232",
+          "nome": "Tyler Bass",
+          "camisa": "16",
+          "stats": {
+            "FG": "2/2",
+            "PCT": "100.0",
+            "LONG": "45",
+            "XP": "2/3",
+            "PTS": "8"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "CHI": {
+      "firstDowns": "27",
+      "thirdDownEff": "6-11",
+      "totalYards": "465",
+      "netPassingYards": "350",
+      "rushingYards": "115",
+      "turnovers": "0",
+      "possessionTime": "30:56"
+    },
+    "BUF": {
+      "firstDowns": "21",
+      "thirdDownEff": "6-12",
+      "totalYards": "444",
+      "netPassingYards": "275",
+      "rushingYards": "169",
+      "turnovers": "1",
+      "possessionTime": "29:04"
+    }
+  }
+}

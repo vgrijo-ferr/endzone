@@ -2,6 +2,20 @@
   "AFC": {
     "AFC East": [
       {
+        "abrev": "BUF",
+        "nome": "Buffalo Bills",
+        "clincher": "z",
+        "differential": "+115",
+        "losses": "2",
+        "playoffSeed": "1",
+        "pointsAgainst": "309",
+        "pointsFor": "424",
+        "streak": "W2",
+        "ties": "0",
+        "winPercent": ".857",
+        "wins": "12"
+      },
+      {
         "abrev": "MIA",
         "nome": "Miami Dolphins",
         "clincher": "e",
@@ -14,19 +28,6 @@
         "ties": "0",
         "winPercent": ".077",
         "wins": "1"
-      },
-      {
-        "abrev": "BUF",
-        "nome": "Buffalo Bills",
-        "differential": "+109",
-        "losses": "2",
-        "playoffSeed": "1",
-        "pointsAgainst": "281",
-        "pointsFor": "390",
-        "streak": "W1",
-        "ties": "0",
-        "winPercent": ".846",
-        "wins": "11"
       },
       {
         "abrev": "NE",
@@ -280,14 +281,14 @@
       {
         "abrev": "CHI",
         "nome": "Chicago Bears",
-        "differential": "+93",
-        "losses": "2",
+        "differential": "+87",
+        "losses": "3",
         "playoffSeed": "2",
-        "pointsAgainst": "264",
-        "pointsFor": "357",
-        "streak": "W8",
+        "pointsAgainst": "298",
+        "pointsFor": "385",
+        "streak": "L1",
         "ties": "0",
-        "winPercent": ".846",
+        "winPercent": ".786",
         "wins": "11"
       },
       {
