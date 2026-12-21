@@ -2,6 +2,498 @@
   "dia": "2026-12-21",
   "itens": [
     {
+      "id": "5958a9adb183",
+      "titulo": "Kirk Cousins shoulders blame for interception on Vikings' final offensive play",
+      "descricao": "Pressured most of the night, Vikings quarterback Kirk Cousins shouldered nearly all the blame for a disastrous final offensive play in Sunday's 27-24 loss to the Lions, an effort that resulted in a game-sealing interception by Detroit safety Andre Cisco.",
+      "link": "https://www.espn.com/nfl/story/_/id/50846041/cousins-shoulders-blame-vikings-final-offensive-play",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T07:08Z",
+      "autor": "Kevin Seifert",
+      "times": [
+        "MIN",
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "14880",
+          "nome": "Kirk Cousins",
+          "abrev": "MIN",
+          "posicao": "QB"
+        },
+        {
+          "id": "4361939",
+          "nome": "Andre Cisco",
+          "abrev": "DET",
+          "posicao": "S"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "62759a4008b3",
+      "titulo": "Ravens take issue with officials' calls in OT as tie cements playoff-less season",
+      "descricao": "The Ravens questioned some of the officials' calls in OT of their 13-13 tie with the Steelers, which eventually led to their playoff hopes being ended.",
+      "link": "https://www.espn.com/nfl/story/_/id/50843399/ravens-take-issue-officials-calls-ot-vs-steelers",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T07:06Z",
+      "autor": "Jamison Hensley",
+      "times": [
+        "BAL",
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e77dabea7ad3",
+      "titulo": "Detroit Lions vs. Minnesota Vikings: Game Highlights",
+      "descricao": "Detroit Lions vs. Minnesota Vikings: Game Highlights",
+      "link": "https://www.espn.com/video/clip/_/id/50845520/game-highlights",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T07:00Z",
+      "autor": "",
+      "times": [
+        "MIN",
+        "DET",
+        "CLE"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        },
+        {
+          "id": "4429205",
+          "nome": "Jordan Addison",
+          "abrev": "MIN",
+          "posicao": "WR"
+        },
+        {
+          "id": "14880",
+          "nome": "Kirk Cousins",
+          "abrev": "MIN",
+          "posicao": "QB"
+        },
+        {
+          "id": "5150249",
+          "nome": "Justin Jefferson",
+          "abrev": "CLE",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "05fa55b30c31",
+      "titulo": "Raiders have a strong foundation despite loss",
+      "descricao": "Ryan Mcfadden discusses how the Raiders have established a strong foundation with four key players even after losing to the Broncos.",
+      "link": "https://www.espn.com/video/clip/_/id/50846080/raiders-strong-foundation-loss",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T06:45Z",
+      "autor": "",
+      "times": [
+        "LV",
+        "DEN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "fa230606773c",
+      "titulo": "Warren says Steelers lacking game plan, culture after tie against Ravens",
+      "descricao": "Jaylen Warren said the Steelers were missing a game plan and culture after their unsettling tie Sunday against the Ravens.",
+      "link": "https://www.espn.com/nfl/story/_/id/50843428/jaylen-warren-says-steelers-lacking-game-plan-culture",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T06:23Z",
+      "autor": "Brooke Pryor",
+      "times": [
+        "PIT",
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "4569987",
+          "nome": "Jaylen Warren",
+          "abrev": "PIT",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f471251faf56",
+      "titulo": "Lions forge into first-place tie in NFC North, complete season sweep of Vikings",
+      "descricao": "The Lions used a spirited defensive effort and two touchdowns from Jahmyr Gibbs to grab a key victory over NFC North rival Minnesota.",
+      "link": "https://www.espn.com/nfl/story/_/id/50810794/lions-beat-vikings-nfc-north-showdown-jahmyr-gibbs-pass-rush",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T06:19Z",
+      "autor": "Eric Woodyard and Kevin Seifert",
+      "times": [
+        "DET",
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b3a038ee8d05",
+      "titulo": "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
+      "descricao": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each game on Saturday and Sunday.",
+      "link": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T05:40Z",
+      "autor": "NFL Nation",
+      "times": [
+        "PHI",
+        "SEA",
+        "BUF",
+        "CHI",
+        "MIA",
+        "GB",
+        "CLE",
+        "NYG",
+        "CAR",
+        "CIN",
+        "ATL",
+        "WSH",
+        "NO",
+        "TB",
+        "PIT",
+        "BAL",
+        "TEN",
+        "IND",
+        "JAX",
+        "HOU",
+        "NYJ",
+        "ARI",
+        "LAR",
+        "DAL",
+        "LV",
+        "DEN",
+        "MIN",
+        "DET"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "97e4a658839a",
+      "titulo": "Fantasy football: Leading scorers through \"Sunday Night Football\"",
+      "descricao": "A closer look at the leading scorers in fantasy football through \"Sunday Night Football.\"",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T05:28Z",
+      "autor": "ESPN Fantasy",
+      "times": [
+        "CAR",
+        "BUF",
+        "CIN",
+        "GB",
+        "CHI",
+        "SF",
+        "LAC",
+        "CLE",
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "4685472",
+          "nome": "Tetairoa McMillan",
+          "abrev": "CAR",
+          "posicao": "WR"
+        },
+        {
+          "id": "3918298",
+          "nome": "Josh Allen",
+          "abrev": "BUF",
+          "posicao": "QB"
+        },
+        {
+          "id": "4373678",
+          "nome": "Khalil Shakir",
+          "abrev": "BUF",
+          "posicao": "WR"
+        },
+        {
+          "id": "4241416",
+          "nome": "Chuba Hubbard",
+          "abrev": "CAR",
+          "posicao": "RB"
+        },
+        {
+          "id": "4362628",
+          "nome": "Ja'Marr Chase",
+          "abrev": "CIN",
+          "posicao": "WR"
+        },
+        {
+          "id": "4036378",
+          "nome": "Jordan Love",
+          "abrev": "GB",
+          "posicao": "QB"
+        },
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        },
+        {
+          "id": "3117251",
+          "nome": "Christian McCaffrey",
+          "abrev": "SF",
+          "posicao": "RB"
+        },
+        {
+          "id": "3915416",
+          "nome": "DJ Moore",
+          "abrev": "BUF",
+          "posicao": "WR"
+        },
+        {
+          "id": "16737",
+          "nome": "Mike Evans",
+          "abrev": "SF",
+          "posicao": "WR"
+        },
+        {
+          "id": "4696044",
+          "nome": "Kaelon Black",
+          "abrev": "SF",
+          "posicao": "RB"
+        },
+        {
+          "id": "4685382",
+          "nome": "Omarion Hampton",
+          "abrev": "LAC",
+          "posicao": "RB"
+        },
+        {
+          "id": "4685702",
+          "nome": "Quinshon Judkins",
+          "abrev": "CLE",
+          "posicao": "RB"
+        },
+        {
+          "id": "4601080",
+          "nome": "Raheim Sanders",
+          "abrev": "CLE",
+          "posicao": "RB"
+        },
+        {
+          "id": "5081397",
+          "nome": "Dylan Sampson",
+          "abrev": "CLE",
+          "posicao": "RB"
+        },
+        {
+          "id": "4596448",
+          "nome": "Bucky Irving",
+          "abrev": "TB",
+          "posicao": "RB"
+        },
+        {
+          "id": "4430871",
+          "nome": "Sean Tucker",
+          "abrev": "TB",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8d8ba6ef7903",
+      "titulo": "How much did the Packers' win mean?",
+      "descricao": "Rob Demovsky breaks down the Packers' dominating win over the Dolphins.",
+      "link": "https://www.espn.com/video/clip/_/id/50845656/how-much-did-packers-win-mean",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T05:09Z",
+      "autor": "",
+      "times": [
+        "GB",
+        "MIA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "54a5b4c5b4d5",
+      "titulo": "With Cowboys eliminated, Brian Schottenheimer's future becomes the focal point",
+      "descricao": "After the Cowboys lost to the Seahawks to cap Week 13, owner and G.M.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-cowboys-eliminated-brian-schottenheimers-future-becomes-the-focal-point",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T04:56Z",
+      "autor": "Mike Florio",
+      "times": [
+        "DAL",
+        "SEA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "eaeb3abb64de",
+      "titulo": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+      "descricao": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+      "link": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T04:55Z",
+      "autor": "ESPN",
+      "times": [
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4431452",
+          "nome": "Drake Maye",
+          "abrev": "NE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "49adf896255d",
+      "titulo": "As Buccaneers focus on supporting Bucky Irving, he had no locker at Sunday's game",
+      "descricao": "As Buccaneers running back Bucky Irving's playing career remains fluid at best, the team has one concern only — supporting Bucky Irving as a human being.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/as-buccaneers-focus-on-supporting-bucky-irving-he-had-no-locker-at-sundays-game",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T04:40Z",
+      "autor": "Mike Florio",
+      "times": [
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "4596448",
+          "nome": "Bucky Irving",
+          "abrev": "TB",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ab08649b8a32",
+      "titulo": "NFL Week 15 grades for every team: Bengals fail badly against Panthers, Steelers struggle in ugly tie with",
+      "descricao": "The Panthers clinched the NFC South with a stunning blowout of the Bengals, while the Jaguars and Bills also secured division titles in Week 15",
+      "link": "https://www.cbssports.com/nfl/news/nfl-week-15-grades-2026-bengals-panthers-steelers/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-21T04:38Z",
+      "autor": "John Breech",
+      "times": [
+        "BUF",
+        "CAR",
+        "CIN",
+        "JAX",
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "42aa4323e39f",
+      "titulo": "Sunday Night Football: Lions defense bullies Kirk Cousins, Detroit beats Minnesota 27-24",
+      "descricao": "Detroit sacked Cousins seven times and got a pick-six, moving to 11-3 on the season.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-lions-defense-bullies-kirk-cousins-detroit-beats-minnesota-27-24",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T04:34Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "DET",
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "14880",
+          "nome": "Kirk Cousins",
+          "abrev": "MIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2c0fceb203a8",
+      "titulo": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
+      "descricao": "Check here for top moments and TDs from Week 15.",
+      "link": "https://www.espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T04:34Z",
+      "autor": "NFL Nation",
+      "times": [
+        "SEA",
+        "PHI",
+        "CHI",
+        "BUF",
+        "ATL",
+        "WSH",
+        "BAL",
+        "PIT",
+        "CIN",
+        "CAR",
+        "CLE",
+        "NYG",
+        "IND",
+        "TEN",
+        "JAX",
+        "HOU",
+        "MIA",
+        "GB",
+        "NO",
+        "TB",
+        "NYJ",
+        "ARI",
+        "DAL",
+        "LAR",
+        "DEN",
+        "LV",
+        "DET",
+        "MIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "d70ae1475dbe",
       "titulo": "Prescott 'frustrated' after Cowboys clinch another losing record",
       "descricao": "Dak Prescott reflected on a \"very, very frustrating\" year that began with him putting Super Bowl expectations on the team and ended with a losing record.",
@@ -160,7 +652,10 @@
       "autor": "",
       "times": [
         "GB",
-        "MIA"
+        "MIA",
+        "MIN",
+        "DET",
+        "CHI"
       ],
       "atletas": [
         {
