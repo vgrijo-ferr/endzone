@@ -2,6 +2,309 @@
   "dia": "2026-12-21",
   "itens": [
     {
+      "id": "ae16ce11e481",
+      "titulo": "2026 NFL playoff picture: Chances to make it, risers and fallers for Week 15",
+      "descricao": "With Week 15 nearly complete, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
+      "link": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T13:24Z",
+      "autor": "ESPN staff",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "27ad32cd043e",
+      "titulo": "Sean Payton: A lot of our keys to victory weren't met, but we won",
+      "descricao": "Broncos head coach Sean Payton found himself in a familiar position after Sunday's game against the Raiders.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-payton-a-lot-of-our-keys-to-victory-werent-met-but-we-won",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T13:21Z",
+      "autor": "Josh Alper",
+      "times": [
+        "DEN",
+        "LV"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3f3754584c51",
+      "titulo": "Steelers' Jaylen Warren echoes Aaron Rodgers, hints at larger team issues after tie vs. Ravens",
+      "descricao": "Warren is the first Steelers offensive player since Rodgers to publicly voice his frustrations with the state of the team",
+      "link": "https://www.cbssports.com/nfl/news/steelers-jaylen-warren-echoes-aaron-rodgers-criticize-game-planning-culture-mike-mccarthy/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-21T13:19Z",
+      "autor": "Bryan DeArdo",
+      "times": [
+        "BAL",
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4569987",
+          "nome": "Jaylen Warren",
+          "abrev": "PIT",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "26c33a3c0950",
+      "titulo": "Why the Patriots have struggled to recapture their 2025 success this season",
+      "descricao": "The Patriots' keys to success in 2025 -- an easy schedule, lack of injuries and strong identity -- haven't been there in 2026, leaving them at 7-6.",
+      "link": "https://www.espn.com/nfl/story/_/id/50820413/new-england-patriots-recapture-success-playoff",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T13:16Z",
+      "autor": "Mike Reiss",
+      "times": [
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4240391",
+          "nome": "Tommy DeVito",
+          "abrev": "NE",
+          "posicao": "QB"
+        },
+        {
+          "id": "4431452",
+          "nome": "Drake Maye",
+          "abrev": "NE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0ad83585d6e3",
+      "titulo": "Chiefs-Patriots: Can Mahomes, Walker III bounce back against frisky, injured Patriots team?",
+      "descricao": "Mahomes and the Chiefs' offense have struggled over the last three weeks. Can they get right against the Patriots in time for a playoff push?",
+      "link": "https://www.cbssports.com/nfl/news/chiefs-patriots-preview-prediction-how-to-watch-odds/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-21T13:11Z",
+      "autor": "Jared Dubin",
+      "times": [
+        "KC",
+        "NE"
+      ],
+      "atletas": [],
+      "tipo_provavel": "lesao",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "931c3bda172a",
+      "titulo": "Cover 32: Buy all the stock in this young QB, plus game balls, biggest gaffes from Week 15",
+      "descricao": "Tyler Sullivan dives into all of the biggest items from Week 15 in the NFL, including Tetairoa McMillan's monster day and more late-game heroics from Bo Nix",
+      "link": "https://www.cbssports.com/nfl/news/nfl-cover-32-buy-stock-in-cam-ward-plus-game-balls-biggest-gaffes-week-15/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-21T13:10Z",
+      "autor": "Tyler Sullivan",
+      "times": [
+        "CAR",
+        "DEN"
+      ],
+      "atletas": [
+        {
+          "id": "4685472",
+          "nome": "Tetairoa McMillan",
+          "abrev": "CAR",
+          "posicao": "WR"
+        },
+        {
+          "id": "4426338",
+          "nome": "Bo Nix",
+          "abrev": "DEN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "57bff8032996",
+      "titulo": "Myles Garrett on Terence Steele head butt: Saw he was \"jacked up,\" so I gave him a little push",
+      "descricao": "Rams linebacker Myles Garrett had two sacks and two forced fumbles on Sunday, but one of his biggest moments in the 30-23 win over the Cowboys didn't show up in the box score.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-on-terence-steele-head-butt-saw-he-was-jacked-up-so-i-gave-him-a-little-push",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T13:01Z",
+      "autor": "Josh Alper",
+      "times": [
+        "DAL",
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "3122132",
+          "nome": "Myles Garrett",
+          "abrev": "LAR",
+          "posicao": "DE"
+        },
+        {
+          "id": "3915834",
+          "nome": "Terence Steele",
+          "abrev": "DAL",
+          "posicao": "OT"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e97dc95ad2bd",
+      "titulo": "Amon-Ra St. Brown to have tests on ribs, Lions don't think it's a long-term injury",
+      "descricao": "The Lions played most of Sunday night's game without wide receiver Amon-Ra St.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/amon-ra-st-brown-to-have-tests-on-ribs-lions-dont-think-its-a-long-term-injury",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T12:51Z",
+      "autor": "Josh Alper",
+      "times": [
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4374302",
+          "nome": "Amon-Ra St. Brown",
+          "abrev": "DET",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "66f353e20d77",
+      "titulo": "Brandon Aubrey's bad season continues with another missed extra point",
+      "descricao": "The NFL's highest-paid kicker has also been one of the NFL's worst kickers this season.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brandon-aubreys-bad-season-continues-with-another-missed-extra-point",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T12:41Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "3953687",
+          "nome": "Brandon Aubrey",
+          "abrev": "DAL",
+          "posicao": "PK"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f3b6949dd789",
+      "titulo": "Dan Quinn explains late timeout that set up Falcons' game-winning touchdown",
+      "descricao": "Quinn said he wanted to make sure he had the right personnel on the field: \"You're certainly not thinking the next play is going to be a 25-yard touchdown pass.\"",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-quinn-explains-late-timeout-that-set-up-falcons-game-winning-touchdown",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T11:10Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "ATL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cbc37810c6d1",
+      "titulo": "How Patrick Mahomes became the Chiefs' best retriever, and why teammates love it",
+      "descricao": "Over his 10 NFL seasons, Mahomes is known for having developed an innate instinct to collect the ball after the milestone moments of teammates.",
+      "link": "https://www.espn.com/nfl/story/_/id/50838948/mahomes-milestone-td-footballs-chiefs-teammates",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T11:00Z",
+      "autor": "Nate Taylor",
+      "times": [
+        "KC",
+        "GB",
+        "WSH",
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        },
+        {
+          "id": "15847",
+          "nome": "Travis Kelce",
+          "abrev": "KC",
+          "posicao": "TE"
+        },
+        {
+          "id": "4832955",
+          "nome": "Emmett Johnson",
+          "abrev": "KC",
+          "posicao": "RB"
+        },
+        {
+          "id": "4683062",
+          "nome": "Xavier Worthy",
+          "abrev": "KC",
+          "posicao": "WR"
+        },
+        {
+          "id": "4430191",
+          "nome": "Skyy Moore",
+          "abrev": "GB",
+          "posicao": "WR"
+        },
+        {
+          "id": "5093923",
+          "nome": "Andrew Armstrong",
+          "abrev": "KC",
+          "posicao": "WR"
+        },
+        {
+          "id": "4912218",
+          "nome": "Cyrus Allen",
+          "abrev": "KC",
+          "posicao": "WR"
+        },
+        {
+          "id": "3115922",
+          "nome": "Nick Allegretti",
+          "abrev": "WSH",
+          "posicao": "G"
+        },
+        {
+          "id": "4428331",
+          "nome": "Rashee Rice",
+          "abrev": "KC",
+          "posicao": "WR"
+        },
+        {
+          "id": "4361529",
+          "nome": "Isiah Pacheco",
+          "abrev": "DET",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "ae0b0741fb36",
       "titulo": "Jahmyr Gibbs on 57-yard TD: There was no one there, my grandma could've run through that",
       "descricao": "Lions running back Jahmyr Gibbs had another big game on Sunday night, but afterward he downplayed his own efforts and said it was mostly about the holes the Lions' offensive line was opening for him.",
