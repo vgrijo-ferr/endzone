@@ -1,0 +1,623 @@
+{
+  "id": "401873137",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 15,
+  "data_utc": "2026-12-20T21:25Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Allegiant Stadium",
+    "cidade": "Las Vegas",
+    "estado": "NV",
+    "publico": 62553
+  },
+  "casa": {
+    "id": "13",
+    "abrev": "LV",
+    "nome": "Las Vegas Raiders",
+    "nome_curto": "Raiders",
+    "cor": "#000000",
+    "cor_alt": "#a5acaf",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
+    "placar": 30,
+    "vencedor": false,
+    "parciais": [
+      3,
+      17,
+      7,
+      3
+    ],
+    "recorde": "5-9"
+  },
+  "visitante": {
+    "id": "7",
+    "abrev": "DEN",
+    "nome": "Denver Broncos",
+    "nome_curto": "Broncos",
+    "cor": "#0a2343",
+    "cor_alt": "#fc4c02",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
+    "placar": 31,
+    "vencedor": true,
+    "parciais": [
+      3,
+      14,
+      7,
+      7
+    ],
+    "recorde": "11-3"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "11:21",
+      "time": "DEN",
+      "tipo": "FG",
+      "texto": "Wil Lutz 55 Yd Field Goal",
+      "placar_casa": 0,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 1,
+      "relogio": "3:01",
+      "time": "LV",
+      "tipo": "FG",
+      "texto": "Matt Gay 23 Yd Field Goal",
+      "placar_casa": 3,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 2,
+      "relogio": "14:56",
+      "time": "DEN",
+      "tipo": "TD",
+      "texto": "Jonah Coleman 2 Yd Rush (Wil Lutz Kick)",
+      "placar_casa": 3,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 2,
+      "relogio": "12:12",
+      "time": "LV",
+      "tipo": "TD",
+      "texto": "Tre Tucker 2 Yd pass from Fernando Mendoza (Matt Gay Kick)",
+      "placar_casa": 10,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 2,
+      "relogio": "5:43",
+      "time": "LV",
+      "tipo": "FG",
+      "texto": "Matt Gay 30 Yd Field Goal",
+      "placar_casa": 13,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 2,
+      "relogio": "3:46",
+      "time": "DEN",
+      "tipo": "TD",
+      "texto": "Pat Bryant 24 Yd pass from Bo Nix (Wil Lutz Kick)",
+      "placar_casa": 13,
+      "placar_visitante": 17
+    },
+    {
+      "quarto": 2,
+      "relogio": "0:29",
+      "time": "LV",
+      "tipo": "TD",
+      "texto": "Ashton Jeanty 20 Yd pass from Fernando Mendoza (Matt Gay Kick)",
+      "placar_casa": 20,
+      "placar_visitante": 17
+    },
+    {
+      "quarto": 3,
+      "relogio": "9:43",
+      "time": "DEN",
+      "tipo": "TD",
+      "texto": "Jaylen Waddle 1 Yd pass from Bo Nix (Wil Lutz Kick)",
+      "placar_casa": 20,
+      "placar_visitante": 24
+    },
+    {
+      "quarto": 3,
+      "relogio": "8:42",
+      "time": "LV",
+      "tipo": "TD",
+      "texto": "Fernando Mendoza 56 Yd Rush (Matt Gay Kick)",
+      "placar_casa": 27,
+      "placar_visitante": 24
+    },
+    {
+      "quarto": 4,
+      "relogio": "10:38",
+      "time": "LV",
+      "tipo": "FG",
+      "texto": "Matt Gay 53 Yd Field Goal",
+      "placar_casa": 30,
+      "placar_visitante": 24
+    },
+    {
+      "quarto": 4,
+      "relogio": "0:40",
+      "time": "DEN",
+      "tipo": "TD",
+      "texto": "Troy Franklin 14 Yd pass from Bo Nix (Wil Lutz Kick)",
+      "placar_casa": 30,
+      "placar_visitante": 31
+    }
+  ],
+  "jogadores": {
+    "DEN": {
+      "passe": [
+        {
+          "id": "4426338",
+          "nome": "Bo Nix",
+          "camisa": "10",
+          "stats": {
+            "C/ATT": "30/42",
+            "YDS": "326",
+            "AVG": "7.8",
+            "TD": "3",
+            "INT": "2",
+            "SACKS": "0-0",
+            "QBR": "71.2",
+            "RTG": "97.9"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "id": "4702555",
+          "nome": "Jonah Coleman",
+          "camisa": "20",
+          "stats": {
+            "CAR": "10",
+            "YDS": "48",
+            "AVG": "4.8",
+            "TD": "1",
+            "LONG": "23"
+          }
+        },
+        {
+          "id": "4568490",
+          "nome": "RJ Harvey",
+          "camisa": "12",
+          "stats": {
+            "CAR": "6",
+            "YDS": "18",
+            "AVG": "3.0",
+            "TD": "0",
+            "LONG": "9"
+          }
+        },
+        {
+          "id": "3929914",
+          "nome": "Adam Prentice",
+          "camisa": "46",
+          "stats": {
+            "CAR": "1",
+            "YDS": "6",
+            "AVG": "6.0",
+            "TD": "0",
+            "LONG": "6"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "id": "4600981",
+          "nome": "Pat Bryant",
+          "camisa": "13",
+          "stats": {
+            "REC": "7",
+            "YDS": "84",
+            "AVG": "12.0",
+            "TD": "1",
+            "LONG": "24",
+            "TGTS": "9"
+          }
+        },
+        {
+          "id": "3911853",
+          "nome": "Adam Trautman",
+          "camisa": "82",
+          "stats": {
+            "REC": "3",
+            "YDS": "53",
+            "AVG": "17.7",
+            "TD": "0",
+            "LONG": "32",
+            "TGTS": "3"
+          }
+        },
+        {
+          "id": "4431280",
+          "nome": "Troy Franklin",
+          "camisa": "11",
+          "stats": {
+            "REC": "4",
+            "YDS": "46",
+            "AVG": "11.5",
+            "TD": "1",
+            "LONG": "17",
+            "TGTS": "5"
+          }
+        },
+        {
+          "id": "4568490",
+          "nome": "RJ Harvey",
+          "camisa": "12",
+          "stats": {
+            "REC": "6",
+            "YDS": "39",
+            "AVG": "6.5",
+            "TD": "0",
+            "LONG": "15",
+            "TGTS": "6"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "id": "4039064",
+          "nome": "Malcolm Roach",
+          "camisa": "97",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "4",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "3919548",
+          "nome": "Justin Strnad",
+          "camisa": "40",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "5216101",
+          "nome": "Dondrea Tillman",
+          "camisa": "92",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "5",
+            "SACKS": "2",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "3",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4692048",
+          "nome": "Que Robinson",
+          "camisa": "51",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4372012",
+          "nome": "Pat Surtain II",
+          "camisa": "2",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "2612151",
+          "nome": "Alex Singleton",
+          "camisa": "49",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "id": "4382401",
+          "nome": "Riley Moss",
+          "camisa": "21",
+          "stats": {
+            "INT": "1",
+            "YDS": "7",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "id": "2985659",
+          "nome": "Wil Lutz",
+          "camisa": "3",
+          "stats": {
+            "FG": "1/1",
+            "PCT": "100.0",
+            "LONG": "55",
+            "XP": "4/4",
+            "PTS": "7"
+          }
+        }
+      ]
+    },
+    "LV": {
+      "passe": [
+        {
+          "id": "4837248",
+          "nome": "Fernando Mendoza",
+          "camisa": "15",
+          "stats": {
+            "C/ATT": "17/24",
+            "YDS": "224",
+            "AVG": "9.3",
+            "TD": "2",
+            "INT": "1",
+            "SACKS": "5-20",
+            "QBR": "78.6",
+            "RTG": "110.4"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "id": "4837248",
+          "nome": "Fernando Mendoza",
+          "camisa": "15",
+          "stats": {
+            "CAR": "4",
+            "YDS": "70",
+            "AVG": "17.5",
+            "TD": "1",
+            "LONG": "56"
+          }
+        },
+        {
+          "id": "4686658",
+          "nome": "Mike Washington Jr.",
+          "camisa": "4",
+          "stats": {
+            "CAR": "12",
+            "YDS": "64",
+            "AVG": "5.3",
+            "TD": "0",
+            "LONG": "28"
+          }
+        },
+        {
+          "id": "4890973",
+          "nome": "Ashton Jeanty",
+          "camisa": "2",
+          "stats": {
+            "CAR": "14",
+            "YDS": "39",
+            "AVG": "2.8",
+            "TD": "0",
+            "LONG": "10"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "id": "4432665",
+          "nome": "Brock Bowers",
+          "camisa": "89",
+          "stats": {
+            "REC": "9",
+            "YDS": "110",
+            "AVG": "12.2",
+            "TD": "0",
+            "LONG": "51",
+            "TGTS": "10"
+          }
+        },
+        {
+          "id": "4890973",
+          "nome": "Ashton Jeanty",
+          "camisa": "2",
+          "stats": {
+            "REC": "4",
+            "YDS": "86",
+            "AVG": "21.5",
+            "TD": "1",
+            "LONG": "31",
+            "TGTS": "5"
+          }
+        },
+        {
+          "id": "4429086",
+          "nome": "Michael Mayer",
+          "camisa": "87",
+          "stats": {
+            "REC": "2",
+            "YDS": "18",
+            "AVG": "9.0",
+            "TD": "0",
+            "LONG": "10",
+            "TGTS": "5"
+          }
+        },
+        {
+          "id": "4428718",
+          "nome": "Tre Tucker",
+          "camisa": "1",
+          "stats": {
+            "REC": "2",
+            "YDS": "10",
+            "AVG": "5.0",
+            "TD": "1",
+            "LONG": "8",
+            "TGTS": "2"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "id": "4426340",
+          "nome": "Nakobe Dean",
+          "camisa": "17",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4379416",
+          "nome": "Quay Walker",
+          "camisa": "7",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "3121003",
+          "nome": "Taron Johnson",
+          "camisa": "3",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "5157289",
+          "nome": "Jermod McCoy",
+          "camisa": "28",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "2",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "3916655",
+          "nome": "Maxx Crosby",
+          "camisa": "98",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "2",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4250393",
+          "nome": "Tristin McCollum",
+          "camisa": "27",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "id": "5157289",
+          "nome": "Jermod McCoy",
+          "camisa": "28",
+          "stats": {
+            "INT": "2",
+            "YDS": "21",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "id": "4249087",
+          "nome": "Matt Gay",
+          "camisa": "14",
+          "stats": {
+            "FG": "3/3",
+            "PCT": "100.0",
+            "LONG": "53",
+            "XP": "3/3",
+            "PTS": "12"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "DEN": {
+      "firstDowns": "24",
+      "thirdDownEff": "6-12",
+      "totalYards": "398",
+      "netPassingYards": "326",
+      "rushingYards": "72",
+      "turnovers": "2",
+      "possessionTime": "28:27"
+    },
+    "LV": {
+      "firstDowns": "19",
+      "thirdDownEff": "6-15",
+      "totalYards": "382",
+      "netPassingYards": "204",
+      "rushingYards": "178",
+      "turnovers": "1",
+      "possessionTime": "31:33"
+    }
+  }
+}

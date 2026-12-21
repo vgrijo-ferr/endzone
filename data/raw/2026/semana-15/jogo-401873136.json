@@ -1,0 +1,583 @@
+{
+  "id": "401873136",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 15,
+  "data_utc": "2026-12-20T21:25Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "SoFi Stadium",
+    "cidade": "Inglewood",
+    "estado": "CA",
+    "publico": 72817
+  },
+  "casa": {
+    "id": "14",
+    "abrev": "LAR",
+    "nome": "Los Angeles Rams",
+    "nome_curto": "Rams",
+    "cor": "#003594",
+    "cor_alt": "#ffd100",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+    "placar": 30,
+    "vencedor": true,
+    "parciais": [
+      0,
+      7,
+      16,
+      7
+    ],
+    "recorde": "8-6"
+  },
+  "visitante": {
+    "id": "6",
+    "abrev": "DAL",
+    "nome": "Dallas Cowboys",
+    "nome_curto": "Cowboys",
+    "cor": "#002a5c",
+    "cor_alt": "#b0b7bc",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+    "placar": 23,
+    "vencedor": false,
+    "parciais": [
+      0,
+      13,
+      0,
+      10
+    ],
+    "recorde": "5-9"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 2,
+      "relogio": "10:36",
+      "time": "DAL",
+      "tipo": "TD",
+      "texto": "Dak Prescott 1 Yd Rush (Brandon Aubrey PAT Failed)",
+      "placar_casa": 0,
+      "placar_visitante": 6
+    },
+    {
+      "quarto": 2,
+      "relogio": "5:02",
+      "time": "LAR",
+      "tipo": "TD",
+      "texto": "Blake Corum 1 Yd Rush (Brandon McManus Kick)",
+      "placar_casa": 7,
+      "placar_visitante": 6
+    },
+    {
+      "quarto": 2,
+      "relogio": "0:23",
+      "time": "DAL",
+      "tipo": "TD",
+      "texto": "Dak Prescott 1 Yd Rush (Brandon Aubrey Kick)",
+      "placar_casa": 7,
+      "placar_visitante": 13
+    },
+    {
+      "quarto": 3,
+      "relogio": "9:32",
+      "time": "LAR",
+      "tipo": "FG",
+      "texto": "Brandon McManus 29 Yd Field Goal",
+      "placar_casa": 10,
+      "placar_visitante": 13
+    },
+    {
+      "quarto": 3,
+      "relogio": "5:33",
+      "time": "LAR",
+      "tipo": "TD",
+      "texto": "Xavier Smith 5 Yd Rush (Brandon McManus PAT Failed)",
+      "placar_casa": 16,
+      "placar_visitante": 13
+    },
+    {
+      "quarto": 3,
+      "relogio": "0:32",
+      "time": "LAR",
+      "tipo": "TD",
+      "texto": "Kyren Williams 7 Yd pass from Matthew Stafford (Brandon McManus Kick)",
+      "placar_casa": 23,
+      "placar_visitante": 13
+    },
+    {
+      "quarto": 4,
+      "relogio": "10:54",
+      "time": "DAL",
+      "tipo": "TD",
+      "texto": "Dak Prescott 4 Yd Rush (Brandon Aubrey Kick)",
+      "placar_casa": 23,
+      "placar_visitante": 20
+    },
+    {
+      "quarto": 4,
+      "relogio": "5:13",
+      "time": "LAR",
+      "tipo": "TD",
+      "texto": "Konata Mumpfield 3 Yd pass from Matthew Stafford (Brandon McManus Kick)",
+      "placar_casa": 30,
+      "placar_visitante": 20
+    },
+    {
+      "quarto": 4,
+      "relogio": "3:57",
+      "time": "DAL",
+      "tipo": "FG",
+      "texto": "Brandon Aubrey 48 Yd Field Goal",
+      "placar_casa": 30,
+      "placar_visitante": 23
+    }
+  ],
+  "jogadores": {
+    "DAL": {
+      "passe": [
+        {
+          "id": "2577417",
+          "nome": "Dak Prescott",
+          "camisa": "4",
+          "stats": {
+            "C/ATT": "15/25",
+            "YDS": "181",
+            "AVG": "7.2",
+            "TD": "0",
+            "INT": "0",
+            "SACKS": "3-20",
+            "QBR": "81.3",
+            "RTG": "82.2"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "id": "4361579",
+          "nome": "Javonte Williams",
+          "camisa": "33",
+          "stats": {
+            "CAR": "15",
+            "YDS": "65",
+            "AVG": "4.3",
+            "TD": "0",
+            "LONG": "9"
+          }
+        },
+        {
+          "id": "2577417",
+          "nome": "Dak Prescott",
+          "camisa": "4",
+          "stats": {
+            "CAR": "7",
+            "YDS": "48",
+            "AVG": "6.9",
+            "TD": "3",
+            "LONG": "28"
+          }
+        },
+        {
+          "id": "3676833",
+          "nome": "KaVontae Turpin",
+          "camisa": "9",
+          "stats": {
+            "CAR": "1",
+            "YDS": "2",
+            "AVG": "2.0",
+            "TD": "0",
+            "LONG": "2"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "id": "4426354",
+          "nome": "George Pickens",
+          "camisa": "3",
+          "stats": {
+            "REC": "5",
+            "YDS": "90",
+            "AVG": "18.0",
+            "TD": "0",
+            "LONG": "41",
+            "TGTS": "11"
+          }
+        },
+        {
+          "id": "5083754",
+          "nome": "Ryan Flournoy",
+          "camisa": "19",
+          "stats": {
+            "REC": "5",
+            "YDS": "32",
+            "AVG": "6.4",
+            "TD": "0",
+            "LONG": "10",
+            "TGTS": "6"
+          }
+        },
+        {
+          "id": "4360967",
+          "nome": "Brevyn Spann-Ford",
+          "camisa": "89",
+          "stats": {
+            "REC": "1",
+            "YDS": "25",
+            "AVG": "25.0",
+            "TD": "0",
+            "LONG": "25",
+            "TGTS": "2"
+          }
+        },
+        {
+          "id": "4241389",
+          "nome": "CeeDee Lamb",
+          "camisa": "88",
+          "stats": {
+            "REC": "2",
+            "YDS": "21",
+            "AVG": "10.5",
+            "TD": "0",
+            "LONG": "12",
+            "TGTS": "4"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "id": "4870706",
+          "nome": "Caleb Downs",
+          "camisa": "13",
+          "stats": {
+            "TOT": "12",
+            "SOLO": "6",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4043089",
+          "nome": "Jalen Thompson",
+          "camisa": "34",
+          "stats": {
+            "TOT": "10",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4685400",
+          "nome": "Shemar James",
+          "camisa": "50",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "5095865",
+          "nome": "Shavon Revel Jr.",
+          "camisa": "28",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4426506",
+          "nome": "Joey Porter Jr.",
+          "camisa": "25",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4040982",
+          "nome": "Quinnen Williams",
+          "camisa": "92",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [],
+      "chutes": [
+        {
+          "id": "3953687",
+          "nome": "Brandon Aubrey",
+          "camisa": "17",
+          "stats": {
+            "FG": "1/1",
+            "PCT": "100.0",
+            "LONG": "48",
+            "XP": "2/3",
+            "PTS": "5"
+          }
+        }
+      ]
+    },
+    "LAR": {
+      "passe": [
+        {
+          "id": "12483",
+          "nome": "Matthew Stafford",
+          "camisa": "9",
+          "stats": {
+            "C/ATT": "24/28",
+            "YDS": "180",
+            "AVG": "6.4",
+            "TD": "2",
+            "INT": "0",
+            "SACKS": "0-0",
+            "QBR": "82.2",
+            "RTG": "117.3"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "id": "4429096",
+          "nome": "Blake Corum",
+          "camisa": "24",
+          "stats": {
+            "CAR": "27",
+            "YDS": "149",
+            "AVG": "5.5",
+            "TD": "1",
+            "LONG": "22"
+          }
+        },
+        {
+          "id": "4430737",
+          "nome": "Kyren Williams",
+          "camisa": "23",
+          "stats": {
+            "CAR": "6",
+            "YDS": "34",
+            "AVG": "5.7",
+            "TD": "0",
+            "LONG": "11"
+          }
+        },
+        {
+          "id": "4386544",
+          "nome": "Xavier Smith",
+          "camisa": "14",
+          "stats": {
+            "CAR": "1",
+            "YDS": "5",
+            "AVG": "5.0",
+            "TD": "1",
+            "LONG": "5"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "id": "4242557",
+          "nome": "Colby Parkinson",
+          "camisa": "84",
+          "stats": {
+            "REC": "8",
+            "YDS": "71",
+            "AVG": "8.9",
+            "TD": "0",
+            "LONG": "29",
+            "TGTS": "10"
+          }
+        },
+        {
+          "id": "4710855",
+          "nome": "Konata Mumpfield",
+          "camisa": "4",
+          "stats": {
+            "REC": "6",
+            "YDS": "45",
+            "AVG": "7.5",
+            "TD": "1",
+            "LONG": "17",
+            "TGTS": "6"
+          }
+        },
+        {
+          "id": "4833029",
+          "nome": "Max Klare",
+          "camisa": "86",
+          "stats": {
+            "REC": "2",
+            "YDS": "25",
+            "AVG": "12.5",
+            "TD": "0",
+            "LONG": "15",
+            "TGTS": "2"
+          }
+        },
+        {
+          "id": "4430737",
+          "nome": "Kyren Williams",
+          "camisa": "23",
+          "stats": {
+            "REC": "3",
+            "YDS": "15",
+            "AVG": "5.0",
+            "TD": "1",
+            "LONG": "8",
+            "TGTS": "4"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "id": "4242154",
+          "nome": "Kam Curl",
+          "camisa": "3",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "6",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4243181",
+          "nome": "Nate Landman",
+          "camisa": "53",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4596363",
+          "nome": "Kamren Kinchens",
+          "camisa": "5",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4249128",
+          "nome": "Quentin Lake",
+          "camisa": "37",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4429767",
+          "nome": "Emmanuel Forbes Jr.",
+          "camisa": "1",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "2",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4693848",
+          "nome": "Shaun Dolac",
+          "camisa": "56",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [],
+      "chutes": [
+        {
+          "id": "16339",
+          "nome": "Brandon McManus",
+          "camisa": "19",
+          "stats": {
+            "FG": "1/1",
+            "PCT": "100.0",
+            "LONG": "29",
+            "XP": "3/4",
+            "PTS": "6"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "DAL": {
+      "firstDowns": "18",
+      "thirdDownEff": "6-12",
+      "totalYards": "276",
+      "netPassingYards": "161",
+      "rushingYards": "115",
+      "turnovers": "1",
+      "possessionTime": "23:05"
+    },
+    "LAR": {
+      "firstDowns": "32",
+      "thirdDownEff": "5-8",
+      "totalYards": "370",
+      "netPassingYards": "180",
+      "rushingYards": "190",
+      "turnovers": "0",
+      "possessionTime": "36:55"
+    }
+  }
+}

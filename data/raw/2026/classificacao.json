@@ -45,15 +45,15 @@
       {
         "abrev": "NYJ",
         "nome": "New York Jets",
-        "differential": "-48",
+        "differential": "-27",
         "losses": "9",
-        "playoffSeed": "12",
-        "pointsAgainst": "314",
-        "pointsFor": "266",
-        "streak": "L1",
+        "playoffSeed": "11",
+        "pointsAgainst": "328",
+        "pointsFor": "301",
+        "streak": "W1",
         "ties": "0",
-        "winPercent": ".308",
-        "wins": "4"
+        "winPercent": ".357",
+        "wins": "5"
       }
     ],
     "AFC North": [
@@ -63,7 +63,7 @@
         "clincher": "e",
         "differential": "-56",
         "losses": "9",
-        "playoffSeed": "11",
+        "playoffSeed": "12",
         "pointsAgainst": "366",
         "pointsFor": "310",
         "streak": "-",
@@ -159,7 +159,7 @@
         "nome": "Houston Texans",
         "differential": "+28",
         "losses": "9",
-        "playoffSeed": "10",
+        "playoffSeed": "9",
         "pointsAgainst": "296",
         "pointsFor": "324",
         "streak": "L3",
@@ -186,15 +186,15 @@
       {
         "abrev": "DEN",
         "nome": "Denver Broncos",
-        "differential": "+37",
+        "differential": "+38",
         "losses": "3",
         "playoffSeed": "2",
-        "pointsAgainst": "269",
-        "pointsFor": "306",
-        "streak": "W2",
+        "pointsAgainst": "299",
+        "pointsFor": "337",
+        "streak": "W3",
         "ties": "0",
-        "winPercent": ".769",
-        "wins": "10"
+        "winPercent": ".786",
+        "wins": "11"
       },
       {
         "abrev": "KC",
@@ -212,20 +212,34 @@
       {
         "abrev": "LV",
         "nome": "Las Vegas Raiders",
-        "differential": "-72",
-        "losses": "8",
-        "playoffSeed": "9",
-        "pointsAgainst": "381",
-        "pointsFor": "309",
-        "streak": "L1",
+        "differential": "-73",
+        "losses": "9",
+        "playoffSeed": "10",
+        "pointsAgainst": "412",
+        "pointsFor": "339",
+        "streak": "L2",
         "ties": "0",
-        "winPercent": ".385",
+        "winPercent": ".357",
         "wins": "5"
       }
     ]
   },
   "NFC": {
     "NFC East": [
+      {
+        "abrev": "DAL",
+        "nome": "Dallas Cowboys",
+        "clincher": "e",
+        "differential": "-9",
+        "losses": "9",
+        "playoffSeed": "12",
+        "pointsAgainst": "417",
+        "pointsFor": "408",
+        "streak": "L3",
+        "ties": "0",
+        "winPercent": ".357",
+        "wins": "5"
+      },
       {
         "abrev": "PHI",
         "nome": "Philadelphia Eagles",
@@ -265,19 +279,6 @@
         "ties": "1",
         "winPercent": ".464",
         "wins": "6"
-      },
-      {
-        "abrev": "DAL",
-        "nome": "Dallas Cowboys",
-        "differential": "-2",
-        "losses": "8",
-        "playoffSeed": "11",
-        "pointsAgainst": "387",
-        "pointsFor": "385",
-        "streak": "L2",
-        "ties": "0",
-        "winPercent": ".385",
-        "wins": "5"
       }
     ],
     "NFC North": [
@@ -297,27 +298,27 @@
       {
         "abrev": "DET",
         "nome": "Detroit Lions",
-        "differential": "+79",
+        "differential": "+82",
         "losses": "3",
         "playoffSeed": "5",
-        "pointsAgainst": "295",
-        "pointsFor": "374",
-        "streak": "W2",
+        "pointsAgainst": "319",
+        "pointsFor": "401",
+        "streak": "W3",
         "ties": "0",
-        "winPercent": ".769",
-        "wins": "10"
+        "winPercent": ".786",
+        "wins": "11"
       },
       {
         "abrev": "MIN",
         "nome": "Minnesota Vikings",
-        "differential": "+53",
-        "losses": "3",
+        "differential": "+50",
+        "losses": "4",
         "playoffSeed": "6",
-        "pointsAgainst": "201",
-        "pointsFor": "254",
-        "streak": "W3",
+        "pointsAgainst": "228",
+        "pointsFor": "278",
+        "streak": "L1",
         "ties": "0",
-        "winPercent": ".769",
+        "winPercent": ".714",
         "wins": "10"
       },
       {
@@ -325,7 +326,7 @@
         "nome": "Green Bay Packers",
         "differential": "+23",
         "losses": "6",
-        "playoffSeed": "8",
+        "playoffSeed": "9",
         "pointsAgainst": "314",
         "pointsFor": "337",
         "streak": "W1",
@@ -355,7 +356,7 @@
         "clincher": "e",
         "differential": "-7",
         "losses": "9",
-        "playoffSeed": "12",
+        "playoffSeed": "11",
         "pointsAgainst": "323",
         "pointsFor": "316",
         "streak": "L1",
@@ -369,7 +370,7 @@
         "clincher": "e",
         "differential": "-92",
         "losses": "10",
-        "playoffSeed": "14",
+        "playoffSeed": "13",
         "pointsAgainst": "354",
         "pointsFor": "262",
         "streak": "W1",
@@ -411,14 +412,14 @@
         "abrev": "ARI",
         "nome": "Arizona Cardinals",
         "clincher": "e",
-        "differential": "-141",
-        "losses": "9",
-        "playoffSeed": "13",
-        "pointsAgainst": "388",
-        "pointsFor": "247",
-        "streak": "W1",
+        "differential": "-162",
+        "losses": "10",
+        "playoffSeed": "14",
+        "pointsAgainst": "423",
+        "pointsFor": "261",
+        "streak": "L1",
         "ties": "0",
-        "winPercent": ".308",
+        "winPercent": ".286",
         "wins": "4"
       },
       {
@@ -437,15 +438,15 @@
       {
         "abrev": "LAR",
         "nome": "Los Angeles Rams",
-        "differential": "+52",
+        "differential": "+59",
         "losses": "6",
-        "playoffSeed": "9",
-        "pointsAgainst": "244",
-        "pointsFor": "296",
-        "streak": "L2",
+        "playoffSeed": "8",
+        "pointsAgainst": "267",
+        "pointsFor": "326",
+        "streak": "W1",
         "ties": "0",
-        "winPercent": ".538",
-        "wins": "7"
+        "winPercent": ".571",
+        "wins": "8"
       }
     ]
   }
