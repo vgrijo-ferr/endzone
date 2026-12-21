@@ -2,6 +2,213 @@
   "dia": "2026-12-20",
   "itens": [
     {
+      "id": "44a8bd782d66",
+      "titulo": "Sunday Night Football: Lions-Vikings tied 10-10 at halftime",
+      "descricao": "Detroit and Minnesota have been evenly matched through 30 minutes of Sunday night's matchup between NFC North foes.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-lions-vikings-tied-10-10-at-halftime",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T02:50Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "DET",
+        "MIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "921f0f14f76c",
+      "titulo": "Commanders' issues resurfaced in loss to the Falcons",
+      "descricao": "John Keim reports on the problems the Commanders had in their rough loss against the Falcons.",
+      "link": "https://www.espn.com/video/clip/_/id/50844590/commanders-issues-resurfaced-loss-falcons",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T02:42Z",
+      "autor": "",
+      "times": [
+        "WSH",
+        "ATL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0cd5489dc742",
+      "titulo": "DeMeco Ryans calls the Texans' 5-9 record \"a collective effort from everybody\"",
+      "descricao": "The Texans are not mathematically eliminated from the playoffs, but their season is finished.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/demeco-ryans-calls-the-texans-5-9-record-a-collective-effort-from-everybody",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T02:36Z",
+      "autor": "Charean Williams",
+      "times": [
+        "HOU"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d42f73426869",
+      "titulo": "Jayden Daniels: We got what we deserved",
+      "descricao": "Chances are good that the Commanders are going to end the season without a playoff berth and missed opportunities are going to be the story of why their season comes to an end in Week 18.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jayden-daniels-we-got-what-we-deserved",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T02:25Z",
+      "autor": "Josh Alper",
+      "times": [
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "4426348",
+          "nome": "Jayden Daniels",
+          "abrev": "WSH",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4ab228c08277",
+      "titulo": "Amon-Ra St. Brown dealing with rib injury, returns to Lions-Vikings",
+      "descricao": "One of Detroit's key offensive players has suffered an injury in the first half of Sunday's matchup with Minnesota.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/amon-ra-st-brown-dealing-with-rib-injury-returns-to-lions-vikings",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T02:20Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "DET",
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "4374302",
+          "nome": "Amon-Ra St. Brown",
+          "abrev": "DET",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d6ad4fb20acb",
+      "titulo": "Despite Saints' Week 15 win at Bucs, it's too little, too late",
+      "descricao": "The defining trait of the Kellen Moore era will be that New Orleans almost always plays its best once things are out of reach.",
+      "link": "https://www.espn.com/nfl/story/_/id/50843044/new-orleans-saints-week-15-win-too-little-too-late",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T02:05Z",
+      "autor": "Katherine Terrell",
+      "times": [
+        "NO"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "efd0d5893c75",
+      "titulo": "Shedeur Sanders faces adversity for the first time",
+      "descricao": "Daniel Oyefusi reports on how Shedeur Sanders is facing adversity for the first time as Browns' starting quarterback after loss vs. the Giants",
+      "link": "https://www.espn.com/video/clip/_/id/50844287/shedeur-sanders-faces-adversity-first",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T02:04Z",
+      "autor": "",
+      "times": [
+        "CLE",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4432762",
+          "nome": "Shedeur Sanders",
+          "abrev": "CLE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6964f2759b7a",
+      "titulo": "Jahmyr Gibbs gives Lions 10-7 lead with 14-yard touchdown",
+      "descricao": "Jahmyr Gibbs didn't play last week with an ankle injury.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-gives-lions-10-7-lead-with-14-yard-touchdown",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T02:01Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "fbb842c44ed8",
+      "titulo": "Giants one step closer to clinching NFC East",
+      "descricao": "Jordan Raanan explains just how close the Giants are to winning the division, thanks to the Falcons.",
+      "link": "https://www.espn.com/video/clip/_/id/50844246/giants-one-step-closer-clinching-nfc-east",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T01:57Z",
+      "autor": "",
+      "times": [
+        "NYG",
+        "ATL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d3502370af07",
+      "titulo": "Packers LB Ty'Ron Hopper lost his front teeth on a hit in the third quarter",
+      "descricao": "Packers linebacker Ty'Ron Hopper lost his front teeth when he tackled Dolphins running back Jaylen Wright for a 2-yard loss early in the third quarter.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-lb-tyron-hopper-lost-his-front-teeth-on-a-hit-in-the-third-quarter",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T01:57Z",
+      "autor": "Charean Williams",
+      "times": [
+        "GB",
+        "MIA"
+      ],
+      "atletas": [
+        {
+          "id": "4567406",
+          "nome": "Ty'Ron Hopper",
+          "abrev": "GB",
+          "posicao": "LB"
+        },
+        {
+          "id": "4682745",
+          "nome": "Jaylen Wright",
+          "abrev": "MIA",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "fa230606773c",
       "titulo": "Warren says Steelers lacking game plan, culture after tie against Ravens",
       "descricao": "Jaylen Warren said the Steelers were missing a \"game plan\" and \"culture\" after their unsettling tie Sunday versus the Ravens.",
@@ -229,6 +436,59 @@
           "posicao": "WR"
         }
       ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ab08649b8a32",
+      "titulo": "NFL Week 15 grades for every team: Bengals fail badly against Panthers, Steelers struggle in ugly tie with",
+      "descricao": "The Panthers clinched the NFC South with a stunning blowout of the Bengals, while the Jaguars and Bills also secured division titles in Week 15",
+      "link": "https://www.cbssports.com/nfl/news/nfl-week-15-grades-2026-bengals-panthers-steelers/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-21T01:35Z",
+      "autor": "John Breech",
+      "times": [
+        "BUF",
+        "CAR",
+        "CIN",
+        "JAX",
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d58625fd89c7",
+      "titulo": "Panthers eyeing more than just NFC South title",
+      "descricao": "Mike Kaye explains why the Panthers are focused on getting a better playoff seed after clinching the NFC South.",
+      "link": "https://www.espn.com/video/clip/_/id/50843884/panthers-eyeing-more-just-nfc-south-title",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T01:32Z",
+      "autor": "",
+      "times": [
+        "CAR"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9cb40a6d8c77",
+      "titulo": "Colts have a lot of work to do after Week 15 loss",
+      "descricao": "Stephen Holder shares his reaction to the Colts' Sunday loss to the Titans.",
+      "link": "https://www.espn.com/video/clip/_/id/50843858/colts-lot-work-do-week-15-loss",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T01:31Z",
+      "autor": "",
+      "times": [
+        "IND",
+        "TEN"
+      ],
+      "atletas": [],
       "tipo_provavel": "noticia_geral",
       "sinal_status": "REPORTADO",
       "idioma": "en"
@@ -761,6 +1021,23 @@
       "idioma": "en"
     },
     {
+      "id": "639ae6ad3640",
+      "titulo": "Dolphins learn yet another lesson in Week 15 loss",
+      "descricao": "Marcel Louis-Jacques breaks down the Dolphins' tough loss to the Packers on Sunday.",
+      "link": "https://www.espn.com/video/clip/_/id/50842920/dolphins-learn-yet-another-lesson-week-15-loss",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T00:09Z",
+      "autor": "",
+      "times": [
+        "MIA",
+        "GB"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "dedce84d9396",
       "titulo": "Vikings vs. Lions: Minnesota aims to clinch playoff berth against ailing Detroit offense",
       "descricao": "Injuries on the Lions' offensive line tilt the AFC North showdown in the Vikings' favor, but Jahmyr Gibbs will be back in action",
@@ -805,6 +1082,23 @@
         }
       ],
       "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "65a198506077",
+      "titulo": "Titans win ugly game vs. Colts",
+      "descricao": "Turron Davenport reports on the Titans beating the Colts despite it not being the best game they played.",
+      "link": "https://www.espn.com/video/clip/_/id/50842842/titans-win-ugly-game-vs-colts",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T00:01Z",
+      "autor": "",
+      "times": [
+        "TEN",
+        "IND"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
       "sinal_status": "REPORTADO",
       "idioma": "en"
     },
@@ -1053,6 +1347,112 @@
       "idioma": "en"
     },
     {
+      "id": "836cd2df8bd0",
+      "titulo": "Fernando Mendoza scrambles for 56-yard touchdown, Raiders lead 27-24",
+      "descricao": "Fernando Mendoza has put the Raiders back on top in Las Vegas.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/fernando-mendoza-scrambles-for-56-yard-touchdown-raiders-lead-27-24",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T23:27Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "LV"
+      ],
+      "atletas": [
+        {
+          "id": "4837248",
+          "nome": "Fernando Mendoza",
+          "abrev": "LV",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "dc7107097494",
+      "titulo": "Geno Smith goes for concussion evaluation, Cade Klubnik throws a TD",
+      "descricao": "The Jets saw quarterback Geno Smith head to the sideline medical tent in the third quarter, but they were still able to extend their lead over the Cardinals.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/geno-smith-goes-for-concussion-evaluation-cade-klubnik-throws-a-td",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T23:25Z",
+      "autor": "Josh Alper",
+      "times": [
+        "ARI",
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "15864",
+          "nome": "Geno Smith",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        },
+        {
+          "id": "4685413",
+          "nome": "Cade Klubnik",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "60727bfb0909",
+      "titulo": "Kedon Slovis heads to locker room, Carson Beck in at QB for Cardinals",
+      "descricao": "Quarterback Carson Beck is back in the saddle for the Cardinals.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kedon-slovis-heads-to-locker-room-carson-beck-in-at-qb-for-cardinals",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T23:02Z",
+      "autor": "Josh Alper",
+      "times": [
+        "ARI"
+      ],
+      "atletas": [
+        {
+          "id": "4428512",
+          "nome": "Kedon Slovis",
+          "abrev": "ARI",
+          "posicao": "QB"
+        },
+        {
+          "id": "4430841",
+          "nome": "Carson Beck",
+          "abrev": "ARI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3a21d14c7ec0",
+      "titulo": "Ashton Jeanty 20-yard TD gives Raiders 20-17 lead over Broncos at halftime",
+      "descricao": "The Raiders and Broncos are locked in an entertaining late-season battle, with Las Vegas holding a 20-17 lead at halftime.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ashton-jeanty-20-yard-td-gives-raiders-20-17-lead-over-broncos-at-halftime",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T23:00Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "DEN",
+        "LV"
+      ],
+      "atletas": [
+        {
+          "id": "4890973",
+          "nome": "Ashton Jeanty",
+          "abrev": "LV",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "ef899cbaba00",
       "titulo": "Kevin Stefanski: Bijan Robinson could have returned after hurting knee, didn't want to risk it",
       "descricao": "The Falcons pulled off a comeback win over the Commanders without the help of two of their top offensive players on Sunday.",
@@ -1123,6 +1523,30 @@
       "idioma": "en"
     },
     {
+      "id": "f2575d118c4f",
+      "titulo": "Dak Prescott's two rushing TDs have Cowboys up 13-7 at halftime",
+      "descricao": "Dak Prescott has two rushing touchdowns, and the Cowboys lead the Rams 13-7 at halftime.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dak-prescotts-two-rushing-tds-have-cowboys-up-13-7-at-halftime",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T22:48Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DAL",
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "2577417",
+          "nome": "Dak Prescott",
+          "abrev": "DAL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "def1af603ebe",
       "titulo": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
       "descricao": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
@@ -1141,6 +1565,23 @@
           "posicao": "WR"
         }
       ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2a934a410ce8",
+      "titulo": "Jets block field goal at end of half, lead Cardinals 17-0",
+      "descricao": "The Jets turned the ball over three times in the first half of Sunday's game in Arizona, but it didn't stop them from heading into the break with a sizable lead.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-block-field-goal-at-end-of-half-lead-cardinals-17-0",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T22:37Z",
+      "autor": "Josh Alper",
+      "times": [
+        "ARI",
+        "NYJ"
+      ],
+      "atletas": [],
       "tipo_provavel": "noticia_geral",
       "sinal_status": "REPORTADO",
       "idioma": "en"
@@ -1165,6 +1606,70 @@
           "posicao": "QB"
         }
       ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7ec296f20201",
+      "titulo": "Rams lead Cowboys 7-6",
+      "descricao": "The Rams’ first drive went 96 yards in 17 plays and used 10:09 off the clock.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-lead-cowboys-7-6",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T22:24Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DAL",
+        "LAR"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8eaa893b1aea",
+      "titulo": "Brock Bowers 51-yard catch sets up Fernando Mendoza TD, Raiders-Broncos tied 10-10",
+      "descricao": "After going down 10-3, the Raiders put together a nice response drive — thanks in large part to a big play from tight end Brock Bowers.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-bowers-51-yard-catch-sets-up-fernando-mendoza-td-raiders-broncos-tied-10-10",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T22:13Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "DEN",
+        "LV"
+      ],
+      "atletas": [
+        {
+          "id": "4432665",
+          "nome": "Brock Bowers",
+          "abrev": "LV",
+          "posicao": "TE"
+        },
+        {
+          "id": "4837248",
+          "nome": "Fernando Mendoza",
+          "abrev": "LV",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "57cef2c0397a",
+      "titulo": "Cowboys take 6-0 lead on Rams",
+      "descricao": "The Rams' first drive went 96 yards in 17 plays and used 10:09 off the clock.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-take-6-0-lead-on-rams",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T22:13Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DAL",
+        "LAR"
+      ],
+      "atletas": [],
       "tipo_provavel": "noticia_geral",
       "sinal_status": "REPORTADO",
       "idioma": "en"
@@ -4472,7 +4977,13 @@
         "TEN",
         "IND",
         "JAX",
-        "HOU"
+        "HOU",
+        "NYJ",
+        "ARI",
+        "LAR",
+        "DAL",
+        "LV",
+        "DEN"
       ],
       "atletas": [],
       "tipo_provavel": "noticia_geral",

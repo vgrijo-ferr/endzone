@@ -1,0 +1,349 @@
+{
+  "dia": "2026-12-21",
+  "itens": [
+    {
+      "id": "d70ae1475dbe",
+      "titulo": "Prescott 'frustrated' after Cowboys clinch another losing record",
+      "descricao": "Dak Prescott reflected on a \"very, very frustrating\" year that began with him putting Super Bowl expectations on the team and ended with a losing record.",
+      "link": "https://www.espn.com/nfl/story/_/id/50844796/qb-prescott-frustrated-cowboys-clinch-losing-record",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T04:05Z",
+      "autor": "Todd Archer",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "2577417",
+          "nome": "Dak Prescott",
+          "abrev": "DAL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ed6cdfdd3347",
+      "titulo": "Lions' Amon-Ra St. Brown ruled out in second half with ribs injury",
+      "descricao": "Lions receiver Amon-Ra St. Brown was ruled out of Sunday night's game against the Vikings because of a ribs injury.",
+      "link": "https://www.espn.com/nfl/story/_/id/50845031/lions-amon-ra-st-brown-ribs-ruled-vs-vikings",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T04:04Z",
+      "autor": "Eric Woodyard",
+      "times": [
+        "DET",
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "4374302",
+          "nome": "Amon-Ra St. Brown",
+          "abrev": "DET",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "de2f60297887",
+      "titulo": "Broncos grasp for answers to tackling woes as issue sours close call vs. Raiders",
+      "descricao": "Against the Raiders, the Broncos missed 10 more tackles, upping their league-worst total to 95, 17 more than the next-worst team, the Dolphins, after Sunday's play.",
+      "link": "https://www.espn.com/nfl/story/_/id/50844783/broncos-grasp-answers-tackling-woes",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T03:55Z",
+      "autor": "Jeff Legwold",
+      "times": [
+        "DEN",
+        "LV",
+        "MIA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1e4e1db80965",
+      "titulo": "Amon-Ra St. Brown injury: Lions star wide receiver ruled out with rib injury vs. Vikings",
+      "descricao": "St. Brown did not come out of the locker room with the team after halftime",
+      "link": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-21T03:47Z",
+      "autor": "Zachary Pereles",
+      "times": [
+        "DET",
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "4374302",
+          "nome": "Amon-Ra St. Brown",
+          "abrev": "DET",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2b376a47e9c0",
+      "titulo": "Lions take 24-17 lead with D.J. Reed pick-six in fourth quarter",
+      "descricao": "Minnesota QB Kirk Cousins has now thrown an interception in seven consecutive games, the longest streak of his career.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-take-24-17-lead-with-d-j-reed-pick-six-in-fourth-quarter",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T03:44Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "DET",
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "3139387",
+          "nome": "D.J. Reed",
+          "abrev": "DET",
+          "posicao": "CB"
+        },
+        {
+          "id": "14880",
+          "nome": "Kirk Cousins",
+          "abrev": "MIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a80ba92c93ab",
+      "titulo": "Rams' Myles Garrett: Baited Cowboys' Terence Steele into head-butt on 4th down",
+      "descricao": "Myles Garrett has been around the league long enough to know when it's time to try a veteran move.",
+      "link": "https://www.espn.com/nfl/story/_/id/50844635/rams-myles-garrett-baited-cowboys-terence-steele-headbutt-fourth-down",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T03:42Z",
+      "autor": "Sarah Barshop",
+      "times": [
+        "LAR",
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "3122132",
+          "nome": "Myles Garrett",
+          "abrev": "LAR",
+          "posicao": "DE"
+        },
+        {
+          "id": "3915834",
+          "nome": "Terence Steele",
+          "abrev": "DAL",
+          "posicao": "OT"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0df51aacc07d",
+      "titulo": "Jordan Love accounts for 3 TDs as the Packers beat the Dolphins 28-7",
+      "descricao": "— The Green Bay Packers finally are establishing a rushing attack just in time to remain in the running for a fourth straight playoff berth.",
+      "link": "http://www.espn.com/nfl/recap?gameId=401873133",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T03:34Z",
+      "autor": "",
+      "times": [
+        "GB",
+        "MIA"
+      ],
+      "atletas": [
+        {
+          "id": "4036378",
+          "nome": "Jordan Love",
+          "abrev": "GB",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f6c2db7427b6",
+      "titulo": "Justin Jefferson scores 7-yard touchdown, Vikings-Lions tied at 17-17",
+      "descricao": "Kirk Cousins tossed his second touchdown of the game midway through the third quarter.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-scores-7-yard-touchdown-vikings-lions-tied-at-17-17",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T03:32Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "DET",
+        "MIN",
+        "CLE"
+      ],
+      "atletas": [
+        {
+          "id": "5150249",
+          "nome": "Justin Jefferson",
+          "abrev": "CLE",
+          "posicao": "LB"
+        },
+        {
+          "id": "14880",
+          "nome": "Kirk Cousins",
+          "abrev": "MIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a4de84e6984b",
+      "titulo": "Amon-Ra St. Brown downgraded to out with ribs injury",
+      "descricao": "The Lions will have to play the rest of Sunday's game against the Vikings without their best receiver.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/amon-ra-st-brown-downgraded-to-out-with-ribs-injury",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T03:24Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "DET",
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "4374302",
+          "nome": "Amon-Ra St. Brown",
+          "abrev": "DET",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c72d180ebc92",
+      "titulo": "Hines-Allen, Walker are key for Jags defense",
+      "descricao": "Mike DiRocco explains how defensive ends Josh Hines-Allen and Travon Walker have stepped up recently for the Jaguars.",
+      "link": "https://www.espn.com/video/clip/_/id/50844803/hines-allen-walker-key-jags-defense",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T03:11Z",
+      "autor": "",
+      "times": [
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "3915239",
+          "nome": "Josh Hines-Allen",
+          "abrev": "JAX",
+          "posicao": "DE"
+        },
+        {
+          "id": "4426349",
+          "nome": "Travon Walker",
+          "abrev": "JAX",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a16e31f1358f",
+      "titulo": "'Coach's decision': Cowboys WR Pickens benched for opening series of road loss",
+      "descricao": "Dallas Cowboys receiver George Pickens was disciplined for off-field issues, and was kept off the field for the first series of Sunday's 30-23 loss to the Los Angeles Rams, and after the game, coach Brian Schottenheimer said it was a \"coach's decision.\"",
+      "link": "https://www.espn.com/nfl/story/_/id/50841379/pickens-benched-1st-series-disciplinary-reasons",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T03:10Z",
+      "autor": "Todd Archer",
+      "times": [
+        "DAL",
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "4426354",
+          "nome": "George Pickens",
+          "abrev": "DAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "97f45f1ab493",
+      "titulo": "What went wrong in the Bengals' loss vs. Panthers?",
+      "descricao": "Ben Baby reports on the Bengals' struggles and inconsistencies recently after their blowout loss to the Panthers.",
+      "link": "https://www.espn.com/video/clip/_/id/50844810/what-went-wrong-bengals-loss-vs-panthers",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T03:10Z",
+      "autor": "",
+      "times": [
+        "CIN",
+        "CAR"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "65751b2b9753",
+      "titulo": "Jahmyr Gibbs zooms for 57-yard touchdown, Lions lead 17-10",
+      "descricao": "Gibbs went untouched for a go-ahead touchdown early in the third quarter.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-zooms-for-57-yard-touchdown-lions-lead-17-10",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T03:09Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ad0361ffedd3",
+      "titulo": "Tracking Jaguars CB/WR Travis Hunter's 2026 season: Snaps on offense, defense",
+      "descricao": "Every week, we will look at how many snaps the two-way corner/receiver plays on offense and defense. Is there a trend in his usage?",
+      "link": "https://www.espn.com/nfl/story/_/id/50043976/jacksonville-jaguars-travis-hunter-stats-snaps-tracker",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T03:07Z",
+      "autor": "Michael DiRocco",
+      "times": [
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4685415",
+          "nome": "Travis Hunter",
+          "abrev": "JAX",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    }
+  ]
+}
