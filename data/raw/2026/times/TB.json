@@ -126,7 +126,7 @@
         "idade": 24,
         "universidade": "Barton",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4608810",
@@ -226,7 +226,7 @@
         "idade": 31,
         "universidade": "North Dakota State",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4430871",
@@ -268,7 +268,7 @@
         "idade": 32,
         "universidade": "Florida",
         "experiencia": 10,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4870617",
@@ -418,7 +418,7 @@
         "idade": 24,
         "universidade": "SMU",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4566165",
@@ -740,10 +740,10 @@
       "data_utc": "2026-12-20T18:00Z",
       "em_casa": true,
       "adversario": "NO",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 20,
+      "placar_adv": 32,
+      "resultado": "D"
     },
     {
       "id": "401873146",
@@ -788,7 +788,7 @@
       "nome": "Baker Mayfield",
       "camisa": "6",
       "posicao": "QB",
-      "valor": "191/295, 1972 jardas, 11 TD, 7 INT"
+      "valor": "208/329, 2139 jardas, 11 TD, 9 INT"
     },
     {
       "categoria": "Corrida",
@@ -802,21 +802,21 @@
       "nome": "Emeka Egbuka",
       "camisa": "2",
       "posicao": "WR",
-      "valor": "50 recepções, 466 jardas, 3 TD"
+      "valor": "52 recepções, 487 jardas, 3 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Josiah Trotter",
       "camisa": "45",
       "posicao": "LB",
-      "valor": "116"
+      "valor": "130"
     },
     {
       "categoria": "Sacks",
-      "nome": "David Walker",
-      "camisa": "51",
+      "nome": "Yaya Diaby",
+      "camisa": "0",
       "posicao": "LB",
-      "valor": "5"
+      "valor": "6.5"
     },
     {
       "categoria": "Interceptações",

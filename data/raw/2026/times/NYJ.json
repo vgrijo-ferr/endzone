@@ -139,6 +139,16 @@
         "lesao": null
       },
       {
+        "id": "4373656",
+        "nome": "Max Mitchell",
+        "camisa": "61",
+        "posicao": "OT",
+        "idade": 27,
+        "universidade": "Louisiana",
+        "experiencia": 5,
+        "lesao": null
+      },
+      {
         "id": "4242000",
         "nome": "Josh Myers",
         "camisa": "71",
@@ -176,7 +186,7 @@
         "idade": 27,
         "universidade": "Memphis",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3134353",
@@ -186,7 +196,7 @@
         "idade": 33,
         "universidade": "Utah",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4361372",
@@ -276,7 +286,7 @@
         "idade": 28,
         "universidade": "Virginia",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Out"
       }
     ],
     "defesa": [
@@ -348,7 +358,7 @@
         "idade": 28,
         "universidade": "Iowa",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4612836",
@@ -368,7 +378,7 @@
         "idade": 23,
         "universidade": "Virginia Tech",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4700136",
@@ -379,6 +389,16 @@
         "universidade": "Miami",
         "experiencia": 2,
         "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4045299",
+        "nome": "Marcelino McCrary-Ball",
+        "camisa": "41",
+        "posicao": "LB",
+        "idade": 27,
+        "universidade": "Indiana",
+        "experiencia": 3,
+        "lesao": null
       },
       {
         "id": "4361767",
@@ -518,7 +538,7 @@
         "idade": 23,
         "universidade": "Kentucky",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4570470",
@@ -623,16 +643,6 @@
         "universidade": "Michigan",
         "experiencia": 3,
         "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4373656",
-        "nome": "Max Mitchell",
-        "camisa": "61",
-        "posicao": "OT",
-        "idade": 27,
-        "universidade": "Louisiana",
-        "experiencia": 5,
-        "lesao": "Questionable"
       },
       {
         "id": "4429105",
@@ -820,10 +830,10 @@
       "data_utc": "2026-12-20T21:05Z",
       "em_casa": false,
       "adversario": "ARI",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 35,
+      "placar_adv": 14,
+      "resultado": "V"
     },
     {
       "id": "401873151",
@@ -868,42 +878,42 @@
       "nome": "Geno Smith",
       "camisa": "7",
       "posicao": "QB",
-      "valor": "247/374, 2816 jardas, 17 TD, 3 INT"
+      "valor": "265/397, 3077 jardas, 19 TD, 4 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Braelon Allen",
       "camisa": "0",
       "posicao": "RB",
-      "valor": "173 corridas, 829 jardas, 3 TD"
+      "valor": "197 corridas, 915 jardas, 4 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Garrett Wilson",
       "camisa": "5",
       "posicao": "WR",
-      "valor": "62 recepções, 812 jardas, 3 TD"
+      "valor": "66 recepções, 889 jardas, 4 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Jamien Sherwood",
       "camisa": "44",
       "posicao": "LB",
-      "valor": "107"
+      "valor": "118"
     },
     {
       "categoria": "Sacks",
       "nome": "David Bailey",
       "camisa": "31",
       "posicao": "LB",
-      "valor": "12.5"
+      "valor": "13"
     },
     {
       "categoria": "Interceptações",
       "nome": "Minkah Fitzpatrick",
       "camisa": "29",
       "posicao": "S",
-      "valor": "2"
+      "valor": "3"
     }
   ],
   "fonte": "ESPN"

@@ -76,7 +76,7 @@
         "idade": 27,
         "universidade": "Texas",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4575131",
@@ -146,7 +146,7 @@
         "idade": 24,
         "universidade": "UTSA",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3930066",
@@ -166,7 +166,7 @@
         "idade": 23,
         "universidade": "Rutgers",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4602667",
@@ -226,7 +226,7 @@
         "idade": 25,
         "universidade": "Washington State",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4690923",
@@ -246,7 +246,7 @@
         "idade": 25,
         "universidade": "Utah",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4697815",
@@ -266,7 +266,7 @@
         "idade": 22,
         "universidade": "Clemson",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3042702",
@@ -438,7 +438,7 @@
         "idade": 32,
         "universidade": "UCLA",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4430560",
@@ -840,10 +840,10 @@
       "data_utc": "2026-12-20T18:00Z",
       "em_casa": true,
       "adversario": "ATL",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 21,
+      "placar_adv": 22,
+      "resultado": "D"
     },
     {
       "id": "401873147",
@@ -888,28 +888,28 @@
       "nome": "Jayden Daniels",
       "camisa": "5",
       "posicao": "QB",
-      "valor": "194/299, 2027 jardas, 11 TD, 3 INT"
+      "valor": "209/321, 2219 jardas, 13 TD, 5 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Jacory Croskey-Merritt",
       "camisa": "22",
       "posicao": "RB",
-      "valor": "123 corridas, 482 jardas, 6 TD"
+      "valor": "135 corridas, 516 jardas, 6 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Stefon Diggs",
       "camisa": "3",
       "posicao": "WR",
-      "valor": "54 recepções, 575 jardas, 6 TD"
+      "valor": "59 recepções, 649 jardas, 6 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Sonny Styles",
       "camisa": "52",
       "posicao": "LB",
-      "valor": "110"
+      "valor": "130"
     },
     {
       "categoria": "Sacks",

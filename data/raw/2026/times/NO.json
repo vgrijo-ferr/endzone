@@ -116,7 +116,7 @@
         "idade": 24,
         "universidade": "North Dakota State",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3917331",
@@ -176,7 +176,7 @@
         "idade": 26,
         "universidade": "North Carolina",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4258199",
@@ -478,7 +478,7 @@
         "idade": 33,
         "universidade": "Fort Hays",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4361194",
@@ -488,7 +488,7 @@
         "idade": 26,
         "universidade": "South Dakota State",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4683215",
@@ -840,10 +840,10 @@
       "data_utc": "2026-12-20T18:00Z",
       "em_casa": false,
       "adversario": "TB",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 32,
+      "placar_adv": 20,
+      "resultado": "V"
     },
     {
       "id": "401873148",
@@ -895,14 +895,14 @@
       "nome": "Travis Etienne Jr.",
       "camisa": "3",
       "posicao": "RB",
-      "valor": "94 corridas, 405 jardas, 1 TD"
+      "valor": "107 corridas, 451 jardas, 2 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Chris Olave",
       "camisa": "12",
       "posicao": "WR",
-      "valor": "83 recepções, 1150 jardas, 3 TD"
+      "valor": "86 recepções, 1254 jardas, 4 TD"
     },
     {
       "categoria": "Tackles",

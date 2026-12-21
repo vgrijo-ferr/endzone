@@ -16,7 +16,7 @@
         "idade": 23,
         "universidade": "Illinois",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4242390",
@@ -26,7 +26,7 @@
         "idade": 29,
         "universidade": "Notre Dame",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4873706",
@@ -56,7 +56,7 @@
         "idade": 24,
         "universidade": "Kentucky",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4429466",
@@ -96,7 +96,7 @@
         "idade": 28,
         "universidade": "Alabama",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4360887",
@@ -106,7 +106,7 @@
         "idade": 27,
         "universidade": "South Florida",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4819231",
@@ -126,7 +126,7 @@
         "idade": 25,
         "universidade": "USC",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4036378",
@@ -166,7 +166,7 @@
         "idade": 26,
         "universidade": "Western Michigan",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3821571",
@@ -358,7 +358,7 @@
         "idade": 25,
         "universidade": "Tennessee",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4567406",
@@ -840,10 +840,10 @@
       "data_utc": "2026-12-20T18:00Z",
       "em_casa": true,
       "adversario": "MIA",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 28,
+      "placar_adv": 7,
+      "resultado": "V"
     },
     {
       "id": "401873141",
@@ -888,35 +888,35 @@
       "nome": "Jordan Love",
       "camisa": "10",
       "posicao": "QB",
-      "valor": "293/463, 3662 jardas, 27 TD, 10 INT"
+      "valor": "314/494, 3877 jardas, 29 TD, 10 INT"
     },
     {
       "categoria": "Corrida",
-      "nome": "Kaleb Johnson",
-      "camisa": "26",
+      "nome": "Josh Jacobs",
+      "camisa": "8",
       "posicao": "RB",
-      "valor": "65 corridas, 239 jardas, 1 TD"
+      "valor": "95 corridas, 307 jardas, 3 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Christian Watson",
       "camisa": "9",
       "posicao": "WR",
-      "valor": "66 recepções, 1132 jardas, 10 TD"
+      "valor": "72 recepções, 1188 jardas, 11 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Evan Williams",
       "camisa": "33",
       "posicao": "S",
-      "valor": "109"
+      "valor": "111"
     },
     {
       "categoria": "Sacks",
       "nome": "Lukas Van Ness",
       "camisa": "90",
       "posicao": "DE",
-      "valor": "6"
+      "valor": "8"
     },
     {
       "categoria": "Interceptações",

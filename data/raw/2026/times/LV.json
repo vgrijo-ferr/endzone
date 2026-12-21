@@ -16,7 +16,7 @@
         "idade": 24,
         "universidade": "TCU",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "5150247",
@@ -56,7 +56,7 @@
         "idade": 25,
         "universidade": "Kansas",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4606683",
@@ -206,7 +206,7 @@
         "idade": 25,
         "universidade": "Towson",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4045305",
@@ -236,7 +236,7 @@
         "idade": 24,
         "universidade": "Tennessee",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4428718",
@@ -308,7 +308,7 @@
         "idade": 28,
         "universidade": "Southern Illinois",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3916655",
@@ -378,7 +378,7 @@
         "idade": 23,
         "universidade": "Arizona",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4243916",
@@ -428,7 +428,7 @@
         "idade": 26,
         "universidade": "South Alabama",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4917354",
@@ -488,7 +488,7 @@
         "idade": 25,
         "universidade": "Ole Miss",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4259632",
@@ -629,7 +629,7 @@
         "nome": "Justin Pickett",
         "camisa": "77",
         "posicao": "G",
-        "idade": 23,
+        "idade": 24,
         "universidade": "Duke",
         "experiencia": 0,
         "lesao": "Injured Reserve"
@@ -810,10 +810,10 @@
       "data_utc": "2026-12-20T21:25Z",
       "em_casa": true,
       "adversario": "DEN",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 30,
+      "placar_adv": 31,
+      "resultado": "D"
     },
     {
       "id": "401873152",
@@ -858,21 +858,21 @@
       "nome": "Ashton Jeanty",
       "camisa": "2",
       "posicao": "RB",
-      "valor": "165 corridas, 555 jardas, 1 TD"
+      "valor": "179 corridas, 594 jardas, 1 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Brock Bowers",
       "camisa": "89",
       "posicao": "TE",
-      "valor": "53 recepções, 731 jardas, 6 TD"
+      "valor": "62 recepções, 841 jardas, 6 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Nakobe Dean",
       "camisa": "17",
       "posicao": "LB",
-      "valor": "139"
+      "valor": "148"
     },
     {
       "categoria": "Sacks",

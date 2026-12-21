@@ -26,7 +26,7 @@
         "idade": 22,
         "universidade": "Syracuse",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4686248",
@@ -116,7 +116,7 @@
         "idade": 27,
         "universidade": "Minnesota",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4242391",
@@ -256,7 +256,7 @@
         "idade": 28,
         "universidade": "Wisconsin",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4432620",
@@ -276,7 +276,7 @@
         "idade": 24,
         "universidade": "Stanford",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       }
     ],
     "defesa": [
@@ -368,7 +368,7 @@
         "idade": 23,
         "universidade": "Maryland",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4429168",
@@ -425,10 +425,10 @@
         "nome": "Kaevon Merriweather",
         "camisa": "26",
         "posicao": "S",
-        "idade": 26,
+        "idade": 27,
         "universidade": "Iowa",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4240610",
@@ -488,7 +488,7 @@
         "idade": 23,
         "universidade": "Texas A&M",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4877475",
@@ -538,7 +538,7 @@
         "idade": 22,
         "universidade": "South Carolina",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4426349",
@@ -900,10 +900,10 @@
       "data_utc": "2026-12-20T18:00Z",
       "em_casa": false,
       "adversario": "HOU",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 16,
+      "placar_adv": 10,
+      "resultado": "V"
     },
     {
       "id": "401873154",
@@ -955,35 +955,35 @@
       "nome": "Bhayshul Tuten",
       "camisa": "33",
       "posicao": "RB",
-      "valor": "178 corridas, 721 jardas, 6 TD"
+      "valor": "199 corridas, 791 jardas, 7 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Parker Washington",
       "camisa": "11",
       "posicao": "WR",
-      "valor": "44 recepções, 748 jardas, 6 TD"
+      "valor": "49 recepções, 781 jardas, 6 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Foyesade Oluokun",
       "camisa": "23",
       "posicao": "LB",
-      "valor": "99"
+      "valor": "106"
     },
     {
       "categoria": "Sacks",
       "nome": "Josh Hines-Allen",
       "camisa": "41",
       "posicao": "DE",
-      "valor": "5.5"
+      "valor": "6.5"
     },
     {
       "categoria": "Interceptações",
       "nome": "Travis Hunter",
       "camisa": "12",
       "posicao": "WR",
-      "valor": "4"
+      "valor": "5"
     }
   ],
   "fonte": "ESPN"

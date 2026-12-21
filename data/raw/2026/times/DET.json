@@ -226,7 +226,7 @@
         "idade": 27,
         "universidade": "USC",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "5123663",
@@ -378,7 +378,7 @@
         "idade": 26,
         "universidade": "Rutgers",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4360383",
@@ -478,7 +478,7 @@
         "idade": 24,
         "universidade": "Missouri",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "3139387",
@@ -920,10 +920,10 @@
       "data_utc": "2026-12-21T01:20Z",
       "em_casa": false,
       "adversario": "MIN",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 27,
+      "placar_adv": 24,
+      "resultado": "V"
     },
     {
       "id": "401873155",
@@ -968,28 +968,28 @@
       "nome": "Jared Goff",
       "camisa": "16",
       "posicao": "QB",
-      "valor": "293/430, 3573 jardas, 24 TD, 5 INT"
+      "valor": "312/456, 3740 jardas, 24 TD, 5 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Jahmyr Gibbs",
       "camisa": "0",
       "posicao": "RB",
-      "valor": "260 corridas, 1337 jardas, 17 TD"
+      "valor": "286 corridas, 1470 jardas, 19 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Amon-Ra St. Brown",
       "camisa": "14",
       "posicao": "WR",
-      "valor": "93 recepções, 1091 jardas, 9 TD"
+      "valor": "96 recepções, 1125 jardas, 9 TD"
     },
     {
       "categoria": "Tackles",
-      "nome": "Chuck Clark",
-      "camisa": "36",
-      "posicao": "S",
-      "valor": "68"
+      "nome": "Roger McCreary",
+      "camisa": "21",
+      "posicao": "CB",
+      "valor": "70"
     },
     {
       "categoria": "Sacks",

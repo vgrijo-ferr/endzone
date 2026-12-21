@@ -16,7 +16,7 @@
         "idade": 25,
         "universidade": "Tennessee",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4373626",
@@ -36,7 +36,7 @@
         "idade": 24,
         "universidade": "Miami",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4366910",
@@ -66,7 +66,7 @@
         "idade": 24,
         "universidade": "Texas",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "2579604",
@@ -106,7 +106,7 @@
         "idade": 30,
         "universidade": "Arkansas",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4429782",
@@ -156,7 +156,7 @@
         "idade": 40,
         "universidade": "San Diego",
         "experiencia": 13,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4427728",
@@ -196,7 +196,7 @@
         "idade": 26,
         "universidade": "Oregon State",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "2978247",
@@ -206,7 +206,7 @@
         "idade": 33,
         "universidade": "Oregon State",
         "experiencia": 11,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4428512",
@@ -216,7 +216,7 @@
         "idade": 25,
         "universidade": "BYU",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4869132",
@@ -256,7 +256,7 @@
         "idade": 23,
         "universidade": "Ole Miss",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4570738",
@@ -338,7 +338,7 @@
         "idade": 31,
         "universidade": "TCU",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4244606",
@@ -378,7 +378,7 @@
         "idade": 26,
         "universidade": "SMU",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4431433",
@@ -448,7 +448,7 @@
         "idade": 23,
         "universidade": "Iowa",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4429071",
@@ -518,7 +518,7 @@
         "idade": 23,
         "universidade": "Ole Miss",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4613029",
@@ -528,7 +528,7 @@
         "idade": 24,
         "universidade": "Arizona",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4040983",
@@ -910,10 +910,10 @@
       "data_utc": "2026-12-20T21:05Z",
       "em_casa": true,
       "adversario": "NYJ",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 14,
+      "placar_adv": 35,
+      "resultado": "D"
     },
     {
       "id": "401873148",
@@ -958,21 +958,21 @@
       "nome": "Tyler Allgeier",
       "camisa": "22",
       "posicao": "RB",
-      "valor": "151 corridas, 630 jardas, 3 TD"
+      "valor": "165 corridas, 678 jardas, 3 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Trey McBride",
       "camisa": "85",
       "posicao": "TE",
-      "valor": "96 recepções, 820 jardas, 7 TD"
+      "valor": "102 recepções, 891 jardas, 7 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Mack Wilson Sr.",
       "camisa": "1",
       "posicao": "LB",
-      "valor": "92"
+      "valor": "100"
     },
     {
       "categoria": "Sacks",

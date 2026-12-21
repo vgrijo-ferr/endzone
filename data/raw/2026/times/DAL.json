@@ -36,7 +36,7 @@
         "idade": 22,
         "universidade": "Georgia Southern",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4372519",
@@ -56,7 +56,7 @@
         "idade": 27,
         "universidade": "Wisconsin",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "5083754",
@@ -106,7 +106,7 @@
         "idade": 26,
         "universidade": "UTEP",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4241389",
@@ -216,7 +216,7 @@
         "idade": 24,
         "universidade": "East Carolina",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4568652",
@@ -256,7 +256,7 @@
         "idade": 30,
         "universidade": "TCU",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3051738",
@@ -298,7 +298,7 @@
         "idade": 25,
         "universidade": "Syracuse",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4241921",
@@ -328,7 +328,7 @@
         "idade": 23,
         "universidade": "Syracuse",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3122752",
@@ -358,7 +358,7 @@
         "idade": 28,
         "universidade": "South Carolina State",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4683848",
@@ -820,10 +820,10 @@
       "data_utc": "2026-12-20T21:25Z",
       "em_casa": false,
       "adversario": "LAR",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 23,
+      "placar_adv": 30,
+      "resultado": "D"
     },
     {
       "id": "401873154",
@@ -868,28 +868,28 @@
       "nome": "Dak Prescott",
       "camisa": "4",
       "posicao": "QB",
-      "valor": "311/472, 3533 jardas, 28 TD, 9 INT"
+      "valor": "326/497, 3714 jardas, 28 TD, 9 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Javonte Williams",
       "camisa": "33",
       "posicao": "RB",
-      "valor": "231 corridas, 892 jardas, 12 TD"
+      "valor": "246 corridas, 957 jardas, 12 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "CeeDee Lamb",
       "camisa": "88",
       "posicao": "WR",
-      "valor": "100 recepções, 1341 jardas, 10 TD"
+      "valor": "102 recepções, 1362 jardas, 10 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Caleb Downs",
       "camisa": "13",
       "posicao": "S",
-      "valor": "84"
+      "valor": "96"
     },
     {
       "categoria": "Sacks",

@@ -146,7 +146,7 @@
         "idade": 24,
         "universidade": "Oklahoma State",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "15946",
@@ -186,7 +186,7 @@
         "idade": 23,
         "universidade": "Alabama",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4386544",
@@ -318,7 +318,7 @@
         "idade": 30,
         "universidade": "Texas A&M",
         "experiencia": 10,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4431118",
@@ -338,7 +338,7 @@
         "idade": 27,
         "universidade": "Toledo",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4596363",
@@ -418,7 +418,7 @@
         "idade": 29,
         "universidade": "NC State",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4598574",
@@ -438,7 +438,7 @@
         "idade": 24,
         "universidade": "Wofford",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4258485",
@@ -910,10 +910,10 @@
       "data_utc": "2026-12-20T21:25Z",
       "em_casa": true,
       "adversario": "DAL",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 30,
+      "placar_adv": 23,
+      "resultado": "V"
     },
     {
       "id": "401873143",
@@ -958,14 +958,14 @@
       "nome": "Matthew Stafford",
       "camisa": "9",
       "posicao": "QB",
-      "valor": "298/451, 3125 jardas, 20 TD, 13 INT"
+      "valor": "322/479, 3305 jardas, 22 TD, 13 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Blake Corum",
       "camisa": "24",
       "posicao": "RB",
-      "valor": "165 corridas, 931 jardas, 6 TD"
+      "valor": "192 corridas, 1080 jardas, 7 TD"
     },
     {
       "categoria": "Recepção",
@@ -979,7 +979,7 @@
       "nome": "Quentin Lake",
       "camisa": "37",
       "posicao": "S",
-      "valor": "91"
+      "valor": "95"
     },
     {
       "categoria": "Sacks",

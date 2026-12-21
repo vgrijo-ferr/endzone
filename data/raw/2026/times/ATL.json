@@ -136,7 +136,7 @@
         "idade": 25,
         "universidade": "USC",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "16713",
@@ -156,7 +156,7 @@
         "idade": 22,
         "universidade": "Alabama",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4249624",
@@ -196,6 +196,16 @@
         "idade": 24,
         "universidade": "Texas",
         "experiencia": 4,
+        "lesao": "Questionable"
+      },
+      {
+        "id": "4241474",
+        "nome": "Brian Robinson Jr.",
+        "camisa": "15",
+        "posicao": "RB",
+        "idade": 27,
+        "universidade": "Alabama",
+        "experiencia": 5,
         "lesao": null
       },
       {
@@ -206,7 +216,7 @@
         "idade": 22,
         "universidade": "Minnesota St Moorhead",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4034961",
@@ -236,7 +246,7 @@
         "idade": 23,
         "universidade": "Texas",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4035020",
@@ -256,7 +266,7 @@
         "idade": 29,
         "universidade": "Virginia",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Out"
       }
     ],
     "defesa": [
@@ -378,7 +388,7 @@
         "idade": 26,
         "universidade": "Alabama",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4240596",
@@ -418,7 +428,7 @@
         "idade": 29,
         "universidade": "Western Illinois",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4575860",
@@ -428,7 +438,7 @@
         "idade": 25,
         "universidade": "Rutgers",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "5081394",
@@ -548,7 +558,7 @@
         "idade": 30,
         "universidade": "Maryland",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       }
     ],
     "especiais": [
@@ -653,16 +663,6 @@
         "universidade": "Washington",
         "experiencia": 3,
         "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4241474",
-        "nome": "Brian Robinson Jr.",
-        "camisa": "15",
-        "posicao": "RB",
-        "idade": 27,
-        "universidade": "Alabama",
-        "experiencia": 5,
-        "lesao": null
       },
       {
         "id": "4241401",
@@ -860,10 +860,10 @@
       "data_utc": "2026-12-20T18:00Z",
       "em_casa": false,
       "adversario": "WSH",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 22,
+      "placar_adv": 21,
+      "resultado": "V"
     },
     {
       "id": "401873146",
@@ -915,7 +915,7 @@
       "nome": "Bijan Robinson",
       "camisa": "7",
       "posicao": "RB",
-      "valor": "235 corridas, 1151 jardas, 7 TD"
+      "valor": "258 corridas, 1219 jardas, 7 TD"
     },
     {
       "categoria": "Recepção",
@@ -929,14 +929,21 @@
       "nome": "Kendal Daniels",
       "camisa": "53",
       "posicao": "LB",
-      "valor": "92"
+      "valor": "95"
     },
     {
       "categoria": "Sacks",
       "nome": "Za'Darius Smith",
       "camisa": "55",
       "posicao": "DE",
-      "valor": "5.5"
+      "valor": "6.5"
+    },
+    {
+      "categoria": "Interceptações",
+      "nome": "DeMarcco Hellams",
+      "camisa": "23",
+      "posicao": "S",
+      "valor": "2"
     }
   ],
   "fonte": "ESPN"

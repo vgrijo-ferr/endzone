@@ -61,11 +61,11 @@
       {
         "id": "4039050",
         "nome": "Devin Duvernay",
-        "camisa": null,
+        "camisa": "81",
         "posicao": "WR",
         "idade": 29,
         "universidade": "Texas",
-        "experiencia": 6,
+        "experiencia": 7,
         "lesao": null
       },
       {
@@ -156,7 +156,7 @@
         "idade": 22,
         "universidade": "LSU",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4361178",
@@ -226,7 +226,7 @@
         "idade": 22,
         "universidade": "Clemson",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4430876",
@@ -338,7 +338,7 @@
         "idade": 23,
         "universidade": "Marshall",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4575517",
@@ -408,7 +408,7 @@
         "idade": 37,
         "universidade": "Georgia",
         "experiencia": 14,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "2969961",
@@ -418,7 +418,7 @@
         "idade": 32,
         "universidade": "Miami",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4362139",
@@ -478,7 +478,7 @@
         "idade": 25,
         "universidade": "Virginia Tech",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4702918",
@@ -583,6 +583,16 @@
         "lesao": null
       },
       {
+        "id": "4697745",
+        "nome": "Tyler Loop",
+        "camisa": "33",
+        "posicao": "PK",
+        "idade": 25,
+        "universidade": "Arizona",
+        "experiencia": 2,
+        "lesao": null
+      },
+      {
         "id": "3915184",
         "nome": "Nick Moore",
         "camisa": "46",
@@ -633,16 +643,6 @@
         "universidade": "Western Michigan",
         "experiencia": 2,
         "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4697745",
-        "nome": "Tyler Loop",
-        "camisa": "33",
-        "posicao": "PK",
-        "idade": 25,
-        "universidade": "Arizona",
-        "experiencia": 2,
-        "lesao": "Questionable"
       },
       {
         "id": "3915470",
@@ -870,10 +870,10 @@
       "data_utc": "2026-12-20T18:00Z",
       "em_casa": false,
       "adversario": "PIT",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 13,
+      "placar_adv": 13,
+      "resultado": "E"
     },
     {
       "id": "401873149",
@@ -918,28 +918,28 @@
       "nome": "Jacoby Brissett",
       "camisa": "11",
       "posicao": "QB",
-      "valor": "89/141, 1170 jardas, 5 TD, 3 INT"
+      "valor": "112/178, 1351 jardas, 5 TD, 4 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Derrick Henry",
       "camisa": "22",
       "posicao": "RB",
-      "valor": "233 corridas, 902 jardas, 12 TD"
+      "valor": "243 corridas, 942 jardas, 13 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Zay Flowers",
       "camisa": "4",
       "posicao": "WR",
-      "valor": "66 recepções, 999 jardas, 5 TD"
+      "valor": "72 recepções, 1043 jardas, 5 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Roquan Smith",
       "camisa": "0",
       "posicao": "LB",
-      "valor": "104"
+      "valor": "113"
     },
     {
       "categoria": "Sacks",

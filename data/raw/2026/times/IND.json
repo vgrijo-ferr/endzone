@@ -46,7 +46,7 @@
         "idade": 28,
         "universidade": "SMU",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4683151",
@@ -116,7 +116,7 @@
         "idade": 24,
         "universidade": "Kansas State",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4683423",
@@ -156,7 +156,7 @@
         "idade": 26,
         "universidade": "Oklahoma",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4722908",
@@ -298,7 +298,7 @@
         "idade": 21,
         "universidade": "Georgia",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "5088571",
@@ -331,6 +331,16 @@
         "lesao": null
       },
       {
+        "id": "4240896",
+        "nome": "Micheal Clemons",
+        "camisa": "72",
+        "posicao": "DE",
+        "idade": 29,
+        "universidade": "Texas A&M",
+        "experiencia": 5,
+        "lesao": null
+      },
+      {
         "id": "4695991",
         "nome": "Johnathan Edwards",
         "camisa": "35",
@@ -338,7 +348,7 @@
         "idade": 25,
         "universidade": "Tulane",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3929641",
@@ -428,7 +438,7 @@
         "idade": 24,
         "universidade": "Alabama",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4058825",
@@ -438,7 +448,7 @@
         "idade": 33,
         "universidade": "Albany State",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4361196",
@@ -478,7 +488,7 @@
         "idade": 24,
         "universidade": "Minnesota",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4037361",
@@ -573,16 +583,6 @@
         "universidade": "Missouri",
         "experiencia": 3,
         "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4240896",
-        "nome": "Micheal Clemons",
-        "camisa": "72",
-        "posicao": "DE",
-        "idade": 29,
-        "universidade": "Texas A&M",
-        "experiencia": 5,
-        "lesao": null
       },
       {
         "id": "4685324",
@@ -820,10 +820,10 @@
       "data_utc": "2026-12-20T18:00Z",
       "em_casa": false,
       "adversario": "TEN",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 14,
+      "placar_adv": 20,
+      "resultado": "D"
     },
     {
       "id": "401873145",
@@ -868,21 +868,21 @@
       "nome": "Jonathan Taylor",
       "camisa": "28",
       "posicao": "RB",
-      "valor": "240 corridas, 1000 jardas, 10 TD"
+      "valor": "251 corridas, 1016 jardas, 10 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Tyler Warren",
       "camisa": "84",
       "posicao": "TE",
-      "valor": "50 recepções, 395 jardas, 2 TD"
+      "valor": "58 recepções, 460 jardas, 2 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Bryce Boettcher",
       "camisa": "50",
       "posicao": "LB",
-      "valor": "70"
+      "valor": "78"
     },
     {
       "categoria": "Sacks",

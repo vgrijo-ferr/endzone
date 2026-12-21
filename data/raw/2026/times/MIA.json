@@ -56,7 +56,7 @@
         "idade": 25,
         "universidade": "Missouri",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4869645",
@@ -86,7 +86,7 @@
         "idade": 22,
         "universidade": "Oklahoma State",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4362135",
@@ -96,7 +96,7 @@
         "idade": 26,
         "universidade": "UConn",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4685116",
@@ -196,7 +196,7 @@
         "idade": 27,
         "universidade": "TCU",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4819257",
@@ -206,7 +206,7 @@
         "idade": 22,
         "universidade": "Arizona",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4249417",
@@ -236,6 +236,16 @@
         "idade": 27,
         "universidade": "SE Louisiana",
         "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "4242512",
+        "nome": "Malik Willis",
+        "camisa": "2",
+        "posicao": "QB",
+        "idade": 27,
+        "universidade": "Liberty",
+        "experiencia": 5,
         "lesao": null
       },
       {
@@ -328,7 +338,7 @@
         "idade": 26,
         "universidade": "South Carolina",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4259804",
@@ -448,7 +458,7 @@
         "idade": 23,
         "universidade": "Maryland",
         "experiencia": 2,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "4046528",
@@ -663,16 +673,6 @@
         "universidade": "Virginia",
         "experiencia": 3,
         "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4242512",
-        "nome": "Malik Willis",
-        "camisa": "2",
-        "posicao": "QB",
-        "idade": 27,
-        "universidade": "Liberty",
-        "experiencia": 5,
-        "lesao": "Questionable"
       }
     ]
   },
@@ -840,10 +840,10 @@
       "data_utc": "2026-12-20T18:00Z",
       "em_casa": false,
       "adversario": "GB",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 7,
+      "placar_adv": 28,
+      "resultado": "D"
     },
     {
       "id": "401873150",
@@ -888,7 +888,7 @@
       "nome": "Malik Willis",
       "camisa": "2",
       "posicao": "QB",
-      "valor": "121/208, 1396 jardas, 6 TD, 6 INT"
+      "valor": "130/223, 1506 jardas, 7 TD, 6 INT"
     },
     {
       "categoria": "Corrida",
@@ -902,14 +902,14 @@
       "nome": "Caleb Douglas",
       "camisa": "7",
       "posicao": "WR",
-      "valor": "34 recepções, 550 jardas, 3 TD"
+      "valor": "35 recepções, 576 jardas, 3 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Jacob Rodriguez",
       "camisa": "10",
       "posicao": "LB",
-      "valor": "122"
+      "valor": "136"
     },
     {
       "categoria": "Sacks",

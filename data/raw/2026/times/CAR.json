@@ -96,7 +96,7 @@
         "idade": 23,
         "universidade": "Kansas State",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4241416",
@@ -126,7 +126,7 @@
         "idade": 25,
         "universidade": "Georgia Tech",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4362647",
@@ -136,7 +136,7 @@
         "idade": 29,
         "universidade": "LSU",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4685472",
@@ -256,7 +256,7 @@
         "idade": 34,
         "universidade": "Georgia Tech",
         "experiencia": 9,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "4685720",
@@ -318,7 +318,7 @@
         "idade": 25,
         "universidade": "Illinois",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3917016",
@@ -860,10 +860,10 @@
       "data_utc": "2026-12-20T18:00Z",
       "em_casa": true,
       "adversario": "CIN",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 45,
+      "placar_adv": 20,
+      "resultado": "V"
     },
     {
       "id": "401873144",
@@ -908,21 +908,21 @@
       "nome": "Bryce Young",
       "camisa": "9",
       "posicao": "QB",
-      "valor": "293/465, 3522 jardas, 26 TD, 7 INT"
+      "valor": "316/496, 3862 jardas, 30 TD, 7 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Chuba Hubbard",
       "camisa": "30",
       "posicao": "RB",
-      "valor": "255 corridas, 1254 jardas, 15 TD"
+      "valor": "274 corridas, 1354 jardas, 17 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Tetairoa McMillan",
       "camisa": "4",
       "posicao": "WR",
-      "valor": "71 recepções, 973 jardas, 6 TD"
+      "valor": "76 recepções, 1144 jardas, 8 TD"
     },
     {
       "categoria": "Tackles",
@@ -936,7 +936,7 @@
       "nome": "Princely Umanmielen",
       "camisa": "3",
       "posicao": "LB",
-      "valor": "6.5"
+      "valor": "7.5"
     },
     {
       "categoria": "Interceptações",

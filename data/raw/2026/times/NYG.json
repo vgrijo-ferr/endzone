@@ -26,7 +26,7 @@
         "idade": 23,
         "universidade": "Illinois",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3115303",
@@ -229,6 +229,16 @@
         "lesao": null
       },
       {
+        "id": "4040761",
+        "nome": "Devin Singletary",
+        "camisa": "26",
+        "posicao": "RB",
+        "idade": 29,
+        "universidade": "Florida Atlantic",
+        "experiencia": 8,
+        "lesao": null
+      },
+      {
         "id": "4696981",
         "nome": "Cam Skattebo",
         "camisa": "44",
@@ -308,7 +318,7 @@
         "idade": 25,
         "universidade": "Maryland",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4362234",
@@ -458,7 +468,7 @@
         "idade": 37,
         "universidade": "Texas A&M",
         "experiencia": 16,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4430261",
@@ -580,7 +590,7 @@
         "idade": 23,
         "universidade": "Michigan",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       }
     ],
     "lesionados": [
@@ -742,7 +752,7 @@
         "idade": 30,
         "universidade": "Ferris State",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Out"
       }
     ]
   },
@@ -910,10 +920,10 @@
       "data_utc": "2026-12-20T18:00Z",
       "em_casa": true,
       "adversario": "CLE",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 21,
+      "placar_adv": 13,
+      "resultado": "V"
     },
     {
       "id": "401873155",
@@ -958,35 +968,35 @@
       "nome": "J.J. McCarthy",
       "camisa": "18",
       "posicao": "QB",
-      "valor": "133/228, 1760 jardas, 7 TD, 6 INT"
+      "valor": "144/246, 1893 jardas, 8 TD, 6 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Cam Skattebo",
       "camisa": "44",
       "posicao": "RB",
-      "valor": "154 corridas, 628 jardas, 4 TD"
+      "valor": "172 corridas, 745 jardas, 5 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Malik Nabers",
       "camisa": "1",
       "posicao": "WR",
-      "valor": "78 recepções, 917 jardas, 3 TD"
+      "valor": "84 recepções, 1011 jardas, 4 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Arvell Reese",
       "camisa": "52",
       "posicao": "LB",
-      "valor": "113"
+      "valor": "120"
     },
     {
       "categoria": "Sacks",
-      "nome": "Arvell Reese",
-      "camisa": "52",
+      "nome": "Abdul Carter",
+      "camisa": "3",
       "posicao": "LB",
-      "valor": "4.5"
+      "valor": "5"
     },
     {
       "categoria": "Interceptações",

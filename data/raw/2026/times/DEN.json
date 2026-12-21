@@ -36,7 +36,7 @@
         "idade": 25,
         "universidade": "Utah",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4035662",
@@ -66,7 +66,7 @@
         "idade": 23,
         "universidade": "Boise State",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4702555",
@@ -86,7 +86,7 @@
         "idade": 28,
         "universidade": "Texas",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3051876",
@@ -136,7 +136,7 @@
         "idade": 28,
         "universidade": "Texas",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "5225419",
@@ -156,7 +156,7 @@
         "idade": 31,
         "universidade": "Notre Dame",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4608138",
@@ -458,7 +458,7 @@
         "idade": 28,
         "universidade": "Washington",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4875336",
@@ -498,7 +498,7 @@
         "idade": 33,
         "universidade": "Montana State",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4428503",
@@ -840,10 +840,10 @@
       "data_utc": "2026-12-20T21:25Z",
       "em_casa": false,
       "adversario": "LV",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 31,
+      "placar_adv": 30,
+      "resultado": "V"
     },
     {
       "id": "401873142",
@@ -888,35 +888,35 @@
       "nome": "Bo Nix",
       "camisa": "10",
       "posicao": "QB",
-      "valor": "262/426, 2696 jardas, 16 TD, 8 INT"
+      "valor": "292/468, 3022 jardas, 19 TD, 10 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Jonah Coleman",
       "camisa": "20",
       "posicao": "RB",
-      "valor": "118 corridas, 457 jardas, 8 TD"
+      "valor": "128 corridas, 505 jardas, 9 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Jaylen Waddle",
       "camisa": "17",
       "posicao": "WR",
-      "valor": "47 recepções, 552 jardas, 2 TD"
+      "valor": "50 recepções, 566 jardas, 3 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Alex Singleton",
       "camisa": "49",
       "posicao": "LB",
-      "valor": "150"
+      "valor": "155"
     },
     {
       "categoria": "Sacks",
       "nome": "Nik Bonitto",
       "camisa": "15",
       "posicao": "LB",
-      "valor": "7"
+      "valor": "8"
     },
     {
       "categoria": "Interceptações",
