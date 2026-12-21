@@ -2,6 +2,1174 @@
   "dia": "2026-12-20",
   "itens": [
     {
+      "id": "fa230606773c",
+      "titulo": "Warren says Steelers lacking game plan, culture after tie against Ravens",
+      "descricao": "Jaylen Warren said the Steelers were missing a \"game plan\" and \"culture\" after their unsettling tie Sunday versus the Ravens.",
+      "link": "https://www.espn.com/nfl/story/_/id/50843428/jaylen-warren-says-steelers-lacking-game-plan-culture",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T01:49Z",
+      "autor": "Brooke Pryor",
+      "times": [
+        "PIT",
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "4569987",
+          "nome": "Jaylen Warren",
+          "abrev": "PIT",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "05505ae61064",
+      "titulo": "Kirk Cousins hits Jordan Addison for TD off flea flicker, Vikings lead 7-3",
+      "descricao": "The Vikings used a little trickery to get on the board and take an early lead over the Lions.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-hits-jordan-addison-for-td-off-flea-flicker-vikings-lead-7-3",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T01:47Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "DET",
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "14880",
+          "nome": "Kirk Cousins",
+          "abrev": "MIN",
+          "posicao": "QB"
+        },
+        {
+          "id": "4429205",
+          "nome": "Jordan Addison",
+          "abrev": "MIN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9ee0c9fd9178",
+      "titulo": "Fantasy winners and losers: Panthers deliver in big way; Taylor, Warren go quiet",
+      "descricao": "Tetairoa McMillian, Caleb Williams and Josh Allen propelled fantasy teams in Week 15, while CeeDee Lamb, Jonathan Taylor and Jaylen Warren were among the biggest disappointments.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50841695/nfl-week-15-fantasy-football-winners-losers-injuries-rankings-more",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T01:46Z",
+      "autor": "Matt Bowen and Tristan H. Cockcroft",
+      "times": [
+        "CAR",
+        "TB",
+        "TEN",
+        "BUF",
+        "CHI",
+        "GB",
+        "NYG",
+        "IND",
+        "PIT",
+        "WSH",
+        "LV",
+        "LAR",
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "4241416",
+          "nome": "Chuba Hubbard",
+          "abrev": "CAR",
+          "posicao": "RB"
+        },
+        {
+          "id": "3052587",
+          "nome": "Baker Mayfield",
+          "abrev": "TB",
+          "posicao": "QB"
+        },
+        {
+          "id": "4871023",
+          "nome": "Carnell Tate",
+          "abrev": "TEN",
+          "posicao": "WR"
+        },
+        {
+          "id": "4685720",
+          "nome": "Bryce Young",
+          "abrev": "CAR",
+          "posicao": "QB"
+        },
+        {
+          "id": "3918298",
+          "nome": "Josh Allen",
+          "abrev": "BUF",
+          "posicao": "QB"
+        },
+        {
+          "id": "4685472",
+          "nome": "Tetairoa McMillan",
+          "abrev": "CAR",
+          "posicao": "WR"
+        },
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        },
+        {
+          "id": "4036378",
+          "nome": "Jordan Love",
+          "abrev": "GB",
+          "posicao": "QB"
+        },
+        {
+          "id": "4595348",
+          "nome": "Malik Nabers",
+          "abrev": "NYG",
+          "posicao": "WR"
+        },
+        {
+          "id": "4430871",
+          "nome": "Sean Tucker",
+          "abrev": "TB",
+          "posicao": "RB"
+        },
+        {
+          "id": "4701936",
+          "nome": "Matthew Golden",
+          "abrev": "GB",
+          "posicao": "WR"
+        },
+        {
+          "id": "4242335",
+          "nome": "Jonathan Taylor",
+          "abrev": "IND",
+          "posicao": "RB"
+        },
+        {
+          "id": "4567750",
+          "nome": "Emeka Egbuka",
+          "abrev": "TB",
+          "posicao": "WR"
+        },
+        {
+          "id": "4569987",
+          "nome": "Jaylen Warren",
+          "abrev": "PIT",
+          "posicao": "RB"
+        },
+        {
+          "id": "4426348",
+          "nome": "Jayden Daniels",
+          "abrev": "WSH",
+          "posicao": "QB"
+        },
+        {
+          "id": "4890973",
+          "nome": "Ashton Jeanty",
+          "abrev": "LV",
+          "posicao": "RB"
+        },
+        {
+          "id": "4429096",
+          "nome": "Blake Corum",
+          "abrev": "LAR",
+          "posicao": "RB"
+        },
+        {
+          "id": "4241389",
+          "nome": "CeeDee Lamb",
+          "abrev": "DAL",
+          "posicao": "WR"
+        },
+        {
+          "id": "2577417",
+          "nome": "Dak Prescott",
+          "abrev": "DAL",
+          "posicao": "QB"
+        },
+        {
+          "id": "4837248",
+          "nome": "Fernando Mendoza",
+          "abrev": "LV",
+          "posicao": "QB"
+        },
+        {
+          "id": "4361579",
+          "nome": "Javonte Williams",
+          "abrev": "DAL",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3f824e7619ae",
+      "titulo": "Cowboys bench George Pickens for first series, but he still leads team in receiving",
+      "descricao": "Cowboys wide receiver George Pickens didn't play the first series, which was a three-and-out.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-bench-george-pickens-for-first-series-but-he-still-leads-team-in-receiving",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T01:42Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "4426354",
+          "nome": "George Pickens",
+          "abrev": "DAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3f3754584c51",
+      "titulo": "Steelers' Jaylen Warren echoes Aaron Rodgers, hints at larger team issues after tie vs. Ravens",
+      "descricao": "Warren is the first Steelers offensive player since Rodgers to publicly voice his frustrations with the state of the team",
+      "link": "https://www.cbssports.com/nfl/news/steelers-jaylen-warren-echoes-aaron-rodgers-criticize-game-planning-culture-mike-mccarthy/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-21T01:28Z",
+      "autor": "Bryan DeArdo",
+      "times": [
+        "BAL",
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4569987",
+          "nome": "Jaylen Warren",
+          "abrev": "PIT",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "62759a4008b3",
+      "titulo": "Ravens take issue with officials' calls in OT as tie cements playoff-less season",
+      "descricao": "The Ravens questioned some of the officials' calls in OT of their 13-13 tie with the Steelers, which eventually led to their playoff hopes being ended.",
+      "link": "https://www.espn.com/nfl/story/_/id/50843399/ravens-take-issue-officials-calls-ot-vs-steelers",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T01:17Z",
+      "autor": "Jamison Hensley",
+      "times": [
+        "BAL",
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "62048297540e",
+      "titulo": "Jaguars clinch AFC South for back-to-back playoff trips for 1st time since 1998-99",
+      "descricao": "Sunday's victory over the Texans gave the Jaguars their second straight AFC South title, marking the first time they have made the playoffs in back-to-back seasons since 1998-99.",
+      "link": "https://www.espn.com/nfl/story/_/id/50843045/jaguars-clinch-second-straight-afc-south-title",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T01:16Z",
+      "autor": "Michael Dirocco",
+      "times": [
+        "JAX",
+        "HOU"
+      ],
+      "atletas": [
+        {
+          "id": "4889929",
+          "nome": "Quinn Ewers",
+          "abrev": "JAX",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e1b8d342f4c3",
+      "titulo": "Judging overreactions to NFL Week 15: Panthers, Packers could get hot?",
+      "descricao": "Are the Panthers set for a playoff run? Are the Jets a year away from crashing the party? Could the Bucs move on from Baker Mayfield? Let's overreact.",
+      "link": "https://www.espn.com/nfl/story/_/id/50838826/week-15-overreactions-2026-graziano-panthers-mayfield-jets",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T01:12Z",
+      "autor": "Dan Graziano",
+      "times": [
+        "CAR",
+        "MIA",
+        "TB",
+        "NYJ",
+        "GB",
+        "TEN",
+        "LAR",
+        "CHI",
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4883647",
+          "nome": "Elic Ayomanor",
+          "abrev": "TEN",
+          "posicao": "WR"
+        },
+        {
+          "id": "4429096",
+          "nome": "Blake Corum",
+          "abrev": "LAR",
+          "posicao": "RB"
+        },
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        },
+        {
+          "id": "4569987",
+          "nome": "Jaylen Warren",
+          "abrev": "PIT",
+          "posicao": "RB"
+        },
+        {
+          "id": "4372780",
+          "nome": "Tommy Tremble",
+          "abrev": "CAR",
+          "posicao": "TE"
+        },
+        {
+          "id": "3052587",
+          "nome": "Baker Mayfield",
+          "abrev": "TB",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "36cc36cc695c",
+      "titulo": "Ty'Ron Hopper loses front teeth, but Packers still show plenty of bite in win",
+      "descricao": "On a rough-and-tumble day that saw Green Bay linebacker Ty'Ron Hopper lose his two front teeth, the Packers relied on running back Josh Jacobs in a 28-7 win over the Miami Dolphins that kept Friday's tilt vs. the Chicago Bears high on the relevancy scale.",
+      "link": "https://www.espn.com/nfl/story/_/id/50842617/tyron-hopper-loses-front-teeth-packers-win-dolphins",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T01:11Z",
+      "autor": "Rob Demovsky",
+      "times": [
+        "GB",
+        "MIA",
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4567406",
+          "nome": "Ty'Ron Hopper",
+          "abrev": "GB",
+          "posicao": "LB"
+        },
+        {
+          "id": "4047365",
+          "nome": "Josh Jacobs",
+          "abrev": "GB",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e0d427747a27",
+      "titulo": "2027 NFL Draft order after Week 15: Dolphins-Chargers game in Week 16 could decide No. 1 overall pick",
+      "descricao": "The Dolphins and Chargers are locked in a battle for the No. 1 overall selection ahead of their Week 16 showdown",
+      "link": "https://www.cbssports.com/nfl/news/2027-nfl-draft-week-15-order-dolphins-chargers-top-pick/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-21T01:01Z",
+      "autor": "Kevin Steimle",
+      "times": [
+        "LAC",
+        "MIA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "6ca822b4d302",
+      "titulo": "NFL Week 15 winners and losers: Panthers, Jaguars clinch divisions while hot-seat coaches reach new lows",
+      "descricao": "By clinching postseason berths, the Panthers and Jaguars dealt devastating blows to a couple of coaches fighting for their jobs",
+      "link": "https://www.cbssports.com/nfl/news/nfl-week-15-winners-losers-panthers-jaguars-hot-seat-coaches-reach-new-lows/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-21T01:01Z",
+      "autor": "Carter Bahns",
+      "times": [
+        "CAR",
+        "JAX"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b67a6f4643de",
+      "titulo": "Why fantasy managers should stick with Parker Washington",
+      "descricao": "Why fantasy managers should stick with Parker Washington",
+      "link": "https://www.espn.com/video/clip/_/id/50843398/why-fantasy-managers-stick-parker-washington",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T00:48Z",
+      "autor": "",
+      "times": [
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4432620",
+          "nome": "Parker Washington",
+          "abrev": "JAX",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c46c05c6acc5",
+      "titulo": "C.J. Stroud calls Texans' season 'embarrassing' after loss to Jaguars",
+      "descricao": "C.J. Stroud didn't mince words following the Texans' loss to the Jaguars on Sunday: \"Embarrassing.\"",
+      "link": "https://www.espn.com/nfl/story/_/id/50842919/cj-stroud-calls-texans-season-embarrassing",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T00:47Z",
+      "autor": "DJ Bien-Aime",
+      "times": [
+        "HOU",
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4432577",
+          "nome": "C.J. Stroud",
+          "abrev": "HOU",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "fe71db351f27",
+      "titulo": "Panthers resurface Bengals' Ja'Marr Chase quote, headline NFL Week 15 trolls",
+      "descricao": "The trolls came out in bunches during Week 15 of the NFL season, led by the Carolina Panthers.",
+      "link": "https://www.espn.com/nfl/story/_/id/50842743/nfl-week-15-trolls",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T00:46Z",
+      "autor": "Anthony Gharib",
+      "times": [
+        "CAR",
+        "CIN",
+        "NYG",
+        "CLE",
+        "BUF",
+        "CHI",
+        "ATL",
+        "WSH",
+        "SF",
+        "LAC",
+        "SEA",
+        "PHI",
+        "LAR",
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "4362628",
+          "nome": "Ja'Marr Chase",
+          "abrev": "CIN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0eb13da5f73a",
+      "titulo": "Panthers douse Canales, party with fans after clinching NFC South",
+      "descricao": "The Panthers made sure to enjoy clinching the NFC South after a dominant win over the Bengals, showering the head coach in a Gatorade bath and going back out to celebrate with fans and family.",
+      "link": "https://www.espn.com/nfl/story/_/id/50842704/panthers-party-fans-clinching-nfc-south",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T00:46Z",
+      "autor": "Mike Kaye",
+      "times": [
+        "CAR",
+        "CIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d318f2a7956f",
+      "titulo": "Why Chris Olave will be a fantasy league-winner",
+      "descricao": "Why Chris Olave will be a fantasy league-winner",
+      "link": "https://www.espn.com/video/clip/_/id/50843247/why-chris-olave-fantasy-league-winner",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T00:40Z",
+      "autor": "",
+      "times": [
+        "NO"
+      ],
+      "atletas": [
+        {
+          "id": "4361370",
+          "nome": "Chris Olave",
+          "abrev": "NO",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "db945de36517",
+      "titulo": "Bo Nix delivers again late in fourth quarter, Broncos beat Raiders 31-30",
+      "descricao": "Nix threw a go-ahead touchdown pass with 40 seconds left on the clock to give Denver its 11th win of the season.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bo-nix-delivers-again-late-in-fourth-quarter-broncos-beat-raiders-31-30",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T00:38Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "DEN",
+        "LV"
+      ],
+      "atletas": [
+        {
+          "id": "4426338",
+          "nome": "Bo Nix",
+          "abrev": "DEN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "aee71d6320df",
+      "titulo": "Denver Broncos vs. Las Vegas Raiders: Game Highlights",
+      "descricao": "Denver Broncos vs. Las Vegas Raiders: Game Highlights",
+      "link": "https://www.espn.com/video/clip/_/id/50843393/game-highlights",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T00:35Z",
+      "autor": "",
+      "times": [
+        "DEN",
+        "LV"
+      ],
+      "atletas": [
+        {
+          "id": "3911853",
+          "nome": "Adam Trautman",
+          "abrev": "DEN",
+          "posicao": "TE"
+        },
+        {
+          "id": "4431280",
+          "nome": "Troy Franklin",
+          "abrev": "DEN",
+          "posicao": "WR"
+        },
+        {
+          "id": "4382401",
+          "nome": "Riley Moss",
+          "abrev": "DEN",
+          "posicao": "CB"
+        },
+        {
+          "id": "4837248",
+          "nome": "Fernando Mendoza",
+          "abrev": "LV",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "069d27bf0bbc",
+      "titulo": "Rams move to 8-6 and eliminate Cowboys with 30-23 win",
+      "descricao": "The Cowboys will miss the playoffs for a third consecutive season.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-move-to-8-6-and-eliminate-cowboys-with-30-23-win",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T00:31Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DAL",
+        "LAR"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ce102be61e68",
+      "titulo": "Rams eliminate Cowboys from playoff contention with win",
+      "descricao": "Rams eliminate Cowboys from playoff contention with win",
+      "link": "https://www.espn.com/video/clip/_/id/50843267/rams-eliminate-cowboys-playoff-contention-win",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T00:30Z",
+      "autor": "",
+      "times": [
+        "DAL",
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "4429096",
+          "nome": "Blake Corum",
+          "abrev": "LAR",
+          "posicao": "RB"
+        },
+        {
+          "id": "4430737",
+          "nome": "Kyren Williams",
+          "abrev": "LAR",
+          "posicao": "RB"
+        },
+        {
+          "id": "4710855",
+          "nome": "Konata Mumpfield",
+          "abrev": "LAR",
+          "posicao": "WR"
+        },
+        {
+          "id": "2577417",
+          "nome": "Dak Prescott",
+          "abrev": "DAL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "626fe9e29875",
+      "titulo": "Joe Milton injury update: Eagles QB has high ankle sprain, potentially ending his season",
+      "descricao": "Milton, who didn't even start the season with the Eagles, made plenty of impressive plays amid trying circumstances",
+      "link": "https://www.cbssports.com/nfl/news/joe-milton-injury-update-eagles-qb-high-ankle-sprain/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-21T00:16Z",
+      "autor": "Zachary Pereles",
+      "times": [
+        "PHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "5c9bd4c01ce8",
+      "titulo": "Jets stomp Cardinals 35-14 for third straight road win",
+      "descricao": "Geno Smith threw a pair of touchdowns as the Jets improved to 5-9.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-stomp-cardinals-35-14-for-third-straight-road-win",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T00:12Z",
+      "autor": "Josh Alper",
+      "times": [
+        "ARI",
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "15864",
+          "nome": "Geno Smith",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0adec8aaf9fa",
+      "titulo": "New York Jets vs. Arizona Cardinals: Game Highlights",
+      "descricao": "New York Jets vs. Arizona Cardinals: Game Highlights",
+      "link": "https://www.espn.com/video/clip/_/id/50842986/game-highlights",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T00:11Z",
+      "autor": "",
+      "times": [
+        "NYJ",
+        "ARI"
+      ],
+      "atletas": [
+        {
+          "id": "4685413",
+          "nome": "Cade Klubnik",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        },
+        {
+          "id": "15864",
+          "nome": "Geno Smith",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        },
+        {
+          "id": "4685247",
+          "nome": "Braelon Allen",
+          "abrev": "NYJ",
+          "posicao": "RB"
+        },
+        {
+          "id": "4430841",
+          "nome": "Carson Beck",
+          "abrev": "ARI",
+          "posicao": "QB"
+        },
+        {
+          "id": "4869132",
+          "nome": "Reggie Virgil",
+          "abrev": "ARI",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "dedce84d9396",
+      "titulo": "Vikings vs. Lions: Minnesota aims to clinch playoff berth against ailing Detroit offense",
+      "descricao": "Injuries on the Lions' offensive line tilt the AFC North showdown in the Vikings' favor, but Jahmyr Gibbs will be back in action",
+      "link": "https://www.cbssports.com/nfl/news/vikings-vs-lions-minnesota-clinch-playoff-berth-ailing-detroit-offense/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-21T00:08Z",
+      "autor": "Carter Bahns",
+      "times": [
+        "DET",
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "25c644754cb6",
+      "titulo": "Mason Rudolph's status for Week 16 is undetermined",
+      "descricao": "Steelers quarterback Mason Rudolph pulled a hamstring during Sunday's overtime tie with the Ravens.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mason-rudolphs-status-for-week-15-is-undetermined",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T00:06Z",
+      "autor": "Mike Florio",
+      "times": [
+        "BAL",
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "3116407",
+          "nome": "Mason Rudolph",
+          "abrev": "PIT",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "258df5880310",
+      "titulo": "Sunday Night Football: T.J. Hockenson is active for Vikings-Lions",
+      "descricao": "The Vikings will have one of their key pass-catchers for Sunday night's game against the Lions.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-t-j-hockenson-is-active-for-vikings-lions",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T00:00Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "DET",
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "4036133",
+          "nome": "T.J. Hockenson",
+          "abrev": "MIN",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f4ef03012dc6",
+      "titulo": "Commanders coach Dan Quinn says he's not thinking about job security",
+      "descricao": "Washington coach Dan Quinn rued the missed opportunity against Atlanta but said he's thinking about only Minnesota next week.",
+      "link": "https://www.espn.com/nfl/story/_/id/50842522/commanders-coach-dan-quinn-not-thinking-job-security",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T23:54Z",
+      "autor": "John Keim",
+      "times": [
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "581fd90c94e6",
+      "titulo": "Dak Prescott scores third rushing TD to pull Cowboys within 23-20",
+      "descricao": "Dak Prescott has tied a career best with his third rushing touchdown against the Rams.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dak-prescott-scores-third-rushing-td-to-pull-cowboys-within-23-20",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T23:53Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DAL",
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "2577417",
+          "nome": "Dak Prescott",
+          "abrev": "DAL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "85701deadfe8",
+      "titulo": "Rams extend lead to 23-13",
+      "descricao": "The Cowboys are a fourth quarter away from elimination from postseason contention.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-extend-lead-to-23-13",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T23:44Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DAL",
+        "LAR"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0c05ddb86e11",
+      "titulo": "Maxx Crosby questionable to return with shoulder injury",
+      "descricao": "The Raiders are locked in a close battle with a division rival, but may be missing one of their key defensive players the rest of the way.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/maxx-crosby-questionable-to-return-with-shoulder-injury",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T23:44Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "LV"
+      ],
+      "atletas": [
+        {
+          "id": "3916655",
+          "nome": "Maxx Crosby",
+          "abrev": "LV",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2fc7b6b2b031",
+      "titulo": "Giants' rare rally puts them on verge of NFC East title",
+      "descricao": "The Giants rallied for a win over the Browns on Sunday to put them on the verge of their first NFC East title since 2011.",
+      "link": "https://www.espn.com/nfl/story/_/id/50842266/giants-rare-rally-puts-verge-nfc-east-title",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T23:43Z",
+      "autor": "Jordan Raanan",
+      "times": [
+        "NYG",
+        "CLE"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1554b6ab297e",
+      "titulo": "Week 15 overreactions: Aaron Rodgers was right? Bears, Bengals aren't Super Bowl caliber team?",
+      "descricao": "The Giants got a massive win, the Commanders suffered a massive loss, and other developments from the week",
+      "link": "https://www.cbssports.com/nfl/news/nfl-week-15-overreactions-nfc-east-commanders-giants-bengals-bears/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-20T23:43Z",
+      "autor": "Zachary Pereles",
+      "times": [
+        "CHI",
+        "CIN",
+        "NYG",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "71639f650dfd",
+      "titulo": "QB Shedeur Sanders takes blame for Browns' loss to Giants after 3 turnovers",
+      "descricao": "Shedeur Sanders took blame Sunday for the Browns' 21-13 loss to the Giants after the second-year quarterback turned the ball over three times.",
+      "link": "https://www.espn.com/nfl/story/_/id/50842523/qb-shedeur-sanders-takes-blame-browns-loss-giants-3-turnovers",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T23:42Z",
+      "autor": "Daniel Oyefusi",
+      "times": [
+        "CLE",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4432762",
+          "nome": "Shedeur Sanders",
+          "abrev": "CLE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b21c090c2b6a",
+      "titulo": "C.J. Gardner-Johnson set to rejoin Bears",
+      "descricao": "Veteran safety C.J.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/c-j-gardner-johnson-set-to-rejoin-bears",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T23:39Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0e4f1bfd1a22",
+      "titulo": "Sources: Eagles' Joe Milton III has high ankle sprain, rest of season in jeopardy",
+      "descricao": "Joe Milton III suffered a high left ankle sprain in Saturday's loss to the Seahawks, sources told ESPN's Adam Schefter.",
+      "link": "https://www.espn.com/nfl/story/_/id/50842348/sources-eagles-joe-milton-iii-high-ankle-sprain",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T23:33Z",
+      "autor": "",
+      "times": [
+        "PHI",
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "4360698",
+          "nome": "Joe Milton III",
+          "abrev": "PHI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f432ae679420",
+      "titulo": "Myles Garrett's strip-sack leads to Rams' go-ahead TD",
+      "descricao": "Myles Garrett hasn't played many games or made many plays this season.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garretts-strip-sack-leads-to-rams-go-ahead-td",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T23:29Z",
+      "autor": "Charean Williams",
+      "times": [
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "3122132",
+          "nome": "Myles Garrett",
+          "abrev": "LAR",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "25bce74b947e",
+      "titulo": "Falcons excited after snapping losing streak",
+      "descricao": "Marc Raimondi recaps the Falcons come from behind win over the Commanders.",
+      "link": "https://www.espn.com/video/clip/_/id/50842497/falcons-excited-snapping-losing-streak",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T23:29Z",
+      "autor": "",
+      "times": [
+        "ATL",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ef899cbaba00",
+      "titulo": "Kevin Stefanski: Bijan Robinson could have returned after hurting knee, didn't want to risk it",
+      "descricao": "The Falcons pulled off a comeback win over the Commanders without the help of two of their top offensive players on Sunday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kevin-stefanski-bijan-robinson-could-have-returned-after-hurting-knee-didnt-want-to-risk-it",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-20T22:55Z",
+      "autor": "Josh Alper",
+      "times": [
+        "ATL",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "4430807",
+          "nome": "Bijan Robinson",
+          "abrev": "ATL",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "7b308ec16e12",
+      "titulo": "Why Sean Tucker is a fantasy must-have",
+      "descricao": "Why Sean Tucker is a fantasy must-have",
+      "link": "https://www.espn.com/video/clip/_/id/50842025/why-sean-tucker-fantasy-have",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T22:54Z",
+      "autor": "",
+      "times": [
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "4430871",
+          "nome": "Sean Tucker",
+          "abrev": "TB",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "874542038697",
+      "titulo": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
+      "descricao": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
+      "link": "https://www.espn.com/video/clip/_/id/50841978/why-elic-ayomanor-sneaky-boon-fantasy-managers",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T22:50Z",
+      "autor": "",
+      "times": [
+        "TEN"
+      ],
+      "atletas": [
+        {
+          "id": "4883647",
+          "nome": "Elic Ayomanor",
+          "abrev": "TEN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "def1af603ebe",
+      "titulo": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
+      "descricao": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
+      "link": "https://www.espn.com/video/clip/_/id/50841872/why-rome-odunze-clear-fantasy-wr1-bears",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-20T22:46Z",
+      "autor": "",
+      "times": [
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4431299",
+          "nome": "Rome Odunze",
+          "abrev": "CHI",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b0e5594b7669",
+      "titulo": "James Harrison rips Steelers for not playing young QBs following disastrous ending vs. Ravens",
+      "descricao": "Pittsburgh's offense hasn't generated many points with Mason Rudolph under center",
+      "link": "https://www.cbssports.com/nfl/news/james-harrison-rips-steelers-not-playing-young-qbs-disastrous-ending-ravens/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-20T22:30Z",
+      "autor": "Bryan DeArdo",
+      "times": [
+        "BAL",
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "3116407",
+          "nome": "Mason Rudolph",
+          "abrev": "PIT",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "a16e31f1358f",
       "titulo": "Source: Cowboys' George Pickens benched for 1st series for disciplinary reasons",
       "descricao": "Cowboys wide receiver George Pickens was disciplined for off-field issues as he was kept off the field for the first series Sunday against the Rams.",
@@ -1381,6 +2549,12 @@
           "nome": "Drake London",
           "abrev": "ATL",
           "posicao": "WR"
+        },
+        {
+          "id": "4430807",
+          "nome": "Bijan Robinson",
+          "abrev": "ATL",
+          "posicao": "RB"
         }
       ],
       "tipo_provavel": "lesao",
@@ -1874,6 +3048,12 @@
           "nome": "CJ Okoye",
           "abrev": "NYG",
           "posicao": "DT"
+        },
+        {
+          "id": "4027919",
+          "nome": "Khalil Dorsey",
+          "abrev": "DET",
+          "posicao": "CB"
         }
       ],
       "tipo_provavel": "noticia_geral",
@@ -2863,7 +4043,9 @@
         "BUF",
         "CHI",
         "NYG",
-        "CLE"
+        "CLE",
+        "WSH",
+        "ATL"
       ],
       "atletas": [
         {
@@ -2883,6 +4065,12 @@
           "nome": "Malik Nabers",
           "abrev": "NYG",
           "posicao": "WR"
+        },
+        {
+          "id": "14012",
+          "nome": "Andy Dalton",
+          "abrev": "ATL",
+          "posicao": "QB"
         }
       ],
       "tipo_provavel": "noticia_geral",
@@ -3268,7 +4456,23 @@
         "PHI",
         "SEA",
         "BUF",
-        "CHI"
+        "CHI",
+        "MIA",
+        "GB",
+        "CLE",
+        "NYG",
+        "CAR",
+        "CIN",
+        "ATL",
+        "WSH",
+        "NO",
+        "TB",
+        "PIT",
+        "BAL",
+        "TEN",
+        "IND",
+        "JAX",
+        "HOU"
       ],
       "atletas": [],
       "tipo_provavel": "noticia_geral",
