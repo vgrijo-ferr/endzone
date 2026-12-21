@@ -2,6 +2,705 @@
   "dia": "2026-12-21",
   "itens": [
     {
+      "id": "a97a568df334",
+      "titulo": "Should fantasy managers officially be out on Jayden Daniels?",
+      "descricao": "Should fantasy managers officially be out on Jayden Daniels?",
+      "link": "https://www.espn.com/video/clip/_/id/50849269/should-fantasy-managers-officially-jayden-daniels",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T18:53Z",
+      "autor": "",
+      "times": [
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "4426348",
+          "nome": "Jayden Daniels",
+          "abrev": "WSH",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "d25062c28ebd",
+      "titulo": "Falcons RB Bijan Robinson has no structural damage in knee",
+      "descricao": "Falcons running back Bijan Robinson has no structural damage in his knee and is day-to-day. Meanwhile, top wideout Drake London is in the concussion protocol.",
+      "link": "https://www.espn.com/nfl/story/_/id/50850083/falcons-rb-bijan-robinson-no-structural-damage-knee",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T18:50Z",
+      "autor": "Marc Raimondi",
+      "times": [
+        "ATL"
+      ],
+      "atletas": [
+        {
+          "id": "4430807",
+          "nome": "Bijan Robinson",
+          "abrev": "ATL",
+          "posicao": "RB"
+        },
+        {
+          "id": "4426502",
+          "nome": "Drake London",
+          "abrev": "ATL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8c0abf2b364b",
+      "titulo": "Sources: Jaguars' Van Lanen has fractured ankle, hopes to return in playoffs",
+      "descricao": "Jaguars offensive tackle Cole Van Lanen suffered a fractured ankle Sunday, sources told NFL Network's Ian Rapoport and Mike Garafolo.",
+      "link": "https://www.espn.com/nfl/story/_/id/50849816/sources-jaguars-ot-cole-van-lanen-fractured-ankle",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T18:46Z",
+      "autor": "",
+      "times": [
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4035791",
+          "nome": "Cole Van Lanen",
+          "abrev": "JAX",
+          "posicao": "OT"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "dbdf3c4c0cfb",
+      "titulo": "Falcons call Bijan Robinson day-to-day with knee injury",
+      "descricao": "After Falcons running back Bijan Robinson missed the end of Sunday's win over the Commanders with a knee injury, head coach Kevin Stefanski said that Robinson felt like he could return to the game but that the team did not want to risk further injury by leaving him on the field.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-call-bijan-robinson-day-to-day-with-knee-injury",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T18:39Z",
+      "autor": "Josh Alper",
+      "times": [
+        "ATL",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "4430807",
+          "nome": "Bijan Robinson",
+          "abrev": "ATL",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e0d427747a27",
+      "titulo": "2027 NFL Draft order after Week 15: Dolphins-Chargers game in Week 16 could decide No. 1 overall pick",
+      "descricao": "The Dolphins and Chargers are locked in a battle for the No. 1 overall selection ahead of their Week 16 showdown",
+      "link": "https://www.cbssports.com/nfl/news/2027-nfl-draft-week-15-order-dolphins-chargers-top-pick/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-21T18:24Z",
+      "autor": "Kevin Steimle",
+      "times": [
+        "LAC",
+        "MIA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "4dabd37bae27",
+      "titulo": "Report: Jags OT Cole Van Lanen suffered fractured ankle",
+      "descricao": "The Jaguars will not have a key piece of their offensive line for the stretch run.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-jags-ot-cole-van-lanen-suffered-fractured-ankle",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T18:12Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4035791",
+          "nome": "Cole Van Lanen",
+          "abrev": "JAX",
+          "posicao": "OT"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "95c468bae7ce",
+      "titulo": "Super Bowl LX streakers fined, banned from all future NFL games and events",
+      "descricao": "Two fans who ran on the field during Super Bowl LX have pleaded guilty for their actions, resulting in fines, community service and a ban from future games and events.",
+      "link": "https://www.espn.com/nfl/story/_/id/50849544/super-bowl-lx-streakers-fined-banned-nfl-events",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T18:11Z",
+      "autor": "",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "91cac5a684a9",
+      "titulo": "Pick Six: Chiefs-Patriots picks for Monday night, breaking down the NFL playoff picture, Week 15 grades",
+      "descricao": "Here's everything you need to know about the NFL for Dec. 21",
+      "link": "https://www.cbssports.com/nfl/news/pick-six-chiefs-patriots-picks-monday-night-nfl-playoff-picture-week-15-grades/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-21T18:11Z",
+      "autor": "John Breech",
+      "times": [
+        "KC",
+        "NE"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cba59a654034",
+      "titulo": "Todd Bowles: Bucky Irving doing better, \"encouraging\" that he's back in Tampa",
+      "descricao": "Bucky Irving's football future remains uncertain, but Buccaneers head coach Todd Bowles shared a positive update on the running back during a Monday press conference.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/todd-bowles-bucky-irving-doing-better-encouraging-that-hes-back-in-tampa",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T18:09Z",
+      "autor": "Josh Alper",
+      "times": [
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "4596448",
+          "nome": "Bucky Irving",
+          "abrev": "TB",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "63658d04001c",
+      "titulo": "Report: Carson Beck is expected to start for Cardinals vs. Saints in Week 16",
+      "descricao": "The Cardinals will go back to Carson Beck for their Week 16 game against the Saints.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-carson-beck-is-expected-to-start-for-cardinals-vs-saints-in-week-16",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T18:03Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "ARI",
+        "NO"
+      ],
+      "atletas": [
+        {
+          "id": "4430841",
+          "nome": "Carson Beck",
+          "abrev": "ARI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "99b1ab606f68",
+      "titulo": "14.56 million watched 49ers-Chargers on Thursday night",
+      "descricao": "On Thursday night, tens of thousands of 49ers fans overwhelmed SoFi Stadium for a game against the Chargers.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/14-56-million-watched-49ers-chargers-on-thursday-night",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T18:01Z",
+      "autor": "Mike Florio",
+      "times": [
+        "LAC",
+        "SF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6937749658da",
+      "titulo": "Gayle Benson: Plan for Saints has been decided \"for months\"",
+      "descricao": "Saints owner Gayle Benson has said repeatedly in recent weeks that she'll make, and announce, any decisions about the football operations when the season ends.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/gayle-benson-plan-for-saints-has-been-decided-for-months",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T17:47Z",
+      "autor": "Mike Florio",
+      "times": [
+        "NO"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2b065678d853",
+      "titulo": "Davante Adams injury update: Rams open up WR's practice window, have anticipated return date amid playoff push",
+      "descricao": "Adams has been sidelined with a hamstring injury since Week 6",
+      "link": "https://www.cbssports.com/nfl/news/davante-adams-injury-update-rams-open-up-practice-window/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-21T17:42Z",
+      "autor": "Bryan DeArdo",
+      "times": [
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "16800",
+          "nome": "Davante Adams",
+          "abrev": "LAR",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "5673e8b6b6ad",
+      "titulo": "WR Davante Adams to return to practice, Rams hopeful he can play vs. Seahawks",
+      "descricao": "Rams WR Davante Adams will return to practice this week with the \"hope that he's going to maybe be able to play on Friday\" against the Seahawks.",
+      "link": "https://www.espn.com/nfl/story/_/id/50849417/rams-wr-davante-adams-return-practice-week",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T17:41Z",
+      "autor": "Sarah Barshop",
+      "times": [
+        "LAR",
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "16800",
+          "nome": "Davante Adams",
+          "abrev": "LAR",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f87c05420b8e",
+      "titulo": "Saints put on winning show against the Buccaneers",
+      "descricao": "Katherine Terrell recaps the Saints' season best performance in their matchup with the Buccaneers.",
+      "link": "https://www.espn.com/video/clip/_/id/50849427/saints-put-winning-show-buccaneers",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T17:33Z",
+      "autor": "",
+      "times": [
+        "NO",
+        "TB"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "faf94010ae4d",
+      "titulo": "Jesse Minter does not rule out playing Joe Fagnano at QB in last three weeks",
+      "descricao": "When the Ravens traded for Jacoby Brissett on Nov. 6, the hope was that he could help keep the team afloat until Lamar Jackson was ready to return for a postseason run.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jesse-minter-does-not-rule-out-playing-joe-fagnano-at-qb-in-last-three-weeks",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T17:26Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "4429582",
+          "nome": "Joe Fagnano",
+          "abrev": "BAL",
+          "posicao": "QB"
+        },
+        {
+          "id": "2578570",
+          "nome": "Jacoby Brissett",
+          "abrev": "BAL",
+          "posicao": "QB"
+        },
+        {
+          "id": "3916387",
+          "nome": "Lamar Jackson",
+          "abrev": "BAL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d5ba9c424ef6",
+      "titulo": "Report: Bears DB Kyler Gordon is not expected to play on Christmas",
+      "descricao": "Bears defensive back Kyler Gordon was a late scratch for Saturday's loss to the Bills and it looks like he'll miss at least another game due to his hamstring injury.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-bears-db-kyler-gordon-is-not-expected-to-play-on-christmas",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T17:19Z",
+      "autor": "Josh Alper",
+      "times": [
+        "BUF",
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4361093",
+          "nome": "Kyler Gordon",
+          "abrev": "CHI",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "ea73912c9c33",
+      "titulo": "Vikings took inexcusable delay of game penalty with game in the balance",
+      "descricao": "Sunday night's game between the Lions and Vikings came down to a third-down play, in which quarterback Kirk Cousins made a pre-snap mistake in adjusting protection before being engulfed by pressure and throwing an interception that clinched Detroit's win.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-took-inexcusable-delay-of-game-penalty-with-game-in-the-balance",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T17:16Z",
+      "autor": "Mike Florio",
+      "times": [
+        "DET",
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "14880",
+          "nome": "Kirk Cousins",
+          "abrev": "MIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a0e31fa383ba",
+      "titulo": "What happened to the Raiders' offense in the 4th quarter against Denver?",
+      "descricao": "Why couldn't the Raiders capitalize on Fernando Mendoza's impressive performance in the fourth quarter?",
+      "link": "https://www.espn.com/nfl/story/_/id/50848644/las-vegas-raiders-broncos-mendoza-offense-fall-short",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T17:00Z",
+      "autor": "Ryan McFadden",
+      "times": [
+        "LV"
+      ],
+      "atletas": [
+        {
+          "id": "4837248",
+          "nome": "Fernando Mendoza",
+          "abrev": "LV",
+          "posicao": "QB"
+        },
+        {
+          "id": "4432665",
+          "nome": "Brock Bowers",
+          "abrev": "LV",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "4b15fe95b3d2",
+      "titulo": "Dopp: Malik Nabers still has not hit his fantasy ceiling",
+      "descricao": "Dopp: Malik Nabers still has not hit his fantasy ceiling",
+      "link": "https://www.espn.com/video/clip/_/id/50849153/malik-nabers-not-hit-fantasy-ceiling",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T16:53Z",
+      "autor": "",
+      "times": [
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4595348",
+          "nome": "Malik Nabers",
+          "abrev": "NYG",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e69d0439fcfa",
+      "titulo": "Micah Parsons's comment about Caleb Williams is being oversimplified",
+      "descricao": "In four days, the Bears and Packers will renew their historic rivalry, meeting for the third time ever on Christmas.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/micah-parsonss-comment-about-caleb-williams-is-being-oversimplified",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T16:45Z",
+      "autor": "Mike Florio",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4361423",
+          "nome": "Micah Parsons",
+          "abrev": "GB",
+          "posicao": "DE"
+        },
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "5fcb2024ffe4",
+      "titulo": "Cam Skattebo made a heads-up play by going down to run out the clock rather than scoring",
+      "descricao": "Giants running back Cam Skattebo sealed Sunday's win over the Browns with a 41-yard run on which he purposely went down at the 2-yard line, rather than scoring.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cam-skattebo-made-a-heads-up-play-by-going-down-to-run-out-the-clock-rather-than-scoring",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T16:45Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "CLE",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4696981",
+          "nome": "Cam Skattebo",
+          "abrev": "NYG",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "df37d0231b37",
+      "titulo": "Rams to open Davante Adams' practice window, hope he'll play on Christmas",
+      "descricao": "Adams has been sidelined by a significant hamstring injury since mid-October.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-to-open-davante-adams-practice-window-hope-hell-play-on-christmas",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T16:44Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "16800",
+          "nome": "Davante Adams",
+          "abrev": "LAR",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6125cf62b6f5",
+      "titulo": "Can the Vikings find a way to protect Kirk Cousins?",
+      "descricao": "Kevin Seifert on the Vikings' frustration in the locker room after failing to protect Kirk Cousins in their Week 15 loss to the Lions.",
+      "link": "https://www.espn.com/video/clip/_/id/50849162/can-vikings-find-way-protect-kirk-cousins",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T16:41Z",
+      "autor": "",
+      "times": [
+        "MIN",
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "14880",
+          "nome": "Kirk Cousins",
+          "abrev": "MIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "23ecc0909fcb",
+      "titulo": "Stephen A: 'Mike McCarthy should be fired the minute the season is over'",
+      "descricao": "Stephen A: 'Mike McCarthy should be fired the minute the season is over'",
+      "link": "https://www.espn.com/video/clip/_/id/50848749/mike-mccarthy-fired-minute-season-over",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T16:41Z",
+      "autor": "",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "27389ade1795",
+      "titulo": "J.J. McCarthy: Second half vs. Browns was a glimpse of who we are",
+      "descricao": "When the Giants walked into the locker room for halftime on Sunday, they were down 10-0 to the Browns.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-j-mccarthy-second-half-vs-browns-was-a-glimpse-of-who-we-are",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T16:36Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "CLE",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4433970",
+          "nome": "J.J. McCarthy",
+          "abrev": "NYG",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8688ccbdb4c0",
+      "titulo": "2027 NFL mock draft: Jeremiah Smith makes history, Mahomes gets a playmaker, Browns replace Shedeur Sanders",
+      "descricao": "Four different quarterbacks are selected in the first 32 picks, and Patrick Mahomes acquires a new playmaker",
+      "link": "https://www.cbssports.com/nfl/draft/news/2027-nfl-mock-draft-jeremiah-smith-history-mahomes-playmaker-browns-shedeur-sanders/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-21T16:33Z",
+      "autor": "Garrett Podell",
+      "times": [
+        "CLE",
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "4432762",
+          "nome": "Shedeur Sanders",
+          "abrev": "CLE",
+          "posicao": "QB"
+        },
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "13c852706492",
+      "titulo": "Bears expected to bring back C.J. Gardner-Johnson, coach Ben Johnson says",
+      "descricao": "The injury-plagued Bears are expected to bring back veteran defensive back C.J. Gardner-Johnson, coach Ben Johnson said Sunday.",
+      "link": "https://www.espn.com/nfl/story/_/id/50841140/bears-expected-bring-back-cj-gardner-johnson",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T16:30Z",
+      "autor": "Courtney Cronin",
+      "times": [
+        "CHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "lesao",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "07a5cd105e01",
+      "titulo": "Lions' Jack Campbell out of hospital, continues to progress in recovery from neck injury",
+      "descricao": "Campbell is nearly two months removed from a frightening in-game incident",
+      "link": "https://www.cbssports.com/nfl/news/lions-jack-campbell-update-neck-injury-recovery/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-21T16:11Z",
+      "autor": "Carter Bahns",
+      "times": [
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4569465",
+          "nome": "Jack Campbell",
+          "abrev": "DET",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7ea3f6d7b9fb",
+      "titulo": "Cowboys' playoff hopes end after loss to Rams",
+      "descricao": "Todd Archer on the Cowboys being eliminated from playoff contention following their Week 15 loss to the Rams.",
+      "link": "https://www.espn.com/video/clip/_/id/50848930/cowboys-playoff-hopes-end-loss-rams",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T16:09Z",
+      "autor": "",
+      "times": [
+        "DAL",
+        "LAR"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a9f69657d438",
+      "titulo": "Why teammates love Patrick Mahomes",
+      "descricao": "Nate Taylor reports on the special act of kindness Patrick Mahomes shows teammates.",
+      "link": "https://www.espn.com/video/clip/_/id/50848795/why-teammates-love-patrick-mahomes",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T16:04Z",
+      "autor": "",
+      "times": [
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "6569754bc041",
       "titulo": "Dispute emerges as to whether T.J. Watt spoke on or off the record about Mike McCarthy",
       "descricao": "At the tail end of Steelers linebacker T.J.",
@@ -25,6 +724,22 @@
       "idioma": "en"
     },
     {
+      "id": "098ad7097fa3",
+      "titulo": "Who's to blame for the Texans defeat?",
+      "descricao": "DJ Bien-Aime reports on the Texans falling short of expectations again this season.",
+      "link": "https://www.espn.com/video/clip/_/id/50848812/blame-texans-defeat",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T16:03Z",
+      "autor": "",
+      "times": [
+        "HOU"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
       "id": "efe62883e454",
       "titulo": "Source: Titans star rookie WR Carnell Tate has low ankle sprain, is week-to-week",
       "descricao": "Tests on Titans WR Carnell Tate's ankle revealed a low-grade ankle sprain that is expected to leave him week-to-week, a source told ESPN's Adam Schefter.",
@@ -41,6 +756,31 @@
           "nome": "Carnell Tate",
           "abrev": "TEN",
           "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ef6d00c93e0b",
+      "titulo": "Will Tommy DeVito play vs. the Chiefs? Patriots QB listed as questionable ahead of 'MNF' matchup",
+      "descricao": "DeVito sustained the injury during New England's Week 14 loss to the Vikings",
+      "link": "https://www.cbssports.com/nfl/news/will-tommy-devito-play-vs-chiefs-patriots-monday-night-football/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-21T15:49Z",
+      "autor": "Bryan DeArdo",
+      "times": [
+        "KC",
+        "MIN",
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4240391",
+          "nome": "Tommy DeVito",
+          "abrev": "NE",
+          "posicao": "QB"
         }
       ],
       "tipo_provavel": "lesao",
@@ -142,6 +882,64 @@
       "idioma": "en"
     },
     {
+      "id": "427d5a131fca",
+      "titulo": "What Carson Beck's return means for Arizona",
+      "descricao": "Josh Weinfuss details the Cardinals' plan at quarterback after Carson Beck returned vs. the Jets.",
+      "link": "https://www.espn.com/video/clip/_/id/50848715/what-carson-beck-return-means-arizona",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T15:27Z",
+      "autor": "",
+      "times": [
+        "ARI",
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "4430841",
+          "nome": "Carson Beck",
+          "abrev": "ARI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c2a57b49c069",
+      "titulo": "Third down issues doom Ravens in tie vs. Steelers",
+      "descricao": "Jamison Hensley details the Ravens frustration on offense after 13-13 tie with Steelers.",
+      "link": "https://www.espn.com/video/clip/_/id/50848704/third-issues-doom-ravens-tie-vs-steelers",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T15:24Z",
+      "autor": "",
+      "times": [
+        "BAL",
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2cd2e6d9298d",
+      "titulo": "Aaron Glenn defiant in triumphant Jets win",
+      "descricao": "Rich Cimini recaps the Jets reaction after their lopsided win against the Cardinals.",
+      "link": "https://www.espn.com/video/clip/_/id/50848656/aaron-glenn-defiant-triumphant-jets-win",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T15:17Z",
+      "autor": "",
+      "times": [
+        "NYJ",
+        "ARI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "98022adb378d",
       "titulo": "Chuba Hubbard on Bryce Young: MVP, it's that plain and simple",
       "descricao": "The Panthers clinched their second straight NFC South title with Sunday's win over the Bengals and quarterback Bryce Young played a central role in the 45-20 win.",
@@ -230,6 +1028,23 @@
           "posicao": "QB"
         }
       ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "41666f5b57ed",
+      "titulo": "Should Mike McCarthy give up play-calling duties?",
+      "descricao": "Brooke Pryor recaps the Steelers' Week 15 tie with the Ravens.",
+      "link": "https://www.espn.com/video/clip/_/id/50848600/should-mike-mccarthy-give-play-calling-duties",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T15:01Z",
+      "autor": "",
+      "times": [
+        "PIT",
+        "BAL"
+      ],
+      "atletas": [],
       "tipo_provavel": "noticia_geral",
       "sinal_status": "RUMOR",
       "idioma": "en"
