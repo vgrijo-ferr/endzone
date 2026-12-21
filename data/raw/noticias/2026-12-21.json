@@ -2,6 +2,605 @@
   "dia": "2026-12-21",
   "itens": [
     {
+      "id": "45c27173c115",
+      "titulo": "Patriots place first-round rookie OT Caleb Lomu on IR",
+      "descricao": "The Patriots placed rookie offensive tackle Caleb Lomu on injured reserve Monday, the team announced.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-place-first-round-rookie-ot-caleb-lomu-on-ir",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T21:57Z",
+      "autor": "Charean Williams",
+      "times": [
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4921438",
+          "nome": "Caleb Lomu",
+          "abrev": "NE",
+          "posicao": "OT"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ab5cbf6a84e7",
+      "titulo": "Panthers' Tetairoa McMillan: No way Dave Canales resting me down stretch",
+      "descricao": "Panthers WR Tetairoa McMillan isn't interested in resting during the final three games of the regular season, even with the Panthers clinching the division.",
+      "link": "https://www.espn.com/nfl/story/_/id/50851503/panthers-tetairoa-mcmillan-says-rest-stretch",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T21:54Z",
+      "autor": "Mike Kaye",
+      "times": [
+        "CAR"
+      ],
+      "atletas": [
+        {
+          "id": "4685472",
+          "nome": "Tetairoa McMillan",
+          "abrev": "CAR",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f602d60ba030",
+      "titulo": "Mike McCarthy doesn't believe there was a lack of urgency late in Sunday's game",
+      "descricao": "Many, including former Steelers coach Mike Tomlin, noticed a pronounced lack of urgency in the calling of plays late in Sunday's tie with the Ravens.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-doesnt-believe-there-was-a-lack-of-urgency-late-in-sundays-game",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T21:53Z",
+      "autor": "Mike Florio",
+      "times": [
+        "BAL",
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f550fe803605",
+      "titulo": "Commanders put K Drew Stevens on IR, claim Riley Patterson off waivers",
+      "descricao": "Commanders head coach Dan Quinn told reporters on Monday that kicker Drew Stevens would not play in Week 16 due to a hamstring injury and the team brought Stevens's season to an end a short time later.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-put-k-drew-stevens-on-ir-claim-riley-patterson-off-waivers",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T21:53Z",
+      "autor": "Josh Alper",
+      "times": [
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "5081335",
+          "nome": "Drew Stevens",
+          "abrev": "WSH",
+          "posicao": "PK"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "eb31aed24889",
+      "titulo": "Patriots place 1st-round pick OT Caleb Lomu (knee) on injured reserve",
+      "descricao": "The Patriots have placed first-round draft pick Caleb Lomu on injured reserve with a right knee injury, ending the offensive tackle's regular season.",
+      "link": "https://www.espn.com/nfl/story/_/id/50851497/patriots-place-1st-round-pick-caleb-lomu-injured-reserve",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T21:53Z",
+      "autor": "Mike Reiss",
+      "times": [
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4921438",
+          "nome": "Caleb Lomu",
+          "abrev": "NE",
+          "posicao": "OT"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3ec13fb86bc8",
+      "titulo": "Dan Campbell: Amon-Ra St. Brown's rib injury will not keep him out long-term",
+      "descricao": "There is some positive news on the injury front for Lions receiver Amon-Ra St.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-campbell-amon-ra-st-browns-rib-injury-will-not-keep-him-out-long-term",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T21:50Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4374302",
+          "nome": "Amon-Ra St. Brown",
+          "abrev": "DET",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "26637783d2c1",
+      "titulo": "Can Will Howard carry the Steelers past the Panthers?",
+      "descricao": "Can Will Howard carry the Steelers past the Panthers?",
+      "link": "https://www.espn.com/video/clip/_/id/50851230/can-howard-carry-steelers-panthers",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T21:43Z",
+      "autor": "",
+      "times": [
+        "PIT",
+        "CAR"
+      ],
+      "atletas": [
+        {
+          "id": "4429955",
+          "nome": "Will Howard",
+          "abrev": "PIT",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "70f6e68dd103",
+      "titulo": "Bears sign C.J. Gardner-Johnson to practice squad",
+      "descricao": "C.J.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-sign-c-j-gardner-johnson-to-practice-squad",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T21:42Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7bb08279639b",
+      "titulo": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury",
+      "descricao": "The Steelers will start Will Howard at quarterback on Sunday against the Panthers, coach Mike McCarthy announced Monday.",
+      "link": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T21:35Z",
+      "autor": "Brooke Pryor",
+      "times": [
+        "PIT",
+        "CAR"
+      ],
+      "atletas": [
+        {
+          "id": "4429955",
+          "nome": "Will Howard",
+          "abrev": "PIT",
+          "posicao": "QB"
+        },
+        {
+          "id": "3116407",
+          "nome": "Mason Rudolph",
+          "abrev": "PIT",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "23d51d1aff2a",
+      "titulo": "Chiefs activate CB L'Jarius Sneed off injured reserve",
+      "descricao": "The Chiefs will have one of their veteran defenders back for Monday night's game against the Patriots.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-activate-cb-ljarius-sneed-off-injured-reserve",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T21:32Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "KC",
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4040432",
+          "nome": "L'Jarius Sneed",
+          "abrev": "KC",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7ff6046eb547",
+      "titulo": "Leaky roof lets rain on fans at Jaguars-Texans game in Houston",
+      "descricao": "When it rains, it leaks.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/leaky-roof-lets-rain-on-fans-at-jaguars-texans-game-in-houston",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T21:27Z",
+      "autor": "Mike Florio",
+      "times": [
+        "HOU",
+        "JAX"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "52d9ff600eaf",
+      "titulo": "Mike McCarthy: Switching offensive play-caller is \"not a consideration\"",
+      "descricao": "In the aftermath of the tie between the Steelers and Ravens on Sunday, there was some scuttlebutt coming from Pittsburgh that head coach Mike McCarthy could give up offensive play-calling.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-switching-offensive-play-caller-is-not-a-consideration",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T21:16Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "BAL",
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "90e7780b563e",
+      "titulo": "Will Howard to make NFL debut, start for Steelers in Week 16 as Mason Rudolph nurses hamstring injury",
+      "descricao": "Howard's regular season debut will come nearly two full years into his NFL career",
+      "link": "https://www.cbssports.com/nfl/news/will-howard-nfl-debut-start-steelers-week-16-mason-rudolph-hamstring-injury/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-21T21:09Z",
+      "autor": "Carter Bahns",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4429955",
+          "nome": "Will Howard",
+          "abrev": "PIT",
+          "posicao": "QB"
+        },
+        {
+          "id": "3116407",
+          "nome": "Mason Rudolph",
+          "abrev": "PIT",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f888fe431ca4",
+      "titulo": "Will Howard to start for Steelers, Mason Rudolph out with hamstring injury",
+      "descricao": "HC Mike McCarthy told reporters that Rudolph will be sidelined for multiple weeks.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/will-howard-to-start-for-steelers-mason-rudolph-out-with-hamstring-injury",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T20:30Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4429955",
+          "nome": "Will Howard",
+          "abrev": "PIT",
+          "posicao": "QB"
+        },
+        {
+          "id": "3116407",
+          "nome": "Mason Rudolph",
+          "abrev": "PIT",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4027a4d1d5a2",
+      "titulo": "Texans place DE Dominique Robinson on IR",
+      "descricao": "Texans defensive end Dominique Robinson injured his knee in Sunday's loss to the Jaguars, requiring a cart to get to the training room.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-place-de-dominique-robinson-on-ir",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T20:16Z",
+      "autor": "Charean Williams",
+      "times": [
+        "HOU",
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4244300",
+          "nome": "Dominique Robinson",
+          "abrev": "HOU",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "af11733d9f1c",
+      "titulo": "Malik Willis makes return from IR in loss to Packers",
+      "descricao": "Marcel Louis-Jacques on Malik Willis' performance against the Packers after returning from IR with a groin injury.",
+      "link": "https://www.espn.com/video/clip/_/id/50850636/malik-willis-makes-return-ir-loss-packers",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T20:04Z",
+      "autor": "",
+      "times": [
+        "MIA",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4242512",
+          "nome": "Malik Willis",
+          "abrev": "MIA",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7ea92772a5c3",
+      "titulo": "Maxx Crosby undergoing imaging for shoulder injury suffered vs. Broncos",
+      "descricao": "The Raiders are seeking some more clarity on the injury Maxx Crosby suffered during Sunday's loss to the Broncos.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/maxx-crosby-undergoing-imaging-for-shoulder-injury-suffered-vs-broncos",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T20:04Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "DEN",
+        "LV"
+      ],
+      "atletas": [
+        {
+          "id": "3916655",
+          "nome": "Maxx Crosby",
+          "abrev": "LV",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2aae793b7080",
+      "titulo": "Fantasy football pickups: Mendoza, Wilson lead the way for Week 16",
+      "descricao": "Eric Karabell lists the top available players worth adding for the week ahead.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50847554/fantasy-football-waivers-free-agent-pickups-nfl-week-16",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T19:45Z",
+      "autor": "Eric Karabell",
+      "times": [
+        "LV",
+        "LAC",
+        "NO",
+        "SEA",
+        "MIA",
+        "CIN",
+        "CLE",
+        "BAL",
+        "TB",
+        "ARI",
+        "TEN",
+        "LAR",
+        "DET",
+        "ATL",
+        "CAR",
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4837248",
+          "nome": "Fernando Mendoza",
+          "abrev": "LV",
+          "posicao": "QB"
+        },
+        {
+          "id": "4038941",
+          "nome": "Justin Herbert",
+          "abrev": "LAC",
+          "posicao": "QB"
+        },
+        {
+          "id": "4426339",
+          "nome": "Spencer Rattler",
+          "abrev": "NO",
+          "posicao": "QB"
+        },
+        {
+          "id": "3912547",
+          "nome": "Sam Darnold",
+          "abrev": "SEA",
+          "posicao": "QB"
+        },
+        {
+          "id": "4242512",
+          "nome": "Malik Willis",
+          "abrev": "MIA",
+          "posicao": "QB"
+        },
+        {
+          "id": "4887558",
+          "nome": "Emanuel Wilson",
+          "abrev": "SEA",
+          "posicao": "RB"
+        },
+        {
+          "id": "3116389",
+          "nome": "Samaje Perine",
+          "abrev": "CIN",
+          "posicao": "RB"
+        },
+        {
+          "id": "4601080",
+          "nome": "Raheim Sanders",
+          "abrev": "CLE",
+          "posicao": "RB"
+        },
+        {
+          "id": "4569682",
+          "nome": "Audric Estime",
+          "abrev": "NO",
+          "posicao": "RB"
+        },
+        {
+          "id": "4038441",
+          "nome": "Justice Hill",
+          "abrev": "BAL",
+          "posicao": "RB"
+        },
+        {
+          "id": "4568024",
+          "nome": "Josh Williams",
+          "abrev": "TB",
+          "posicao": "RB"
+        },
+        {
+          "id": "4699354",
+          "nome": "Harrison Wallace III",
+          "abrev": "ARI",
+          "posicao": "WR"
+        },
+        {
+          "id": "4883647",
+          "nome": "Elic Ayomanor",
+          "abrev": "TEN",
+          "posicao": "WR"
+        },
+        {
+          "id": "4710855",
+          "nome": "Konata Mumpfield",
+          "abrev": "LAR",
+          "posicao": "WR"
+        },
+        {
+          "id": "5123663",
+          "nome": "Isaac TeSlaa",
+          "abrev": "DET",
+          "posicao": "WR"
+        },
+        {
+          "id": "4361409",
+          "nome": "Jahan Dotson",
+          "abrev": "ATL",
+          "posicao": "WR"
+        },
+        {
+          "id": "4372780",
+          "nome": "Tommy Tremble",
+          "abrev": "CAR",
+          "posicao": "TE"
+        },
+        {
+          "id": "4242557",
+          "nome": "Colby Parkinson",
+          "abrev": "LAR",
+          "posicao": "TE"
+        },
+        {
+          "id": "4361411",
+          "nome": "Pat Freiermuth",
+          "abrev": "PIT",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "626ec3606330",
+      "titulo": "Jeff Hafley: I don't think it's fair to ask players about tanking for a higher draft pick",
+      "descricao": "The Dolphins have the worst record in the NFL.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeff-hafley-i-dont-think-its-fair-to-ask-players-about-tanking-for-a-higher-draft-pick",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T19:42Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "MIA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "264380e8e000",
+      "titulo": "Browns CB Tyson Campbell week-to-week with ankle injury",
+      "descricao": "The Browns have a couple of players who could miss time after suffering injuries during Sunday's loss to the Giants.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-cb-tyson-campbell-week-to-week-with-ankle-injury",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T19:36Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "CLE",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4379397",
+          "nome": "Tyson Campbell",
+          "abrev": "CLE",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7d47778af1b3",
+      "titulo": "Bucky Irving 'doing better' after hinting at retirement: Buccaneers support star RB through personal matter",
+      "descricao": "Irving reportedly has \"positive communication\" with the team amid a personal situation that has played out in public",
+      "link": "https://www.cbssports.com/nfl/news/bucky-irving-doing-better-hinting-retirement-buccaneers-support-star-rb-personal-matter/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-21T19:16Z",
+      "autor": "Carter Bahns",
+      "times": [
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "4596448",
+          "nome": "Bucky Irving",
+          "abrev": "TB",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "a97a568df334",
       "titulo": "Should fantasy managers officially be out on Jayden Daniels?",
       "descricao": "Should fantasy managers officially be out on Jayden Daniels?",
@@ -74,6 +673,29 @@
       ],
       "tipo_provavel": "lesao",
       "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "66b585467c26",
+      "titulo": "Cowboys' George Pickens 'responded the right way' to benching: Will off-field issues impact his free agency?",
+      "descricao": "Coach Brian Schottenheimer disciplined Pickens for the second time in as many years",
+      "link": "https://www.cbssports.com/nfl/news/cowboys-george-pickens-responded-right-way-benching-woff-field-issues-impact-free-agency/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-21T18:40Z",
+      "autor": "Carter Bahns",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "4426354",
+          "nome": "George Pickens",
+          "abrev": "DAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
       "idioma": "en"
     },
     {
