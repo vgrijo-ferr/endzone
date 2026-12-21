@@ -2,6 +2,461 @@
   "dia": "2026-12-21",
   "itens": [
     {
+      "id": "6569754bc041",
+      "titulo": "Dispute emerges as to whether T.J. Watt spoke on or off the record about Mike McCarthy",
+      "descricao": "At the tail end of Steelers linebacker T.J.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dispute-emerges-as-to-whether-t-j-watt-spoke-on-or-off-the-record-about-mike-mccarthy",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T16:03Z",
+      "autor": "Mike Florio",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "3045282",
+          "nome": "T.J. Watt",
+          "abrev": "PIT",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "efe62883e454",
+      "titulo": "Source: Titans star rookie WR Carnell Tate has low ankle sprain, is week-to-week",
+      "descricao": "Tests on Titans WR Carnell Tate's ankle revealed a low-grade ankle sprain that is expected to leave him week-to-week, a source told ESPN's Adam Schefter.",
+      "link": "https://www.espn.com/nfl/story/_/id/50848741/titans-star-rookie-wr-carnell-tate-low-ankle-sprain",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T15:50Z",
+      "autor": "Turron Davenport",
+      "times": [
+        "TEN"
+      ],
+      "atletas": [
+        {
+          "id": "4871023",
+          "nome": "Carnell Tate",
+          "abrev": "TEN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "44ae1f6ae579",
+      "titulo": "Stephen A. blasts 'trash' Cowboys for third straight season missing the playoffs",
+      "descricao": "Stephen A. blasts 'trash' Cowboys for third straight season missing the playoffs",
+      "link": "https://www.espn.com/video/clip/_/id/50848750/stephen-blasts-trash-cowboys-third-straight-season-missing-playoffs",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T15:43Z",
+      "autor": "",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "26e521dcf09f",
+      "titulo": "Titans' Carnell Tate considered week-to-week after injury vs. Indianapolis, per report",
+      "descricao": "The Offensive Rookie of the Year favorite walked to the locker room after catching three passes for 21 yards in Week 15, leaving Tennessee without the NFL's rookie receiving leader",
+      "link": "https://www.cbssports.com/nfl/news/titans-carnell-tate-locker-room-ankle-injury-first-quarter-vs-colts/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-21T15:38Z",
+      "autor": "Jordan Dajani",
+      "times": [
+        "TEN"
+      ],
+      "atletas": [
+        {
+          "id": "4871023",
+          "nome": "Carnell Tate",
+          "abrev": "TEN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ea5628cc57dd",
+      "titulo": "Cowboys legend Michael Irvin offers to pitch in 'personal money' to hire away Bill Belichick",
+      "descricao": "The Pro Football Hall of Famer wants to bring UNC's coach to Dallas",
+      "link": "https://www.cbssports.com/nfl/news/cowboys-coaching-michael-irvin-offers-to-pitch-in-personal-money-bill-belichick/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-21T15:34Z",
+      "autor": "Brad Crawford",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cad5a1571779",
+      "titulo": "Mike Tomlin on late-game dysfunction: \"The Steelers lacked organization and urgency\"",
+      "descricao": "Remember when a sizable chunk of the Steelers' fan base would clamor for the team to move on from Mike Tomlin and we'd say, \"Be careful what you wish for\"?",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-tomlin-on-late-game-dysfunction-the-steelers-lacked-organization-and-urgency",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T15:32Z",
+      "autor": "Mike Florio",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d40732b7b1cc",
+      "titulo": "Report: Carnell Tate considered week-to-week after tests on ankle",
+      "descricao": "Titans wide receiver Carnell Tate's drive toward the offensive rookie of the year award hit a bump on Sunday, but it does not appear to be a severe one.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-carnell-tate-considered-week-to-week-after-tests-on-ankle",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T15:28Z",
+      "autor": "Josh Alper",
+      "times": [
+        "TEN"
+      ],
+      "atletas": [
+        {
+          "id": "4871023",
+          "nome": "Carnell Tate",
+          "abrev": "TEN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "98022adb378d",
+      "titulo": "Chuba Hubbard on Bryce Young: MVP, it's that plain and simple",
+      "descricao": "The Panthers clinched their second straight NFC South title with Sunday's win over the Bengals and quarterback Bryce Young played a central role in the 45-20 win.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chuba-hubbard-on-bryce-young-mvp-its-that-plain-and-simple",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T15:10Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CAR",
+        "CIN"
+      ],
+      "atletas": [
+        {
+          "id": "4241416",
+          "nome": "Chuba Hubbard",
+          "abrev": "CAR",
+          "posicao": "RB"
+        },
+        {
+          "id": "4685720",
+          "nome": "Bryce Young",
+          "abrev": "CAR",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "21dffda6fcfc",
+      "titulo": "How to fix slumping Steelers: Mike McCarthy needs to take Aaron Rodgers' advice before it's too late",
+      "descricao": "McCarthy didn't listen to Rodgers a month ago, but he needs to heed his advice now if the Steelers are going to turn things around",
+      "link": "https://www.cbssports.com/nfl/news/how-to-fix-slumping-steelers-mike-mccarthy-take-aaron-rodgers-advice/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-21T15:07Z",
+      "autor": "Bryan DeArdo",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "22cb2dc360ae",
+      "titulo": "Myles Garrett shines against the Cowboys",
+      "descricao": "Sarah Barshop recaps Myles Garrett's performance in the Rams' win against the Cowboys.",
+      "link": "https://www.espn.com/video/clip/_/id/50848602/myles-garrett-shines-cowboys",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T15:05Z",
+      "autor": "",
+      "times": [
+        "LAR",
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "3122132",
+          "nome": "Myles Garrett",
+          "abrev": "LAR",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f822d309aa09",
+      "titulo": "Are the Vikings Super Bowl contenders or pretenders with Kirk Cousins?",
+      "descricao": "Are the Vikings Super Bowl contenders or pretenders with Kirk Cousins?",
+      "link": "https://www.espn.com/video/clip/_/id/50848505/are-vikings-super-bowl-contenders-pretenders-kirk-cousins",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T15:01Z",
+      "autor": "",
+      "times": [
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "14880",
+          "nome": "Kirk Cousins",
+          "abrev": "MIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "ab220d2d13b5",
+      "titulo": "Story of Giants underdog John Tuggle hits the big screen in new film 'Mr. Irrelevant'",
+      "descricao": "David Corenswet and Michael Shannon star in the true story of how the final pick of the 1983 draft earned Bill Parcells' trust and inspired the New York Giants",
+      "link": "https://www.cbssports.com/nfl/news/story-of-giants-underdog-john-tuggle-hits-the-big-screen-in-new-film-mr-irrelevant/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-21T14:59Z",
+      "autor": "Bryan DeArdo",
+      "times": [
+        "NYG"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d4cd5425f298",
+      "titulo": "How dangerous can the Panthers be in the postseason?",
+      "descricao": "How dangerous can the Panthers be in the postseason?",
+      "link": "https://www.espn.com/video/clip/_/id/50848489/how-dangerous-panthers-postseason",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T14:44Z",
+      "autor": "",
+      "times": [
+        "CAR"
+      ],
+      "atletas": [
+        {
+          "id": "4241416",
+          "nome": "Chuba Hubbard",
+          "abrev": "CAR",
+          "posicao": "RB"
+        },
+        {
+          "id": "4685720",
+          "nome": "Bryce Young",
+          "abrev": "CAR",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "cccdf5757940",
+      "titulo": "Rex slams Mike McCarthy for OT clock management in Steelers tie",
+      "descricao": "Rex slams Mike McCarthy for OT clock management in Steelers tie",
+      "link": "https://www.espn.com/video/clip/_/id/50848084/rex-slams-mike-mccarthy-ot-clock-management-steelers-tie",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T14:38Z",
+      "autor": "",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "57fc4069a469",
+      "titulo": "Rex Ryan: Cowboys are the most undisciplined team in the league",
+      "descricao": "Rex Ryan: Cowboys are the most undisciplined team in the league",
+      "link": "https://www.espn.com/video/clip/_/id/50848291/cowboys-most-undisciplined-team-league",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T14:34Z",
+      "autor": "",
+      "times": [
+        "DAL",
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "3122132",
+          "nome": "Myles Garrett",
+          "abrev": "LAR",
+          "posicao": "DE"
+        },
+        {
+          "id": "3915834",
+          "nome": "Terence Steele",
+          "abrev": "DAL",
+          "posicao": "OT"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "492a86cbb69c",
+      "titulo": "Brock Purdy's perceived grip on the MVP award strengthens",
+      "descricao": "Three weeks from today, the regular season will be over.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdys-perceived-grip-on-the-mvp-award-strengthens",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T14:33Z",
+      "autor": "Mike Florio",
+      "times": [
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "4361741",
+          "nome": "Brock Purdy",
+          "abrev": "SF",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b6e05f5c1a13",
+      "titulo": "Lions S Andre Cisco: No sob stories because of missing players, coaches believe in all of us",
+      "descricao": "The Lions sealed Sunday night's win over the Vikings with an interception by safety Andre Cisco, who probably wouldn't have been on the field if the Lions weren't shorthanded in the secondary due to Chuck Clark's suspension.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-s-andre-cisco-no-sob-stories-because-of-missing-players-coaches-believe-in-all-of-us",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T14:26Z",
+      "autor": "Josh Alper",
+      "times": [
+        "DET",
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "4361939",
+          "nome": "Andre Cisco",
+          "abrev": "DET",
+          "posicao": "S"
+        },
+        {
+          "id": "3045463",
+          "nome": "Chuck Clark",
+          "abrev": "DET",
+          "posicao": "S"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7791b506700c",
+      "titulo": "Can any NFL team beat the 49ers in the playoffs? Sizing up 12 contenders",
+      "descricao": "Are the 13-1 Niners inevitable Super Bowl champs? Are the Bills, Lions, Jaguars or Bears legit threats? Would the Steelers, Giants or Panthers have a chance?",
+      "link": "https://www.espn.com/nfl/story/_/id/50838870/week-15-playoffs-beat-49ers-super-bowl-contenders-barnwell",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T13:48Z",
+      "autor": "Bill Barnwell",
+      "times": [
+        "BUF",
+        "CAR",
+        "CHI",
+        "CIN",
+        "DEN",
+        "DET",
+        "JAX",
+        "KC",
+        "MIN",
+        "NYG",
+        "PIT",
+        "SF",
+        "SEA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3ad727c6fc51",
+      "titulo": "Aaron Rodgers may have been right about Steelers; CFP coaching blunders and quarterfinal picks",
+      "descricao": "Plus Adam Finkelstein's latest 2027 NBA Mock Draft",
+      "link": "https://www.cbssports.com/nfl/news/aaron-rodgers-steelers-nfl-week-15-cfp-college-football-playoff-quarterfinal-picks/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-21T13:42Z",
+      "autor": "Carter Bahns",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4a8e225c767a",
+      "titulo": "Dan Quinn \"not there\" yet when it comes to thinking about job security",
+      "descricao": "Commanders head coach Dan Quinn was the head coach of the Falcons when they blew a 25-point lead in the Super Bowl, so he was familiar with agonizing defeats long before his former team paid a visit to Washington on Sunday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-quinn-not-there-yet-when-it-comes-to-thinking-about-job-security",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T13:38Z",
+      "autor": "Josh Alper",
+      "times": [
+        "ATL",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a9c5de888ce1",
+      "titulo": "NFL playoff picture, standings: Four divisions clinched, Bills and 49ers lead No. 1 seed races",
+      "descricao": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+      "link": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-21T13:31Z",
+      "autor": "Carter Bahns",
+      "times": [
+        "BUF",
+        "SF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "ae16ce11e481",
       "titulo": "2026 NFL playoff picture: Chances to make it, risers and fallers for Week 15",
       "descricao": "With Week 15 nearly complete, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
@@ -664,6 +1119,12 @@
           "nome": "Sean Tucker",
           "abrev": "TB",
           "posicao": "RB"
+        },
+        {
+          "id": "4685720",
+          "nome": "Bryce Young",
+          "abrev": "CAR",
+          "posicao": "QB"
         }
       ],
       "tipo_provavel": "noticia_geral",
