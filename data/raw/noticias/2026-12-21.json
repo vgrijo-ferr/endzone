@@ -2,6 +2,29 @@
   "dia": "2026-12-21",
   "itens": [
     {
+      "id": "ae0b0741fb36",
+      "titulo": "Jahmyr Gibbs on 57-yard TD: There was no one there, my grandma could've run through that",
+      "descricao": "Lions running back Jahmyr Gibbs had another big game on Sunday night, but afterward he downplayed his own efforts and said it was mostly about the holes the Lions' offensive line was opening for him.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-on-57-yard-td-there-was-no-one-there-my-grandma-couldve-run-through-that",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T09:41Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
       "id": "5958a9adb183",
       "titulo": "Kirk Cousins shoulders blame for interception on Vikings' final offensive play",
       "descricao": "Pressured most of the night, Vikings quarterback Kirk Cousins shouldered nearly all the blame for a disastrous final offensive play in Sunday's 27-24 loss to the Lions, an effort that resulted in a game-sealing interception by Detroit safety Andre Cisco.",
@@ -193,6 +216,24 @@
         "DEN",
         "MIN",
         "DET"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4405fba9793f",
+      "titulo": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 15",
+      "descricao": "The Bills, Jaguars and Panthers all clinched playoff berths this week.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-15",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T05:31Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "BUF",
+        "CAR",
+        "JAX"
       ],
       "atletas": [],
       "tipo_provavel": "noticia_geral",
