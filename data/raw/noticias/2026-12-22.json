@@ -2,6 +2,250 @@
   "dia": "2026-12-22",
   "itens": [
     {
+      "id": "2a7f9b970e40",
+      "titulo": "Patriots control playoff hopes after Tommy DeVito wins 'street fight' on MNF",
+      "descricao": "New England Patriots quarterback Tommy DeVito engineered a 23-20 comeback victory over the Kansas City Chiefs on Monday night at Arrowhead Stadium, a win that now puts his 8-6 club in control of its playoff hopes in the AFC with three games remaining.",
+      "link": "https://www.espn.com/nfl/story/_/id/50855580/devito-patriots-control-playoff-hopes-upset-chiefs",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T07:08Z",
+      "autor": "Mike Reiss",
+      "times": [
+        "NE",
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "4240391",
+          "nome": "Tommy DeVito",
+          "abrev": "NE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ab11cd7dc031",
+      "titulo": "Patriots shock Chiefs with late TD, improve playoff chances",
+      "descricao": "The Chiefs have lost 3 of their past 4 as Tommy DeVito rallied New England.",
+      "link": "https://www.espn.com/nfl/story/_/id/50853122/chiefs-mahomes-walker-lose-devito-patriots-mnf",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T05:30Z",
+      "autor": "Mike Reiss and Nate Taylor",
+      "times": [
+        "KC",
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        },
+        {
+          "id": "4567048",
+          "nome": "Kenneth Walker III",
+          "abrev": "KC",
+          "posicao": "RB"
+        },
+        {
+          "id": "4240391",
+          "nome": "Tommy DeVito",
+          "abrev": "NE",
+          "posicao": "QB"
+        },
+        {
+          "id": "15847",
+          "nome": "Travis Kelce",
+          "abrev": "KC",
+          "posicao": "TE"
+        },
+        {
+          "id": "4569173",
+          "nome": "Rhamondre Stevenson",
+          "abrev": "NE",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0df51aacc07d",
+      "titulo": "Patriots beat the Chiefs 23-20 on DeVito-to-Henry TD pass with 8 seconds left in wild comeback",
+      "descricao": "— The Patriots were trailing the Chiefs by a touchdown with just over 2 minutes remaining Monday night when Mike Vrabel made the curious decision to kick a field goal, rather than go for it on fourth-and-long and try to reach the end zone.",
+      "link": "http://www.espn.com/nfl/recap?gameId=401873139",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T05:30Z",
+      "autor": "",
+      "times": [
+        "KC",
+        "NE"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ab08649b8a32",
+      "titulo": "NFL Week 15 grades for every team: Patriots earn 'A' for stunning win over Chiefs, Bengals fail badly",
+      "descricao": "The Panthers clinched the NFC South with a stunning blowout of the Bengals, while the Jaguars and Bills also secured division titles in Week 15",
+      "link": "https://www.cbssports.com/nfl/news/nfl-week-15-grades-2026-bengals-panthers-steelers/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-22T04:59Z",
+      "autor": "John Breech",
+      "times": [
+        "BUF",
+        "CAR",
+        "CIN",
+        "JAX",
+        "KC",
+        "NE"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e0d427747a27",
+      "titulo": "2027 NFL Draft order after Week 15: Dolphins-Chargers game in Week 16 could decide No. 1 overall pick",
+      "descricao": "The Dolphins and Chargers are locked in a battle for the No. 1 overall selection ahead of their Week 16 showdown",
+      "link": "https://www.cbssports.com/nfl/news/2027-nfl-draft-week-15-order-dolphins-chargers-top-pick/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-22T04:55Z",
+      "autor": "Kevin Steimle",
+      "times": [
+        "LAC",
+        "MIA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "7aa67fa815ca",
+      "titulo": "'Tommy Two Chains!' Manningcast reacts to Tommy DeVito's game-winning TD",
+      "descricao": "'Tommy Two Chains!' Manningcast reacts to Tommy DeVito's game-winning TD",
+      "link": "https://www.espn.com/video/clip/_/id/50854755/tommy-two-chains-manningcast-reacts-tommy-devito-game-winning-td",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T04:54Z",
+      "autor": "",
+      "times": [
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4240391",
+          "nome": "Tommy DeVito",
+          "abrev": "NE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1ca56bcc4ede",
+      "titulo": "DeVito, Pats storm back to stun Chiefs and stay in AFC playoff race",
+      "descricao": "DeVito, Pats storm back to stun Chiefs and stay in AFC playoff race",
+      "link": "https://www.espn.com/video/clip/_/id/50854866/devito-pats-storm-back-stun-chiefs-stay-afc-playoff-race",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T04:39Z",
+      "autor": "",
+      "times": [
+        "KC",
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4567048",
+          "nome": "Kenneth Walker III",
+          "abrev": "KC",
+          "posicao": "RB"
+        },
+        {
+          "id": "4240391",
+          "nome": "Tommy DeVito",
+          "abrev": "NE",
+          "posicao": "QB"
+        },
+        {
+          "id": "15683",
+          "nome": "Justin Tucker",
+          "abrev": "KC",
+          "posicao": "PK"
+        },
+        {
+          "id": "4428072",
+          "nome": "Darius Muasau",
+          "abrev": "NE",
+          "posicao": "LB"
+        },
+        {
+          "id": "3046439",
+          "nome": "Hunter Henry",
+          "abrev": "NE",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c469b2dda5f1",
+      "titulo": "Monday Night Football: Tommy DeVito, Patriots pull out dramatic 23-20 win over Chiefs",
+      "descricao": "The quarterback threw a 9-yard touchdown pass to Hunter Henry with 8 seconds remaining for the game-winner.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-tommy-devito-patriots-pull-out-dramatic-23-20-win-over-chiefs",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T04:38Z",
+      "autor": "Charean Williams",
+      "times": [
+        "KC",
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4240391",
+          "nome": "Tommy DeVito",
+          "abrev": "NE",
+          "posicao": "QB"
+        },
+        {
+          "id": "3046439",
+          "nome": "Hunter Henry",
+          "abrev": "NE",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a9c5de888ce1",
+      "titulo": "NFL playoff picture, standings: Four divisions clinched, Patriots climb back into No. 7 spot in AFC",
+      "descricao": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+      "link": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-22T04:30Z",
+      "autor": "Carter Bahns",
+      "times": [
+        "NE"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "cef9c4a39ff9",
       "titulo": "Chiefs DE Felix Anudike-Uzomah leaves with elbow injury",
       "descricao": "Chiefs defensive end Felix Anudike-Uzomah left the game in the fourth quarter in obvious pain.",
