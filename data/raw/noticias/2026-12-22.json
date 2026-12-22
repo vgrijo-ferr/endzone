@@ -2,6 +2,328 @@
   "dia": "2026-12-22",
   "itens": [
     {
+      "id": "5723026150ed",
+      "titulo": "Andy Reid defends final field goal attempt, says Justin Tucker made a 70-yarder in warmups",
+      "descricao": "The Chiefs were given one untimed down from the 50-yard line while trailing 23-20 at the end of the game on Monday night.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/andy-reid-defends-final-field-goal-attempt-says-justin-tucker-made-a-70-yarder-in-warmups",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T13:09Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "15683",
+          "nome": "Justin Tucker",
+          "abrev": "KC",
+          "posicao": "PK"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b46bc1b4628a",
+      "titulo": "The underrated All-Pro: No one torments quarterbacks like Broncos DT Zach Allen",
+      "descricao": "Zach Allen doesn't get the same spotlight that many of the NFL's top pass rushers do, but no one hits QBs more often than the star Broncos defensive tackle.",
+      "link": "https://www.espn.com/nfl/story/_/id/50850330/broncos-dt-zach-allen-all-pro-underrated-quarterback-hits",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T13:00Z",
+      "autor": "Jeff Legwold",
+      "times": [
+        "DEN"
+      ],
+      "atletas": [
+        {
+          "id": "3915282",
+          "nome": "Zach Allen",
+          "abrev": "DEN",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3a5a2f15d4a9",
+      "titulo": "Patrick Mahomes: I've got to find a way to make a play on fourth down",
+      "descricao": "The Chiefs had a chance to ice Monday night's game against the Patriots by converting a fourth-and-1 on the Patriots' 41-yard-line with 1:34 left to play, but quarterback Patrick Mahomes's pass to tight end Travis Kelce fell incomplete to give New England the opportunity to win the game.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patrick-mahomes-ive-got-to-find-a-way-to-make-a-play-on-fourth-down",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T12:51Z",
+      "autor": "Josh Alper",
+      "times": [
+        "KC",
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        },
+        {
+          "id": "15847",
+          "nome": "Travis Kelce",
+          "abrev": "KC",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ccbaefb38e67",
+      "titulo": "NFC playoff picture: Ranking 5 wild-card contenders as Packers, Rams fight for postseason spots",
+      "descricao": "With three weeks remaining, the NFC wild-card race is heating up",
+      "link": "https://www.cbssports.com/nfl/news/nfc-playoff-picture-nfl-packers-rams-2026/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-22T12:30Z",
+      "autor": "Garrett Podell",
+      "times": [
+        "GB",
+        "LAR"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "060ca95345ad",
+      "titulo": "Six lessons from Week 15: Dan Campbell's Lions are everything the Steelers aren't under Mike McCarthy",
+      "descricao": "Even without a host of stars, Dan Campbell's Lions keep finding ways to win while the Steelers are proving why avoiding losing isn't the same as building a winner",
+      "link": "https://www.cbssports.com/nfl/news/six-lessons-nfl-week-15-dan-campbells-lions-steelers/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-22T12:02Z",
+      "autor": "Zachary Pereles",
+      "times": [
+        "DET",
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "5618d223f310",
+      "titulo": "Seven things Solak thinks for NFL Week 16: Takes on MVP, Steelers, Broncos, more",
+      "descricao": "Let's kick off Week 16 with takes on Brock Purdy's MVP case, the Broncos' late-game heroics, Mike McCarthy's latest snafu and the No. 1 pick race.",
+      "link": "https://www.espn.com/nfl/story/_/id/50849837/week-16-seven-things-solak-thinks-mvp-purdy-broncos-steelers",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T11:54Z",
+      "autor": "Ben Solak",
+      "times": [
+        "SF",
+        "CAR",
+        "SEA",
+        "MIA",
+        "LAC",
+        "PIT",
+        "DEN",
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4361741",
+          "nome": "Brock Purdy",
+          "abrev": "SF",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "be9328144c7a",
+      "titulo": "Big hit on Patrick Mahomes gave Chiefs a last-ditch field-goal attampt",
+      "descricao": "After the Patriots took a late lead over the Chiefs on Monday night, Kansas City had a chance (but not much of one) to get the ball in range for a field goal that would have forced overtime.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/big-hit-on-patrick-mahomes-gave-chiefs-a-last-ditch-field-goal-attampt",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T11:39Z",
+      "autor": "Mike Florio",
+      "times": [
+        "KC",
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b130c270ac0d",
+      "titulo": "NFL Power Rankings: Stacking 32 teams for Week 16, plus offseason wish lists",
+      "descricao": "How does every NFL team stack up heading into Week 16? We made our 1-32 ranking and picked the No. 1 thing on each team's offseason wish list.",
+      "link": "https://www.espn.com/nfl/story/_/id/50850166/nfl-power-rankings-week-16-offseason-signings-trades-draft",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T11:30Z",
+      "autor": "NFL Nation",
+      "times": [
+        "KC",
+        "LAC",
+        "LV",
+        "DEN",
+        "NE",
+        "NYJ",
+        "MIA",
+        "BUF",
+        "BAL",
+        "PIT",
+        "CLE",
+        "CIN",
+        "HOU",
+        "IND",
+        "TEN",
+        "JAX",
+        "SEA",
+        "SF",
+        "LAR",
+        "ARI",
+        "PHI",
+        "WSH",
+        "NYG",
+        "DAL",
+        "DET",
+        "CHI",
+        "GB",
+        "MIN",
+        "TB",
+        "ATL",
+        "CAR",
+        "NO"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f196a03dce5c",
+      "titulo": "Can the Jets carry momentum from recent winning ways into final 3 games?",
+      "descricao": "After wining three of its last four, New York is hoping it can continue its winning ways.",
+      "link": "https://www.espn.com/nfl/story/_/id/50851510/jets-winning-ways-momentum-aaron-glenn",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T11:00Z",
+      "autor": "Rich Cimini",
+      "times": [
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "4427366",
+          "nome": "Breece Hall",
+          "abrev": "NYJ",
+          "posicao": "RB"
+        },
+        {
+          "id": "4569618",
+          "nome": "Garrett Wilson",
+          "abrev": "NYJ",
+          "posicao": "WR"
+        },
+        {
+          "id": "15864",
+          "nome": "Geno Smith",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        },
+        {
+          "id": "14958",
+          "nome": "Demario Davis",
+          "abrev": "NYJ",
+          "posicao": "LB"
+        },
+        {
+          "id": "4242000",
+          "nome": "Josh Myers",
+          "abrev": "NYJ",
+          "posicao": "C"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "d7ced81329fa",
+      "titulo": "Has Kaelon Black solved the 49ers' RB2 spot behind Christian McCaffrey?",
+      "descricao": "For years, the 49ers struggled to keep the run game going when Christian McCaffrey was on the sideline. But they might have found an answer in Kaelon Black.",
+      "link": "https://www.espn.com/nfl/story/_/id/50849159/san-francisco-49ers-christian-mccaffrey-kaelon-black-rotation",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T11:00Z",
+      "autor": "Nick Wagoner",
+      "times": [
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "3117251",
+          "nome": "Christian McCaffrey",
+          "abrev": "SF",
+          "posicao": "RB"
+        },
+        {
+          "id": "4696044",
+          "nome": "Kaelon Black",
+          "abrev": "SF",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "b9063c8162da",
+      "titulo": "Panthers' potent offense leaves defenses picking their poison",
+      "descricao": "One of the NFL's most well-rounded offenses is leaning into its multitude of options behind Bryce Young & Co.",
+      "link": "https://www.espn.com/nfl/story/_/id/50852811/carolina-panthers-nfl-bryce-young-potent-offense-poison",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T11:00Z",
+      "autor": "Mike Kaye",
+      "times": [
+        "CAR"
+      ],
+      "atletas": [
+        {
+          "id": "4685472",
+          "nome": "Tetairoa McMillan",
+          "abrev": "CAR",
+          "posicao": "WR"
+        },
+        {
+          "id": "4685720",
+          "nome": "Bryce Young",
+          "abrev": "CAR",
+          "posicao": "QB"
+        },
+        {
+          "id": "4241416",
+          "nome": "Chuba Hubbard",
+          "abrev": "CAR",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "36f8d61e3549",
       "titulo": "In Monday night's biggest moments, Tommy DeVito made plays and Patrick Mahomes did not",
       "descricao": "Mahomes went 13-for-27 for 109 yards and no touchdowns. Devito went 23-for-36 for 255 yards, with two touchdowns.",
