@@ -2,6 +2,940 @@
   "dia": "2026-12-22",
   "itens": [
     {
+      "id": "c53ad4778a5a",
+      "titulo": "Knockout league pickups for Week 16-17: Ranking the best players for the final weeks",
+      "descricao": "Who are the top stars for managers to turn to for the final weeks of Knockout league campaigns?",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/50850356/fantasy-football-knockout-league-pickups-week-16-17",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T19:15Z",
+      "autor": "Tristan H. Cockcroft",
+      "times": [
+        "DET",
+        "LV",
+        "SEA",
+        "CIN",
+        "KC",
+        "DAL",
+        "CLE",
+        "SF",
+        "CAR",
+        "BUF",
+        "ATL",
+        "NYG",
+        "GB",
+        "TEN",
+        "IND",
+        "JAX",
+        "BAL",
+        "CHI",
+        "NO",
+        "HOU",
+        "LAR",
+        "TB",
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        },
+        {
+          "id": "4837248",
+          "nome": "Fernando Mendoza",
+          "abrev": "LV",
+          "posicao": "QB"
+        },
+        {
+          "id": "4430878",
+          "nome": "Jaxon Smith-Njigba",
+          "abrev": "SEA",
+          "posicao": "WR"
+        },
+        {
+          "id": "4362628",
+          "nome": "Ja'Marr Chase",
+          "abrev": "CIN",
+          "posicao": "WR"
+        },
+        {
+          "id": "4432665",
+          "nome": "Brock Bowers",
+          "abrev": "LV",
+          "posicao": "TE"
+        },
+        {
+          "id": "4567048",
+          "nome": "Kenneth Walker III",
+          "abrev": "KC",
+          "posicao": "RB"
+        },
+        {
+          "id": "4241389",
+          "nome": "CeeDee Lamb",
+          "abrev": "DAL",
+          "posicao": "WR"
+        },
+        {
+          "id": "5150249",
+          "nome": "Justin Jefferson",
+          "abrev": "CLE",
+          "posicao": "LB"
+        },
+        {
+          "id": "3117251",
+          "nome": "Christian McCaffrey",
+          "abrev": "SF",
+          "posicao": "RB"
+        },
+        {
+          "id": "4241416",
+          "nome": "Chuba Hubbard",
+          "abrev": "CAR",
+          "posicao": "RB"
+        },
+        {
+          "id": "4379399",
+          "nome": "James Cook III",
+          "abrev": "BUF",
+          "posicao": "RB"
+        },
+        {
+          "id": "4430807",
+          "nome": "Bijan Robinson",
+          "abrev": "ATL",
+          "posicao": "RB"
+        },
+        {
+          "id": "4361050",
+          "nome": "Isaiah Likely",
+          "abrev": "NYG",
+          "posicao": "TE"
+        },
+        {
+          "id": "4890973",
+          "nome": "Ashton Jeanty",
+          "abrev": "LV",
+          "posicao": "RB"
+        },
+        {
+          "id": "4701936",
+          "nome": "Matthew Golden",
+          "abrev": "GB",
+          "posicao": "WR"
+        },
+        {
+          "id": "3915511",
+          "nome": "Joe Burrow",
+          "abrev": "CIN",
+          "posicao": "QB"
+        },
+        {
+          "id": "3916148",
+          "nome": "Tony Pollard",
+          "abrev": "TEN",
+          "posicao": "RB"
+        },
+        {
+          "id": "3918298",
+          "nome": "Josh Allen",
+          "abrev": "BUF",
+          "posicao": "QB"
+        },
+        {
+          "id": "4595348",
+          "nome": "Malik Nabers",
+          "abrev": "NYG",
+          "posicao": "WR"
+        },
+        {
+          "id": "4361741",
+          "nome": "Brock Purdy",
+          "abrev": "SF",
+          "posicao": "QB"
+        },
+        {
+          "id": "4242335",
+          "nome": "Jonathan Taylor",
+          "abrev": "IND",
+          "posicao": "RB"
+        },
+        {
+          "id": "4248528",
+          "nome": "Christian Watson",
+          "abrev": "GB",
+          "posicao": "WR"
+        },
+        {
+          "id": "4432620",
+          "nome": "Parker Washington",
+          "abrev": "JAX",
+          "posicao": "WR"
+        },
+        {
+          "id": "4361579",
+          "nome": "Javonte Williams",
+          "abrev": "DAL",
+          "posicao": "RB"
+        },
+        {
+          "id": "4239993",
+          "nome": "Tee Higgins",
+          "abrev": "CIN",
+          "posicao": "WR"
+        },
+        {
+          "id": "3040151",
+          "nome": "George Kittle",
+          "abrev": "SF",
+          "posicao": "TE"
+        },
+        {
+          "id": "4429615",
+          "nome": "Zay Flowers",
+          "abrev": "BAL",
+          "posicao": "WR"
+        },
+        {
+          "id": "4882093",
+          "nome": "Bhayshul Tuten",
+          "abrev": "JAX",
+          "posicao": "RB"
+        },
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        },
+        {
+          "id": "4361370",
+          "nome": "Chris Olave",
+          "abrev": "NO",
+          "posicao": "WR"
+        },
+        {
+          "id": "4047365",
+          "nome": "Josh Jacobs",
+          "abrev": "GB",
+          "posicao": "RB"
+        },
+        {
+          "id": "4426354",
+          "nome": "George Pickens",
+          "abrev": "DAL",
+          "posicao": "WR"
+        },
+        {
+          "id": "2577417",
+          "nome": "Dak Prescott",
+          "abrev": "DAL",
+          "posicao": "QB"
+        },
+        {
+          "id": "4258173",
+          "nome": "Nico Collins",
+          "abrev": "HOU",
+          "posicao": "WR"
+        },
+        {
+          "id": "4426385",
+          "nome": "Zach Charbonnet",
+          "abrev": "SEA",
+          "posicao": "RB"
+        },
+        {
+          "id": "4360310",
+          "nome": "Trevor Lawrence",
+          "abrev": "JAX",
+          "posicao": "QB"
+        },
+        {
+          "id": "4426502",
+          "nome": "Drake London",
+          "abrev": "ATL",
+          "posicao": "WR"
+        },
+        {
+          "id": "4871023",
+          "nome": "Carnell Tate",
+          "abrev": "TEN",
+          "posicao": "WR"
+        },
+        {
+          "id": "4429096",
+          "nome": "Blake Corum",
+          "abrev": "LAR",
+          "posicao": "RB"
+        },
+        {
+          "id": "4685472",
+          "nome": "Tetairoa McMillan",
+          "abrev": "CAR",
+          "posicao": "WR"
+        },
+        {
+          "id": "4685720",
+          "nome": "Bryce Young",
+          "abrev": "CAR",
+          "posicao": "QB"
+        },
+        {
+          "id": "4430871",
+          "nome": "Sean Tucker",
+          "abrev": "TB",
+          "posicao": "RB"
+        },
+        {
+          "id": "4241478",
+          "nome": "DeVonta Smith",
+          "abrev": "PHI",
+          "posicao": "WR"
+        },
+        {
+          "id": "3043078",
+          "nome": "Derrick Henry",
+          "abrev": "BAL",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d61ceff3361f",
+      "titulo": "Chris Jones: Super Bowl berth \"is so far-fetched\" for Chiefs",
+      "descricao": "Earlier this season, it appeared that the Chiefs would be viable contenders to get back to the Super Bowl.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chris-jones-super-bowl-berth-is-so-far-fetched-for-chiefs",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T19:04Z",
+      "autor": "Mike Florio",
+      "times": [
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "3044859",
+          "nome": "Chris Jones",
+          "abrev": "KC",
+          "posicao": "DT"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "735e369bf60c",
+      "titulo": "NFL Playoff Picture 2026: Bills, 49ers can clinch No. 1 seeds in Week 16",
+      "descricao": "The top of the AFC could be decided largely by the Christmas Day matchup between the Broncos and Bills.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-bills-49ers-can-clinch-no-1-seeds-in-week-16",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T18:44Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "BUF",
+        "DEN",
+        "SF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "79425a234483",
+      "titulo": "Zac Taylor: Joe Burrow will be limited with \"soreness,\" but will play Saturday vs. Colts",
+      "descricao": "While Joe Burrow is slated to be on the injury report this week, he should still be fine to play in Saturday's game against the Colts.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zac-taylor-joe-burrow-will-be-limited-with-soreness-but-will-play-saturday-vs-colts",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T18:23Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "IND",
+        "CIN"
+      ],
+      "atletas": [
+        {
+          "id": "3915511",
+          "nome": "Joe Burrow",
+          "abrev": "CIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6df82564c3e2",
+      "titulo": "2026 NFL pass rush, run stop, blocking win rate rankings",
+      "descricao": "Our win rate metrics stack the NFL's top teams and players in run blocking, run stopping, pass protection and pass rushing.",
+      "link": "https://www.espn.com/nfl/story/_/id/49742016/2026-win-rates-team-player-rankings-pass-rush-run-stop-blocking",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T18:02Z",
+      "autor": "ESPN Analytics",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2b803ef60bbc",
+      "titulo": "Texans are out of contention, but in prime time next two weeks vs. Eagles and Packers",
+      "descricao": "The NFL tries to schedule late-season, prime time games that feature playoff contenders.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-are-out-of-contention-but-in-prime-time-next-two-weeks-vs-eagles-and-packers",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T18:01Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "GB",
+        "HOU",
+        "PHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4349590ba3c7",
+      "titulo": "Memphis defensive lineman Xavier Miles dies after medical emergency at practice facility",
+      "descricao": "Xavier Miles, a defensive lineman on the University of Memphis football team, has died after suffering a medical emergency at the team's practice facility.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/memphis-defensive-lineman-xavier-miles-dies-after-medical-emergency-at-practice-facility",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T17:46Z",
+      "autor": "Mike Florio",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "31cbe56f40b1",
+      "titulo": "Fantasy football flex and superflex rankings for Week 16",
+      "descricao": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/50850544/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T17:32Z",
+      "autor": "Eric Karabell",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "df7764db97e0",
+      "titulo": "Fantasy football rankings Week 16: PPR and superflex",
+      "descricao": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T17:29Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e1b0a3d173b7",
+      "titulo": "Yates, Clay face off on Taylor vs. Cook as a better fantasy RB play in Week 16",
+      "descricao": "Yates, Clay face off on Taylor vs. Cook as a better fantasy RB play in Week 16",
+      "link": "https://www.espn.com/video/clip/_/id/50858786/yates-clay-face-taylor-vs-cook-better-fantasy-rb-play-week-16",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T17:17Z",
+      "autor": "",
+      "times": [
+        "IND",
+        "BUF"
+      ],
+      "atletas": [
+        {
+          "id": "4242335",
+          "nome": "Jonathan Taylor",
+          "abrev": "IND",
+          "posicao": "RB"
+        },
+        {
+          "id": "4379399",
+          "nome": "James Cook III",
+          "abrev": "BUF",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c89f57b3a501",
+      "titulo": "Is Jordan Love or Fernando Mendoza a better fantasy play in Week 16?",
+      "descricao": "Is Jordan Love or Fernando Mendoza a better fantasy play in Week 16?",
+      "link": "https://www.espn.com/video/clip/_/id/50858777/is-jordan-love-fernando-mendoza-better-fantasy-play-week-16",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T17:15Z",
+      "autor": "",
+      "times": [
+        "GB",
+        "LV"
+      ],
+      "atletas": [
+        {
+          "id": "4036378",
+          "nome": "Jordan Love",
+          "abrev": "GB",
+          "posicao": "QB"
+        },
+        {
+          "id": "4837248",
+          "nome": "Fernando Mendoza",
+          "abrev": "LV",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "9f7fbd79a645",
+      "titulo": "Fantasy football consistency ratings: 2024 to 2026",
+      "descricao": "The consistency ratings weigh both how consistent and how start-worthy players have been from 2024 to 2026.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/49954186/fantasy-football-rankings-consistency-ratings-start-sit-value",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T17:08Z",
+      "autor": "Tristan H. Cockcroft",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4602f020fbff",
+      "titulo": "NFL Week 16 playoff picture: Clinching scenarios for postseason spots, divisions",
+      "descricao": "Four teams have clinched playoff spots and division titles. Here's how five more can get into the postseason in Week 16, plus scenarios for the two 1-seeds.",
+      "link": "https://www.espn.com/nfl/story/_/id/50850102/nfl-playoff-picture-2026-clinching-scenarios-week-16",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T17:07Z",
+      "autor": "ESPN staff",
+      "times": [
+        "BUF",
+        "DEN",
+        "CHI",
+        "DET",
+        "MIN",
+        "SF",
+        "NYG"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "70596e053f84",
+      "titulo": "Fantasy football consistency ratings for 2026",
+      "descricao": "The consistency ratings weigh how consistent, as well as how start-worthy, players have been in ESPN fantasy football leagues in 2026.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/50119375/2026-fantasy-football-rankings-start-sit",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T17:04Z",
+      "autor": "Tristan H. Cockcroft",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b44aef704d4c",
+      "titulo": "Daniel Jones gets another NFL chance as Falcons make surprising QB switch",
+      "descricao": "Jones will become Atlanta's fourth starting quarterback this season, replacing Andy Dalton",
+      "link": "https://www.cbssports.com/nfl/news/daniel-jones-falcons-starting-qb-switch-2026/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-22T17:00Z",
+      "autor": "Jared Dubin",
+      "times": [
+        "ATL"
+      ],
+      "atletas": [
+        {
+          "id": "14012",
+          "nome": "Andy Dalton",
+          "abrev": "ATL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9493502ed9f8",
+      "titulo": "The Chiefs' passing offense is struggling, mainly due to blocking issues",
+      "descricao": "The Chiefs still look like the Chiefs.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-chiefs-passing-offense-is-struggling-mainly-due-to-blocking-issues",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T17:00Z",
+      "autor": "Mike Florio",
+      "times": [
+        "KC"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d463bca3cced",
+      "titulo": "NFL makes flex scheduling move for Week 17: 49ers booted out of Sunday night, two Saturday games announced",
+      "descricao": "The NFL's best team just got flexed out of Sunday night",
+      "link": "https://www.cbssports.com/nfl/news/nfl-flex-scheduling-week-17-two-saturday-games-announced/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-22T16:58Z",
+      "autor": "John Breech",
+      "times": [
+        "SF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9b34f27bd629",
+      "titulo": "What's at stake in NFL Week 16: Broncos-Bills for AFC's No. 1 seed, Dolphins-Chargers for top pick in draft",
+      "descricao": "Plus, an NFC West showdown could determine the NFC's No. 7 seed",
+      "link": "https://www.cbssports.com/nfl/news/nfl-week-16-key-games-broncos-bills-afcs-no-1-seed-dolphins-chargers-top-pick-draft/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-22T16:52Z",
+      "autor": "Zachary Pereles",
+      "times": [
+        "BUF",
+        "DEN",
+        "LAC",
+        "MIA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "29f37b45f6f1",
+      "titulo": "Rashod Bateman placed on Commissioner Exempt List",
+      "descricao": "Ravens receiver Rashod Bateman has been placed on the Commissioner Exempt List, the NFL announced on Tuesday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rashod-bateman-placed-on-commissioner-exempt-list",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T16:49Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "4360939",
+          "nome": "Rashod Bateman",
+          "abrev": "BAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1f58518416ca",
+      "titulo": "Sources: Falcons to start Daniel Jones vs. Bucs",
+      "descricao": "The Falcons are planning to start Daniel Jones at quarterback, sources told ESPN's Adam Schefter. He will be the team's fourth starting QB this season.",
+      "link": "https://www.espn.com/nfl/story/_/id/50859032/falcons-start-daniel-jones-vs-bucs-sources-say",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T16:48Z",
+      "autor": "Marc Raimondi",
+      "times": [
+        "ATL"
+      ],
+      "atletas": [
+        {
+          "id": "14012",
+          "nome": "Andy Dalton",
+          "abrev": "ATL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "87a765031c48",
+      "titulo": "Is Pat Bryant or Nico Collins a better fantasy football play in Week 16?",
+      "descricao": "Is Pat Bryant or Nico Collins a better fantasy football play in Week 16?",
+      "link": "https://www.espn.com/video/clip/_/id/50858896/is-pat-bryant-nico-collins-better-fantasy-football-play-week-16",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T16:46Z",
+      "autor": "",
+      "times": [
+        "HOU",
+        "DEN"
+      ],
+      "atletas": [
+        {
+          "id": "4258173",
+          "nome": "Nico Collins",
+          "abrev": "HOU",
+          "posicao": "WR"
+        },
+        {
+          "id": "4600981",
+          "nome": "Pat Bryant",
+          "abrev": "DEN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "967a6f4fc616",
+      "titulo": "Colts' CJ Allen, Grover Stewart to IR, done for season",
+      "descricao": "Colts linebacker CJ Allen and nose tackle Grover Stewart are being placed on injured reserve and are done for the season.",
+      "link": "https://www.espn.com/nfl/story/_/id/50859041/colts-cj-allen-grover-stewart-ir-done-season",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T16:45Z",
+      "autor": "Stephen Holder",
+      "times": [
+        "IND"
+      ],
+      "atletas": [
+        {
+          "id": "4870598",
+          "nome": "CJ Allen",
+          "abrev": "IND",
+          "posicao": "LB"
+        },
+        {
+          "id": "4058825",
+          "nome": "Grover Stewart",
+          "abrev": "IND",
+          "posicao": "DT"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "17abbb9b5032",
+      "titulo": "Fantasy football rankings for Week 16: Running back",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850321/nfl-fantasy-football-rankings-2026-rb-running-back",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T16:41Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "09a1f45806dc",
+      "titulo": "Fantasy football rankings for Week 16: IDP",
+      "descricao": "Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855235/nfl-fantasy-football-rankings-2026-idp",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T16:38Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "79323c372263",
+      "titulo": "Fantasy football rankings for Week 16: Kicker",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855070/nfl-fantasy-football-rankings-2026-k-kicker",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T16:37Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f835ae9f6b01",
+      "titulo": "Fantasy football rankings for Week 16: D/ST",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855167/nfl-fantasy-football-rankings-2026-dst-defense",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T16:36Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6fea195e28f4",
+      "titulo": "Fantasy football rankings for Week 16: Tight end",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50854954/nfl-fantasy-football-rankings-2026-te-tight-end",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T16:36Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "431db625a290",
+      "titulo": "NFL uses chip in football for spotting the ball, but only on punts out of bounds",
+      "descricao": "The chip in the football was used to change the spot on a punt out of bounds on Monday night. It was not used to review Patrick Mahomes' run to the sideline.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-uses-chip-in-football-for-spotting-the-ball-but-only-on-punts-out-of-bounds",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T16:36Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "09e163c083c1",
+      "titulo": "Fantasy football rankings for Week 16: Wide receiver",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850471/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T16:35Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1fd86bca26a4",
+      "titulo": "NFL puts Ravens' Rashod Bateman on commissioner exempt list after indictment",
+      "descricao": "The NFL has placed Ravens WR Rashod Bateman on the commissioner exempt list after he was indicted by a Georgia grand jury in a domestic violence case.",
+      "link": "https://www.espn.com/nfl/story/_/id/50858801/nfl-puts-ravens-rashod-bateman-commissioner-exempt-list",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T16:33Z",
+      "autor": "Jamison Hensley",
+      "times": [
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "4360939",
+          "nome": "Rashod Bateman",
+          "abrev": "BAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "aab75036a76d",
+      "titulo": "Daniel Jones to start for Falcons on Sunday vs. Buccaneers",
+      "descricao": "While Andy Dalton beat the Commanders on Sunday, he will head back to the bench in Week 16 as the Falcons see what they have in Jones.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/daniel-jones-to-start-for-falcons-on-sunday-vs-buccaneers",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T16:32Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "ATL",
+        "TB",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "14012",
+          "nome": "Andy Dalton",
+          "abrev": "ATL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cdeefd8d7341",
+      "titulo": "Fantasy football rankings for Week 16: Quarterback",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850131/nfl-fantasy-football-rankings-2026-qb-quarterback",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T16:26Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e6a08ff4c45f",
+      "titulo": "NFL selects Commanders-Jags, Chiefs-Chargers for Week 17 Saturday slate",
+      "descricao": "Washington at Jacksonville will kick off at 4:30 p.m. ET, while Kansas City at Los Angeles will be at 8 p.m. ET.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-selects-commanders-jags-chiefs-chargers-for-week-17-saturday-slate",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T16:20Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "KC",
+        "LAC",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "65668af18d52",
+      "titulo": "Jerry Jones drops telling hint about Brian Schottenheimer's future as Cowboys coach",
+      "descricao": "Jerry Jones appears to be losing patience with Brian Schottenheimer, but his apparent vision for the Cowboys' next coaching hire could create even bigger problems",
+      "link": "https://www.cbssports.com/nfl/news/dallas-cowboys-coach-jerry-jones-brian-schottenheimers/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-22T16:14Z",
+      "autor": "Jared Dubin",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "97fa3a57e0b3",
       "titulo": "Mike Vrabel suggests Tommy DeVito, Sean Stellato weren't told to \"tone it down\"",
       "descricao": "Last week, Albert Breer of SI.com suggested that the Patriots have asked quarterback Tommy DeVito and his agent, Sean Stellato, to \"tone it down.\"",
@@ -97,6 +1031,23 @@
       "autor": "Kevin Seifert",
       "times": [
         "MIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "25ee788d8f55",
+      "titulo": "Chiefs left with hard questions after loss to Pats",
+      "descricao": "Nate Taylor reports on the Chiefs losing their first game of the season at home to the Patriots.",
+      "link": "https://www.espn.com/video/clip/_/id/50858576/chiefs-left-hard-questions-loss-pats",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T15:48Z",
+      "autor": "",
+      "times": [
+        "KC",
+        "NE"
       ],
       "atletas": [],
       "tipo_provavel": "noticia_geral",
@@ -660,6 +1611,22 @@
       "atletas": [],
       "tipo_provavel": "noticia_geral",
       "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "eae45a438af3",
+      "titulo": "Is the Broncos D getting overworked?",
+      "descricao": "Jeff Legwold reports on the strain on the Broncos' defense this season.",
+      "link": "https://www.espn.com/video/clip/_/id/50849192/is-broncos-d-getting-overworked",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T14:02Z",
+      "autor": "",
+      "times": [
+        "DEN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
       "idioma": "en"
     },
     {
