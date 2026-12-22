@@ -2,6 +2,53 @@
   "dia": "2026-12-22",
   "itens": [
     {
+      "id": "36f8d61e3549",
+      "titulo": "In Monday night's biggest moments, Tommy DeVito made plays and Patrick Mahomes did not",
+      "descricao": "Mahomes went 13-for-27 for 109 yards and no touchdowns. Devito went 23-for-36 for 255 yards, with two touchdowns.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/in-monday-nights-biggest-moments-tommy-devito-made-plays-and-patrick-mahomes-did-not",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T09:58Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "NE",
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "4240391",
+          "nome": "Tommy DeVito",
+          "abrev": "NE",
+          "posicao": "QB"
+        },
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c4439d069dd6",
+      "titulo": "Prisco's NFL Week 16 Power Rankings: Lions could make noise in playoffs thanks to improved defense",
+      "descricao": "Pete Prisco shares his Week 16 Power Rankings for the 2026 NFL season, including the Panthers moving up six spots",
+      "link": "https://www.cbssports.com/nfl/news/priscos-nfl-week-16-power-rankings-lions-defense-playoffs/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-22T09:00Z",
+      "autor": "Pete Prisco",
+      "times": [
+        "CAR",
+        "DET"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
       "id": "2a7f9b970e40",
       "titulo": "Patriots control playoff hopes after Tommy DeVito wins 'street fight' on MNF",
       "descricao": "New England Patriots quarterback Tommy DeVito engineered a 23-20 comeback victory over the Kansas City Chiefs on Monday night at Arrowhead Stadium, a win that now puts his 8-6 club in control of its playoff hopes in the AFC with three games remaining.",
@@ -21,6 +68,24 @@
           "posicao": "QB"
         }
       ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4405fba9793f",
+      "titulo": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 15",
+      "descricao": "The Bills, Jaguars and Panthers all clinched playoff berths this week.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-15",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T05:31Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "BUF",
+        "CAR",
+        "JAX"
+      ],
+      "atletas": [],
       "tipo_provavel": "noticia_geral",
       "sinal_status": "REPORTADO",
       "idioma": "en"

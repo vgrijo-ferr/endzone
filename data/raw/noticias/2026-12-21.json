@@ -498,6 +498,12 @@
           "nome": "Treylon Burks",
           "abrev": "WSH",
           "posicao": "WR"
+        },
+        {
+          "id": "4243371",
+          "nome": "Riley Patterson",
+          "abrev": "BAL",
+          "posicao": "PK"
         }
       ],
       "tipo_provavel": "lesao",
@@ -623,13 +629,20 @@
       "publicado_utc": "2026-12-21T21:53Z",
       "autor": "Josh Alper",
       "times": [
-        "WSH"
+        "WSH",
+        "BAL"
       ],
       "atletas": [
         {
           "id": "5081335",
           "nome": "Drew Stevens",
           "abrev": "WSH",
+          "posicao": "PK"
+        },
+        {
+          "id": "4243371",
+          "nome": "Riley Patterson",
+          "abrev": "BAL",
           "posicao": "PK"
         }
       ],
