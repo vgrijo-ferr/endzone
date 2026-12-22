@@ -2,6 +2,728 @@
   "dia": "2026-12-22",
   "itens": [
     {
+      "id": "97fa3a57e0b3",
+      "titulo": "Mike Vrabel suggests Tommy DeVito, Sean Stellato weren't told to \"tone it down\"",
+      "descricao": "Last week, Albert Breer of SI.com suggested that the Patriots have asked quarterback Tommy DeVito and his agent, Sean Stellato, to \"tone it down.\"",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-vrabel-suggests-tommy-devito-sean-stellato-werent-told-to-tone-it-down",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T16:11Z",
+      "autor": "Mike Florio",
+      "times": [
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4240391",
+          "nome": "Tommy DeVito",
+          "abrev": "NE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d6e1a3cf95aa",
+      "titulo": "Broncos-Patriots flexed to Sunday night in Week 17",
+      "descricao": "The NFL has made a change to the Sunday night game in Week 17.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-patriots-flexed-to-sunday-night-in-week-17",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T16:09Z",
+      "autor": "Josh Alper",
+      "times": [
+        "DEN",
+        "NE"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "dda8c72cbd4d",
+      "titulo": "Source: Bengals RB Chase Brown has ankle sprain, status in real doubt vs. Colts",
+      "descricao": "Bengals RB Chase Brown suffered an ankle sprain that puts his availability for the game vs. the Colts in real doubt, sources told NFL Network's Ian Rapoport",
+      "link": "https://www.espn.com/nfl/story/_/id/50858667/source-bengals-rb-chase-brown-ankle-sprain",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T16:04Z",
+      "autor": "",
+      "times": [
+        "CIN",
+        "IND"
+      ],
+      "atletas": [
+        {
+          "id": "4362238",
+          "nome": "Chase Brown",
+          "abrev": "CIN",
+          "posicao": "RB"
+        },
+        {
+          "id": "3116389",
+          "nome": "Samaje Perine",
+          "abrev": "CIN",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7092e1c6218e",
+      "titulo": "Jerry Jones: Knew we were taking risk with Brian Schottenheimer, didn't anticipate change after two years",
+      "descricao": "Cowboys head coach Jerry Jones has faced questions about head coach Brian Schottenheimer's future for much of the season and that focus is only going to grow now that the team has officially been eliminated from playoff contention.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-knew-we-were-taking-risk-with-brian-schottenheimer-didnt-anticipate-change-after-two-years",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T15:56Z",
+      "autor": "Josh Alper",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "931fdef2ca28",
+      "titulo": "Source: Vikings, still seeking dependable No. 3 WR, reach deal with Slayton",
+      "descricao": "The Vikings have agreed to terms with veteran receiver Darius Slayton, a source told ESPN's Jeremy Fowler on Tuesday.",
+      "link": "https://www.espn.com/nfl/story/_/id/50858521/vikings-reach-deal-wr-darius-slayton",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T15:54Z",
+      "autor": "Kevin Seifert",
+      "times": [
+        "MIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "fdeec5b3cc2c",
+      "titulo": "Report: Chase Brown's Week 16 status in doubt due to ankle sprain",
+      "descricao": "The Bengals have an injury concern to a key player stemming from Sunday's loss to the Panthers.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-chase-browns-week-16-status-in-doubt-due-to-ankle-sprain",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T15:32Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "CAR",
+        "CIN"
+      ],
+      "atletas": [
+        {
+          "id": "4362238",
+          "nome": "Chase Brown",
+          "abrev": "CIN",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8073034bbdbb",
+      "titulo": "Eagles to start Tanner McKee at QB vs. Texans with Joe Milton III injured",
+      "descricao": "The Eagles will start Tanner McKee at quarterback Thursday night against the Texans with Joe Milton sidelined with an ankle injury.",
+      "link": "https://www.espn.com/nfl/story/_/id/50857960/eagles-start-mckee-qb-vs-texans-milton-injured",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T15:31Z",
+      "autor": "Tim McManus",
+      "times": [
+        "PHI",
+        "HOU"
+      ],
+      "atletas": [
+        {
+          "id": "4685201",
+          "nome": "Tanner McKee",
+          "abrev": "PHI",
+          "posicao": "QB"
+        },
+        {
+          "id": "4360698",
+          "nome": "Joe Milton III",
+          "abrev": "PHI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f6b659e8e7ca",
+      "titulo": "Stephen A Smith: Mahomes is in a situation where he can no longer be the hero",
+      "descricao": "Stephen A Smith: Mahomes is in a situation where he can no longer be the hero",
+      "link": "https://www.espn.com/video/clip/_/id/50858313/mahomes-situation-where-no-longer-hero",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T15:29Z",
+      "autor": "",
+      "times": [
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "45817269215a",
+      "titulo": "Chris Jones: Super Bowl 'far-fetched' for Chiefs after another close loss",
+      "descricao": "After losing another close game and three of their past four, Chiefs defensive tackle Chris Jones says \"right now, Super Bowl is so far-fetched.\"",
+      "link": "https://www.espn.com/nfl/story/_/id/50858296/super-bowl-farfetched-chiefs-vet-says-loss-pats",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T15:27Z",
+      "autor": "",
+      "times": [
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "3044859",
+          "nome": "Chris Jones",
+          "abrev": "KC",
+          "posicao": "DT"
+        },
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8bc678cd6428",
+      "titulo": "Report: Vikings to sign Darius Slayton",
+      "descricao": "The Vikings are set to add a veteran wide receiver.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-vikings-to-sign-darius-slayton",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T15:21Z",
+      "autor": "Josh Alper",
+      "times": [
+        "MIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "18bd453d3767",
+      "titulo": "Dan Campbell: Amon-Ra St. Brown received good news on rib injury, especially for playoffs",
+      "descricao": "While there has been positive news on Amon-Ra St.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-campbell-amon-ra-st-brown-received-good-news-on-rib-injury-especially-for-playoffs",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T15:13Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4374302",
+          "nome": "Amon-Ra St. Brown",
+          "abrev": "DET",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "260355f8e554",
+      "titulo": "2027 NFL draft order projections for Round 1, chances for top pick after Week 15",
+      "descricao": "ESPN's Football Power Index is projecting the full draft order for Round 1 ahead of Week 16, and Chargers-Dolphins will impact the No. 1 pick race.",
+      "link": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T15:05Z",
+      "autor": "ESPN staff",
+      "times": [
+        "ARI",
+        "ATL",
+        "BAL",
+        "BUF",
+        "CAR",
+        "CIN",
+        "CLE",
+        "DAL",
+        "DEN",
+        "DET",
+        "HOU",
+        "KC",
+        "LV",
+        "LAC",
+        "MIA",
+        "MIN",
+        "NE",
+        "NO",
+        "NYG",
+        "NYJ",
+        "PHI",
+        "PIT",
+        "SF",
+        "SEA",
+        "TB",
+        "TEN",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7b632806aa58",
+      "titulo": "Jerry Jones: Brandon Aubrey's work on dirty kickoffs is impacting him on field goals, extra points",
+      "descricao": "Cowboys kicker Brandon Aubrey became the highest-paid player at his position when he signed a new contract this offseason, but he has not performed at the same level he was at while positioning himself for that deal.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-brandon-aubreys-work-on-dirty-kickoffs-is-impacting-him-on-field-goals-extra-points",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T15:00Z",
+      "autor": "Josh Alper",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "3953687",
+          "nome": "Brandon Aubrey",
+          "abrev": "DAL",
+          "posicao": "PK"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1e4e1db80965",
+      "titulo": "Amon-Ra St. Brown injury update: Lions star WR gets good news after tests conducted on ribs",
+      "descricao": "St. Brown did not come out of the locker room with the team after halftime on Sunday",
+      "link": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-22T15:00Z",
+      "autor": "Zachary Pereles",
+      "times": [
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4374302",
+          "nome": "Amon-Ra St. Brown",
+          "abrev": "DET",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "65b2f2c6b95f",
+      "titulo": "2026 expected fantasy points against (xFPA) by position",
+      "descricao": "Measuring the best defenses against specific positions by using expected points vs. actual fantasy production.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/49869463/2026-fantasy-football-expected-points-xfpa-position-qb-rb-wr-te",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T14:51Z",
+      "autor": "Mike Clay",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ea3eee0c1501",
+      "titulo": "Expected fantasy points (xFP): 2026 leaderboard for WRs",
+      "descricao": "xFP focuses solely on opportunity. Here are the leaders for 2026.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/49869659/fantasy-football-2026-expected-fantasy-points-xfp-wr",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T14:47Z",
+      "autor": "Mike Clay",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "54fcaaccbc96",
+      "titulo": "Tanner McKee will start at quarterback for the Eagles on Thursday",
+      "descricao": "Eagles coach Nick Sirianni was evasive about the team's quarterback situation during his Monday press conference, but he decided to be more straightforward on Tuesday morning.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tanner-mckee-will-start-at-quarterback-for-the-eagles-on-thursday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T14:46Z",
+      "autor": "Josh Alper",
+      "times": [
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "4685201",
+          "nome": "Tanner McKee",
+          "abrev": "PHI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "780a23e98b2b",
+      "titulo": "Expected fantasy points (xFP): 2026 leaderboard for RBs",
+      "descricao": "xFP focuses solely on opportunity. Here are the leaders for 2026.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/49869631/2026-fantasy-football-expected-fantasy-points-xfp-rb",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T14:44Z",
+      "autor": "Mike Clay",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "42fd0c2c474a",
+      "titulo": "Expected fantasy points (xFP): 2026 leaderboard for QBs",
+      "descricao": "xFP focuses solely on opportunity. Here are the leaders for 2026.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/49869566/2026-fantasy-football-expected-fantasy-points-xfp-qb",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T14:43Z",
+      "autor": "Mike Clay",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2d26f8e1936e",
+      "titulo": "Eagles to start Tanner McKee vs. Texans after Joe Milton III suffers ankle injury",
+      "descricao": "The Eagles are making another quarterback change after Joe Milton III suffered an injury that could end his season, putting Tanner McKee back under center",
+      "link": "https://www.cbssports.com/nfl/news/eagles-qb-tanner-mckee-texans-joe-milton-injury/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-22T14:42Z",
+      "autor": "Jared Dubin",
+      "times": [
+        "HOU",
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "4685201",
+          "nome": "Tanner McKee",
+          "abrev": "PHI",
+          "posicao": "QB"
+        },
+        {
+          "id": "4360698",
+          "nome": "Joe Milton III",
+          "abrev": "PHI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "df63d88a6998",
+      "titulo": "NFL expected touchdown (xTD) leaderboard for 2026",
+      "descricao": "Opportunity-adjusted TD leaders tell you not only who's scoring but who's getting the opportunities to score.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/49869194/2026-fantasy-football-rankings-nfl-expected-td-opportunity-xtd",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T14:41Z",
+      "autor": "Mike Clay",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "0056e899ea59",
+      "titulo": "Why the Patriots 'street fighter' mentality led to a win",
+      "descricao": "Mike Reiss details the excitement from the Patriots after their thrilling win over the Chiefs.",
+      "link": "https://www.espn.com/video/clip/_/id/50857966/why-patriots-street-fighter-mentality-led-win",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T14:40Z",
+      "autor": "",
+      "times": [
+        "NE",
+        "KC"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a435fa62e8b7",
+      "titulo": "Still alive in the fantasy playoffs? Here are five tips to help you win in Week 16",
+      "descricao": "With six NFL games on the schedule before Sunday, Michael F. Florio offers tips to help improve your title chances.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/50856885/espn-fantasy-football-how-navigate-week-16-tips-win",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T14:39Z",
+      "autor": "Michael F. Florio",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0d2890047dce",
+      "titulo": "Fantasy football 2026 defensive depth charts",
+      "descricao": "Your guide to each NFL team's most valuable fantasy defensive players for the 2026 season.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/47879765/fantasy-football-2026-defensive-depth-charts",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T14:38Z",
+      "autor": "Mike Clay",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f3efd5306d21",
+      "titulo": "Fantasy football 2026 offensive depth charts",
+      "descricao": "Your guide to each NFL team's most valuable offensive players from a fantasy standpoint for the 2026 season.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/47879613/fantasy-football-2026-offensive-depth-charts",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T14:36Z",
+      "autor": "Mike Clay",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ab53ba4675eb",
+      "titulo": "Can Will Howard save the Steelers?",
+      "descricao": "Can Will Howard save the Steelers?",
+      "link": "https://www.espn.com/video/clip/_/id/50857693/can-howard-save-steelers",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T14:36Z",
+      "autor": "",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4429955",
+          "nome": "Will Howard",
+          "abrev": "PIT",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "92f1cd888e3e",
+      "titulo": "Eight AFC teams alive in playoff race with three games to play is the fewest since 1984",
+      "descricao": "Monday night's win pushed the Patriots past the Browns into the seventh and final spot in the AFC playoff bracket and it also left the Browns as the only team outside of the top seven with a chance of advancing to the postseason.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eight-afc-teams-alive-in-playoff-race-with-three-games-to-play-is-fewest-since-1984",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T14:33Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CLE",
+        "NE"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a9306f705460",
+      "titulo": "What are the longest NFL postseason droughts?",
+      "descricao": "Some NFL teams routinely reach the postseason, while others aren't so lucky. Here's a look at the longest postseason droughts in history.",
+      "link": "https://www.espn.com/nfl/story/_/id/41965450/what-longest-nfl-postseason-droughts",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T14:32Z",
+      "autor": "Keith Jenkins",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "ff7b1ff57433",
+      "titulo": "Steve Smith Sr. believes Pickens needs to leave Dallas",
+      "descricao": "Steve Smith Sr. believes Pickens needs to leave Dallas",
+      "link": "https://www.espn.com/video/clip/_/id/50857826/steve-smith-sr-believes-pickens-needs-leave-dallas",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T14:25Z",
+      "autor": "",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "4426354",
+          "nome": "George Pickens",
+          "abrev": "DAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "28d3536707bf",
+      "titulo": "Can the Chiefs be trusted in playoffs?",
+      "descricao": "Can the Chiefs be trusted in playoffs?",
+      "link": "https://www.espn.com/video/clip/_/id/50857506/can-chiefs-trusted-playoffs",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T14:25Z",
+      "autor": "",
+      "times": [
+        "KC"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "cc3004d21208",
+      "titulo": "Ravens' Rashod Bateman indicted by Georgia grand jury in domestic violence case",
+      "descricao": "Ravens wide receiver Rashod Bateman was indicted Friday by a Georgia grand jury in a domestic violence case involving the mother of his child.",
+      "link": "https://www.espn.com/nfl/story/_/id/50851930/ravens-rashod-bateman-indicted-domestic-violence-case",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T14:20Z",
+      "autor": "Jamison Hensley",
+      "times": [
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "4360939",
+          "nome": "Rashod Bateman",
+          "abrev": "BAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cb5213cad8a3",
+      "titulo": "PFT's Week 16 2026 NFL power rankings",
+      "descricao": "There's a new No. 2.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-16-2026-nfl-power-rankings",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T14:16Z",
+      "autor": "Mike Florio",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8294302ae2b7",
+      "titulo": "Strength of schedule (SOS): Every team's year-to-date and rest-of-season ratings",
+      "descricao": "Ranking each team's remaining schedule and how it might impact every position's fantasy performance.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/50117108/fantasy-football-2026-strength-schedule-rest-season",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T14:09Z",
+      "autor": "Mike Clay",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "70e722ac2de8",
+      "titulo": "How Patriots stunned Chiefs to regain playoff position; Michigan QB Bryce Underwood to enter transfer portal",
+      "descricao": "Plus, we reseed the College Football Playoff field prior to the quarterfinals",
+      "link": "https://www.cbssports.com/nfl/news/how-patriots-stunned-chiefs-to-regain-playoff-position-michigan-qb-bryce-underwood-to-enter-transfer-portal/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-22T13:58Z",
+      "autor": "Austin Nivison",
+      "times": [
+        "KC",
+        "NE"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a9943064c016",
+      "titulo": "Steelers turn to Will Howard: What to know about former Ohio State star ahead of first NFL start",
+      "descricao": "Will Howard will make his first NFL start against the Panthers after Mason Rudolph's injury",
+      "link": "https://www.cbssports.com/nfl/news/steelers-starting-qb-will-howard-what-to-know-first-nfl-start/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-22T13:54Z",
+      "autor": "Bryan DeArdo",
+      "times": [
+        "CAR",
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4429955",
+          "nome": "Will Howard",
+          "abrev": "PIT",
+          "posicao": "QB"
+        },
+        {
+          "id": "3116407",
+          "nome": "Mason Rudolph",
+          "abrev": "PIT",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c645ef57f257",
+      "titulo": "Fantasy football: Live Knockout, free agency, lineup advice with ESPN expert",
+      "descricao": "ESPN fantasy football expert Eric Moody is here to answer your pressing questions live from noon to 1 p.m. ET.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/50851043/fantasy-football-waiver-wire-knockout-chat-week-16",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T13:29Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "5723026150ed",
       "titulo": "Andy Reid defends final field goal attempt, says Justin Tucker made a 70-yarder in warmups",
       "descricao": "The Chiefs were given one untimed down from the 50-yard line while trailing 23-20 at the end of the game on Monday night.",
