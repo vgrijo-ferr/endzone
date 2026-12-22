@@ -46,7 +46,7 @@
         "idade": 26,
         "universidade": "Arkansas",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Doubtful"
       },
       {
         "id": "4685030",
@@ -146,7 +146,7 @@
         "idade": 24,
         "universidade": "UTSA",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3930066",
@@ -166,7 +166,7 @@
         "idade": 23,
         "universidade": "Rutgers",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4602667",
@@ -226,7 +226,7 @@
         "idade": 25,
         "universidade": "Washington State",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4690923",
@@ -246,7 +246,7 @@
         "idade": 25,
         "universidade": "Utah",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4697815",
@@ -351,16 +351,6 @@
         "lesao": null
       },
       {
-        "id": "3052059",
-        "nome": "Daniel Ekuale",
-        "camisa": "93",
-        "posicao": "DT",
-        "idade": 32,
-        "universidade": "Washington State",
-        "experiencia": 7,
-        "lesao": null
-      },
-      {
         "id": "4361357",
         "nome": "Javontae Jean-Baptiste",
         "camisa": "41",
@@ -418,7 +408,7 @@
         "idade": 26,
         "universidade": "Illinois",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Doubtful"
       },
       {
         "id": "4427984",
@@ -438,7 +428,7 @@
         "idade": 32,
         "universidade": "UCLA",
         "experiencia": 10,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4430560",
@@ -563,16 +553,6 @@
         "lesao": null
       },
       {
-        "id": "5081335",
-        "nome": "Drew Stevens",
-        "camisa": "19",
-        "posicao": "PK",
-        "idade": 23,
-        "universidade": "Iowa",
-        "experiencia": 0,
-        "lesao": null
-      },
-      {
         "id": "16166",
         "nome": "Tress Way",
         "camisa": "10",
@@ -662,6 +642,16 @@
         "idade": 29,
         "universidade": "Alabama",
         "experiencia": 9,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "5081335",
+        "nome": "Drew Stevens",
+        "camisa": "19",
+        "posicao": "PK",
+        "idade": 23,
+        "universidade": "Iowa",
+        "experiencia": 0,
         "lesao": "Injured Reserve"
       },
       {

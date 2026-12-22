@@ -46,7 +46,7 @@
         "idade": 30,
         "universidade": "Washington",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4876658",
@@ -116,7 +116,7 @@
         "idade": 25,
         "universidade": "Oregon",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4686612",
@@ -428,7 +428,7 @@
         "idade": 25,
         "universidade": "Stanford",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "16710",
@@ -578,7 +578,7 @@
         "idade": 25,
         "universidade": "Villanova",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4360745",

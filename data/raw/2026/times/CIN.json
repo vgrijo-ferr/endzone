@@ -16,7 +16,7 @@
         "idade": 24,
         "universidade": "Arkansas State",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4429299",
@@ -206,7 +206,7 @@
         "idade": 22,
         "universidade": "Duke",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3116389",
@@ -256,7 +256,7 @@
         "idade": 27,
         "universidade": "Penn State",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "5092508",
@@ -328,7 +328,7 @@
         "idade": 30,
         "universidade": "Utah State",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4726127",
@@ -498,7 +498,7 @@
         "idade": 23,
         "universidade": "Navy",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4240612",
@@ -557,7 +557,7 @@
         "nome": "William Wagner",
         "camisa": "46",
         "posicao": "LS",
-        "idade": 25,
+        "idade": 26,
         "universidade": "Michigan",
         "experiencia": 2,
         "lesao": null

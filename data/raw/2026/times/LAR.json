@@ -146,7 +146,7 @@
         "idade": 24,
         "universidade": "Oklahoma State",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "15946",
@@ -183,10 +183,10 @@
         "nome": "Ty Simpson",
         "camisa": "15",
         "posicao": "QB",
-        "idade": 23,
+        "idade": 24,
         "universidade": "Alabama",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4386544",
@@ -338,7 +338,7 @@
         "idade": 27,
         "universidade": "Toledo",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4596363",
@@ -381,16 +381,6 @@
         "lesao": null
       },
       {
-        "id": "4046536",
-        "nome": "David Long Jr.",
-        "camisa": "22",
-        "posicao": "CB",
-        "idade": 28,
-        "universidade": "Michigan",
-        "experiencia": 4,
-        "lesao": null
-      },
-      {
         "id": "4427120",
         "nome": "Jaylen McCollough",
         "camisa": "2",
@@ -418,7 +408,7 @@
         "idade": 29,
         "universidade": "NC State",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4598574",
@@ -438,16 +428,6 @@
         "idade": 24,
         "universidade": "Wofford",
         "experiencia": 0,
-        "lesao": "Out"
-      },
-      {
-        "id": "4258485",
-        "nome": "Jon Rhattigan",
-        "camisa": "58",
-        "posicao": "LB",
-        "idade": 27,
-        "universidade": "Army",
-        "experiencia": 6,
         "lesao": null
       },
       {

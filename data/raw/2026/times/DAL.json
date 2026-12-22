@@ -36,16 +36,6 @@
         "idade": 22,
         "universidade": "Georgia Southern",
         "experiencia": 0,
-        "lesao": "Out"
-      },
-      {
-        "id": "4372519",
-        "nome": "Jashaun Corbin",
-        "camisa": "36",
-        "posicao": "RB",
-        "idade": 26,
-        "universidade": "Florida State",
-        "experiencia": 2,
         "lesao": null
       },
       {
@@ -106,7 +96,7 @@
         "idade": 26,
         "universidade": "UTEP",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4241389",
@@ -209,16 +199,6 @@
         "lesao": null
       },
       {
-        "id": "4685110",
-        "nome": "Anthony Smith",
-        "camisa": "83",
-        "posicao": "WR",
-        "idade": 24,
-        "universidade": "East Carolina",
-        "experiencia": 0,
-        "lesao": "Out"
-      },
-      {
         "id": "4568652",
         "nome": "Tyler Smith",
         "camisa": "73",
@@ -298,7 +278,7 @@
         "idade": 25,
         "universidade": "Syracuse",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4241921",
@@ -328,7 +308,7 @@
         "idade": 23,
         "universidade": "Syracuse",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3122752",
@@ -498,7 +478,7 @@
         "idade": 25,
         "universidade": "East Carolina",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4259546",
@@ -525,7 +505,7 @@
         "nome": "Quinnen Williams",
         "camisa": "92",
         "posicao": "DT",
-        "idade": 28,
+        "idade": 29,
         "universidade": "Alabama",
         "experiencia": 8,
         "lesao": null

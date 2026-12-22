@@ -56,7 +56,7 @@
         "idade": 25,
         "universidade": "Texas A&M",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4240391",
@@ -66,7 +66,7 @@
         "idade": 28,
         "universidade": "Illinois",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4361432",
@@ -86,7 +86,7 @@
         "idade": 26,
         "universidade": "Liberty",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4039505",
@@ -96,7 +96,7 @@
         "idade": 29,
         "universidade": "Toledo",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3046439",
@@ -147,16 +147,6 @@
         "universidade": "Alabama",
         "experiencia": 3,
         "lesao": null
-      },
-      {
-        "id": "4921438",
-        "nome": "Caleb Lomu",
-        "camisa": "74",
-        "posicao": "OT",
-        "idade": 21,
-        "universidade": "Utah",
-        "experiencia": 0,
-        "lesao": "Out"
       },
       {
         "id": "4431452",
@@ -298,7 +288,7 @@
         "idade": 24,
         "universidade": "TCU",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3916923",
@@ -448,7 +438,7 @@
         "idade": 24,
         "universidade": "Wake Forest",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4432758",
@@ -623,6 +613,16 @@
         "universidade": "Boston College",
         "experiencia": 9,
         "lesao": "Out"
+      },
+      {
+        "id": "4921438",
+        "nome": "Caleb Lomu",
+        "camisa": "74",
+        "posicao": "OT",
+        "idade": 21,
+        "universidade": "Utah",
+        "experiencia": 0,
+        "lesao": "Injured Reserve"
       },
       {
         "id": "4676889",
@@ -810,10 +810,10 @@
       "data_utc": "2026-12-22T01:15Z",
       "em_casa": false,
       "adversario": "KC",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 23,
+      "placar_adv": 20,
+      "resultado": "V"
     },
     {
       "id": "401873151",
@@ -865,28 +865,28 @@
       "nome": "Rhamondre Stevenson",
       "camisa": "38",
       "posicao": "RB",
-      "valor": "156 corridas, 638 jardas, 5 TD"
+      "valor": "179 corridas, 719 jardas, 5 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "DeMario Douglas",
       "camisa": "3",
       "posicao": "WR",
-      "valor": "42 recepções, 583 jardas, 4 TD"
+      "valor": "44 recepções, 608 jardas, 4 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Christian Elliss",
       "camisa": "53",
       "posicao": "LB",
-      "valor": "103"
+      "valor": "112"
     },
     {
       "categoria": "Sacks",
       "nome": "Elijah Ponder",
       "camisa": "91",
       "posicao": "LB",
-      "valor": "8.5"
+      "valor": "9.5"
     },
     {
       "categoria": "Interceptações",

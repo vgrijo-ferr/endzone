@@ -56,7 +56,7 @@
         "idade": 33,
         "universidade": "Oregon State",
         "experiencia": 13,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4575665",
@@ -66,7 +66,7 @@
         "idade": 25,
         "universidade": "Arizona",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4691556",
@@ -76,7 +76,7 @@
         "idade": 23,
         "universidade": "Kansas",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "16737",
@@ -226,7 +226,7 @@
         "idade": 26,
         "universidade": "Indiana",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3126486",
@@ -408,7 +408,7 @@
         "idade": 28,
         "universidade": "Notre Dame",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4242488",

@@ -209,16 +209,6 @@
         "lesao": null
       },
       {
-        "id": "4432545",
-        "nome": "Jabari Small",
-        "camisa": "26",
-        "posicao": "RB",
-        "idade": 25,
-        "universidade": "Tennessee",
-        "experiencia": 1,
-        "lesao": null
-      },
-      {
         "id": "4374302",
         "nome": "Amon-Ra St. Brown",
         "camisa": "14",
@@ -256,16 +246,6 @@
         "idade": 25,
         "universidade": "Alabama",
         "experiencia": 5,
-        "lesao": null
-      },
-      {
-        "id": "4036335",
-        "nome": "Cedrick Wilson Jr.",
-        "camisa": "86",
-        "posicao": "WR",
-        "idade": 31,
-        "universidade": "Boise State",
-        "experiencia": 9,
         "lesao": null
       },
       {
@@ -338,7 +318,7 @@
         "idade": 31,
         "universidade": "Virginia Tech",
         "experiencia": 10,
-        "lesao": "Suspension"
+        "lesao": null
       },
       {
         "id": "4027919",

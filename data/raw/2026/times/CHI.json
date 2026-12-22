@@ -16,7 +16,7 @@
         "idade": 27,
         "universidade": "Washington",
         "experiencia": 5,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4434153",
@@ -116,7 +116,7 @@
         "idade": 38,
         "universidade": "Houston",
         "experiencia": 14,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "5150662",
@@ -381,26 +381,6 @@
         "lesao": null
       },
       {
-        "id": "4360203",
-        "nome": "Elijah Jones",
-        "camisa": "37",
-        "posicao": "CB",
-        "idade": 26,
-        "universidade": "Boston College",
-        "experiencia": 3,
-        "lesao": null
-      },
-      {
-        "id": "4372463",
-        "nome": "Jamree Kromah",
-        "camisa": "59",
-        "posicao": "DE",
-        "idade": 26,
-        "universidade": "James Madison",
-        "experiencia": 1,
-        "lesao": null
-      },
-      {
         "id": "3916577",
         "nome": "Cam Lewis",
         "camisa": "21",
@@ -538,7 +518,7 @@
         "idade": 24,
         "universidade": "Georgia Tech",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3122797",

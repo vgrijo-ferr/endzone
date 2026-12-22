@@ -99,16 +99,6 @@
         "lesao": null
       },
       {
-        "id": "3917792",
-        "nome": "Daniel Jones",
-        "camisa": "6",
-        "posicao": "QB",
-        "idade": 29,
-        "universidade": "Duke",
-        "experiencia": 8,
-        "lesao": null
-      },
-      {
         "id": "2973637",
         "nome": "Corey Levin",
         "camisa": "62",
@@ -156,7 +146,7 @@
         "idade": 22,
         "universidade": "Alabama",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4249624",
@@ -216,7 +206,7 @@
         "idade": 22,
         "universidade": "Minnesota St Moorhead",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4034961",
@@ -246,7 +236,7 @@
         "idade": 23,
         "universidade": "Texas",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4035020",
@@ -266,7 +256,7 @@
         "idade": 29,
         "universidade": "Virginia",
         "experiencia": 8,
-        "lesao": "Out"
+        "lesao": null
       }
     ],
     "defesa": [
@@ -438,7 +428,7 @@
         "idade": 25,
         "universidade": "Rutgers",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "5081394",

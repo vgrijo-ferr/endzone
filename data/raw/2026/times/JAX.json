@@ -39,16 +39,6 @@
         "lesao": null
       },
       {
-        "id": "4362260",
-        "nome": "Carter Bradley",
-        "camisa": "10",
-        "posicao": "QB",
-        "idade": 26,
-        "universidade": "South Alabama",
-        "experiencia": 1,
-        "lesao": null
-      },
-      {
         "id": "4879194",
         "nome": "Josh Cameron",
         "camisa": "19",
@@ -256,7 +246,7 @@
         "idade": 28,
         "universidade": "Wisconsin",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4432620",
@@ -276,7 +266,7 @@
         "idade": 24,
         "universidade": "Stanford",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       }
     ],
     "defesa": [
@@ -368,7 +358,7 @@
         "idade": 23,
         "universidade": "Maryland",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4429168",
@@ -488,7 +478,7 @@
         "idade": 23,
         "universidade": "Texas A&M",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4877475",
@@ -521,16 +511,6 @@
         "lesao": null
       },
       {
-        "id": "4243332",
-        "nome": "Keith Taylor",
-        "camisa": "32",
-        "posicao": "CB",
-        "idade": 27,
-        "universidade": "Washington",
-        "experiencia": 4,
-        "lesao": null
-      },
-      {
         "id": "4836472",
         "nome": "Bryan Thomas Jr.",
         "camisa": "57",
@@ -538,7 +518,7 @@
         "idade": 22,
         "universidade": "South Carolina",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4426349",

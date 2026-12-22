@@ -206,7 +206,7 @@
         "idade": 25,
         "universidade": "Towson",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4045305",
@@ -219,16 +219,6 @@
         "lesao": null
       },
       {
-        "id": "4374187",
-        "nome": "Deven Thompkins",
-        "camisa": "83",
-        "posicao": "WR",
-        "idade": 26,
-        "universidade": "Utah State",
-        "experiencia": 5,
-        "lesao": null
-      },
-      {
         "id": "4432775",
         "nome": "Dont'e Thornton Jr.",
         "camisa": "10",
@@ -236,7 +226,7 @@
         "idade": 24,
         "universidade": "Tennessee",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4428718",
@@ -318,7 +308,7 @@
         "idade": 29,
         "universidade": "Eastern Michigan",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4426340",
@@ -378,7 +368,7 @@
         "idade": 23,
         "universidade": "Arizona",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4243916",

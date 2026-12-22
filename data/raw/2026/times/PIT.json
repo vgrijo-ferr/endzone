@@ -16,7 +16,7 @@
         "idade": 22,
         "universidade": "Penn State",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4372056",
@@ -106,7 +106,7 @@
         "idade": 23,
         "universidade": "Navy",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4241087",
@@ -216,7 +216,7 @@
         "idade": 31,
         "universidade": "Oklahoma State",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "2975674",
@@ -256,7 +256,7 @@
         "idade": 24,
         "universidade": "Iowa",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4431492",
@@ -278,7 +278,7 @@
         "idade": 25,
         "universidade": "Wisconsin",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4430947",
@@ -401,16 +401,6 @@
         "lesao": null
       },
       {
-        "id": "4248899",
-        "nome": "Marte Mapu",
-        "camisa": "48",
-        "posicao": "LB",
-        "idade": 27,
-        "universidade": "Sacramento State",
-        "experiencia": 4,
-        "lesao": null
-      },
-      {
         "id": "3932886",
         "nome": "Sean Murphy-Bunting",
         "camisa": "27",
@@ -428,7 +418,7 @@
         "idade": 27,
         "universidade": "Minnesota",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4242207",
@@ -532,16 +522,6 @@
       }
     ],
     "especiais": [
-      {
-        "id": "3123052",
-        "nome": "Michael Badgley",
-        "camisa": "32",
-        "posicao": "PK",
-        "idade": 31,
-        "universidade": "Miami",
-        "experiencia": 7,
-        "lesao": null
-      },
       {
         "id": "17372",
         "nome": "Chris Boswell",

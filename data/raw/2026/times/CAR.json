@@ -96,7 +96,7 @@
         "idade": 23,
         "universidade": "Kansas State",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4241416",
@@ -126,7 +126,7 @@
         "idade": 25,
         "universidade": "Georgia Tech",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4362647",
@@ -156,16 +156,6 @@
         "idade": 26,
         "universidade": "Alabama",
         "experiencia": 4,
-        "lesao": null
-      },
-      {
-        "id": "4212909",
-        "nome": "David Moore",
-        "camisa": "83",
-        "posicao": "WR",
-        "idade": 31,
-        "universidade": "East Central",
-        "experiencia": 8,
         "lesao": null
       },
       {
@@ -318,7 +308,7 @@
         "idade": 25,
         "universidade": "Illinois",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3917016",
@@ -507,16 +497,6 @@
         "posicao": "LB",
         "idade": 24,
         "universidade": "Ole Miss",
-        "experiencia": 2,
-        "lesao": null
-      },
-      {
-        "id": "4567416",
-        "nome": "Ja'Markis Weston",
-        "camisa": "47",
-        "posicao": "LB",
-        "idade": 26,
-        "universidade": "Florida",
         "experiencia": 2,
         "lesao": null
       },

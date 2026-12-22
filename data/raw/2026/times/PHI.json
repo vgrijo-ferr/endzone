@@ -66,7 +66,7 @@
         "idade": 24,
         "universidade": "Oregon",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3926231",
@@ -86,7 +86,7 @@
         "idade": 28,
         "universidade": "Alabama",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4239934",
@@ -109,16 +109,6 @@
         "lesao": null
       },
       {
-        "id": "4362186",
-        "nome": "Erik Ezukanma",
-        "camisa": "82",
-        "posicao": "WR",
-        "idade": 26,
-        "universidade": "Texas Tech",
-        "experiencia": 4,
-        "lesao": null
-      },
-      {
         "id": "3121023",
         "nome": "Dallas Goedert",
         "camisa": "88",
@@ -136,7 +126,7 @@
         "idade": 25,
         "universidade": "Boston College",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4582836",
@@ -236,7 +226,7 @@
         "idade": 24,
         "universidade": "North Dakota State",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4431545",
@@ -256,7 +246,7 @@
         "idade": 28,
         "universidade": "Alabama",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4362805",
@@ -276,7 +266,7 @@
         "idade": 23,
         "universidade": "Vanderbilt",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "defesa": [
@@ -298,7 +288,7 @@
         "idade": 22,
         "universidade": "Alabama",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4685759",
@@ -308,7 +298,7 @@
         "idade": 25,
         "universidade": "Georgia",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4240456",
@@ -371,16 +361,6 @@
         "lesao": null
       },
       {
-        "id": "5165139",
-        "nome": "Keyshawn James-Newby",
-        "camisa": "50",
-        "posicao": "LB",
-        "idade": 24,
-        "universidade": "New Mexico",
-        "experiencia": 0,
-        "lesao": null
-      },
-      {
         "id": "2971027",
         "nome": "Jonathan Jones",
         "camisa": "31",
@@ -388,7 +368,7 @@
         "idade": 33,
         "universidade": "Auburn",
         "experiencia": 11,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4689651",
@@ -498,7 +478,7 @@
         "idade": 23,
         "universidade": "Clemson",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4693345",
@@ -528,7 +508,7 @@
         "idade": 26,
         "universidade": "Alabama",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "especiais": [

@@ -89,16 +89,6 @@
         "lesao": null
       },
       {
-        "id": "4379401",
-        "nome": "John FitzPatrick",
-        "camisa": "82",
-        "posicao": "TE",
-        "idade": 26,
-        "universidade": "Georgia",
-        "experiencia": 4,
-        "lesao": null
-      },
-      {
         "id": "4240472",
         "nome": "Noah Gray",
         "camisa": "83",
@@ -166,7 +156,7 @@
         "idade": 28,
         "universidade": "Western Michigan",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4367645",
@@ -186,7 +176,7 @@
         "idade": 24,
         "universidade": "LSU",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4685489",
@@ -206,7 +196,7 @@
         "idade": 24,
         "universidade": "Ole Miss",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4428331",
@@ -268,7 +258,7 @@
         "idade": 24,
         "universidade": "Kansas State",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Doubtful"
       },
       {
         "id": "4602389",
@@ -278,7 +268,7 @@
         "idade": 24,
         "universidade": "Oregon",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4362759",
@@ -338,7 +328,7 @@
         "idade": 24,
         "universidade": "Tennessee",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4035433",
@@ -428,7 +418,7 @@
         "idade": 24,
         "universidade": "Tennessee",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4685491",
@@ -441,6 +431,16 @@
         "lesao": null
       },
       {
+        "id": "4880312",
+        "nome": "D'Arco Perkins-McAllister",
+        "camisa": "19",
+        "posicao": "CB",
+        "idade": 24,
+        "universidade": "UL Monroe",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
         "id": "4428383",
         "nome": "Chris Roland-Wallace",
         "camisa": "30",
@@ -448,6 +448,16 @@
         "idade": 25,
         "universidade": "USC",
         "experiencia": 3,
+        "lesao": null
+      },
+      {
+        "id": "4040432",
+        "nome": "L'Jarius Sneed",
+        "camisa": "38",
+        "posicao": "CB",
+        "idade": 29,
+        "universidade": "Louisiana Tech",
+        "experiencia": 7,
         "lesao": null
       },
       {
@@ -520,7 +530,7 @@
         "idade": 31,
         "universidade": "Georgia Tech",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "15683",
@@ -622,16 +632,6 @@
         "idade": 24,
         "universidade": "Southern Arkansas",
         "experiencia": 1,
-        "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4040432",
-        "nome": "L'Jarius Sneed",
-        "camisa": "38",
-        "posicao": "CB",
-        "idade": 29,
-        "universidade": "Louisiana Tech",
-        "experiencia": 7,
         "lesao": "Injured Reserve"
       },
       {
@@ -840,10 +840,10 @@
       "data_utc": "2026-12-22T01:15Z",
       "em_casa": true,
       "adversario": "NE",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 20,
+      "placar_adv": 23,
+      "resultado": "D"
     },
     {
       "id": "401873153",
@@ -888,28 +888,28 @@
       "nome": "Patrick Mahomes",
       "camisa": "15",
       "posicao": "QB",
-      "valor": "289/443, 3441 jardas, 24 TD, 8 INT"
+      "valor": "302/470, 3550 jardas, 24 TD, 8 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Kenneth Walker III",
       "camisa": "9",
       "posicao": "RB",
-      "valor": "198 corridas, 991 jardas, 8 TD"
+      "valor": "223 corridas, 1104 jardas, 10 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Travis Kelce",
       "camisa": "87",
       "posicao": "TE",
-      "valor": "55 recepções, 771 jardas, 5 TD"
+      "valor": "60 recepções, 833 jardas, 5 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Nick Bolton",
       "camisa": "32",
       "posicao": "LB",
-      "valor": "128"
+      "valor": "139"
     },
     {
       "categoria": "Sacks",

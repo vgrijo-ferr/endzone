@@ -56,7 +56,7 @@
         "idade": 25,
         "universidade": "Missouri",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4869645",
@@ -96,7 +96,7 @@
         "idade": 26,
         "universidade": "UConn",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4685116",
@@ -256,7 +256,7 @@
         "idade": 23,
         "universidade": "Tennessee",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "defesa": [
@@ -278,7 +278,7 @@
         "idade": 29,
         "universidade": "BYU",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4036660",
@@ -311,16 +311,6 @@
         "lesao": null
       },
       {
-        "id": "4429036",
-        "nome": "Major Burns",
-        "camisa": "43",
-        "posicao": "S",
-        "idade": 24,
-        "universidade": "LSU",
-        "experiencia": 1,
-        "lesao": null
-      },
-      {
         "id": "4712462",
         "nome": "Keith Cooper Jr.",
         "camisa": "97",
@@ -338,7 +328,7 @@
         "idade": 26,
         "universidade": "South Carolina",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4259804",

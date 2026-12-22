@@ -36,7 +36,7 @@
         "idade": 24,
         "universidade": "LSU",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3128412",
@@ -76,7 +76,7 @@
         "idade": 27,
         "universidade": "Houston",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4362478",
@@ -116,7 +116,7 @@
         "idade": 26,
         "universidade": "Iowa State",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4242227",
@@ -136,16 +136,6 @@
         "idade": 26,
         "universidade": "Miami",
         "experiencia": 6,
-        "lesao": null
-      },
-      {
-        "id": "4429939",
-        "nome": "Jawhar Jordan",
-        "camisa": "25",
-        "posicao": "RB",
-        "idade": 27,
-        "universidade": "Louisville",
-        "experiencia": 1,
         "lesao": null
       },
       {
@@ -276,7 +266,7 @@
         "idade": 32,
         "universidade": "Virginia Tech",
         "experiencia": 9,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4428656",
@@ -298,7 +288,7 @@
         "idade": 25,
         "universidade": "Alabama",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4372030",
@@ -318,7 +308,7 @@
         "idade": 27,
         "universidade": "Middle Tennessee",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4431517",
@@ -338,7 +328,7 @@
         "idade": 33,
         "universidade": "South Carolina",
         "experiencia": 13,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4037584",
@@ -368,7 +358,7 @@
         "idade": 28,
         "universidade": "Illinois",
         "experiencia": 5,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "2976560",
@@ -481,16 +471,6 @@
         "lesao": null
       },
       {
-        "id": "4244300",
-        "nome": "Dominique Robinson",
-        "camisa": "94",
-        "posicao": "DE",
-        "idade": 28,
-        "universidade": "Miami (OH)",
-        "experiencia": 5,
-        "lesao": "Questionable"
-      },
-      {
         "id": "4594277",
         "nome": "Jaylin Smith",
         "camisa": "22",
@@ -528,7 +508,7 @@
         "idade": 25,
         "universidade": "LSU",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4426350",
@@ -548,7 +528,7 @@
         "idade": 27,
         "universidade": "Ohio State",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4837286",
@@ -722,6 +702,16 @@
         "idade": 24,
         "universidade": "Louisiana",
         "experiencia": 1,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4244300",
+        "nome": "Dominique Robinson",
+        "camisa": "94",
+        "posicao": "DE",
+        "idade": 28,
+        "universidade": "Miami (OH)",
+        "experiencia": 5,
         "lesao": "Injured Reserve"
       },
       {

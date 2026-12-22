@@ -16,7 +16,7 @@
         "idade": 25,
         "universidade": "Tennessee",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4373626",
@@ -39,16 +39,6 @@
         "lesao": null
       },
       {
-        "id": "4366910",
-        "nome": "Shawn Bowman",
-        "camisa": "44",
-        "posicao": "TE",
-        "idade": 26,
-        "universidade": "Rutgers",
-        "experiencia": 1,
-        "lesao": null
-      },
-      {
         "id": "4692835",
         "nome": "Jalen Brooks",
         "camisa": "86",
@@ -66,16 +56,6 @@
         "idade": 24,
         "universidade": "Texas",
         "experiencia": 2,
-        "lesao": "Out"
-      },
-      {
-        "id": "2579604",
-        "nome": "Phillip Dorsett II",
-        "camisa": "23",
-        "posicao": "WR",
-        "idade": 33,
-        "universidade": "Miami",
-        "experiencia": 9,
         "lesao": null
       },
       {
@@ -106,7 +86,7 @@
         "idade": 30,
         "universidade": "Arkansas",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4429782",
@@ -156,7 +136,7 @@
         "idade": 40,
         "universidade": "San Diego",
         "experiencia": 13,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4427728",
@@ -256,7 +236,7 @@
         "idade": 23,
         "universidade": "Ole Miss",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4570738",
@@ -338,7 +318,7 @@
         "idade": 31,
         "universidade": "TCU",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4244606",
@@ -378,7 +358,7 @@
         "idade": 26,
         "universidade": "SMU",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4431433",
@@ -528,7 +508,7 @@
         "idade": 24,
         "universidade": "Arizona",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4040983",

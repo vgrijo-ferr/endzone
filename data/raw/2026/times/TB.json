@@ -126,7 +126,7 @@
         "idade": 24,
         "universidade": "Barton",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4608810",
@@ -226,7 +226,7 @@
         "idade": 31,
         "universidade": "North Dakota State",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4430871",
@@ -256,7 +256,7 @@
         "idade": 27,
         "universidade": "Iowa",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "defesa": [
@@ -418,7 +418,7 @@
         "idade": 24,
         "universidade": "SMU",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4566165",

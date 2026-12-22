@@ -276,7 +276,7 @@
         "idade": 27,
         "universidade": "NC State",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       }
     ],
     "defesa": [
@@ -308,7 +308,7 @@
         "idade": 25,
         "universidade": "Florida State",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4035663",
@@ -328,7 +328,7 @@
         "idade": 24,
         "universidade": "Clemson",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4870707",
@@ -518,7 +518,7 @@
         "idade": 25,
         "universidade": "Louisville",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4917635",

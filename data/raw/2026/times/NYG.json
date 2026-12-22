@@ -26,7 +26,7 @@
         "idade": 23,
         "universidade": "Illinois",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3115303",
@@ -206,7 +206,7 @@
         "idade": 29,
         "universidade": "Michigan",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4240771",
@@ -468,7 +468,7 @@
         "idade": 37,
         "universidade": "Texas A&M",
         "experiencia": 16,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4430261",
@@ -563,16 +563,6 @@
         "lesao": null
       },
       {
-        "id": "4566158",
-        "nome": "Ben Sauls",
-        "camisa": "30",
-        "posicao": "PK",
-        "idade": 25,
-        "universidade": "Pittsburgh",
-        "experiencia": 1,
-        "lesao": null
-      },
-      {
         "id": "4260224",
         "nome": "Jordan Stout",
         "camisa": "15",
@@ -590,7 +580,7 @@
         "idade": 23,
         "universidade": "Michigan",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       }
     ],
     "lesionados": [
@@ -752,7 +742,7 @@
         "idade": 30,
         "universidade": "Ferris State",
         "experiencia": 9,
-        "lesao": "Out"
+        "lesao": null
       }
     ]
   },

@@ -46,7 +46,7 @@
         "idade": 28,
         "universidade": "SMU",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4683151",
@@ -116,7 +116,7 @@
         "idade": 24,
         "universidade": "Kansas State",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4683423",
@@ -139,16 +139,6 @@
         "lesao": null
       },
       {
-        "id": "4036275",
-        "nome": "Sean McKeon",
-        "camisa": "49",
-        "posicao": "TE",
-        "idade": 28,
-        "universidade": "Michigan",
-        "experiencia": 5,
-        "lesao": null
-      },
-      {
         "id": "4570577",
         "nome": "Wanya Morris",
         "camisa": "73",
@@ -156,7 +146,7 @@
         "idade": 26,
         "universidade": "Oklahoma",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4722908",
@@ -298,7 +288,7 @@
         "idade": 21,
         "universidade": "Georgia",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Doubtful"
       },
       {
         "id": "5088571",
@@ -421,16 +411,6 @@
         "lesao": null
       },
       {
-        "id": "4243923",
-        "nome": "Cameron Sample",
-        "camisa": "69",
-        "posicao": "DE",
-        "idade": 27,
-        "universidade": "Tulane",
-        "experiencia": 5,
-        "lesao": null
-      },
-      {
         "id": "4692033",
         "nome": "Tim Smith",
         "camisa": "93",
@@ -438,7 +418,7 @@
         "idade": 24,
         "universidade": "Alabama",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4058825",
@@ -448,7 +428,7 @@
         "idade": 33,
         "universidade": "Albany State",
         "experiencia": 10,
-        "lesao": "Questionable"
+        "lesao": "Doubtful"
       },
       {
         "id": "4361196",

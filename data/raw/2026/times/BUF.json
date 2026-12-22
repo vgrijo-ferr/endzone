@@ -46,7 +46,7 @@
         "idade": 24,
         "universidade": "UConn",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4869533",
@@ -56,7 +56,7 @@
         "idade": 23,
         "universidade": "Boston College",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4030899",
@@ -438,7 +438,7 @@
         "idade": 21,
         "universidade": "South Carolina",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4039303",
@@ -478,7 +478,7 @@
         "idade": 23,
         "universidade": "South Carolina",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4428548",
@@ -508,16 +508,6 @@
         "idade": 22,
         "universidade": "Kentucky",
         "experiencia": 2,
-        "lesao": null
-      },
-      {
-        "id": "3042717",
-        "nome": "Tre'Davious White",
-        "camisa": "27",
-        "posicao": "CB",
-        "idade": 31,
-        "universidade": "LSU",
-        "experiencia": 9,
         "lesao": null
       },
       {

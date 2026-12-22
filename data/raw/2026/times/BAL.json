@@ -156,7 +156,7 @@
         "idade": 22,
         "universidade": "LSU",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4361178",
@@ -226,7 +226,7 @@
         "idade": 22,
         "universidade": "Clemson",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4430876",
@@ -236,7 +236,7 @@
         "idade": 24,
         "universidade": "Washington",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "5088338",
@@ -408,7 +408,7 @@
         "idade": 37,
         "universidade": "Georgia",
         "experiencia": 14,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "2969961",
@@ -418,7 +418,7 @@
         "idade": 32,
         "universidade": "Miami",
         "experiencia": 10,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4362139",
@@ -461,16 +461,6 @@
         "lesao": null
       },
       {
-        "id": "3116175",
-        "nome": "Amani Oruwariye",
-        "camisa": "25",
-        "posicao": "CB",
-        "idade": 30,
-        "universidade": "Penn State",
-        "experiencia": 6,
-        "lesao": null
-      },
-      {
         "id": "4565311",
         "nome": "Aeneas Peebles",
         "camisa": "90",
@@ -478,7 +468,7 @@
         "idade": 25,
         "universidade": "Virginia Tech",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4702918",
@@ -488,16 +478,6 @@
         "idade": 23,
         "universidade": "Duke",
         "experiencia": 0,
-        "lesao": null
-      },
-      {
-        "id": "4433904",
-        "nome": "Kaimon Rucker",
-        "camisa": "56",
-        "posicao": "LB",
-        "idade": 24,
-        "universidade": "North Carolina",
-        "experiencia": 1,
         "lesao": null
       },
       {
@@ -600,6 +580,16 @@
         "idade": 34,
         "universidade": "Georgia",
         "experiencia": 5,
+        "lesao": null
+      },
+      {
+        "id": "4243371",
+        "nome": "Riley Patterson",
+        "camisa": "35",
+        "posicao": "PK",
+        "idade": 27,
+        "universidade": "Memphis",
+        "experiencia": 6,
         "lesao": null
       }
     ],

@@ -116,7 +116,7 @@
         "idade": 24,
         "universidade": "North Dakota State",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3917331",
@@ -126,16 +126,6 @@
         "idade": 29,
         "universidade": "Texas A&M",
         "experiencia": 8,
-        "lesao": null
-      },
-      {
-        "id": "4426990",
-        "nome": "Jalen Moreno-Cropper",
-        "camisa": "85",
-        "posicao": "WR",
-        "idade": 25,
-        "universidade": "Fresno State",
-        "experiencia": 1,
         "lesao": null
       },
       {
@@ -176,7 +166,7 @@
         "idade": 26,
         "universidade": "North Carolina",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4258199",
@@ -246,16 +236,6 @@
         "idade": 25,
         "universidade": "Wyoming",
         "experiencia": 1,
-        "lesao": null
-      },
-      {
-        "id": "4361777",
-        "nome": "Zamir White",
-        "camisa": "26",
-        "posicao": "RB",
-        "idade": 27,
-        "universidade": "Georgia",
-        "experiencia": 5,
         "lesao": null
       },
       {
@@ -478,7 +458,7 @@
         "idade": 33,
         "universidade": "Fort Hays",
         "experiencia": 9,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4361194",
