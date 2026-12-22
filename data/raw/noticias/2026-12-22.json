@@ -2,6 +2,556 @@
   "dia": "2026-12-22",
   "itens": [
     {
+      "id": "bf4ecc42add8",
+      "titulo": "Titans induct Chris Johnson into Ring of Honor in private ceremony at his home",
+      "descricao": "The Titans inducted former running back Chris Johnson into their ring of honor last week at his home in Orlando, Florida, the team announced Tuesday.",
+      "link": "https://www.espn.com/nfl/story/_/id/50861587/titans-induct-chris-johnson-ring-honor-home",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T21:58Z",
+      "autor": "",
+      "times": [
+        "TEN",
+        "MIA"
+      ],
+      "atletas": [
+        {
+          "id": "4869579",
+          "nome": "Chris Johnson",
+          "abrev": "MIA",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1adbad01fd21",
+      "titulo": "Report: Mike McGlinchey has high-ankle sprain, but not ruled out for Christmas vs. Bills",
+      "descricao": "There is some more clarity on the ankle injury to Broncos offensive tackle Mike McGlinchey.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-mike-mcglinchey-has-high-ankle-sprain-but-not-ruled-out-for-christmas-vs-bills",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T21:58Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "BUF",
+        "DEN"
+      ],
+      "atletas": [
+        {
+          "id": "3052885",
+          "nome": "Mike McGlinchey",
+          "abrev": "DEN",
+          "posicao": "OT"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ba79a1488e9e",
+      "titulo": "Patriots don't expect Drake Maye to practice this week",
+      "descricao": "Maye has missed the last four games with a fractured fibula.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-dont-expect-drake-maye-to-practice-this-week",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T21:36Z",
+      "autor": "Josh Alper",
+      "times": [
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4431452",
+          "nome": "Drake Maye",
+          "abrev": "NE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7e8b8ec8c0de",
+      "titulo": "Annabel Bowlen, wife of late Broncos owner Pat, dies at 74",
+      "descricao": "Annabel Bowlen, wife of the late Denver Broncos owner Pat Bowlen, died Monday at age 74.",
+      "link": "https://www.espn.com/nfl/story/_/id/50861198/annabel-bowlen-wife-late-broncos-owner-pat-dies-74",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T21:31Z",
+      "autor": "Jeff Legwold",
+      "times": [
+        "DEN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1a18d7e95c68",
+      "titulo": "Micah Parsons listed as full, Christian Watson limited on Tuesday injury report",
+      "descricao": "While the Packers held a walk-through on Tuesday, there are some notable entries on their first injury report of the week.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/micah-parsons-listed-as-full-christian-watson-limited-on-tuesday-injury-report",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T21:31Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4361423",
+          "nome": "Micah Parsons",
+          "abrev": "GB",
+          "posicao": "DE"
+        },
+        {
+          "id": "4248528",
+          "nome": "Christian Watson",
+          "abrev": "GB",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9e33b1687dca",
+      "titulo": "Vikings list Kyle Van Noy as out of practice, Aaron Jones as a limited participant on Tuesday",
+      "descricao": "The Vikings did not practice on Tuesday, but they released an estimated injury report because they will be playing the Commanders on Tuesday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-list-kyle-van-noy-as-out-of-practice-aaron-jones-as-a-limited-participant-on-tuesday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T21:28Z",
+      "autor": "Josh Alper",
+      "times": [
+        "MIN",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "16772",
+          "nome": "Kyle Van Noy",
+          "abrev": "MIN",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b5e8bfdd7c5b",
+      "titulo": "Bo Nix has eight game-winning drives this season, tied for the most in NFL history",
+      "descricao": "Broncos quarterback Bo Nix did what he so often does on Sunday in Las Vegas: He stunk for three quarters, and then late in the game he marched the Broncos down the field for a touchdown in a 31-30 win over the Raiders.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bo-nix-has-eight-game-winning-drives-this-season-tied-for-the-most-in-nfl-history",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T21:26Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "DEN",
+        "LV"
+      ],
+      "atletas": [
+        {
+          "id": "4426338",
+          "nome": "Bo Nix",
+          "abrev": "DEN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2fa229b24662",
+      "titulo": "Zac Taylor defends keeping Bengals starters in game late in blowout loss to the Panthers",
+      "descricao": "Bengals running back Chase Brown's status for Week 16 is in question due to an ankle injury and quarterback Joe Burrow is going to be limited in practice this week due to soreness, but neither situation has head coach Zac Taylor second-guessing his decisions to keep them in last Sunday's blowout loss to the Panthers in the fourth quarter.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zac-taylor-defends-keeping-bengals-starters-in-game-late-in-blowout-loss-to-the-panthers",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T21:21Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CAR",
+        "CIN"
+      ],
+      "atletas": [
+        {
+          "id": "4362238",
+          "nome": "Chase Brown",
+          "abrev": "CIN",
+          "posicao": "RB"
+        },
+        {
+          "id": "3915511",
+          "nome": "Joe Burrow",
+          "abrev": "CIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a3804db6dd2e",
+      "titulo": "Jacoby Brissett will start at QB for Ravens against Browns in Week 16",
+      "descricao": "On Monday, Ravens head coach Jesse Minter did not rule out moving quarterback Joe Fagnano up to start at quarterback now that the team has been officially eliminated from postseason contention.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jacoby-brissett-will-start-at-qb-for-ravens-against-browns-in-week-16",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T21:17Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "BAL",
+        "CLE"
+      ],
+      "atletas": [
+        {
+          "id": "2578570",
+          "nome": "Jacoby Brissett",
+          "abrev": "BAL",
+          "posicao": "QB"
+        },
+        {
+          "id": "4429582",
+          "nome": "Joe Fagnano",
+          "abrev": "BAL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "11ed754aecce",
+      "titulo": "Texans sign DT Jaden Crumedy from practice squad",
+      "descricao": "The Texans signed defensive tackle from their practice squad to the 53-player roster, the team announced Tuesday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-sign-dt-jaden-crumedy-from-practice-squad",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T21:11Z",
+      "autor": "Charean Williams",
+      "times": [
+        "HOU"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "703156e353e6",
+      "titulo": "Taylor defends leaving Bengals starters in blowout despite RB Brown's injury",
+      "descricao": "Bengals coach Zac Taylor defended his decision to leave his starters in the lopsided loss to the Panthers, during which Chase Brown sustained an ankle injury.",
+      "link": "https://www.espn.com/nfl/story/_/id/50861307/taylor-defends-leaving-bengals-starters-blowout-injury",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T21:08Z",
+      "autor": "Ben Baby",
+      "times": [
+        "CIN",
+        "CAR"
+      ],
+      "atletas": [
+        {
+          "id": "4362238",
+          "nome": "Chase Brown",
+          "abrev": "CIN",
+          "posicao": "RB"
+        },
+        {
+          "id": "3915511",
+          "nome": "Joe Burrow",
+          "abrev": "CIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8ba4f1ec71b4",
+      "titulo": "Jaguars place Cole Van Lanen on injured reserve",
+      "descricao": "The Jaguars moved offensive tackle Cole Van Lanen to injured reserve on Tuesday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-place-cole-van-lanen-on-injured-reserve",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T21:06Z",
+      "autor": "Josh Alper",
+      "times": [
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4035791",
+          "nome": "Cole Van Lanen",
+          "abrev": "JAX",
+          "posicao": "OT"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4e0f996c3f1a",
+      "titulo": "Titans inducted Chris Johnson into their Ring of Honor at his home last week",
+      "descricao": "The Titans postponed plans to induct Chris Johnson into their Ring of Honor earlier this year and they announced on Tuesday that the ceremony took place in private last week.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-inducted-chris-johnson-into-their-ring-of-honor-at-his-home-last-week",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T20:57Z",
+      "autor": "Josh Alper",
+      "times": [
+        "TEN",
+        "MIA"
+      ],
+      "atletas": [
+        {
+          "id": "4869579",
+          "nome": "Chris Johnson",
+          "abrev": "MIA",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2a12770270b3",
+      "titulo": "Colston Loveland returns to practice as limited participant",
+      "descricao": "There is some positive news on the injury front for the Bears as they get ready to play the Packers on Christmas Day.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colston-loveland-returns-to-practice-as-limited-participant",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T20:51Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4723086",
+          "nome": "Colston Loveland",
+          "abrev": "CHI",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3bda1405f3bc",
+      "titulo": "Mike Vrabel dismisses idea that Pats asked Tommy DeVito agent Sean Stellato to tone down persona",
+      "descricao": "Patriots coach Mike Vrabel says the organization is happy to have Sean Stellato, the agent for QB Tommy DeVito, around the team.",
+      "link": "https://www.espn.com/nfl/story/_/id/50860972/mike-vrabel-says-backs-tommy-devito-agent-sean-stellato",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T20:37Z",
+      "autor": "",
+      "times": [
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4240391",
+          "nome": "Tommy DeVito",
+          "abrev": "NE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d8983aec7c2c",
+      "titulo": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
+      "descricao": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
+      "link": "https://www.espn.com/nfl/story/_/id/50793237/nfl-week-15-uniforms",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T20:29Z",
+      "autor": "Anthony Gharib",
+      "times": [
+        "ARI",
+        "ATL",
+        "BAL",
+        "BUF",
+        "CAR",
+        "CHI",
+        "CIN",
+        "CLE",
+        "DAL",
+        "DEN",
+        "DET",
+        "GB",
+        "HOU",
+        "IND",
+        "JAX",
+        "KC",
+        "LV",
+        "LAC",
+        "LAR",
+        "MIA",
+        "MIN",
+        "NE",
+        "NO",
+        "NYG",
+        "NYJ",
+        "PHI",
+        "PIT",
+        "SF",
+        "SEA",
+        "TB",
+        "TEN",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d815f19893b8",
+      "titulo": "C.J. Gardner-Johnson expects to do \"great things\" with Bears",
+      "descricao": "Defensive back C.J.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/c-j-gardner-johnson-expects-to-do-great-things-with-bears",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T20:24Z",
+      "autor": "Charean Williams",
+      "times": [
+        "CHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0c2c26424ec6",
+      "titulo": "Jones 'very disappointed' in being eliminated, talks risks with Schottenheimer",
+      "descricao": "When Jerry Jones named Brian Schottenheimer as the 10th coach in Cowboys history in 2025, he acknowledged it was risky to hire a first-time head coach.",
+      "link": "https://www.espn.com/nfl/story/_/id/50860765/jerry-jones-talks-cowboys-being-eliminated-schottenheimer",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T20:16Z",
+      "autor": "Todd Archer",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "93b7ed8b3058",
+      "titulo": "Ravens WR Rashod Bateman placed on NFL exempt list following domestic violence indictment",
+      "descricao": "Bateman is barred from Ravens games and team activities after being indicted on charges stemming from an alleged incident involving the mother of his child",
+      "link": "https://www.cbssports.com/nfl/news/ravens-wr-rashod-bateman-nfl-exempt-list-domestic-violence-indictment/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-22T19:58Z",
+      "autor": "Shanna McCarriston-Zukswert",
+      "times": [
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "4360939",
+          "nome": "Rashod Bateman",
+          "abrev": "BAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "06d952be4d11",
+      "titulo": "Report: Alec Pierce has started running routes, remains unlikely to play again in 2026",
+      "descricao": "In what's been a lost season for the Colts, it does not look like receiver Alec Pierce will return to the field this year.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-alec-pierce-has-started-running-routes-remains-unlikely-to-play-again-in-2026",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T19:57Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "IND"
+      ],
+      "atletas": [
+        {
+          "id": "4360078",
+          "nome": "Alec Pierce",
+          "abrev": "IND",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "27cef59f1205",
+      "titulo": "Nick Allegretti, Dalton Risner reflect on memorable gifts from QBs",
+      "descricao": "Nick Allegretti, Dalton Risner reflect on memorable gifts from QBs",
+      "link": "https://www.espn.com/video/clip/_/id/50860783/nick-allegretti-dalton-risner-reflect-memorable-gifts-qbs",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T19:51Z",
+      "autor": "",
+      "times": [
+        "CIN",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "3125082",
+          "nome": "Dalton Risner",
+          "abrev": "CIN",
+          "posicao": "G"
+        },
+        {
+          "id": "3115922",
+          "nome": "Nick Allegretti",
+          "abrev": "WSH",
+          "posicao": "G"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4e205ecf7ef7",
+      "titulo": "When tanking goes wrong: How the Chargers-Dolphins winner could win again at the 2027 NFL Draft",
+      "descricao": "History is littered with teams that won meaningless games and landed franchise-changing players.",
+      "link": "https://www.cbssports.com/nfl/news/when-tanking-goes-wrong-chargers-dolphins-2027-nfl-draft/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-22T19:42Z",
+      "autor": "Ryan Wilson",
+      "times": [
+        "LAC",
+        "MIA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "7aa0500947a6",
+      "titulo": "NFL plays on five straight days, for the first time ever",
+      "descricao": "The NFL has stolen Christmas from the NBA.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-plays-on-five-straight-days-for-the-first-time-ever",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T19:40Z",
+      "autor": "Mike Florio",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "c53ad4778a5a",
       "titulo": "Knockout league pickups for Week 16-17: Ranking the best players for the final weeks",
       "descricao": "Who are the top stars for managers to turn to for the final weeks of Knockout league campaigns?",
@@ -300,6 +850,28 @@
           "posicao": "RB"
         }
       ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "81826f5e1115",
+      "titulo": "NFL playoff clinching scenarios for Week 16: Five teams can punch postseason, here are all 14 scenarios",
+      "descricao": "The Bears, Lions, Vikings, Giants and Broncos can all clinch playoff berths in Week 16, while the Bills and 49ers have a chance to secure home-field advantage throughout the postseason",
+      "link": "https://www.cbssports.com/nfl/news/nfl-playoff-clinching-scenarios-week-16-2026-scenarios/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-22T19:15Z",
+      "autor": "John Breech",
+      "times": [
+        "BUF",
+        "CHI",
+        "DEN",
+        "DET",
+        "MIN",
+        "NYG",
+        "SF"
+      ],
+      "atletas": [],
       "tipo_provavel": "noticia_geral",
       "sinal_status": "REPORTADO",
       "idioma": "en"
