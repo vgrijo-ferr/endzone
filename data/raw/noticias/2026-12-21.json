@@ -2,6 +2,477 @@
   "dia": "2026-12-21",
   "itens": [
     {
+      "id": "c42552a7123f",
+      "titulo": "Patriots take early 7-0 lead on Chiefs",
+      "descricao": "The game got off on the wrong foot for the Patriots as kicker Andy Borregales booted the opening kickoff out of bounds.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-take-early-7-0-lead-on-chiefs",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T01:32Z",
+      "autor": "Charean Williams",
+      "times": [
+        "KC",
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4569923",
+          "nome": "Andy Borregales",
+          "abrev": "NE",
+          "posicao": "PK"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3773c5f54271",
+      "titulo": "Texans estimate CB Derek Stingley, DE Will Anderson Jr. as limited practice participants",
+      "descricao": "The Texans lost several players during Sunday's loss to the Jaguars, including linebacker Henry To'oTo'o and cornerback Derek Stingley Jr.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-estimate-cb-derek-stingley-de-will-anderson-jr-as-limited-practice-participants",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T01:17Z",
+      "autor": "Charean Williams",
+      "times": [
+        "HOU",
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4426350",
+          "nome": "Henry To'oTo'o",
+          "abrev": "HOU",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6225aabbc972",
+      "titulo": "Football brought these Chiefs fans happiness during hardships",
+      "descricao": "Football brought these Chiefs fans happiness during hardships",
+      "link": "https://www.espn.com/video/clip/_/id/50849204/football-brought-chiefs-fans-happiness-hardships",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T00:32Z",
+      "autor": "",
+      "times": [
+        "KC"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c574d21be13e",
+      "titulo": "Denim and Santa suits: Kelce brothers headline NFL Week 15 arrivals",
+      "descricao": "NFL players set the tone in Week 15 by arriving in style.",
+      "link": "https://www.espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T00:29Z",
+      "autor": "ESPN Staff",
+      "times": [
+        "SF",
+        "LAC",
+        "SEA",
+        "PHI",
+        "ARI",
+        "ATL",
+        "BAL",
+        "BUF",
+        "CAR",
+        "CHI",
+        "CIN",
+        "CLE",
+        "DAL",
+        "DEN",
+        "DET",
+        "GB",
+        "HOU",
+        "IND",
+        "JAX",
+        "KC",
+        "LV",
+        "LAR",
+        "MIA",
+        "MIN",
+        "NE",
+        "NO",
+        "NYG",
+        "NYJ",
+        "PIT",
+        "TB",
+        "TEN",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4cee98b0a8ea",
+      "titulo": "Eagles RB Saquon Barkley, DT Jalen Carter estimated as non-participants Monday",
+      "descricao": "Eagles running back Saquon Barkley left Saturday's loss to the Seahawks with a stinger.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-rb-saquon-barkley-dt-jalen-carter-estimated-as-non-participants-monday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T00:24Z",
+      "autor": "Charean Williams",
+      "times": [
+        "PHI",
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "3929630",
+          "nome": "Saquon Barkley",
+          "abrev": "PHI",
+          "posicao": "RB"
+        },
+        {
+          "id": "4685759",
+          "nome": "Jalen Carter",
+          "abrev": "PHI",
+          "posicao": "DT"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3bc49e6ce97f",
+      "titulo": "Monday Night Football: Patriots QB Tommy DeVito, WR DeMario Douglas officially active vs. Chiefs",
+      "descricao": "Tommy DeVito's chest injury had him questionable for Monday Night Football against the Chiefs.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-patriots-qb-tommy-devito-wr-demario-douglas-officially-active-vs-chiefs",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T23:58Z",
+      "autor": "Charean Williams",
+      "times": [
+        "KC",
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4240391",
+          "nome": "Tommy DeVito",
+          "abrev": "NE",
+          "posicao": "QB"
+        },
+        {
+          "id": "4427095",
+          "nome": "DeMario Douglas",
+          "abrev": "NE",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cc3004d21208",
+      "titulo": "Ravens' Rashod Bateman indicted by Georgia grand jury in domestic violence case",
+      "descricao": "Ravens wide receiver Rashod Bateman was indicted on Friday by a Georgia grand jury in a domestic violence case involving the mother of his child.",
+      "link": "https://www.espn.com/nfl/story/_/id/50851930/ravens-rashod-bateman-indicted-domestic-violence-case",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T23:40Z",
+      "autor": "Jamison Hensley",
+      "times": [
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "4360939",
+          "nome": "Rashod Bateman",
+          "abrev": "BAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "56a403714359",
+      "titulo": "Cardinals to start Carson Beck at QB for Saints game",
+      "descricao": "Cardinals rookie quarterback Carson Beck will start Sunday against the Saints as Kedon Slovis recovers from an abdomen injury, coach Mike LaFleur said Monday.",
+      "link": "https://www.espn.com/nfl/story/_/id/50852404/cardinals-qb-carson-beck-start-vs-saints",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T23:38Z",
+      "autor": "Josh Weinfuss",
+      "times": [
+        "ARI",
+        "NO"
+      ],
+      "atletas": [
+        {
+          "id": "4430841",
+          "nome": "Carson Beck",
+          "abrev": "ARI",
+          "posicao": "QB"
+        },
+        {
+          "id": "4428512",
+          "nome": "Kedon Slovis",
+          "abrev": "ARI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "357ed0bed05d",
+      "titulo": "Sources: Lions WR St. Brown gets good news on injury, has chance to face Giants",
+      "descricao": "Lions WR Amon-Ra St. Brown received good news as testing on his ribs revealed he doesn't have a long-term injury, sources told NFL Network's Ian Rapoport.",
+      "link": "https://www.espn.com/nfl/story/_/id/50852208/lions-amon-ra-st-brown-gets-good-news-rib-injury",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T23:29Z",
+      "autor": "Eric Woodyard",
+      "times": [
+        "DET",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4374302",
+          "nome": "Amon-Ra St. Brown",
+          "abrev": "DET",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6e0c7fca6e80",
+      "titulo": "DeMeco Ryans on calls for his firing: It comes with the territory, and I get it",
+      "descricao": "The Texans will miss the playoffs for the first time in DeMeco Ryans' four seasons.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/demeco-ryans-on-calls-for-his-firing-it-comes-with-the-territory-and-i-get-it",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T23:27Z",
+      "autor": "Charean Williams",
+      "times": [
+        "HOU"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3eadbfa569d1",
+      "titulo": "Dave Canales: No thought to resting starters now, will look at whole scenario each week",
+      "descricao": "The Panthers are NFC South champions for the second straight season, but this year's divisional crown came a few weeks earlier than the first one.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dave-canales-no-thought-to-resting-starters-now-will-look-at-whole-scenario-each-week",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T23:06Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CAR"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "bea9a6198d94",
+      "titulo": "Seahawks designate rookie Julian Neal to return from IR",
+      "descricao": "The Seahawks designated rookie cornerback Julian Neal to return from injured reserve on Monday, the team announced.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-designate-rookie-julian-neal-to-return-from-ir",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T22:49Z",
+      "autor": "Charean Williams",
+      "times": [
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "4684543",
+          "nome": "Julian Neal",
+          "abrev": "SEA",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b891d0eb80a5",
+      "titulo": "Brian Schottenheimer on Brandon Aubrey: \"Unfortunately, this is not a perfect business\"",
+      "descricao": "Cowboys kicker Brandon Aubrey is struggling through the worst season of his career, and he missed another extra point on Sunday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brian-schottenheimer-on-brandon-aubrey-unfortunately-this-is-not-a-perfect-business",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T22:46Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "3953687",
+          "nome": "Brandon Aubrey",
+          "abrev": "DAL",
+          "posicao": "PK"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6df4a5a5e838",
+      "titulo": "Top safety prospect Ty 'Buck' Benefield declares for NFL draft",
+      "descricao": "LSU safety Ty \"Buck\" Benefield told ESPN on Monday that he is forgoing his eligibility to be part of the NFL draft in the spring of 2027.",
+      "link": "https://www.espn.com/nfl/story/_/id/50851834/top-safety-prospect-benefield-declares-nfl-draft",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T22:40Z",
+      "autor": "Pete Thamel",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e79479471cc2",
+      "titulo": "Stephen Jones: George Pickens' violation of team rules will factor into offseason decision",
+      "descricao": "Cowboys wide receiver George Pickens didn't play the first series Sunday as punishment for not meeting team requirements last week.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/stephen-jones-george-pickens-violation-of-team-rules-will-factor-into-offseason-decision",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T22:27Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "4426354",
+          "nome": "George Pickens",
+          "abrev": "DAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d490796d7100",
+      "titulo": "LSU S Ty Benefield declares for the NFL Draft",
+      "descricao": "Safety Ty Benefield is leaving LSU for the NFL.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lsu-s-ty-benefield-declares-for-the-nfl-draft",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T22:26Z",
+      "autor": "Josh Alper",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c56a98b314e8",
+      "titulo": "Vikings coach Kevin O'Connell isn't thinking about giving up play-calling",
+      "descricao": "The ongoing struggles of the Vikings' offense have caused some to wonder whether coach Kevin O'Connell should consider relinquishing play-calling duties.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-coach-kevin-oconnell-isnt-thinking-about-giving-up-play-calling",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T22:23Z",
+      "autor": "Mike Florio",
+      "times": [
+        "MIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9f6e12d26720",
+      "titulo": "Commanders put K Drew Stevens on IR, may be without WR Treylon Burks vs. Vikings",
+      "descricao": "The Commanders placed kicker Drew Stevens on injured reserve on Monday and claimed Riley Patterson off waivers from the Ravens.",
+      "link": "https://www.espn.com/nfl/story/_/id/50851683/commanders-put-k-stevens-ir-wr-burks",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-21T22:23Z",
+      "autor": "John Keim",
+      "times": [
+        "WSH",
+        "BAL",
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "5081335",
+          "nome": "Drew Stevens",
+          "abrev": "WSH",
+          "posicao": "PK"
+        },
+        {
+          "id": "4567156",
+          "nome": "Treylon Burks",
+          "abrev": "WSH",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2b6cd83c4622",
+      "titulo": "Ravens WR Rashod Bateman indicted in Georgia domestic violence case",
+      "descricao": "A Georgia grand jury indicted Ravens wide receiver Rashod Bateman in a domestic violence case last Friday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-wr-rashod-bateman-indicted-in-georgia-domestic-violence-case",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T22:12Z",
+      "autor": "Josh Alper",
+      "times": [
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "4360939",
+          "nome": "Rashod Bateman",
+          "abrev": "BAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "44f39792a903",
+      "titulo": "Buccaneers will \"stick with\" Baker Mayfield as their starter for now",
+      "descricao": "The Buccaneers were eliminated from playoff contention with their 32-20 loss to the Saints.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/buccaneers-will-stick-with-baker-mayfield-as-their-starter-for-now",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-21T22:09Z",
+      "autor": "Charean Williams",
+      "times": [
+        "NO",
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "3052587",
+          "nome": "Baker Mayfield",
+          "abrev": "TB",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "45c27173c115",
       "titulo": "Patriots place first-round rookie OT Caleb Lomu on IR",
       "descricao": "The Patriots placed rookie offensive tackle Caleb Lomu on injured reserve Monday, the team announced.",
