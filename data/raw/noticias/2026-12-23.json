@@ -2,6 +2,687 @@
   "dia": "2026-12-23",
   "itens": [
     {
+      "id": "63e9df9ceab8",
+      "titulo": "Agent's Take: The Machiavellian approach Lamar Jackson should take on his contract negotiations",
+      "descricao": "Jackson has almost all of the leverage entering this offseason, and he should use it to his advantage",
+      "link": "https://www.cbssports.com/nfl/news/agents-take-lamar-jackson-baltimore-ravens-contract-negotations-2027/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-23T19:14Z",
+      "autor": "Joel Corry",
+      "times": [
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "3916387",
+          "nome": "Lamar Jackson",
+          "abrev": "BAL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f4feced14ea2",
+      "titulo": "Maxx Crosby won't practice Wednesday with shoulder injury",
+      "descricao": "At this point, it's unclear if the Raiders will have their top defensive player for this weekend's game against the Titans.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/maxx-crosby-wont-practice-wednesday-with-shoulder-injury",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T19:07Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "LV",
+        "TEN"
+      ],
+      "atletas": [
+        {
+          "id": "3916655",
+          "nome": "Maxx Crosby",
+          "abrev": "LV",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4bb59a5bec32",
+      "titulo": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
+      "descricao": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
+      "link": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T19:05Z",
+      "autor": "",
+      "times": [
+        "BUF",
+        "CAR",
+        "CHI",
+        "CIN",
+        "CLE",
+        "DEN",
+        "DET",
+        "GB",
+        "JAX",
+        "KC",
+        "LAR",
+        "MIN",
+        "NE",
+        "NYG",
+        "PIT",
+        "SF",
+        "SEA",
+        "WSH",
+        "MIA",
+        "LAC",
+        "TEN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c0b2394d3e17",
+      "titulo": "Sources: Eagles QB Joe Milton's season over due to high ankle sprain",
+      "descricao": "Eagles quarterback Joe Milton III's season is over because of his high ankle sprain, sources told NFL Network's Ian Rapoport.",
+      "link": "https://www.espn.com/nfl/story/_/id/50867307/eagles-qb-joe-milton-season-due-ankle-injury",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T18:55Z",
+      "autor": "",
+      "times": [
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "4360698",
+          "nome": "Joe Milton III",
+          "abrev": "PHI",
+          "posicao": "QB"
+        },
+        {
+          "id": "4685201",
+          "nome": "Tanner McKee",
+          "abrev": "PHI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1963bfb8a967",
+      "titulo": "Why Matt Bowen sees Gunnar Helm as a fantasy starter in Week 16",
+      "descricao": "Why Matt Bowen sees Gunnar Helm as a fantasy starter in Week 16",
+      "link": "https://www.espn.com/video/clip/_/id/50867885/why-matt-bowen-sees-gunnar-helm-fantasy-starter-week-16",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T18:54Z",
+      "autor": "",
+      "times": [
+        "TEN"
+      ],
+      "atletas": [
+        {
+          "id": "4686728",
+          "nome": "Gunnar Helm",
+          "abrev": "TEN",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cb9376febcc4",
+      "titulo": "Indiana receiver Charlie Becker to enter 2027 NFL draft",
+      "descricao": "Indiana wide receiver Charlie Becker, who was third in the FBS with 1,409 receiving yards and 15 touchdowns this season, says he will enter the NFL draft.",
+      "link": "https://www.espn.com/college-football/story/_/id/50867620/indiana-receiver-charlie-becker-enter-2027-nfl-draft",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T18:52Z",
+      "autor": "",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "39b2e6252875",
+      "titulo": "J.J. Watt reveals the problem with the Chiefs to McAfee",
+      "descricao": "J.J. Watt reveals the problem with the Chiefs to McAfee",
+      "link": "https://www.espn.com/video/clip/_/id/50867743/jj-watt-reveals-problem-chiefs-mcafee",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T18:51Z",
+      "autor": "",
+      "times": [
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6a563700850b",
+      "titulo": "Ben Johnson: Colston Loveland \"looked normal to me\" at Tuesday's practice",
+      "descricao": "The Bears could have tight end Colston Loveland back for Friday's game against the Packers.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-johnson-colston-loveland-looked-normal-to-me-at-tuesdays-practice",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T18:46Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4723086",
+          "nome": "Colston Loveland",
+          "abrev": "CHI",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "17119fdf4e98",
+      "titulo": "Sources: Cowboys TE Jake Ferguson has season-ending surgery",
+      "descricao": "Cowboys tight end Jake Ferguson was placed on season-ending injured reserve after he had clean-up surgery on his left knee Wednesday, according to sources.",
+      "link": "https://www.espn.com/nfl/story/_/id/50867378/sources-cowboys-te-jake-ferguson-season-ending-surgery",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T18:39Z",
+      "autor": "Todd Archer",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "4242355",
+          "nome": "Jake Ferguson",
+          "abrev": "DAL",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "21a1c729e09a",
+      "titulo": "Ben Roethlisberger offers (jokingly, we think) to coach the Steelers",
+      "descricao": "The situation in Pittsburgh has gone fully off the rails, four weeks to the day after former Steelers quarterback Aaron Rodgers went scorched earth on coach Mike McCarthy.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-roethlisberger-offers-jokingly-we-think-to-coach-the-steelers",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T18:25Z",
+      "autor": "Mike Florio",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "82d88f5eff94",
+      "titulo": "Get ready for Giants vs. Lions on Monday Night Football",
+      "descricao": "Get ready for Giants vs. Lions on Monday Night Football",
+      "link": "https://www.espn.com/video/clip/_/id/50867740/get-ready-giants-vs-lions-monday-night-football",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T18:24Z",
+      "autor": "",
+      "times": [
+        "DET",
+        "NYG"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0d74ee121219",
+      "titulo": "Packers won't have Brandon Cisse this week, hope he's back before end of season",
+      "descricao": "The Packers will play without cornerback Brandon Cisse again this week, but they are holding out hope that he won't miss the final two games of the regular season.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-wont-have-brandon-cisse-this-week-hope-hes-back-before-end-of-season",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T18:00Z",
+      "autor": "Josh Alper",
+      "times": [
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "5076652",
+          "nome": "Brandon Cisse",
+          "abrev": "GB",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cf915ae83182",
+      "titulo": "Report: UNC is finalizing a deal to make Austin Thomas the new G.M.",
+      "descricao": "Bill Belichick's North Carolina football program has managed the 2026 season without a General Manager.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-unc-is-finalizing-a-deal-to-make-austin-thomas-the-new-g-m",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T17:59Z",
+      "autor": "Mike Florio",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "bd217002fd11",
+      "titulo": "Stephen A.: Cowboys' shortcomings are Jerry Jones' fault",
+      "descricao": "Stephen A.: Cowboys' shortcomings are Jerry Jones' fault",
+      "link": "https://www.espn.com/video/clip/_/id/50867278/cowboys-shortcomings-jerry-jones-fault",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T17:50Z",
+      "autor": "",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "586de8af355c",
+      "titulo": "Indiana WR Charlie Becker declares for 2027 NFL Draft",
+      "descricao": "One of the top receivers in the nation will be making his way to the NFL next year.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/indiana-wr-charlie-becker-declares-for-2027-nfl-draft",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T17:45Z",
+      "autor": "Myles Simmons",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2762261cd89c",
+      "titulo": "With four FGs, Jason Myers wins NFC special teams player of the week",
+      "descricao": "Seattle got four field goals and an extra point out of kicker Jason Myers in the team’s 25-17 victory over Philadelphia on Saturday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-four-fgs-jason-myers-wins-nfc-special-teams-player-of-the-week",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T17:25Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "2473037",
+          "nome": "Jason Myers",
+          "abrev": "SEA",
+          "posicao": "PK"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b8e580c17b43",
+      "titulo": "Buccaneers place LT Tristan Wirfs, DT Vita Vea on IR, ending their seasons",
+      "descricao": "The Buccaneers placed left tackle Tristan Wirfs and nose tackle Vita Vea on injured reserve Wednesday, ending their seasons.",
+      "link": "https://www.espn.com/nfl/story/_/id/50867411/buccaneers-place-lt-tristan-wirfs-dt-vita-vea-ir",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T17:19Z",
+      "autor": "",
+      "times": [
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "4240589",
+          "nome": "Tristan Wirfs",
+          "abrev": "TB",
+          "posicao": "OT"
+        },
+        {
+          "id": "3134362",
+          "nome": "Vita Vea",
+          "abrev": "TB",
+          "posicao": "DT"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "10e08a4ba760",
+      "titulo": "Jets LB Kingsley Enagbare named the AFC special teams player of the week",
+      "descricao": "The Jets cruised to a victory in Arizona last Sunday and a special teams play by linebacker Kingsley Enagbare helped them to that win.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-lb-kingsley-enagbare-named-the-afc-special-teams-player-of-the-week",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T17:19Z",
+      "autor": "Josh Alper",
+      "times": [
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "4362840",
+          "nome": "Kingsley Enagbare",
+          "abrev": "NYJ",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3785f6679e43",
+      "titulo": "Travis Hunter named the AFC defensive player of the week",
+      "descricao": "The Jaguars got contributions from Travis Hunter on both sides of the ball as they wrapped up the AFC South with a Week 15 win over the Texans.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-hunter-named-the-afc-defensive-player-of-the-week",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T17:14Z",
+      "autor": "Josh Alper",
+      "times": [
+        "HOU",
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4685415",
+          "nome": "Travis Hunter",
+          "abrev": "JAX",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a179b661a643",
+      "titulo": "Chase Young earns first career NFC defensive player of the week award",
+      "descricao": "It's been a rough season for the Saints, but the club did get a big victory over a division rival on Sunday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chase-young-earns-first-career-nfc-defensive-player-of-the-week-award",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T17:12Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "NO"
+      ],
+      "atletas": [
+        {
+          "id": "4241986",
+          "nome": "Chase Young",
+          "abrev": "NO",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "914799ee0a34",
+      "titulo": "Tommy DeVito named the AFC offensive player of the week",
+      "descricao": "The Patriots pulled off a stirring comeback in Kansas City on Monday night and quarterback Tommy DeVito played a central role in the 23-20 win.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tommy-devito-named-the-afc-offensive-player-of-the-week",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T17:07Z",
+      "autor": "Josh Alper",
+      "times": [
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4240391",
+          "nome": "Tommy DeVito",
+          "abrev": "NE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8af7cf25eb85",
+      "titulo": "Bryce Young named NFC offensive player of the week for second time",
+      "descricao": "Carolina’s offense has been rolling and quarterback Bryce Young has helped make it happen.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bryce-young-named-nfc-offensive-player-of-the-week-for-second-time",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T17:06Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "CAR"
+      ],
+      "atletas": [
+        {
+          "id": "4685720",
+          "nome": "Bryce Young",
+          "abrev": "CAR",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "039ab674d0e5",
+      "titulo": "Carnell Tate won't practice Wednesday, \"iffy\" to play against Raiders",
+      "descricao": "Titans wide receiver Carnell Tate's status for Week 16 is up in the air.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carnell-tate-wont-practice-wednesday-iffy-to-play-against-raiders",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T17:01Z",
+      "autor": "Josh Alper",
+      "times": [
+        "LV",
+        "TEN"
+      ],
+      "atletas": [
+        {
+          "id": "4871023",
+          "nome": "Carnell Tate",
+          "abrev": "TEN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b906ac911694",
+      "titulo": "Buccaneers place Vita Vea, Tristan Wirfs on injured reserve",
+      "descricao": "Eliminated from postseason contention, the Buccaneers will not have two of their key players for the rest of the year.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/buccaneers-place-vita-vea-tristan-wirfs-on-injured-reserve",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T16:52Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "3134362",
+          "nome": "Vita Vea",
+          "abrev": "TB",
+          "posicao": "DT"
+        },
+        {
+          "id": "4240589",
+          "nome": "Tristan Wirfs",
+          "abrev": "TB",
+          "posicao": "OT"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7ce57a725bd4",
+      "titulo": "Cowboys TE Jake Ferguson had season-ending knee surgery",
+      "descricao": "Tight end Jake Ferguson will not be back for the Cowboys' final three games of the season.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-te-jake-ferguson-had-season-ending-knee-surgery",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T16:50Z",
+      "autor": "Josh Alper",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "4242355",
+          "nome": "Jake Ferguson",
+          "abrev": "DAL",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3e1827e86489",
+      "titulo": "Jim Harbaugh on draft implications of playing Dolphins: We want to win, like every game",
+      "descricao": "Based on the current standings, the Dolphins would have the first overall pick in the 2027 NFL draft and the Chargers would have the second pick.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jim-harbaugh-on-draft-implications-of-playing-dolphins-we-want-to-win-like-every-game",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T16:44Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "LAC",
+        "MIA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c09e2775367b",
+      "titulo": "Joe Milton's high-ankle sprain will sideline him for the rest of the season",
+      "descricao": "The Eagles will be going with Tanner McKee at quarterback for the rest of the 2026 season.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-miltons-high-ankle-sprain-will-sideline-him-for-the-rest-of-the-season",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T16:40Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "4685201",
+          "nome": "Tanner McKee",
+          "abrev": "PHI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4d890453cde3",
+      "titulo": "Texans look ahead after elimination",
+      "descricao": "DJ BienAime details the Texans' mindset heading into their post elimination season.",
+      "link": "https://www.espn.com/video/clip/_/id/50867299/texans-look-ahead-elimination",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T16:40Z",
+      "autor": "",
+      "times": [
+        "HOU"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "bbbcd149ae6f",
+      "titulo": "Trevor Lawrence set to practice Wednesday, remains in concussion protocol",
+      "descricao": "Jaguars quarterback Trevor Lawrence is progressing toward a return to action.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-set-to-practice-wednesday-remains-in-concussion-protocol",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T16:37Z",
+      "autor": "Josh Alper",
+      "times": [
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4360310",
+          "nome": "Trevor Lawrence",
+          "abrev": "JAX",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6d9d42ad305b",
+      "titulo": "Joe Burrow: These are all playoff games now, we've got to go win them",
+      "descricao": "Having lost two of their last three games and three of their last five, the Bengals have lost their tight grip on first place in the AFC North.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-these-are-all-playoff-games-now-weve-got-to-go-win-them",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T16:26Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "CIN"
+      ],
+      "atletas": [
+        {
+          "id": "3915511",
+          "nome": "Joe Burrow",
+          "abrev": "CIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3f305db34141",
+      "titulo": "Browns face delayed opening of new stadium due to funding issue",
+      "descricao": "When it comes to their new stadium, the Browns are currently muttering an \"F\" word other than coach Todd Monken's middle name.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-face-delayed-opening-of-new-stadium-due-to-funding-issue",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T16:25Z",
+      "autor": "Mike Florio",
+      "times": [
+        "CLE"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "01f510b1c884",
       "titulo": "Why Jaylen Warren is no longer a fantasy starter",
       "descricao": "Why Jaylen Warren is no longer a fantasy starter",
