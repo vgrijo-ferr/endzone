@@ -1,0 +1,48 @@
+{
+  "dia": "2026-12-23",
+  "itens": [
+    {
+      "id": "0d498444a4c8",
+      "titulo": "Why these Dolphins DEs are great IDP streaming options in Week 16",
+      "descricao": "Why these Dolphins DEs are great IDP streaming options in Week 16",
+      "link": "https://www.espn.com/video/clip/_/id/50862236/why-dolphins-des-great-idp-streaming-options-week-16",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T04:11Z",
+      "autor": "",
+      "times": [
+        "MIA"
+      ],
+      "atletas": [
+        {
+          "id": "4431586",
+          "nome": "Chop Robinson",
+          "abrev": "MIA",
+          "posicao": "LB"
+        },
+        {
+          "id": "4046528",
+          "nome": "Josh Uche",
+          "abrev": "MIA",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f58b2bb9435c",
+      "titulo": "Free ebooks are coming your way for Christmas",
+      "descricao": "Contrary to those who may regard me as a Grinch or a no-days-off Scrooge, I love Christmas.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/free-ebooks-are-coming-your-way-for-christmas",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T03:11Z",
+      "autor": "Mike Florio",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    }
+  ]
+}
