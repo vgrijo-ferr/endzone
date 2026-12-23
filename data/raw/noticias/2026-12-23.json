@@ -2,6 +2,38 @@
   "dia": "2026-12-23",
   "itens": [
     {
+      "id": "d8f3ecca0d67",
+      "titulo": "Steelers worked out QBs Mark Gronowski, Seth Henigan",
+      "descricao": "The Steelers had four quarterbacks on the active roster for much of the season.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-worked-out-qbs-mark-gronowski-seth-henigan",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T04:40Z",
+      "autor": "Mike Florio",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "696c6982d956",
+      "titulo": "With Eddy Piñeiro struggling, 49ers work out three kickers",
+      "descricao": "Nick Folk, Dustin Hopkins, Younghoe Koo get tryouts on Tuesday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-eddy-pineiro-struggling-49ers-work-out-three-kickers",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T04:24Z",
+      "autor": "Mike Florio",
+      "times": [
+        "SF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "0d498444a4c8",
       "titulo": "Why these Dolphins DEs are great IDP streaming options in Week 16",
       "descricao": "Why these Dolphins DEs are great IDP streaming options in Week 16",
