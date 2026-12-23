@@ -2,6 +2,665 @@
   "dia": "2026-12-23",
   "itens": [
     {
+      "id": "8b1c239eade7",
+      "titulo": "Giants' Dart works on side with trainers but return unlikely",
+      "descricao": "Giants quarterback Jaxson Dart worked on the side Wednesday with trainers during practice for the first time since injuring his knee in Week 2 in his latest step in rehab.",
+      "link": "https://www.espn.com/nfl/story/_/id/50868963/giants-dart-works-side-trainers-return-unlikely",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T21:56Z",
+      "autor": "Jordan Raanan",
+      "times": [
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4689114",
+          "nome": "Jaxson Dart",
+          "abrev": "NYG",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1a97330d274d",
+      "titulo": "Tommy DeVito, Rhamondre Stevenson listed as limited on Wednesday injury report",
+      "descricao": "Coming off Monday night's big victory over the Chiefs, the Patriots have some key players who are listed as limited in practice to start Week 16.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tommy-devito-rhamondre-stevenson-listed-as-limited-on-wednesday-injury-report",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T21:54Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "KC",
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4240391",
+          "nome": "Tommy DeVito",
+          "abrev": "NE",
+          "posicao": "QB"
+        },
+        {
+          "id": "4569173",
+          "nome": "Rhamondre Stevenson",
+          "abrev": "NE",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "93c3973db041",
+      "titulo": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season",
+      "descricao": "The Eagles placed Saquon Barkley on IR, bringing the star RB's injury-plagued season to an end.",
+      "link": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T21:50Z",
+      "autor": "",
+      "times": [
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "3929630",
+          "nome": "Saquon Barkley",
+          "abrev": "PHI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cf87f6aff8b7",
+      "titulo": "Report: Bill Belichick would \"consider\" Cowboys job, \"if Dallas reached out\"",
+      "descricao": "The recent chatter linking North Carolina coach Bill Belichick to potential NFL vacancies that have yet to emerge seems to be a media creation, possibly stoked by Belichick himself.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-bill-belichick-would-consider-cowboys-job-if-dallas-reached-out",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T21:49Z",
+      "autor": "Mike Florio",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "b930bb3f75fa",
+      "titulo": "Steelers sign veteran QB Rush to practice squad, place DL Benton on IR",
+      "descricao": "The Steelers signed well-traveled quarterback Cooper Rush to the practice squad Wednesday, giving the team veteran depth behind new starter Will Howard.",
+      "link": "https://www.espn.com/nfl/story/_/id/50868826/steelers-sign-veteran-qb-rush-place-dl-benton-ir",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T21:39Z",
+      "autor": "Brooke Pryor",
+      "times": [
+        "PIT",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4426694",
+          "nome": "Keeanu Benton",
+          "abrev": "PIT",
+          "posicao": "DT"
+        },
+        {
+          "id": "3116407",
+          "nome": "Mason Rudolph",
+          "abrev": "PIT",
+          "posicao": "QB"
+        },
+        {
+          "id": "2974348",
+          "nome": "Dean Lowry",
+          "abrev": "NYG",
+          "posicao": "DE"
+        },
+        {
+          "id": "4429955",
+          "nome": "Will Howard",
+          "abrev": "PIT",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cbb7e8ec61ee",
+      "titulo": "Eagles place QB Joe Milton on injured reserve",
+      "descricao": "The Eagles officially placed running back Saquon Barkley on injured reserve Wednesday, the team announced.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-place-qb-joe-milton-on-injured-reserve",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T21:31Z",
+      "autor": "Charean Williams",
+      "times": [
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "3929630",
+          "nome": "Saquon Barkley",
+          "abrev": "PHI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a31cbc85bd41",
+      "titulo": "Trevor Lawrence listed as full participant in Wednesday's practice",
+      "descricao": "Jaguars quarterback Trevor Lawrence appears on track to return for Sunday’s game against the Cowboys.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-listed-as-full-participant-in-wednesdays-practice",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T21:31Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "DAL",
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4360310",
+          "nome": "Trevor Lawrence",
+          "abrev": "JAX",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9ca272357239",
+      "titulo": "Eagles' Saquon Barkley out for season as injury-plagued year comes to disappointing end",
+      "descricao": "The Eagles are shutting down their star running back after multiple stingers derailed what became one of the least productive seasons of his career",
+      "link": "https://www.cbssports.com/nfl/news/eagles-saquon-barkley-out-for-season-injury-2026/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-23T21:28Z",
+      "autor": "Jordan Dajani",
+      "times": [
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "3929630",
+          "nome": "Saquon Barkley",
+          "abrev": "PHI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "80256e3374a2",
+      "titulo": "Shane Day: I told Quentin Johnston to catch 1,000 balls a day, it's on you to change",
+      "descricao": "Since entering the league as the No. 21 overall pick in the 2023 draft, Chargers receiver Quentin Johnston has had issues with drops.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/shane-day-i-told-quentin-johnston-to-catch-1-000-balls-a-day-its-on-you-to-change",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T21:18Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "LAC"
+      ],
+      "atletas": [
+        {
+          "id": "4429025",
+          "nome": "Quentin Johnston",
+          "abrev": "LAC",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "aabdb38b5a95",
+      "titulo": "Saquon Barkley headed to IR; Jalen Carter questionable for Thursday",
+      "descricao": "The Eagles ruled out running back Saquon Barkley with a stinger.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saquon-barkley-headed-to-ir-jalen-carter-questionable-for-thursday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T21:17Z",
+      "autor": "Charean Williams",
+      "times": [
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "3929630",
+          "nome": "Saquon Barkley",
+          "abrev": "PHI",
+          "posicao": "RB"
+        },
+        {
+          "id": "4685759",
+          "nome": "Jalen Carter",
+          "abrev": "PHI",
+          "posicao": "DT"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "eaec35119182",
+      "titulo": "Seahawks-Eagles draws only 14.711 million on Saturday",
+      "descricao": "The NFL realizes the value of peeling games away from the cluster of Sunday afternoon games and dropping them into standalone windows.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-eagles-draws-only-14-711-million-on-saturday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T21:09Z",
+      "autor": "Mike Florio",
+      "times": [
+        "PHI",
+        "SEA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a5e0420c2b2b",
+      "titulo": "Vikings TE Josh Oliver is designated for return to practice",
+      "descricao": "With the postseason looming, and the Vikings hoping to officially punch their ticket to the postseason party, the offense is closer to getting some extra help.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-te-josh-oliver-is-designated-for-return-to-practice",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T20:56Z",
+      "autor": "Mike Florio",
+      "times": [
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "3921690",
+          "nome": "Josh Oliver",
+          "abrev": "MIN",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d54cd3454600",
+      "titulo": "Fred Warner, Mike Evans, Deebo Samuel among 49ers who won't practice on Wednesday",
+      "descricao": "The 49ers will have some key players sidelined for Wednesday's practice, head coach Kyle Shanahan told reporters in his Wednesday press conference.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/fred-warner-mike-evans-deebo-samuel-among-49ers-who-wont-practice-on-wednesday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T20:48Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "3138826",
+          "nome": "Fred Warner",
+          "abrev": "SF",
+          "posicao": "LB"
+        },
+        {
+          "id": "16737",
+          "nome": "Mike Evans",
+          "abrev": "SF",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "69e92b97f7d3",
+      "titulo": "Should fantasy managers bench Bryce Young despite hot stretch?",
+      "descricao": "Should fantasy managers bench Bryce Young despite hot stretch?",
+      "link": "https://www.espn.com/video/clip/_/id/50867122/should-fantasy-managers-bench-bryce-young-hot-stretch",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T20:35Z",
+      "autor": "",
+      "times": [
+        "CAR"
+      ],
+      "atletas": [
+        {
+          "id": "4685720",
+          "nome": "Bryce Young",
+          "abrev": "CAR",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "e190f0abde39",
+      "titulo": "Can Kirk Cousins take better care of the ball?",
+      "descricao": "Kevin Seifert breaks down Kirk Cousins' takeaways from the loss to the Lions and what he wants to do differently moving forward.",
+      "link": "https://www.espn.com/video/clip/_/id/50868648/can-kirk-cousins-take-better-care-ball",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T20:32Z",
+      "autor": "",
+      "times": [
+        "MIN",
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "14880",
+          "nome": "Kirk Cousins",
+          "abrev": "MIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "09c7a2002a95",
+      "titulo": "Sources: Raiders, QB Aidan O'Connell reach 3-year, $20M extension",
+      "descricao": "The Raiders and quarterback Aidan O'Connell have agreed to terms on a new three-year, $20 million contract extension, sources told NFL Network.",
+      "link": "https://www.espn.com/nfl/story/_/id/50868631/sources-raiders-qb-aidan-oconnell-reach-20m-extension",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T20:32Z",
+      "autor": "Ryan McFadden",
+      "times": [
+        "LV"
+      ],
+      "atletas": [
+        {
+          "id": "4260394",
+          "nome": "Aidan O'Connell",
+          "abrev": "LV",
+          "posicao": "QB"
+        },
+        {
+          "id": "4837248",
+          "nome": "Fernando Mendoza",
+          "abrev": "LV",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "aea0479946d9",
+      "titulo": "Christian Gonzalez was fined for hit on Patrick Mahomes on Chiefs' final offensive play",
+      "descricao": "As time expired on Monday night, the Chiefs attempted a Stanford Band multiple-lateral play, and when one of those laterals went back to Patrick Mahomes, Chiefs cornerback Christian Gonzalez drilled him.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-gonzalez-was-fined-for-hit-on-patrick-mahomes-on-chiefs-final-offensive-play",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T20:31Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "KC",
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4686772",
+          "nome": "Christian Gonzalez",
+          "abrev": "NE",
+          "posicao": "CB"
+        },
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9c98ffaf7a96",
+      "titulo": "Lions' Campbell: It's unlikely center Mays returns, Sewell's timeline unclear",
+      "descricao": "Lions coach Dan Campbell indicated Wednesday that it's unlikely that starting center Cade Mays will return to play this season.",
+      "link": "https://www.espn.com/nfl/story/_/id/50868628/mays-unlikely-return-season-lions-campbell-says",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T20:31Z",
+      "autor": "",
+      "times": [
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4361788",
+          "nome": "Cade Mays",
+          "abrev": "DET",
+          "posicao": "C"
+        },
+        {
+          "id": "4373825",
+          "nome": "Penei Sewell",
+          "abrev": "DET",
+          "posicao": "OT"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "eb4f7fc175ac",
+      "titulo": "Aidan O'Connell, Raiders agree to three-year extension",
+      "descricao": "The Raiders are keeping their backup quarterback around into the future.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/aidan-oconnell-raiders-agree-to-three-year-extension",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T20:23Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "LV"
+      ],
+      "atletas": [
+        {
+          "id": "4260394",
+          "nome": "Aidan O'Connell",
+          "abrev": "LV",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "97c4901a2dbd",
+      "titulo": "Bucky Irving remains out of practice, Bucs hope he's back at facility soon",
+      "descricao": "Buccaneers head coach Todd Bowles said earlier this week that running back Bucky Irving is back in Tampa, but he has not rejoined the team yet.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucky-irving-remains-out-of-practice-bucs-hope-hes-back-at-facility-soon",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T20:18Z",
+      "autor": "Josh Alper",
+      "times": [
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "4596448",
+          "nome": "Bucky Irving",
+          "abrev": "TB",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "70809c81280e",
+      "titulo": "Devin Lloyd returns to Panthers practice",
+      "descricao": "Linebacker Devin Lloyd was back on the field for the Panthers on Wednesday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/devin-lloyd-returns-to-panthers-practice",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T20:10Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CAR"
+      ],
+      "atletas": [
+        {
+          "id": "4243256",
+          "nome": "Devin Lloyd",
+          "abrev": "CAR",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f992d1a66e82",
+      "titulo": "Cardinals confident RB Jeremiyah Love will be activated Thursday",
+      "descricao": "Cardinals coach Mike LaFleur said Wednesday he's confident that rookie running back Jeremiyah Love will be activated off injured reserve on Thursday.",
+      "link": "https://www.espn.com/nfl/story/_/id/50868284/cardinals-confident-rb-jeremiyah-love-activated-thursday",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T20:09Z",
+      "autor": "Josh Weinfuss",
+      "times": [
+        "ARI"
+      ],
+      "atletas": [
+        {
+          "id": "4870808",
+          "nome": "Jeremiyah Love",
+          "abrev": "ARI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "58c1d7224fe3",
+      "titulo": "Steelers sign Cooper Rush to practice squad, Dean Lowry to 53-man roster",
+      "descricao": "The Steelers have added a quarterback familiar with head coach Mike McCarthy to the practice squad.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-sign-cooper-rush-to-practice-squad-dean-lowry-to-53-man-roster",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T20:02Z",
+      "autor": "Josh Alper",
+      "times": [
+        "PIT",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "2974348",
+          "nome": "Dean Lowry",
+          "abrev": "NYG",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cfb6e556341d",
+      "titulo": "Colston Loveland up to full participation at Bears practice",
+      "descricao": "Tight end Colston Loveland said it \"could be a Christmas miracle\" when asked on Tuesday if he'll return from a knee injury that's kept him out of the last three games, but it is starting to look a little more realistic than that.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colston-loveland-up-to-full-participation-at-bears-practice",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T19:54Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4723086",
+          "nome": "Colston Loveland",
+          "abrev": "CHI",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "805b04faa28c",
+      "titulo": "CeeDee Lamb upset he's been fined \"well over 200K\" this season",
+      "descricao": "Cowboys wide receiver CeeDee Lamb isn't happy about the NFL's disciplinary department.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ceedee-lamb-upset-hes-been-fined-well-over-200k-this-season",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T19:45Z",
+      "autor": "Josh Alper",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "4241389",
+          "nome": "CeeDee Lamb",
+          "abrev": "DAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d34c6aaa5831",
+      "titulo": "Cowboys TE Jake Ferguson has season-ending surgery",
+      "descricao": "Cowboys tight end Jake Ferguson was placed on season-ending injured reserve after he had clean-up surgery on his left knee Wednesday.",
+      "link": "https://www.espn.com/nfl/story/_/id/50867378/cowboys-te-jake-ferguson-season-ending-surgery",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T19:29Z",
+      "autor": "Todd Archer",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "4242355",
+          "nome": "Jake Ferguson",
+          "abrev": "DAL",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "159bd51ef6e4",
+      "titulo": "Why Joe Buck cannot wait to watch Charlie Becker in the NFL",
+      "descricao": "Why Joe Buck cannot wait to watch Charlie Becker in the NFL",
+      "link": "https://www.espn.com/video/clip/_/id/50868032/why-joe-buck-cannot-wait-watch-charlie-becker-nfl",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T19:27Z",
+      "autor": "",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "63e9df9ceab8",
       "titulo": "Agent's Take: The Machiavellian approach Lamar Jackson should take on his contract negotiations",
       "descricao": "Jackson has almost all of the leverage entering this offseason, and he should use it to his advantage",
