@@ -2,6 +2,586 @@
   "dia": "2026-12-23",
   "itens": [
     {
+      "id": "01f510b1c884",
+      "titulo": "Why Jaylen Warren is no longer a fantasy starter",
+      "descricao": "Why Jaylen Warren is no longer a fantasy starter",
+      "link": "https://www.espn.com/video/clip/_/id/50867130/why-jaylen-warren-no-longer-fantasy-starter",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T16:12Z",
+      "autor": "",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4569987",
+          "nome": "Jaylen Warren",
+          "abrev": "PIT",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4a47c37863aa",
+      "titulo": "Why Mike Clay is staying away from Patrick Mahomes in fantasy this week",
+      "descricao": "Why Mike Clay is staying away from Patrick Mahomes in fantasy this week",
+      "link": "https://www.espn.com/video/clip/_/id/50867127/why-mike-clay-staying-away-patrick-mahomes-fantasy-week",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T16:05Z",
+      "autor": "",
+      "times": [
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0b4ae76bdf4d",
+      "titulo": "Texans-Eagles tickets on Christmas Eve are as cheap as $19",
+      "descricao": "Christmas Day features three great NFL games.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-eagles-tickets-on-christmas-eve-are-as-cheap-as-19",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T16:00Z",
+      "autor": "Mike Florio",
+      "times": [
+        "HOU",
+        "PHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3b8742034786",
+      "titulo": "Can fantasy managers bench Bryce Young despite hot stretch?",
+      "descricao": "Can fantasy managers bench Bryce Young despite hot stretch?",
+      "link": "https://www.espn.com/video/clip/_/id/50867122/can-fantasy-managers-bench-bryce-young-hot-stretch",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T15:57Z",
+      "autor": "",
+      "times": [
+        "CAR"
+      ],
+      "atletas": [
+        {
+          "id": "4685720",
+          "nome": "Bryce Young",
+          "abrev": "CAR",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "cc48e7edf16d",
+      "titulo": "Why Stephen A. can't dismiss Mahomes, Chiefs when it comes to Bills",
+      "descricao": "Why Stephen A. can't dismiss Mahomes, Chiefs when it comes to Bills",
+      "link": "https://www.espn.com/video/clip/_/id/50867119/why-stephen-dismiss-mahomes-chiefs-comes-bills",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T15:51Z",
+      "autor": "",
+      "times": [
+        "KC",
+        "BUF"
+      ],
+      "atletas": [
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "52f904f18191",
+      "titulo": "Harrison Wallace III's Week 16 fantasy preview",
+      "descricao": "Harrison Wallace III's Week 16 fantasy preview",
+      "link": "https://www.espn.com/video/clip/_/id/50866993/harrison-wallace-iii-week-16-fantasy-preview",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T15:42Z",
+      "autor": "",
+      "times": [
+        "ARI"
+      ],
+      "atletas": [
+        {
+          "id": "4699354",
+          "nome": "Harrison Wallace III",
+          "abrev": "ARI",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d7a4874380fd",
+      "titulo": "James Cook's contract becomes more and more glaring",
+      "descricao": "In 2025, Bills running back James Cook III held in until he got the contract his first three seasons justified.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-cooks-contract-becomes-more-and-more-glaring",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T15:37Z",
+      "autor": "Mike Florio",
+      "times": [
+        "BUF"
+      ],
+      "atletas": [
+        {
+          "id": "4379399",
+          "nome": "James Cook III",
+          "abrev": "BUF",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "957798cec911",
+      "titulo": "Steelers, Patriots, Browns are all underdogs in Week 16 as playoff race heats up",
+      "descricao": "The three teams fighting for the final two AFC playoff berths are all expected to lose on Sunday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-patriots-browns-are-all-underdogs-in-week-16-as-playoff-race-heats-up",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T15:33Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "CLE",
+        "NE",
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b45fdbd24064",
+      "titulo": "What will be the key in the Bills-Broncos showdown?",
+      "descricao": "What will be the key in the Bills-Broncos showdown?",
+      "link": "https://www.espn.com/video/clip/_/id/50866534/what-key-bills-broncos-showdown",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T15:09Z",
+      "autor": "",
+      "times": [
+        "DEN",
+        "BUF"
+      ],
+      "atletas": [
+        {
+          "id": "4426338",
+          "nome": "Bo Nix",
+          "abrev": "DEN",
+          "posicao": "QB"
+        },
+        {
+          "id": "3918298",
+          "nome": "Josh Allen",
+          "abrev": "BUF",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "79e46382a1a4",
+      "titulo": "Rashee Rice's Week 16 fantasy preview",
+      "descricao": "Rashee Rice's Week 16 fantasy preview",
+      "link": "https://www.espn.com/video/clip/_/id/50866710/rashee-rice-week-16-fantasy-preview",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T15:08Z",
+      "autor": "",
+      "times": [
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "4428331",
+          "nome": "Rashee Rice",
+          "abrev": "KC",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "38520ac50acf",
+      "titulo": "Juwan Johnson's Week 16 fantasy preview",
+      "descricao": "Juwan Johnson's Week 16 fantasy preview",
+      "link": "https://www.espn.com/video/clip/_/id/50866768/juwan-johnson-week-16-fantasy-preview",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T15:07Z",
+      "autor": "",
+      "times": [
+        "NO"
+      ],
+      "atletas": [
+        {
+          "id": "3929645",
+          "nome": "Juwan Johnson",
+          "abrev": "NO",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7dd6cb21153a",
+      "titulo": "Report: Eagles DL Byron Young out for season with pectoral injury",
+      "descricao": "The Eagles will not have one of their defensive linemen for the rest of the season.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-eagles-dl-byron-young-out-for-season-with-pectoral-injury",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T15:04Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "PHI",
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "4875196",
+          "nome": "Byron Young",
+          "abrev": "LAR",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b40c62c43156",
+      "titulo": "Do the Chiefs have an Andy Reid problem?",
+      "descricao": "Do the Chiefs have an Andy Reid problem?",
+      "link": "https://www.espn.com/video/clip/_/id/50866576/do-chiefs-andy-reid-problem",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T15:03Z",
+      "autor": "",
+      "times": [
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "f835ae9f6b01",
+      "titulo": "Fantasy football rankings for Week 16: D/ST",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855167/nfl-fantasy-football-rankings-2026-dst-defense",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T14:57Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "09a1f45806dc",
+      "titulo": "Fantasy football rankings for Week 16: IDP",
+      "descricao": "Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855235/nfl-fantasy-football-rankings-2026-idp",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T14:56Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1f1d065b821f",
+      "titulo": "Why Peter Schrager could see Packers-Bears getting a little chippy",
+      "descricao": "Why Peter Schrager could see Packers-Bears getting a little chippy",
+      "link": "https://www.espn.com/video/clip/_/id/50866711/why-peter-schrager-see-packers-bears-getting-little-chippy",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T14:55Z",
+      "autor": "",
+      "times": [
+        "GB",
+        "CHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "6fea195e28f4",
+      "titulo": "Fantasy football rankings for Week 16: Tight end",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50854954/nfl-fantasy-football-rankings-2026-te-tight-end",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T14:52Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4edaacfa7fc0",
+      "titulo": "Predicting full 14-team NFL playoff field heading into Week 16: Patriots sneak in, Lions win NFC North",
+      "descricao": "With three weeks remaining in the regular season, our computer model projects all 14 playoff teams, every postseason matchup and the winner of Super Bowl LXI",
+      "link": "https://www.cbssports.com/nfl/news/nfl-playoff-picturepredicting-full-14-team-nfl-playoff-field-week-16/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-23T14:41Z",
+      "autor": "John Breech",
+      "times": [
+        "DET",
+        "NE"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "df1320c7a879",
+      "titulo": "Omarion Hampton's Week 16 fantasy preview",
+      "descricao": "Omarion Hampton's Week 16 fantasy preview",
+      "link": "https://www.espn.com/video/clip/_/id/50866590/omarion-hampton-week-16-fantasy-preview",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T14:27Z",
+      "autor": "",
+      "times": [
+        "LAC"
+      ],
+      "atletas": [
+        {
+          "id": "4685382",
+          "nome": "Omarion Hampton",
+          "abrev": "LAC",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6b06cc38165f",
+      "titulo": "NFL Week 16 upset picks: Broncos defend Mile High as home dogs, Patriots stay hot",
+      "descricao": "Plus, Cleveland and Arizona are ripe to pick up surprising road wins",
+      "link": "https://www.cbssports.com/nfl/news/nfl-week-16-upset-picks-best-bets-broncos-patriots/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-23T14:20Z",
+      "autor": "Tyler Sullivan",
+      "times": [
+        "DEN",
+        "NE"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0c2c26424ec6",
+      "titulo": "Jones 'very disappointed' in being eliminated, talks risks with Schottenheimer",
+      "descricao": "When Jerry Jones named Brian Schottenheimer as the 10th coach in Cowboys history in 2025, he acknowledged it was risky to hire a first-time head coach.",
+      "link": "https://www.espn.com/nfl/story/_/id/50860765/jerry-jones-talks-cowboys-being-eliminated-schottenheimer",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T14:15Z",
+      "autor": "Todd Archer",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3524b22703a9",
+      "titulo": "Bhayshul Tuten's Week 16 fantasy preview",
+      "descricao": "Bhayshul Tuten's Week 16 fantasy preview",
+      "link": "https://www.espn.com/video/clip/_/id/50866469/bhayshul-tuten-week-16-fantasy-preview",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T14:14Z",
+      "autor": "",
+      "times": [
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4882093",
+          "nome": "Bhayshul Tuten",
+          "abrev": "JAX",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6e04a1c830d1",
+      "titulo": "Week 16 QB Power Rankings: Bryce Young climbs into top five, Patrick Mahomes continues slump",
+      "descricao": "Plus, where does Will Howard enter the rankings ahead of his first start for the Steelers?",
+      "link": "https://www.cbssports.com/nfl/news/nfl-week-16-qb-power-rankings-bryce-young-patrick-mahomes/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-23T14:03Z",
+      "autor": "Garrett Podell",
+      "times": [
+        "PIT",
+        "CAR",
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "4685720",
+          "nome": "Bryce Young",
+          "abrev": "CAR",
+          "posicao": "QB"
+        },
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        },
+        {
+          "id": "4429955",
+          "nome": "Will Howard",
+          "abrev": "PIT",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b8d75f84d97e",
+      "titulo": "Can the Seahawks finish off the Rams' playoff hopes?",
+      "descricao": "Can the Seahawks finish off the Rams' playoff hopes?",
+      "link": "https://www.espn.com/video/clip/_/id/50866472/can-seahawks-finish-rams-playoff-hopes",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T14:01Z",
+      "autor": "",
+      "times": [
+        "SEA",
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "4430878",
+          "nome": "Jaxon Smith-Njigba",
+          "abrev": "SEA",
+          "posicao": "WR"
+        },
+        {
+          "id": "4426405",
+          "nome": "Trent McDuffie",
+          "abrev": "LAR",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "208dae571e62",
+      "titulo": "Jayden Daniels: No excuse for how I've played, I hold myself to a higher standard",
+      "descricao": "The Commanders changed offensive coordinators heading into this season, but the change to David Blough has not resulted in the kind of production that the team hoped to see to this point in the season.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jayden-daniels-no-excuse-for-how-ive-played-i-hold-myself-to-a-higher-standard",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T14:00Z",
+      "autor": "Josh Alper",
+      "times": [
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "4426348",
+          "nome": "Jayden Daniels",
+          "abrev": "WSH",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2f522d994ee6",
+      "titulo": "Inside NBA's $13B Las Vegas expansion; top transfer portal QBs; Brian Schottenheimer on hot seat?",
+      "descricao": "Plus, Pete Prisco's Week 16 NFL Power Rankings",
+      "link": "https://www.cbssports.com/nba/news/nba-13b-las-vegas-expansion-cfb-transfer-portal-qbs-schottenheimer-cowboys-nfl/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-23T13:37Z",
+      "autor": "Carter Bahns",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "bf4ecc42add8",
+      "titulo": "Titans induct Chris Johnson into Ring of Honor in private ceremony at his home",
+      "descricao": "The Titans inducted former running back Chris Johnson into their ring of honor last week at his home in Orlando, Florida.",
+      "link": "https://www.espn.com/nfl/story/_/id/50861587/titans-induct-chris-johnson-ring-honor-home",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T13:32Z",
+      "autor": "",
+      "times": [
+        "TEN",
+        "MIA"
+      ],
+      "atletas": [
+        {
+          "id": "4869579",
+          "nome": "Chris Johnson",
+          "abrev": "MIA",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "9fae1c15d211",
       "titulo": "Trent McDuffie on Jaxon Smith-Njigba: I've seen it from a distance, excited for the challenge",
       "descricao": "The Rams traded for Trent McDuffie in the offseason to give themselves a No. 1 cornerback to pit against the top opposing receivers from other teams and the most imposing player on that list will be on the other side of the field on Friday night.",
