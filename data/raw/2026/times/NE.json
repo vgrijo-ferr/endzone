@@ -56,7 +56,7 @@
         "idade": 25,
         "universidade": "Texas A&M",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4240391",
@@ -288,7 +288,7 @@
         "idade": 24,
         "universidade": "TCU",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3916923",
@@ -438,7 +438,7 @@
         "idade": 24,
         "universidade": "Wake Forest",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4432758",
@@ -831,7 +831,7 @@
       "id": "401873157",
       "semana": 17,
       "tipo": 2,
-      "data_utc": "2027-01-03T05:00Z",
+      "data_utc": "2027-01-04T01:20Z",
       "em_casa": true,
       "adversario": "DEN",
       "finalizado": false,

@@ -348,7 +348,7 @@
         "idade": 28,
         "universidade": "Ohio State",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4565769",
@@ -498,7 +498,7 @@
         "idade": 25,
         "universidade": "Boise State",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3919548",
@@ -548,7 +548,7 @@
         "idade": 28,
         "universidade": "Iowa State",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "especiais": [
@@ -851,7 +851,7 @@
       "id": "401873157",
       "semana": 17,
       "tipo": 2,
-      "data_utc": "2027-01-03T05:00Z",
+      "data_utc": "2027-01-04T01:20Z",
       "em_casa": false,
       "adversario": "NE",
       "finalizado": false,

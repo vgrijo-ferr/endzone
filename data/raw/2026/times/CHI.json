@@ -86,7 +86,7 @@
         "idade": 29,
         "universidade": "Ohio State",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4426386",
@@ -136,7 +136,7 @@
         "idade": 22,
         "universidade": "Michigan",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4360319",
@@ -197,6 +197,16 @@
         "universidade": "Stanford",
         "experiencia": 0,
         "lesao": null
+      },
+      {
+        "id": "4257364",
+        "nome": "Zavier Scott",
+        "camisa": "30",
+        "posicao": "RB",
+        "idade": 27,
+        "universidade": "Maine",
+        "experiencia": 2,
+        "lesao": "Injured Reserve"
       },
       {
         "id": "4259545",
@@ -268,7 +278,7 @@
         "idade": 24,
         "universidade": "Kansas",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "3124058",
@@ -368,7 +378,7 @@
         "idade": 27,
         "universidade": "Texas A&M",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4243253",
@@ -388,7 +398,7 @@
         "idade": 29,
         "universidade": "Buffalo",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4877376",
@@ -428,7 +438,7 @@
         "idade": 25,
         "universidade": "Utah",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4372576",
@@ -682,16 +692,6 @@
         "idade": 27,
         "universidade": "Vanderbilt",
         "experiencia": 6,
-        "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4257364",
-        "nome": "Zavier Scott",
-        "camisa": "30",
-        "posicao": "RB",
-        "idade": 27,
-        "universidade": "Maine",
-        "experiencia": 2,
         "lesao": "Injured Reserve"
       },
       {

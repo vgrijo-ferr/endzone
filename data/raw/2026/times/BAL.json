@@ -36,7 +36,7 @@
         "idade": 27,
         "universidade": "Minnesota",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "2578570",
@@ -448,7 +448,7 @@
         "idade": 25,
         "universidade": "Louisiana",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "5211114",
@@ -538,7 +538,7 @@
         "idade": 23,
         "universidade": "Clemson",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4839501",
@@ -580,16 +580,6 @@
         "idade": 34,
         "universidade": "Georgia",
         "experiencia": 5,
-        "lesao": null
-      },
-      {
-        "id": "4243371",
-        "nome": "Riley Patterson",
-        "camisa": "35",
-        "posicao": "PK",
-        "idade": 27,
-        "universidade": "Memphis",
-        "experiencia": 6,
         "lesao": null
       }
     ],

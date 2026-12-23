@@ -116,7 +116,7 @@
         "idade": 24,
         "universidade": "Oregon",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "5097554",
@@ -216,7 +216,7 @@
         "idade": 30,
         "universidade": "Vanderbilt",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "3120590",
@@ -411,6 +411,16 @@
         "lesao": null
       },
       {
+        "id": "4837252",
+        "nome": "Jack Pyburn",
+        "camisa": null,
+        "posicao": "LB",
+        "idade": 23,
+        "universidade": "LSU",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
         "id": "4690795",
         "nome": "Elijah Roberts",
         "camisa": "95",
@@ -518,7 +528,7 @@
         "idade": 28,
         "universidade": "Minnesota",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": "Questionable"
       }
     ],
     "especiais": [
@@ -761,7 +771,7 @@
       "id": "401873159",
       "semana": 17,
       "tipo": 2,
-      "data_utc": "2027-01-03T05:00Z",
+      "data_utc": "2027-01-03T18:00Z",
       "em_casa": true,
       "adversario": "LAR",
       "finalizado": false,

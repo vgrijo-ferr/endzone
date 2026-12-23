@@ -246,7 +246,7 @@
         "idade": 34,
         "universidade": "Georgia Tech",
         "experiencia": 9,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4685720",
@@ -378,7 +378,7 @@
         "idade": 28,
         "universidade": "Pittsburgh",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4875592",
@@ -408,7 +408,7 @@
         "idade": 28,
         "universidade": "Utah",
         "experiencia": 5,
-        "lesao": "Out"
+        "lesao": "Doubtful"
       },
       {
         "id": "4880613",
@@ -428,16 +428,6 @@
         "idade": 27,
         "universidade": "TCU",
         "experiencia": 6,
-        "lesao": null
-      },
-      {
-        "id": "4034959",
-        "nome": "Jeremiah Moon",
-        "camisa": "56",
-        "posicao": "LB",
-        "idade": 28,
-        "universidade": "Florida",
-        "experiencia": 3,
         "lesao": null
       },
       {

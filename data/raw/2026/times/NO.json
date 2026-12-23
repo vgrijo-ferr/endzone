@@ -89,6 +89,16 @@
         "lesao": null
       },
       {
+        "id": "5164879",
+        "nome": "Alan Herron",
+        "camisa": "70",
+        "posicao": "OT",
+        "idade": 23,
+        "universidade": "Maryland",
+        "experiencia": null,
+        "lesao": null
+      },
+      {
         "id": "3929645",
         "nome": "Juwan Johnson",
         "camisa": "83",
@@ -318,7 +328,7 @@
         "idade": 26,
         "universidade": "Mississippi State",
         "experiencia": 5,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4566088",
@@ -498,7 +508,7 @@
         "idade": 27,
         "universidade": "Ohio State",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4372533",
@@ -515,7 +525,7 @@
         "nome": "Colby Wooden",
         "camisa": "50",
         "posicao": "DT",
-        "idade": 25,
+        "idade": 26,
         "universidade": "Auburn",
         "experiencia": 4,
         "lesao": null

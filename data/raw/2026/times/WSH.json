@@ -76,7 +76,7 @@
         "idade": 27,
         "universidade": "Texas",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4575131",
@@ -116,7 +116,7 @@
         "idade": 33,
         "universidade": "Maryland",
         "experiencia": 12,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3068267",
@@ -266,7 +266,7 @@
         "idade": 22,
         "universidade": "Clemson",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3042702",
@@ -328,7 +328,7 @@
         "idade": 27,
         "universidade": "LSU",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4426403",
@@ -388,7 +388,7 @@
         "idade": 30,
         "universidade": "Washington State",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4568617",
@@ -398,7 +398,7 @@
         "idade": 25,
         "universidade": "Temple",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4360378",
@@ -448,7 +448,7 @@
         "idade": 29,
         "universidade": "Texas",
         "experiencia": 8,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4361422",
@@ -488,7 +488,7 @@
         "idade": 28,
         "universidade": "Louisiana Tech",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4428414",
@@ -538,7 +538,7 @@
         "idade": 32,
         "universidade": "Arkansas",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "especiais": [
@@ -550,6 +550,16 @@
         "idade": 34,
         "universidade": "Harvard",
         "experiencia": 12,
+        "lesao": null
+      },
+      {
+        "id": "4243371",
+        "nome": "Riley Patterson",
+        "camisa": null,
+        "posicao": "PK",
+        "idade": 27,
+        "universidade": "Memphis",
+        "experiencia": 6,
         "lesao": null
       },
       {
@@ -851,7 +861,7 @@
       "id": "401873160",
       "semana": 17,
       "tipo": 2,
-      "data_utc": "2027-01-03T05:00Z",
+      "data_utc": "2027-01-02T21:30Z",
       "em_casa": false,
       "adversario": "JAX",
       "finalizado": false,

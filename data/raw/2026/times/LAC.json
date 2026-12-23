@@ -126,7 +126,7 @@
         "idade": 24,
         "universidade": "Ole Miss",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4038941",
@@ -286,7 +286,7 @@
         "idade": 25,
         "universidade": "Troy",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": "Doubtful"
       }
     ],
     "defesa": [
@@ -388,7 +388,7 @@
         "idade": 27,
         "universidade": "Washington State",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "3843769",
@@ -901,7 +901,7 @@
       "id": "401873158",
       "semana": 17,
       "tipo": 2,
-      "data_utc": "2027-01-03T05:00Z",
+      "data_utc": "2027-01-03T01:00Z",
       "em_casa": true,
       "adversario": "KC",
       "finalizado": false,

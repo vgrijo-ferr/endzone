@@ -418,7 +418,7 @@
         "idade": 27,
         "universidade": "Oregon",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "3057524",
@@ -941,7 +941,7 @@
       "id": "401873170",
       "semana": 17,
       "tipo": 2,
-      "data_utc": "2027-01-04T01:20Z",
+      "data_utc": "2027-01-03T21:25Z",
       "em_casa": true,
       "adversario": "PHI",
       "finalizado": false,

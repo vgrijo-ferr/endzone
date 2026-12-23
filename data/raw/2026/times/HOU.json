@@ -116,7 +116,7 @@
         "idade": 26,
         "universidade": "Iowa State",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4242227",
@@ -126,7 +126,7 @@
         "idade": 27,
         "universidade": "LSU",
         "experiencia": 5,
-        "lesao": "Out"
+        "lesao": "Doubtful"
       },
       {
         "id": "4362504",
@@ -146,7 +146,7 @@
         "idade": 24,
         "universidade": "Michigan",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4429059",
@@ -288,7 +288,7 @@
         "idade": 25,
         "universidade": "Alabama",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4372030",
@@ -308,7 +308,7 @@
         "idade": 27,
         "universidade": "Middle Tennessee",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4431517",
@@ -328,7 +328,17 @@
         "idade": 33,
         "universidade": "South Carolina",
         "experiencia": 13,
-        "lesao": "Questionable"
+        "lesao": null
+      },
+      {
+        "id": "4362910",
+        "nome": "Jaden Crumedy",
+        "camisa": "95",
+        "posicao": "DT",
+        "idade": 26,
+        "universidade": "Mississippi State",
+        "experiencia": 3,
+        "lesao": null
       },
       {
         "id": "4037584",
@@ -348,7 +358,7 @@
         "idade": 26,
         "universidade": "Houston",
         "experiencia": 5,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4033812",
@@ -508,7 +518,7 @@
         "idade": 25,
         "universidade": "LSU",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4426350",

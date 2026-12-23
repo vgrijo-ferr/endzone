@@ -86,7 +86,7 @@
         "idade": 22,
         "universidade": "Oklahoma State",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4362135",
@@ -260,16 +260,6 @@
       }
     ],
     "defesa": [
-      {
-        "id": "4368056",
-        "nome": "Liam Anderson",
-        "camisa": "50",
-        "posicao": "LB",
-        "idade": 26,
-        "universidade": "Holy Cross",
-        "experiencia": 1,
-        "lesao": null
-      },
       {
         "id": "3932335",
         "nome": "Zayne Anderson",
@@ -448,7 +438,7 @@
         "idade": 23,
         "universidade": "Maryland",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4046528",

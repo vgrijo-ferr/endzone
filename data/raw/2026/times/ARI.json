@@ -169,16 +169,6 @@
         "lesao": null
       },
       {
-        "id": "4374045",
-        "nome": "Teagan Quitoriano",
-        "camisa": "47",
-        "posicao": "TE",
-        "idade": 26,
-        "universidade": "Oregon State",
-        "experiencia": 5,
-        "lesao": "Out"
-      },
-      {
         "id": "2978247",
         "nome": "Isaac Seumalo",
         "camisa": "73",
@@ -498,7 +488,7 @@
         "idade": 23,
         "universidade": "Ole Miss",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4613029",
@@ -682,6 +672,16 @@
         "idade": 22,
         "universidade": "SE Louisiana",
         "experiencia": 0,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4374045",
+        "nome": "Teagan Quitoriano",
+        "camisa": "47",
+        "posicao": "TE",
+        "idade": 26,
+        "universidade": "Oregon State",
+        "experiencia": 5,
         "lesao": "Injured Reserve"
       },
       {

@@ -196,7 +196,7 @@
         "idade": 24,
         "universidade": "Washington",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4033748",
@@ -358,7 +358,7 @@
         "idade": 30,
         "universidade": "Washington",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4688931",
@@ -468,7 +468,7 @@
         "idade": 26,
         "universidade": "Miami",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4684527",

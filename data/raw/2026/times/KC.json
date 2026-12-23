@@ -156,7 +156,7 @@
         "idade": 28,
         "universidade": "Western Michigan",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4367645",
@@ -176,7 +176,7 @@
         "idade": 24,
         "universidade": "LSU",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4685489",
@@ -196,7 +196,7 @@
         "idade": 24,
         "universidade": "Ole Miss",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4428331",
@@ -328,7 +328,7 @@
         "idade": 24,
         "universidade": "Tennessee",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4035433",
@@ -418,7 +418,7 @@
         "idade": 24,
         "universidade": "Tennessee",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4685491",
@@ -530,7 +530,7 @@
         "idade": 31,
         "universidade": "Georgia Tech",
         "experiencia": 10,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "15683",
@@ -861,7 +861,7 @@
       "id": "401873158",
       "semana": 17,
       "tipo": 2,
-      "data_utc": "2027-01-03T05:00Z",
+      "data_utc": "2027-01-03T01:00Z",
       "em_casa": false,
       "adversario": "LAC",
       "finalizado": false,

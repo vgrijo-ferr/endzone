@@ -126,7 +126,7 @@
         "idade": 29,
         "universidade": "Iowa",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4690210",
@@ -153,7 +153,7 @@
         "nome": "Jeshaun Jones",
         "camisa": "82",
         "posicao": "WR",
-        "idade": 26,
+        "idade": 27,
         "universidade": "Maryland",
         "experiencia": 1,
         "lesao": null
@@ -166,7 +166,7 @@
         "idade": 32,
         "universidade": "UTEP",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4362010",
@@ -246,7 +246,7 @@
         "idade": 33,
         "universidade": "North Dakota State",
         "experiencia": 11,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4241983",
@@ -298,7 +298,7 @@
         "idade": 24,
         "universidade": "Georgia",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "5091793",

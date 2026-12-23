@@ -156,7 +156,7 @@
         "idade": 28,
         "universidade": "Youngstown State",
         "experiencia": 5,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4362580",
@@ -281,16 +281,6 @@
         "lesao": null
       },
       {
-        "id": "4870598",
-        "nome": "CJ Allen",
-        "camisa": "53",
-        "posicao": "LB",
-        "idade": 21,
-        "universidade": "Georgia",
-        "experiencia": 0,
-        "lesao": "Doubtful"
-      },
-      {
         "id": "5088571",
         "nome": "Bryce Boettcher",
         "camisa": "50",
@@ -328,7 +318,7 @@
         "idade": 29,
         "universidade": "Texas A&M",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4695991",
@@ -388,7 +378,7 @@
         "idade": 30,
         "universidade": "LSU",
         "experiencia": 9,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4426473",
@@ -398,6 +388,16 @@
         "idade": 25,
         "universidade": "UCLA",
         "experiencia": 3,
+        "lesao": null
+      },
+      {
+        "id": "4427826",
+        "nome": "Zion Logue",
+        "camisa": null,
+        "posicao": "DT",
+        "idade": 25,
+        "universidade": "Georgia",
+        "experiencia": 1,
         "lesao": null
       },
       {
@@ -411,6 +411,16 @@
         "lesao": null
       },
       {
+        "id": "4700676",
+        "nome": "C.J. Ravenell",
+        "camisa": null,
+        "posicao": "DE",
+        "idade": 26,
+        "universidade": "Missouri Western",
+        "experiencia": null,
+        "lesao": null
+      },
+      {
         "id": "4692033",
         "nome": "Tim Smith",
         "camisa": "93",
@@ -419,16 +429,6 @@
         "universidade": "Alabama",
         "experiencia": 1,
         "lesao": null
-      },
-      {
-        "id": "4058825",
-        "nome": "Grover Stewart",
-        "camisa": "90",
-        "posicao": "DT",
-        "idade": 33,
-        "universidade": "Albany State",
-        "experiencia": 10,
-        "lesao": "Doubtful"
       },
       {
         "id": "4361196",
@@ -555,6 +555,16 @@
         "lesao": "Injured Reserve"
       },
       {
+        "id": "4870598",
+        "nome": "CJ Allen",
+        "camisa": "53",
+        "posicao": "LB",
+        "idade": 21,
+        "universidade": "Georgia",
+        "experiencia": 0,
+        "lesao": "Injured Reserve"
+      },
+      {
         "id": "4601021",
         "nome": "Jaylon Carlies",
         "camisa": "57",
@@ -622,6 +632,16 @@
         "idade": 26,
         "universidade": "Cincinnati",
         "experiencia": 5,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4058825",
+        "nome": "Grover Stewart",
+        "camisa": "90",
+        "posicao": "DT",
+        "idade": 33,
+        "universidade": "Albany State",
+        "experiencia": 10,
         "lesao": "Injured Reserve"
       },
       {

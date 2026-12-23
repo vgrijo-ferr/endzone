@@ -196,7 +196,7 @@
         "idade": 23,
         "universidade": "Ohio State",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4876006",
@@ -358,7 +358,7 @@
         "idade": 23,
         "universidade": "Ohio State",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4695783",
@@ -415,7 +415,7 @@
         "nome": "Sam Kamara",
         "camisa": "92",
         "posicao": "DT",
-        "idade": 28,
+        "idade": 29,
         "universidade": "Stony Brook",
         "experiencia": 4,
         "lesao": null

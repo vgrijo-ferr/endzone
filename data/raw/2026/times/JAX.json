@@ -146,7 +146,7 @@
         "idade": 27,
         "universidade": "Clemson",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "3916433",
@@ -237,16 +237,6 @@
         "universidade": "Virginia Tech",
         "experiencia": 2,
         "lesao": null
-      },
-      {
-        "id": "4035791",
-        "nome": "Cole Van Lanen",
-        "camisa": "70",
-        "posicao": "OT",
-        "idade": 28,
-        "universidade": "Wisconsin",
-        "experiencia": 6,
-        "lesao": "Out"
       },
       {
         "id": "4432620",
@@ -408,7 +398,7 @@
         "idade": 24,
         "universidade": "Auburn",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4360502",
@@ -418,7 +408,7 @@
         "idade": 27,
         "universidade": "Iowa",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4240610",
@@ -465,7 +455,7 @@
         "nome": "Caleb Ransaw",
         "camisa": "27",
         "posicao": "S",
-        "idade": 23,
+        "idade": 24,
         "universidade": "Tulane",
         "experiencia": 2,
         "lesao": null
@@ -713,6 +703,16 @@
         "universidade": "Notre Dame",
         "experiencia": 6,
         "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4035791",
+        "nome": "Cole Van Lanen",
+        "camisa": "70",
+        "posicao": "OT",
+        "idade": 28,
+        "universidade": "Wisconsin",
+        "experiencia": 6,
+        "lesao": "Injured Reserve"
       }
     ]
   },
@@ -901,7 +901,7 @@
       "id": "401873160",
       "semana": 17,
       "tipo": 2,
-      "data_utc": "2027-01-03T05:00Z",
+      "data_utc": "2027-01-02T21:30Z",
       "em_casa": true,
       "adversario": "WSH",
       "finalizado": false,

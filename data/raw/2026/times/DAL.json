@@ -46,7 +46,7 @@
         "idade": 27,
         "universidade": "Wisconsin",
         "experiencia": 5,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "5083754",
@@ -457,6 +457,16 @@
         "posicao": "LB",
         "idade": 26,
         "universidade": "Texas",
+        "experiencia": 4,
+        "lesao": null
+      },
+      {
+        "id": "4426332",
+        "nome": "Zacch Pickens",
+        "camisa": null,
+        "posicao": "DT",
+        "idade": 26,
+        "universidade": "South Carolina",
         "experiencia": 4,
         "lesao": null
       },
