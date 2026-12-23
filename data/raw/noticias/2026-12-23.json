@@ -2,6 +2,47 @@
   "dia": "2026-12-23",
   "itens": [
     {
+      "id": "0aa286c8269c",
+      "titulo": "Texans have lost an NFL-high eight games they were favored to win",
+      "descricao": "Sunday's loss to the Jaguars was the latest game the Texans lost when they were favored to win.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-have-lost-an-nfl-high-eight-games-they-were-favored-to-win",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T09:16Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "HOU",
+        "JAX"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "bf2bc7076fe1",
+      "titulo": "Chuba Hubbard stars in week 15 with fifth 2+ touchdown game in six",
+      "descricao": "Chuba Hubbard -- a running back with ties to Nigeria through his father's side of the family -- clinched our Africa Player of the Week prize for the second straight week",
+      "link": "https://www.espn.com/espn/story/_/id/50865356/chuba-hubbard-stars-week-15-fifth-2+-touchdown-game-six",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T07:49Z",
+      "autor": "Leonard Solms",
+      "times": [
+        "CAR",
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "4241416",
+          "nome": "Chuba Hubbard",
+          "abrev": "CAR",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "d8f3ecca0d67",
       "titulo": "Steelers worked out QBs Mark Gronowski, Seth Henigan",
       "descricao": "The Steelers had four quarterbacks on the active roster for much of the season.",

@@ -485,7 +485,14 @@
         "MIA",
         "NO"
       ],
-      "atletas": [],
+      "atletas": [
+        {
+          "id": "5164879",
+          "nome": "Alan Herron",
+          "abrev": "NO",
+          "posicao": "OT"
+        }
+      ],
       "tipo_provavel": "transacao",
       "sinal_status": "CONFIRMADO",
       "idioma": "en"
@@ -767,7 +774,14 @@
       "times": [
         "HOU"
       ],
-      "atletas": [],
+      "atletas": [
+        {
+          "id": "4362910",
+          "nome": "Jaden Crumedy",
+          "abrev": "HOU",
+          "posicao": "DT"
+        }
+      ],
       "tipo_provavel": "transacao",
       "sinal_status": "CONFIRMADO",
       "idioma": "en"
