@@ -2,6 +2,452 @@
   "dia": "2026-12-22",
   "itens": [
     {
+      "id": "3a9aaf063cd6",
+      "titulo": "Tommy DeVito's father: Message to \"tone it done\" came from me",
+      "descricao": "The return of quarterback Tommy DeVito to a role of temporary NFL prominence has brought back to the forefront agent Sean Stellato, a real-life cartoon character who had ESPN cameras cutting to him throughout Monday night's game between the Patriots and the Chiefs.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tommy-devitos-father-message-to-tone-it-done-came-from-me",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T01:30Z",
+      "autor": "Mike Florio",
+      "times": [
+        "KC",
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4240391",
+          "nome": "Tommy DeVito",
+          "abrev": "NE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "37a7f3b497f5",
+      "titulo": "Jayden Daniels likes the Commanders' scheme",
+      "descricao": "John Keim reports on how quarterback Jayden Daniels likes the Commanders' scheme despite their inconsistent season.",
+      "link": "https://www.espn.com/video/clip/_/id/50863124/jayden-daniels-likes-commanders-scheme",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T01:04Z",
+      "autor": "",
+      "times": [
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "4426348",
+          "nome": "Jayden Daniels",
+          "abrev": "WSH",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f81023724fc4",
+      "titulo": "24.1 million watched Lions-Vikings on Sunday night",
+      "descricao": "The Sunday night showdown between a pair of 10-3 teams delivered, as expected.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/24-1-million-watched-lions-vikings-on-sunday-night",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T00:51Z",
+      "autor": "Mike Florio",
+      "times": [
+        "DET",
+        "MIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7cf82f54bda1",
+      "titulo": "Broncos list OT Mike McGlinchey as limited participant Tuesday",
+      "descricao": "Broncos offensive tackle Mike McGlinchey reportedly has a high-ankle sprain, but that might not keep him from playing.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-list-ot-mike-mcglinchey-as-limited-participant-tuesday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T00:46Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DEN"
+      ],
+      "atletas": [
+        {
+          "id": "3052885",
+          "nome": "Mike McGlinchey",
+          "abrev": "DEN",
+          "posicao": "OT"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b2c98e10d725",
+      "titulo": "CB Derek Stingley Jr., DE Will Anderson Jr. return to full participation in Tuesday's practice",
+      "descricao": "The Texans had five players return to full participation in Tuesday's practice.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cb-derek-stingley-jr-de-will-anderson-jr-return-to-full-participation-in-tuesdays-practice",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T00:27Z",
+      "autor": "Charean Williams",
+      "times": [
+        "HOU"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e7b22e2ead40",
+      "titulo": "Bears' Colston Loveland practices for first time since Thanksgiving knee injury",
+      "descricao": "Bears tight end Colston Loveland returned to practice Tuesday for the first time since injuring his left knee early on Thanksgiving Day.",
+      "link": "https://www.espn.com/nfl/story/_/id/50862617/bears-te-colston-loveland-returns-practice",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T00:17Z",
+      "autor": "Courtney Cronin",
+      "times": [
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4723086",
+          "nome": "Colston Loveland",
+          "abrev": "CHI",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9a7b7cea086b",
+      "titulo": "WR DeVonta Smith, TE Dallas Goedert estimated as full participants Tuesday",
+      "descricao": "Eagles running back Saquon Barkley remained a non-participant on Tuesday's estimated practice report.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/wr-devonta-smith-te-dallas-goedert-estimated-as-full-participants-tuesday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T00:02Z",
+      "autor": "Charean Williams",
+      "times": [
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "4241478",
+          "nome": "DeVonta Smith",
+          "abrev": "PHI",
+          "posicao": "WR"
+        },
+        {
+          "id": "3121023",
+          "nome": "Dallas Goedert",
+          "abrev": "PHI",
+          "posicao": "TE"
+        },
+        {
+          "id": "3929630",
+          "nome": "Saquon Barkley",
+          "abrev": "PHI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6712f25bbb13",
+      "titulo": "What went wrong -- again -- for Cowboys' defense in 2026?",
+      "descricao": "We break down the myriad issues that torpedoed Dallas' defense for the second straight season.",
+      "link": "https://www.espn.com/nfl/story/_/id/50859047/dallas-cowboys-defense-schottenheimer-parker-pettine",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T00:00Z",
+      "autor": "Todd Archer",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "4040982",
+          "nome": "Quinnen Williams",
+          "abrev": "DAL",
+          "posicao": "DT"
+        },
+        {
+          "id": "4362088",
+          "nome": "DeMarvion Overshown",
+          "abrev": "DAL",
+          "posicao": "LB"
+        },
+        {
+          "id": "4870706",
+          "nome": "Caleb Downs",
+          "abrev": "DAL",
+          "posicao": "S"
+        },
+        {
+          "id": "4685266",
+          "nome": "Jaishawn Barham",
+          "abrev": "DAL",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "1a8f381dce08",
+      "titulo": "Cardinals place TE Teagan Quitoriano on IR",
+      "descricao": "The Cardinals placed tight end Teagan Quitoriano on injured reserve Tuesday, ending his season.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-place-te-teagan-quitoriano-on-ir",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T23:18Z",
+      "autor": "Charean Williams",
+      "times": [
+        "ARI"
+      ],
+      "atletas": [
+        {
+          "id": "4374045",
+          "nome": "Teagan Quitoriano",
+          "abrev": "ARI",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a1f22c1d3dc3",
+      "titulo": "Why Saints and Chargers are top Week 16 defense streaming picks",
+      "descricao": "Why Saints and Chargers are top Week 16 defense streaming picks",
+      "link": "https://www.espn.com/video/clip/_/id/50862345/why-saints-chargers-top-week-16-defense-streaming-picks",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T23:09Z",
+      "autor": "",
+      "times": [
+        "LAC",
+        "NO"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7e34109f814d",
+      "titulo": "Bills list Greg Rousseau as limited in practice",
+      "descricao": "The Bills have played their last two games without linebacker Greg Rousseau and they said he would have remained a limited practice participant on Tuesday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-list-greg-rousseau-as-limited-in-practice",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T23:09Z",
+      "autor": "Josh Alper",
+      "times": [
+        "BUF"
+      ],
+      "atletas": [
+        {
+          "id": "4362506",
+          "nome": "Greg Rousseau",
+          "abrev": "BUF",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "eaeb3abb64de",
+      "titulo": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+      "descricao": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+      "link": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T22:57Z",
+      "autor": "ESPN",
+      "times": [
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4431452",
+          "nome": "Drake Maye",
+          "abrev": "NE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "33e47dbcdcc0",
+      "titulo": "Cook won't address potential frustrations after Bills' win",
+      "descricao": "Nick Suss discusses Bills RB James Cook not wanting to talk about his potential frustrations in win over the Bears.",
+      "link": "https://www.espn.com/video/clip/_/id/50862275/cook-address-potential-frustrations-bills-win",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T22:55Z",
+      "autor": "",
+      "times": [
+        "BUF",
+        "CHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "0f81814e92b0",
+      "titulo": "Stefon Diggs, Frankie Luvu listed as out of Commanders practice Tuesday",
+      "descricao": "The Commanders listed a number of players as out of practice on Tuesday's injury report, including wide receiver Stefon Diggs.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/stefon-diggs-frankie-luvu-listed-as-out-of-commanders-practice-tuesday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T22:54Z",
+      "autor": "Josh Alper",
+      "times": [
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "2976212",
+          "nome": "Stefon Diggs",
+          "abrev": "WSH",
+          "posicao": "WR"
+        },
+        {
+          "id": "3127273",
+          "nome": "Frankie Luvu",
+          "abrev": "WSH",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0d498444a4c8",
+      "titulo": "Why these Dolphins DEs are great IDP streaming options in Week 16",
+      "descricao": "Why these Dolphins DEs are great IDP streaming options in Week 16",
+      "link": "https://www.espn.com/video/clip/_/id/50862236/why-dolphins-des-great-idp-streaming-options-week-16",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T22:50Z",
+      "autor": "",
+      "times": [
+        "MIA"
+      ],
+      "atletas": [
+        {
+          "id": "4431586",
+          "nome": "Chop Robinson",
+          "abrev": "MIA",
+          "posicao": "LB"
+        },
+        {
+          "id": "4046528",
+          "nome": "Josh Uche",
+          "abrev": "MIA",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "edae4d5bf333",
+      "titulo": "Is Brock Purdy a top-10 fantasy QB vs. Chiefs in Week 16?",
+      "descricao": "Is Brock Purdy a top-10 fantasy QB vs. Chiefs in Week 16?",
+      "link": "https://www.espn.com/video/clip/_/id/50862222/is-brock-purdy-top-10-fantasy-qb-vs-chiefs-week-16",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-22T22:45Z",
+      "autor": "",
+      "times": [
+        "KC",
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "4361741",
+          "nome": "Brock Purdy",
+          "abrev": "SF",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "9e5c831ef292",
+      "titulo": "Dolphins sign OT Alan Herron off Saints' practice squad",
+      "descricao": "The Dolphins signed offensive tackle Alan Herron off the Saints' practice squad, the team announced Tuesday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-sign-ot-alan-herron-off-saints-practice-squad",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T22:42Z",
+      "autor": "Charean Williams",
+      "times": [
+        "MIA",
+        "NO"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "5c9d8ac7c421",
+      "titulo": "Colts put LB C.J. Allen, DL Grover Stewart on IR",
+      "descricao": "The Colts announced on Tuesday that a pair of defensive players will miss the rest of the season.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-put-lb-c-j-allen-dl-grover-stewart-on-ir",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T22:38Z",
+      "autor": "Josh Alper",
+      "times": [
+        "IND"
+      ],
+      "atletas": [
+        {
+          "id": "4058825",
+          "nome": "Grover Stewart",
+          "abrev": "IND",
+          "posicao": "DT"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7ebfa118253a",
+      "titulo": "Cowboys-Rams draws much larger audience for CBS than Bears-Bills",
+      "descricao": "When it comes to TV audiences for NFL games, matchups matter.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-rams-draws-much-larger-audience-for-cbs-than-bears-bills",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-22T22:15Z",
+      "autor": "Mike Florio",
+      "times": [
+        "BUF",
+        "CHI",
+        "DAL",
+        "LAR"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "bf4ecc42add8",
       "titulo": "Titans induct Chris Johnson into Ring of Honor in private ceremony at his home",
       "descricao": "The Titans inducted former running back Chris Johnson into their ring of honor last week at his home in Orlando, Florida, the team announced Tuesday.",
@@ -1231,7 +1677,8 @@
       "publicado_utc": "2026-12-22T16:48Z",
       "autor": "Marc Raimondi",
       "times": [
-        "ATL"
+        "ATL",
+        "TB"
       ],
       "atletas": [
         {
