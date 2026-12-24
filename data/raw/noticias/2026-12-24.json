@@ -2,6 +2,359 @@
   "dia": "2026-12-24",
   "itens": [
     {
+      "id": "07f2b9994b1e",
+      "titulo": "Jerome Barkum, whose TD ended Jets' playoff drought in 1981, dies at 76",
+      "descricao": "Jerome Barkum, who played his entire 12-year career with the Jets and scored one of the most memorable TDs in franchise history, has died at the age of 76.",
+      "link": "https://www.espn.com/nfl/story/_/id/50873889/jerome-barkum-td-ended-jets-playoff-drought-dies",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T16:02Z",
+      "autor": "Rich Cimini",
+      "times": [
+        "NYJ"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a27d55464e2e",
+      "titulo": "David Bailey limited with hamstring injury, Jets expect him to play Sunday",
+      "descricao": "Jets rookie linebacker David Bailey is dealing with a hamstring injury, but the team does not expect it to keep him from playing against the Patriots on Sunday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/david-bailey-limited-with-hamstring-injury-jets-expect-him-to-play-sunday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T15:57Z",
+      "autor": "Josh Alper",
+      "times": [
+        "NE",
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "4685248",
+          "nome": "David Bailey",
+          "abrev": "NYJ",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7f027ebe3529",
+      "titulo": "Fantasy playbook: Week 16's lineup locks and projected scores for each game",
+      "descricao": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/50857690/fantasy-playbook-projections-lineup-locks-week-16-shadow",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T15:56Z",
+      "autor": "Mike Clay",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b2b6fd5079a2",
+      "titulo": "PFT's Christmas Day and Week 16 2026 NFL picks",
+      "descricao": "All games picked for five straight days of football.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-christmas-day-and-week-16-2026-nfl-picks",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T15:55Z",
+      "autor": "Mike Florio",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "802fdb947b69",
+      "titulo": "Why Peter Schrager expects Bears to 'throttle' the Packers",
+      "descricao": "Why Peter Schrager expects Bears to 'throttle' the Packers",
+      "link": "https://www.espn.com/video/clip/_/id/50873742/why-peter-schrager-expects-bears-throttle-packers",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T15:50Z",
+      "autor": "",
+      "times": [
+        "GB",
+        "CHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c6ae3cecc08f",
+      "titulo": "Bucky Irving deletes retirement post, says things are improving",
+      "descricao": "Buccaneers running back Bucky Irving may be moving toward a return to the team.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucky-irving-deletes-retirement-post-says-things-are-improving",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T15:47Z",
+      "autor": "Mike Florio",
+      "times": [
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "4596448",
+          "nome": "Bucky Irving",
+          "abrev": "TB",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e5131d23b5b8",
+      "titulo": "The rewritten Quarterback of the Future is fully posted, and free",
+      "descricao": "Quarterback of the Future is officially in the past.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-rewritten-quarterback-of-the-future-is-fully-posted-and-free",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T15:43Z",
+      "autor": "Mike Florio",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "5e43c7bf7039",
+      "titulo": "Patrick Mahomes: You can't use injuries as an excuse at this time of year",
+      "descricao": "Chiefs quarterback Patrick Mahomes was a full participant in Wednesday's practice, but his continued presence on the team's injury report was a topic of conversation during his weekly press conference.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patrick-mahomes-you-cant-use-injuries-as-an-excuse-at-this-time-of-year",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T15:36Z",
+      "autor": "Josh Alper",
+      "times": [
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "419f77e5f913",
+      "titulo": "Patrick Mahomes vs. Brock Purdy: 10 storylines to watch as Chiefs host 49ers in battle of stars",
+      "descricao": "The Chiefs are looking to bounce back from Monday's upset, and the 49ers can make another statement in this Super Bowl rematch",
+      "link": "https://www.cbssports.com/nfl/news/chiefs-49ers-10-storylines-to-watch-patrick-mahomes-brock-purdy/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-24T15:26Z",
+      "autor": "Douglas Clawson",
+      "times": [
+        "KC",
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        },
+        {
+          "id": "4361741",
+          "nome": "Brock Purdy",
+          "abrev": "SF",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1bd20df901b2",
+      "titulo": "'Mr. Irrelevant': John Tuggle's story delivers as a Giants tear-jerker",
+      "descricao": "Onetime New York Giants fullback and special-teamer John Tuggle is the subject of a new movie being released in theaters nationwide on Christmas Day.",
+      "link": "https://www.espn.com/nfl/story/_/id/50869839/mr-irrelevant-new-york-giants-movie",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T15:06Z",
+      "autor": "Jordan Raanan",
+      "times": [
+        "NYG"
+      ],
+      "atletas": [],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "22776fd0cdbe",
+      "titulo": "Why Louis Riddick expects Bills to represent AFC in the Super Bowl",
+      "descricao": "Why Louis Riddick expects Bills to represent AFC in the Super Bowl",
+      "link": "https://www.espn.com/video/clip/_/id/50872839/why-louis-riddick-expects-bills-represent-afc-super-bowl",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T15:05Z",
+      "autor": "",
+      "times": [
+        "BUF",
+        "PIT",
+        "DAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2ccb32ac82aa",
+      "titulo": "NFL Saturday games once again beat CFP in viewership",
+      "descricao": "For the third straight year, the first Saturday of College Football Playoff games overlapped with a pair of NFL games.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-saturday-games-once-again-beat-cfp-in-viewership",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T15:04Z",
+      "autor": "Mike Florio",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0d4c6de407db",
+      "titulo": "Tim Hightower final inductee of the Fantasy Football Hall of Fame class of 2026",
+      "descricao": "Tim Hightower went three years between NFL games but made up for lost time with a historic stretch for the fantasy football playoffs in 2015.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/50868827/fantasy-football-hall-fame-tim-hightower",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T15:03Z",
+      "autor": "ESPN",
+      "times": [
+        "NO"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a0da34e92f5d",
+      "titulo": "Giants face uncertainty in their secondary ahead of Lions matchup",
+      "descricao": "Jordan Raanan details the multitude of injuries the Giants face in their secondary as they get set to take on the Lions.",
+      "link": "https://www.espn.com/video/clip/_/id/50873121/giants-face-uncertainty-their-secondary-ahead-lions-matchup",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T14:48Z",
+      "autor": "",
+      "times": [
+        "NYG",
+        "DET"
+      ],
+      "atletas": [],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "93582ba70a5a",
+      "titulo": "The Rams and Commanders face elimination this weekend",
+      "descricao": "The Dream Team could soon achieve nightmare status.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-rams-and-commanders-fact-elimination-this-weekend",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T14:37Z",
+      "autor": "Mike Florio",
+      "times": [
+        "LAR",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "dceb0c4c0bea",
+      "titulo": "How Shedeur Sanders can secure Browns' QB job moving forward",
+      "descricao": "How Shedeur Sanders can secure Browns' QB job moving forward",
+      "link": "https://www.espn.com/video/clip/_/id/50872930/how-shedeur-sanders-secure-browns-qb-job-moving-forward",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T14:30Z",
+      "autor": "",
+      "times": [
+        "CLE"
+      ],
+      "atletas": [
+        {
+          "id": "4432762",
+          "nome": "Shedeur Sanders",
+          "abrev": "CLE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "59e1ee605b50",
+      "titulo": "NFL expert picks for 49ers-Chiefs, loaded Week 16; Christmas wish lists for NBA, MLB teams",
+      "descricao": "Plus, Tom Fornelli knows who's been naughty or nice in the sports world",
+      "link": "https://www.cbssports.com/nfl/news/nfl-expert-picks-for-49ers-chiefs-loaded-week-16-christmas-wish-lists-for-nba-mlb-teams/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-24T14:13Z",
+      "autor": "Austin Nivison",
+      "times": [
+        "KC",
+        "SF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "257bc378d2c1",
+      "titulo": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
+      "descricao": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
+      "link": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T14:05Z",
+      "autor": "Jeff Legwold",
+      "times": [
+        "DEN",
+        "BUF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "aee8ab009dc3",
+      "titulo": "Malik Willis: Focused on what I can control, not on what happens in draft",
+      "descricao": "The Dolphins are in position to have the first pick in the 2027 NFL Draft and speculation about taking a quarterback will amp up considerably if that remains the case when the season comes to an end.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-willis-focused-on-what-i-can-control-not-on-what-happens-in-draft",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T13:43Z",
+      "autor": "Josh Alper",
+      "times": [
+        "MIA"
+      ],
+      "atletas": [
+        {
+          "id": "4242512",
+          "nome": "Malik Willis",
+          "abrev": "MIA",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "53318efb8bac",
       "titulo": "Shedeur Sanders: I know how to put bad days behind me and move on",
       "descricao": "Browns quarterback Shedeur Sanders generated a lot of positive buzz for his first two starts in the wake of Deshaun Watson's season-ending knee injury, but his third outing was not as successful.",
@@ -50,6 +403,23 @@
         }
       ],
       "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "48c672f2c754",
+      "titulo": "How the Commanders are preparing for the Vikings' defense",
+      "descricao": "John Keim explains how the Commanders offense is preparing to take on the Vikings defense on Saturday.",
+      "link": "https://www.espn.com/video/clip/_/id/50869660/how-commanders-preparing-vikings-defense",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T13:05Z",
+      "autor": "",
+      "times": [
+        "WSH",
+        "MIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
       "sinal_status": "REPORTADO",
       "idioma": "en"
     },
