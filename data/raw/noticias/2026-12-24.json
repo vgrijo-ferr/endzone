@@ -2,6 +2,448 @@
   "dia": "2026-12-24",
   "itens": [
     {
+      "id": "53318efb8bac",
+      "titulo": "Shedeur Sanders: I know how to put bad days behind me and move on",
+      "descricao": "Browns quarterback Shedeur Sanders generated a lot of positive buzz for his first two starts in the wake of Deshaun Watson's season-ending knee injury, but his third outing was not as successful.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/shedeur-sanders-i-know-how-to-put-bad-days-behind-me-and-move-on",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T13:18Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CLE"
+      ],
+      "atletas": [
+        {
+          "id": "4432762",
+          "nome": "Shedeur Sanders",
+          "abrev": "CLE",
+          "posicao": "QB"
+        },
+        {
+          "id": "3122840",
+          "nome": "Deshaun Watson",
+          "abrev": "CLE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "63e9df9ceab8",
+      "titulo": "Agent's Take: The Machiavellian approach Lamar Jackson should take on his contract negotiations",
+      "descricao": "Jackson has almost all of the leverage entering this offseason, and he should use it to his advantage",
+      "link": "https://www.cbssports.com/nfl/news/agents-take-lamar-jackson-baltimore-ravens-contract-negotations-2027/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-24T13:15Z",
+      "autor": "Joel Corry",
+      "times": [
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "3916387",
+          "nome": "Lamar Jackson",
+          "abrev": "BAL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "eff425c7fe26",
+      "titulo": "NFL Week 16 picks: Our experts face off on Texans at Eagles, Packers at Bears, Bills and Broncos and more",
+      "descricao": "CBS Sports writers Jordan Dajani and Jared Dubin predict this weekend's top games",
+      "link": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-expert-picks-packers-bears-bills-broncos-more/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-24T12:53Z",
+      "autor": "Jordan Dajani",
+      "times": [
+        "BUF",
+        "CHI",
+        "DEN",
+        "GB",
+        "HOU",
+        "PHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7b6ad0b6856f",
+      "titulo": "In NFL Week 16, it wouldn't shock me if ... Patriots move up in AFC playoff standings, Carson Beck stands tall",
+      "descricao": "From a potential shakeup in the AFC playoff race to breakout performances from unexpected stars, Week 16 could deliver plenty of surprises",
+      "link": "https://www.cbssports.com/nfl/news/nfl-week-16-wouldnt-shock-me-if-patriots-move-up-carson-beck-stands-tall/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-24T12:40Z",
+      "autor": "Tyler Sullivan",
+      "times": [
+        "NE",
+        "ARI"
+      ],
+      "atletas": [
+        {
+          "id": "4430841",
+          "nome": "Carson Beck",
+          "abrev": "ARI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "31cbe56f40b1",
+      "titulo": "Fantasy football flex and superflex rankings for Week 16",
+      "descricao": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/50850544/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T12:37Z",
+      "autor": "Eric Karabell",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "df7764db97e0",
+      "titulo": "Fantasy football rankings Week 16: PPR and superflex",
+      "descricao": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T12:35Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "17abbb9b5032",
+      "titulo": "Fantasy football rankings for Week 16: Running back",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850321/nfl-fantasy-football-rankings-2026-rb-running-back",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T12:34Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "09e163c083c1",
+      "titulo": "Fantasy football rankings for Week 16: Wide receiver",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850471/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T12:34Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f835ae9f6b01",
+      "titulo": "Fantasy football rankings for Week 16: D/ST",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855167/nfl-fantasy-football-rankings-2026-dst-defense",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T12:33Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cdeefd8d7341",
+      "titulo": "Fantasy football rankings for Week 16: Quarterback",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850131/nfl-fantasy-football-rankings-2026-qb-quarterback",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T12:33Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "79323c372263",
+      "titulo": "Fantasy football rankings for Week 16: Kicker",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855070/nfl-fantasy-football-rankings-2026-k-kicker",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T12:32Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6fea195e28f4",
+      "titulo": "Fantasy football rankings for Week 16: Tight end",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50854954/nfl-fantasy-football-rankings-2026-te-tight-end",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T12:32Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "09a1f45806dc",
+      "titulo": "Fantasy football rankings for Week 16: IDP",
+      "descricao": "Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855235/nfl-fantasy-football-rankings-2026-idp",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T12:31Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2f05632e3ab0",
+      "titulo": "Antonio Brown, putting troubles behind him, tries stand-up comedy",
+      "descricao": "Weekend debut at Harvard Square club draws raucous crowd and call-in from Bill Belichick",
+      "link": "https://www.espn.com/nfl/story/_/id/50868984/antonio-brown-felony-bankrupt-stand-comedy-belichick",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T12:02Z",
+      "autor": "Anthony Olivieri",
+      "times": [
+        "NE",
+        "TB",
+        "CIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c48e96415e70",
+      "titulo": "Don't be afraid to play these four players (and sit another four) in the fantasy playoffs",
+      "descricao": "There is no loyalty in fantasy football. It's about giving yourself the best chance to win this week.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/50868562/fantasy-football-playoffs-semifinal-start-sit-nfl-week-16",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T11:37Z",
+      "autor": "Matt Bowen",
+      "times": [
+        "NO",
+        "LAC",
+        "TEN",
+        "DEN",
+        "CAR",
+        "NYJ",
+        "WSH",
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4038941",
+          "nome": "Justin Herbert",
+          "abrev": "LAC",
+          "posicao": "QB"
+        },
+        {
+          "id": "4883647",
+          "nome": "Elic Ayomanor",
+          "abrev": "TEN",
+          "posicao": "WR"
+        },
+        {
+          "id": "4568490",
+          "nome": "RJ Harvey",
+          "abrev": "DEN",
+          "posicao": "RB"
+        },
+        {
+          "id": "4685720",
+          "nome": "Bryce Young",
+          "abrev": "CAR",
+          "posicao": "QB"
+        },
+        {
+          "id": "4427366",
+          "nome": "Breece Hall",
+          "abrev": "NYJ",
+          "posicao": "RB"
+        },
+        {
+          "id": "4426348",
+          "nome": "Jayden Daniels",
+          "abrev": "WSH",
+          "posicao": "QB"
+        },
+        {
+          "id": "4047650",
+          "nome": "DK Metcalf",
+          "abrev": "PIT",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a1e31c4b4e8f",
+      "titulo": "What's happened to the Bears' running game?",
+      "descricao": "What was once the NFL's top rushing attack, led by D'Andre Swift and Kyle Monangai, has fallen into mediocrity.",
+      "link": "https://www.espn.com/nfl/story/_/id/50869438/bears-dandre-swift-kyle-monangai",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T11:13Z",
+      "autor": "Courtney Cronin",
+      "times": [
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4608686",
+          "nome": "Kyle Monangai",
+          "abrev": "CHI",
+          "posicao": "RB"
+        },
+        {
+          "id": "4259545",
+          "nome": "D'Andre Swift",
+          "abrev": "CHI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "4bb59a5bec32",
+      "titulo": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
+      "descricao": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
+      "link": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T11:10Z",
+      "autor": "",
+      "times": [
+        "BUF",
+        "CAR",
+        "CHI",
+        "CIN",
+        "CLE",
+        "DEN",
+        "DET",
+        "GB",
+        "JAX",
+        "KC",
+        "LAR",
+        "MIN",
+        "NE",
+        "NYG",
+        "PIT",
+        "SF",
+        "SEA",
+        "WSH",
+        "MIA",
+        "LAC",
+        "TEN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c5deab7cabd1",
+      "titulo": "What awaits Nick Sirianni after most tumultuous season under his watch?",
+      "descricao": "The coach's fate hangs in the balance as the Eagles sit at 4-10 ahead of Thursday's game against the Texans.",
+      "link": "https://www.espn.com/nfl/story/_/id/50857703/eagles-coach-nick-sirianni-most-tumultuous-season-2026",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T11:00Z",
+      "autor": "Tim McManus",
+      "times": [
+        "PHI",
+        "HOU"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "13ccc69dbbf6",
+      "titulo": "Losses continue to pile up for Texans' inexplicable season",
+      "descricao": "Houston has been eliminated from the playoffs and will have its first losing season under coach DeMeco Ryans.",
+      "link": "https://www.espn.com/nfl/story/_/id/50851069/texans-losing-season-demeco-ryans-cj-stroud",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T11:00Z",
+      "autor": "DJ Bien-Aime",
+      "times": [
+        "HOU"
+      ],
+      "atletas": [
+        {
+          "id": "4602699",
+          "nome": "Kamari Lassiter",
+          "abrev": "HOU",
+          "posicao": "CB"
+        },
+        {
+          "id": "4431517",
+          "nome": "Calen Bullock",
+          "abrev": "HOU",
+          "posicao": "S"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "554070011b4f",
+      "titulo": "Dan Campbell: Cam Skattebo has a style of running that you don't see anymore",
+      "descricao": "\"He'll run over you, run through you, step on top of you,\" the Lions' head coach said of the Giants' running back.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-campbell-cam-skattebo-has-a-style-of-running-that-you-dont-see-anymore",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T10:21Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "DET",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4696981",
+          "nome": "Cam Skattebo",
+          "abrev": "NYG",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "329846185762",
       "titulo": "Josh Allen closing in on 6,000 career rushing yards",
       "descricao": "If Allen runs for 13 yards on Christmas in Denver, he'll have 6,000 yards in his career, counting both the regular season and the playoffs.",
