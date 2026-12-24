@@ -2,6 +2,311 @@
   "dia": "2026-12-24",
   "itens": [
     {
+      "id": "ae2e8cefedac",
+      "titulo": "Colston Loveland has no injury designation, set to play for Bears on Friday",
+      "descricao": "Loveland has missed the last three games with a knee injury.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colston-loveland-has-no-injury-designation-set-to-play-for-bears-on-friday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T19:08Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4723086",
+          "nome": "Colston Loveland",
+          "abrev": "CHI",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0b606255df4d",
+      "titulo": "Bijan Robinson remains out of practice Thursday",
+      "descricao": "Falcons head coach Kevin Stefanski said earlier this week that running back Bijan Robinson avoided a serious injury to his knee in last Sunday's win over the Commanders, but he has yet to get on the practice field this week.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bijan-robinson-remains-out-of-practice-thursday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T18:33Z",
+      "autor": "Josh Alper",
+      "times": [
+        "ATL",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "4430807",
+          "nome": "Bijan Robinson",
+          "abrev": "ATL",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "63e10d5a74e7",
+      "titulo": "Who will find the end zone? Top predicted TD scorers for Week 16",
+      "descricao": "Mike Clay reveals his top predicted Week 16 TD scorers, including Derrick Henry, Kenneth Walker III and more.",
+      "link": "https://www.espn.com/espn/betting/story/_/id/50874239/nfl-week-16-touchdown-betting-odds-scoring-predictions",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T18:31Z",
+      "autor": "Mike Clay",
+      "times": [
+        "DET",
+        "TB",
+        "JAX",
+        "CAR",
+        "KC",
+        "DAL",
+        "TEN",
+        "CHI",
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        },
+        {
+          "id": "4430871",
+          "nome": "Sean Tucker",
+          "abrev": "TB",
+          "posicao": "RB"
+        },
+        {
+          "id": "4882093",
+          "nome": "Bhayshul Tuten",
+          "abrev": "JAX",
+          "posicao": "RB"
+        },
+        {
+          "id": "4241416",
+          "nome": "Chuba Hubbard",
+          "abrev": "CAR",
+          "posicao": "RB"
+        },
+        {
+          "id": "4567048",
+          "nome": "Kenneth Walker III",
+          "abrev": "KC",
+          "posicao": "RB"
+        },
+        {
+          "id": "4361579",
+          "nome": "Javonte Williams",
+          "abrev": "DAL",
+          "posicao": "RB"
+        },
+        {
+          "id": "3916148",
+          "nome": "Tony Pollard",
+          "abrev": "TEN",
+          "posicao": "RB"
+        },
+        {
+          "id": "4259545",
+          "nome": "D'Andre Swift",
+          "abrev": "CHI",
+          "posicao": "RB"
+        },
+        {
+          "id": "3043078",
+          "nome": "Derrick Henry",
+          "abrev": "BAL",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "5a53f2d23d3e",
+      "titulo": "Cowboys' CeeDee Lamb upset he has been fined 'well over' $200K",
+      "descricao": "Cowboys wide receiver CeeDee Lamb voiced his frustration about continually being fined by the NFL this season, saying, \"If you don't want me here just say dat.\"",
+      "link": "https://www.espn.com/nfl/story/_/id/50873723/cowboys-ceedee-lamb-upset-fined-well-200k",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T18:26Z",
+      "autor": "",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "4241389",
+          "nome": "CeeDee Lamb",
+          "abrev": "DAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "687e0a5d3607",
+      "titulo": "Cousins and the Vikings have a turnover problem that will be tested by the ball-hawking Commanders",
+      "descricao": "— The 15th-year veteran version of Kirk Cousins the Minnesota Vikings welcomed back in an emergency midseason trade has revived their foundational downfield passing attack with more outward...",
+      "link": "http://www.espn.com/nfl/preview?gameId=401873147",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T18:22Z",
+      "autor": "",
+      "times": [
+        "MIN",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "14880",
+          "nome": "Kirk Cousins",
+          "abrev": "MIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0029902a568e",
+      "titulo": "Report: Alex Singleton likely out until playoffs after ankle surgery",
+      "descricao": "Broncos linebacker Alex Singleton is likely to miss the rest of the regular season.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-alex-singleton-likely-out-until-playoffs-after-ankle-surgery",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T17:50Z",
+      "autor": "Josh Alper",
+      "times": [
+        "DEN"
+      ],
+      "atletas": [
+        {
+          "id": "2612151",
+          "nome": "Alex Singleton",
+          "abrev": "DEN",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8f72112ab2d3",
+      "titulo": "Treylon Burks among Commanders ruled out for Saturday",
+      "descricao": "The Commanders will be missing wide receiver Treylon Burks for Saturday's game against the Vikings.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/treylon-burks-among-commanders-ruled-out-for-saturday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T17:42Z",
+      "autor": "Josh Alper",
+      "times": [
+        "MIN",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "4567156",
+          "nome": "Treylon Burks",
+          "abrev": "WSH",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f83dbc3243da",
+      "titulo": "Bucky Irving update: Bucs RB hints at possible return on Instagram after deleting several posts",
+      "descricao": "The Bucs have been more optimistic this week about a possible return as the team works to support his mental health",
+      "link": "https://www.cbssports.com/nfl/news/bucky-irving-update-retirement-instagram-buccaneers-hints-at-possible-return/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-24T17:32Z",
+      "autor": "Jared Dubin",
+      "times": [
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "4596448",
+          "nome": "Bucky Irving",
+          "abrev": "TB",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "8ead73bd19f1",
+      "titulo": "NFLPA names Quinshon Judkins their Community MVP for Week 16",
+      "descricao": "The NFL Players Association announced on Thursday that Browns running back Quinshon Judkins has been named their Community MVP for Week 16.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nflpa-names-quinshon-judkins-their-community-mvp-for-week-16",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T16:23Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CLE"
+      ],
+      "atletas": [
+        {
+          "id": "4685702",
+          "nome": "Quinshon Judkins",
+          "abrev": "CLE",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "16cb55aa6987",
+      "titulo": "Cooper DeJean's 'I scored a touchdown' story: Super Bowl LIX",
+      "descricao": "Cooper DeJean's 'I scored a touchdown' story: Super Bowl LIX",
+      "link": "https://www.espn.com/video/clip/_/id/50871491/super-bowl-lix",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T16:18Z",
+      "autor": "",
+      "times": [
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "4682618",
+          "nome": "Cooper DeJean",
+          "abrev": "PHI",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8530feab1709",
+      "titulo": "Are the Packers developing a run game at the perfect time?",
+      "descricao": "Rob Demovsky details the Packers improved run game and whether it can continue.",
+      "link": "https://www.espn.com/video/clip/_/id/50873893/are-packers-developing-run-game-perfect",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T16:11Z",
+      "autor": "",
+      "times": [
+        "GB"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
       "id": "07f2b9994b1e",
       "titulo": "Jerome Barkum, whose TD ended Jets' playoff drought in 1981, dies at 76",
       "descricao": "Jerome Barkum, who played his entire 12-year career with the Jets and scored one of the most memorable TDs in franchise history, has died at the age of 76.",
