@@ -36,16 +36,6 @@
         "idade": 22,
         "universidade": "Georgia Southern",
         "experiencia": 0,
-        "lesao": null
-      },
-      {
-        "id": "4242355",
-        "nome": "Jake Ferguson",
-        "camisa": "87",
-        "posicao": "TE",
-        "idade": 27,
-        "universidade": "Wisconsin",
-        "experiencia": 5,
         "lesao": "Questionable"
       },
       {
@@ -236,16 +226,6 @@
         "idade": 30,
         "universidade": "TCU",
         "experiencia": 5,
-        "lesao": null
-      },
-      {
-        "id": "3051738",
-        "nome": "Marquez Valdes-Scantling",
-        "camisa": "85",
-        "posicao": "WR",
-        "idade": 32,
-        "universidade": "South Florida",
-        "experiencia": 9,
         "lesao": null
       },
       {
@@ -448,7 +428,7 @@
         "idade": 26,
         "universidade": "UCLA",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4362088",
@@ -463,11 +443,11 @@
       {
         "id": "4426332",
         "nome": "Zacch Pickens",
-        "camisa": null,
+        "camisa": "98",
         "posicao": "DT",
         "idade": 26,
         "universidade": "South Carolina",
-        "experiencia": 4,
+        "experiencia": 3,
         "lesao": null
       },
       {
@@ -602,6 +582,16 @@
         "idade": 27,
         "universidade": "Tennessee",
         "experiencia": 2,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4242355",
+        "nome": "Jake Ferguson",
+        "camisa": "87",
+        "posicao": "TE",
+        "idade": 27,
+        "universidade": "Wisconsin",
+        "experiencia": 5,
         "lesao": "Injured Reserve"
       },
       {

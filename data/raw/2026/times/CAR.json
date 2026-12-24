@@ -136,7 +136,7 @@
         "idade": 29,
         "universidade": "LSU",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4685472",
@@ -599,7 +599,7 @@
         "nome": "Feleipe Franks",
         "camisa": "81",
         "posicao": "TE",
-        "idade": 28,
+        "idade": 29,
         "universidade": "Arkansas",
         "experiencia": 4,
         "lesao": "Injured Reserve"

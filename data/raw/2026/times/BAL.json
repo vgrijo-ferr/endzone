@@ -56,7 +56,7 @@
         "idade": 24,
         "universidade": "Alabama",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4039050",
@@ -318,7 +318,7 @@
         "idade": 23,
         "universidade": "Texas",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "11284",
@@ -328,7 +328,7 @@
         "idade": 40,
         "universidade": "Miami",
         "experiencia": 19,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4683188",
@@ -338,7 +338,7 @@
         "idade": 23,
         "universidade": "Marshall",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4575517",
@@ -348,7 +348,7 @@
         "idade": 25,
         "universidade": "Notre Dame",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3858276",
@@ -378,7 +378,7 @@
         "idade": 30,
         "universidade": "Alabama",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4426372",
@@ -398,7 +398,7 @@
         "idade": 23,
         "universidade": "Illinois State",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "15846",
@@ -478,6 +478,16 @@
         "idade": 23,
         "universidade": "Duke",
         "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "4433904",
+        "nome": "Kaimon Rucker",
+        "camisa": "56",
+        "posicao": "LB",
+        "idade": 24,
+        "universidade": "North Carolina",
+        "experiencia": 1,
         "lesao": null
       },
       {

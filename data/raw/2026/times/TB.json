@@ -116,17 +116,7 @@
         "idade": 24,
         "universidade": "Oregon",
         "experiencia": 3,
-        "lesao": "Questionable"
-      },
-      {
-        "id": "5097554",
-        "nome": "Kameron Johnson",
-        "camisa": "19",
-        "posicao": "WR",
-        "idade": 24,
-        "universidade": "Barton",
-        "experiencia": 3,
-        "lesao": "Out"
+        "lesao": "Doubtful"
       },
       {
         "id": "4608810",
@@ -136,6 +126,16 @@
         "idade": 24,
         "universidade": "Oregon",
         "experiencia": 2,
+        "lesao": null
+      },
+      {
+        "id": "4427140",
+        "nome": "Trevor Keegan",
+        "camisa": "64",
+        "posicao": "G",
+        "idade": 26,
+        "universidade": "Michigan",
+        "experiencia": 3,
         "lesao": null
       },
       {
@@ -186,6 +186,16 @@
         "idade": 27,
         "universidade": "Washington",
         "experiencia": 5,
+        "lesao": null
+      },
+      {
+        "id": "4421446",
+        "nome": "Craig Reynolds",
+        "camisa": "30",
+        "posicao": "RB",
+        "idade": 30,
+        "universidade": "Kutztown",
+        "experiencia": 7,
         "lesao": null
       },
       {
@@ -247,16 +257,6 @@
         "universidade": "LSU",
         "experiencia": 2,
         "lesao": null
-      },
-      {
-        "id": "4240589",
-        "nome": "Tristan Wirfs",
-        "camisa": "78",
-        "posicao": "OT",
-        "idade": 27,
-        "universidade": "Iowa",
-        "experiencia": 7,
-        "lesao": "Questionable"
       }
     ],
     "defesa": [
@@ -413,7 +413,7 @@
       {
         "id": "4837252",
         "nome": "Jack Pyburn",
-        "camisa": null,
+        "camisa": "58",
         "posicao": "LB",
         "idade": 23,
         "universidade": "LSU",
@@ -501,16 +501,6 @@
         "lesao": null
       },
       {
-        "id": "3134362",
-        "nome": "Vita Vea",
-        "camisa": "50",
-        "posicao": "DT",
-        "idade": 31,
-        "universidade": "Washington",
-        "experiencia": 9,
-        "lesao": null
-      },
-      {
         "id": "5085355",
         "nome": "David Walker",
         "camisa": "51",
@@ -575,6 +565,16 @@
         "lesao": "Injured Reserve"
       },
       {
+        "id": "5097554",
+        "nome": "Kameron Johnson",
+        "camisa": "19",
+        "posicao": "WR",
+        "idade": 24,
+        "universidade": "Barton",
+        "experiencia": 3,
+        "lesao": "Injured Reserve"
+      },
+      {
         "id": "4816107",
         "nome": "Benjamin Morrison",
         "camisa": "21",
@@ -582,6 +582,26 @@
         "idade": 22,
         "universidade": "Notre Dame",
         "experiencia": 2,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "3134362",
+        "nome": "Vita Vea",
+        "camisa": "50",
+        "posicao": "DT",
+        "idade": 31,
+        "universidade": "Washington",
+        "experiencia": 9,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4240589",
+        "nome": "Tristan Wirfs",
+        "camisa": "78",
+        "posicao": "OT",
+        "idade": 27,
+        "universidade": "Iowa",
+        "experiencia": 7,
         "lesao": "Injured Reserve"
       }
     ]

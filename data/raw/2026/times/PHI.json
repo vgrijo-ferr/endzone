@@ -9,16 +9,6 @@
   "elenco": {
     "ataque": [
       {
-        "id": "3929630",
-        "nome": "Saquon Barkley",
-        "camisa": "26",
-        "posicao": "RB",
-        "idade": 29,
-        "universidade": "Penn State",
-        "experiencia": 9,
-        "lesao": "Questionable"
-      },
-      {
         "id": "5219831",
         "nome": "Markel Bell",
         "camisa": "72",
@@ -56,7 +46,7 @@
         "idade": 25,
         "universidade": "Tarleton State",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4696203",
@@ -86,7 +76,7 @@
         "idade": 28,
         "universidade": "Alabama",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4239934",
@@ -126,7 +116,7 @@
         "idade": 25,
         "universidade": "Boston College",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4582836",
@@ -167,16 +157,6 @@
         "universidade": "Stanford",
         "experiencia": 4,
         "lesao": null
-      },
-      {
-        "id": "4360698",
-        "nome": "Joe Milton III",
-        "camisa": "14",
-        "posicao": "QB",
-        "idade": 26,
-        "universidade": "Tennessee",
-        "experiencia": 3,
-        "lesao": "Doubtful"
       },
       {
         "id": "4372414",
@@ -236,7 +216,7 @@
         "idade": 24,
         "universidade": "Clemson",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4241478",
@@ -266,7 +246,7 @@
         "idade": 23,
         "universidade": "Vanderbilt",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       }
     ],
     "defesa": [
@@ -288,7 +268,7 @@
         "idade": 22,
         "universidade": "Alabama",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4685759",
@@ -358,6 +338,16 @@
         "idade": 25,
         "universidade": "Baylor",
         "experiencia": 1,
+        "lesao": null
+      },
+      {
+        "id": "5165139",
+        "nome": "Keyshawn James-Newby",
+        "camisa": "50",
+        "posicao": "LB",
+        "idade": 24,
+        "universidade": "New Mexico",
+        "experiencia": 0,
         "lesao": null
       },
       {
@@ -468,7 +458,7 @@
         "idade": 25,
         "universidade": "Georgia",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4432777",
@@ -478,6 +468,16 @@
         "idade": 23,
         "universidade": "Clemson",
         "experiencia": 3,
+        "lesao": null
+      },
+      {
+        "id": "4872850",
+        "nome": "Zion Wilson",
+        "camisa": "79",
+        "posicao": "DT",
+        "idade": 23,
+        "universidade": "East Carolina",
+        "experiencia": 0,
         "lesao": null
       },
       {
@@ -498,17 +498,7 @@
         "idade": 27,
         "universidade": "UTSA",
         "experiencia": 5,
-        "lesao": "Questionable"
-      },
-      {
-        "id": "4567123",
-        "nome": "Byron Young",
-        "camisa": "94",
-        "posicao": "DT",
-        "idade": 26,
-        "universidade": "Alabama",
-        "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       }
     ],
     "especiais": [
@@ -544,6 +534,16 @@
       }
     ],
     "lesionados": [
+      {
+        "id": "3929630",
+        "nome": "Saquon Barkley",
+        "camisa": "26",
+        "posicao": "RB",
+        "idade": 29,
+        "universidade": "Penn State",
+        "experiencia": 9,
+        "lesao": "Injured Reserve"
+      },
       {
         "id": "3917657",
         "nome": "Zack Baun",
@@ -595,6 +595,16 @@
         "lesao": "Out"
       },
       {
+        "id": "4360698",
+        "nome": "Joe Milton III",
+        "camisa": "14",
+        "posicao": "QB",
+        "idade": 26,
+        "universidade": "Tennessee",
+        "experiencia": 3,
+        "lesao": "Injured Reserve"
+      },
+      {
         "id": "4250510",
         "nome": "Andre' Sam",
         "camisa": "32",
@@ -622,6 +632,16 @@
         "idade": 25,
         "universidade": "Florida State",
         "experiencia": 3,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4567123",
+        "nome": "Byron Young",
+        "camisa": "94",
+        "posicao": "DT",
+        "idade": 26,
+        "universidade": "Alabama",
+        "experiencia": 4,
         "lesao": "Injured Reserve"
       }
     ]

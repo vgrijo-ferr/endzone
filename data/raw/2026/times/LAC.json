@@ -216,7 +216,7 @@
         "idade": 30,
         "universidade": "Miami",
         "experiencia": 12,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4411189",
@@ -286,7 +286,7 @@
         "idade": 25,
         "universidade": "Troy",
         "experiencia": 3,
-        "lesao": "Doubtful"
+        "lesao": "Questionable"
       }
     ],
     "defesa": [
@@ -398,7 +398,7 @@
         "idade": 31,
         "universidade": "LSU",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3691739",

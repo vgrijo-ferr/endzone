@@ -206,7 +206,7 @@
         "idade": 26,
         "universidade": "Ohio State",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "5083315",
@@ -298,7 +298,7 @@
         "idade": 23,
         "universidade": "Texas Tech",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4426686",
@@ -458,7 +458,7 @@
         "idade": 30,
         "universidade": "Stanford",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "5118340",
@@ -629,7 +629,7 @@
         "nome": "Caullin Lacy",
         "camisa": "35",
         "posicao": "WR",
-        "idade": 24,
+        "idade": 25,
         "universidade": "Louisville",
         "experiencia": 0,
         "lesao": "Questionable"

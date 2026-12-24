@@ -59,6 +59,16 @@
         "lesao": null
       },
       {
+        "id": "4567410",
+        "nome": "Kingsley Eguakun",
+        "camisa": "64",
+        "posicao": "C",
+        "idade": 25,
+        "universidade": "Florida",
+        "experiencia": 2,
+        "lesao": null
+      },
+      {
         "id": "4360739",
         "nome": "Simi Fehoko",
         "camisa": "80",
@@ -77,16 +87,6 @@
         "universidade": "Cincinnati",
         "experiencia": 5,
         "lesao": null
-      },
-      {
-        "id": "3886633",
-        "nome": "Hjalte Froholdt",
-        "camisa": "72",
-        "posicao": "C",
-        "idade": 30,
-        "universidade": "Arkansas",
-        "experiencia": 8,
-        "lesao": "Out"
       },
       {
         "id": "4429782",
@@ -169,6 +169,16 @@
         "lesao": null
       },
       {
+        "id": "4566198",
+        "nome": "Lake McRee",
+        "camisa": "45",
+        "posicao": "TE",
+        "idade": 24,
+        "universidade": "USC",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
         "id": "2978247",
         "nome": "Isaac Seumalo",
         "camisa": "73",
@@ -219,16 +229,6 @@
         "lesao": null
       },
       {
-        "id": "4709718",
-        "nome": "Jayden Williams",
-        "camisa": "66",
-        "posicao": "OT",
-        "idade": 23,
-        "universidade": "Ole Miss",
-        "experiencia": 0,
-        "lesao": "Out"
-      },
-      {
         "id": "4570738",
         "nome": "Ke'Shawn Williams",
         "camisa": "81",
@@ -236,7 +236,7 @@
         "idade": 24,
         "universidade": "Indiana",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4241482",
@@ -299,16 +299,6 @@
         "universidade": "Louisville",
         "experiencia": 4,
         "lesao": null
-      },
-      {
-        "id": "3116449",
-        "nome": "L.J. Collier",
-        "camisa": "91",
-        "posicao": "DE",
-        "idade": 31,
-        "universidade": "TCU",
-        "experiencia": 8,
-        "lesao": "Out"
       },
       {
         "id": "4244606",
@@ -428,7 +418,7 @@
         "idade": 24,
         "universidade": "Ohio State",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4362225",
@@ -605,6 +595,16 @@
         "lesao": "Injured Reserve"
       },
       {
+        "id": "3116449",
+        "nome": "L.J. Collier",
+        "camisa": "91",
+        "posicao": "DE",
+        "idade": 31,
+        "universidade": "TCU",
+        "experiencia": 8,
+        "lesao": "Injured Reserve"
+      },
+      {
         "id": "3045147",
         "nome": "James Conner",
         "camisa": "6",
@@ -612,6 +612,16 @@
         "idade": 31,
         "universidade": "Pittsburgh",
         "experiencia": 10,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "3886633",
+        "nome": "Hjalte Froholdt",
+        "camisa": "72",
+        "posicao": "C",
+        "idade": 30,
+        "universidade": "Arkansas",
+        "experiencia": 8,
         "lesao": "Injured Reserve"
       },
       {
@@ -703,6 +713,16 @@
         "universidade": "Colorado",
         "experiencia": 3,
         "lesao": "Questionable"
+      },
+      {
+        "id": "4709718",
+        "nome": "Jayden Williams",
+        "camisa": "66",
+        "posicao": "OT",
+        "idade": 23,
+        "universidade": "Ole Miss",
+        "experiencia": 0,
+        "lesao": "Injured Reserve"
       },
       {
         "id": "4360761",

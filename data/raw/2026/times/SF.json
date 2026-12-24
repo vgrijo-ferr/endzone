@@ -196,7 +196,7 @@
         "idade": 26,
         "universidade": "Kansas",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4361741",
@@ -428,7 +428,7 @@
         "idade": 32,
         "universidade": "Jacksonville State",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4035840",
@@ -478,7 +478,7 @@
         "idade": 24,
         "universidade": "Western Kentucky",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4683155",

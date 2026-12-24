@@ -106,7 +106,7 @@
         "idade": 27,
         "universidade": "Oklahoma",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4832955",
@@ -156,7 +156,7 @@
         "idade": 28,
         "universidade": "Western Michigan",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4367645",
@@ -328,7 +328,7 @@
         "idade": 24,
         "universidade": "Tennessee",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4035433",
@@ -431,16 +431,6 @@
         "lesao": null
       },
       {
-        "id": "4880312",
-        "nome": "D'Arco Perkins-McAllister",
-        "camisa": "19",
-        "posicao": "CB",
-        "idade": 24,
-        "universidade": "UL Monroe",
-        "experiencia": 0,
-        "lesao": null
-      },
-      {
         "id": "4428383",
         "nome": "Chris Roland-Wallace",
         "camisa": "30",
@@ -458,7 +448,7 @@
         "idade": 29,
         "universidade": "Louisiana Tech",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "5081927",

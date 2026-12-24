@@ -96,7 +96,7 @@
         "idade": 28,
         "universidade": "Penn State",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "5081508",
@@ -271,16 +271,6 @@
     ],
     "defesa": [
       {
-        "id": "4426694",
-        "nome": "Keeanu Benton",
-        "camisa": "95",
-        "posicao": "DT",
-        "idade": 25,
-        "universidade": "Wisconsin",
-        "experiencia": 4,
-        "lesao": "Questionable"
-      },
-      {
         "id": "4430947",
         "nome": "Yahya Black",
         "camisa": "94",
@@ -358,7 +348,7 @@
         "idade": 25,
         "universidade": "Wisconsin",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "13977",
@@ -398,6 +388,16 @@
         "idade": 23,
         "universidade": "Syracuse",
         "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "2974348",
+        "nome": "Dean Lowry",
+        "camisa": "78",
+        "posicao": "DE",
+        "idade": 32,
+        "universidade": "Northwestern",
+        "experiencia": 11,
         "lesao": null
       },
       {
@@ -554,6 +554,16 @@
       }
     ],
     "lesionados": [
+      {
+        "id": "4426694",
+        "nome": "Keeanu Benton",
+        "camisa": "95",
+        "posicao": "DT",
+        "idade": 25,
+        "universidade": "Wisconsin",
+        "experiencia": 4,
+        "lesao": "Injured Reserve"
+      },
       {
         "id": "5192448",
         "nome": "Cole Burgess",

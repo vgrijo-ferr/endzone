@@ -66,7 +66,7 @@
         "idade": 28,
         "universidade": "Illinois",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4361432",
@@ -86,7 +86,7 @@
         "idade": 26,
         "universidade": "Liberty",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4039505",
@@ -96,7 +96,7 @@
         "idade": 29,
         "universidade": "Toledo",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": "Doubtful"
       },
       {
         "id": "3046439",
@@ -176,7 +176,7 @@
         "idade": 35,
         "universidade": "Virginia",
         "experiencia": 13,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3055886",
@@ -226,7 +226,7 @@
         "idade": 28,
         "universidade": "Oklahoma",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4259646",
@@ -236,6 +236,16 @@
         "idade": 27,
         "universidade": "USC",
         "experiencia": 6,
+        "lesao": null
+      },
+      {
+        "id": "4361100",
+        "nome": "Jack Westover",
+        "camisa": "37",
+        "posicao": "TE",
+        "idade": 27,
+        "universidade": "Washington",
+        "experiencia": 2,
         "lesao": null
       },
       {

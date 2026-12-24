@@ -348,7 +348,7 @@
         "idade": 30,
         "universidade": "Lenoir Rhyne",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3917797",
@@ -418,7 +418,7 @@
         "idade": 25,
         "universidade": "Southern Illinois",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4427716",
@@ -468,7 +468,7 @@
         "idade": 28,
         "universidade": "Minnesota",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4428985",

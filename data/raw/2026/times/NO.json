@@ -89,16 +89,6 @@
         "lesao": null
       },
       {
-        "id": "5164879",
-        "nome": "Alan Herron",
-        "camisa": "70",
-        "posicao": "OT",
-        "idade": 23,
-        "universidade": "Maryland",
-        "experiencia": null,
-        "lesao": null
-      },
-      {
         "id": "3929645",
         "nome": "Juwan Johnson",
         "camisa": "83",
@@ -226,7 +216,7 @@
         "idade": 22,
         "universidade": "Arizona State",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4569559",
@@ -378,7 +368,7 @@
         "idade": 29,
         "universidade": "Alabama",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "13971",
@@ -458,7 +448,7 @@
         "idade": 24,
         "universidade": "Virginia",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4076951",

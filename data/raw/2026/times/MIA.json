@@ -109,6 +109,16 @@
         "lesao": null
       },
       {
+        "id": "5164879",
+        "nome": "Alan Herron",
+        "camisa": "70",
+        "posicao": "OT",
+        "idade": 23,
+        "universidade": "Maryland",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
         "id": "4271632",
         "nome": "Austin Jackson",
         "camisa": "73",
@@ -268,7 +278,7 @@
         "idade": 29,
         "universidade": "BYU",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4036660",
@@ -288,7 +298,7 @@
         "idade": 26,
         "universidade": "Kansas State",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4043130",

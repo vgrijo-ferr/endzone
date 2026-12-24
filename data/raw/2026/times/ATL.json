@@ -116,7 +116,7 @@
         "idade": 29,
         "universidade": "Boston College",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4426502",
@@ -176,7 +176,7 @@
         "idade": 26,
         "universidade": "Florida",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4430807",
@@ -256,7 +256,7 @@
         "idade": 29,
         "universidade": "Virginia",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "defesa": [
@@ -288,7 +288,7 @@
         "idade": 23,
         "universidade": "Oklahoma",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4360386",
@@ -308,7 +308,7 @@
         "idade": 24,
         "universidade": "Oklahoma",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4429014",
@@ -318,7 +318,7 @@
         "idade": 26,
         "universidade": "Florida",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4427090",
@@ -378,7 +378,7 @@
         "idade": 26,
         "universidade": "Alabama",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4240596",

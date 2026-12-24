@@ -398,7 +398,7 @@
         "idade": 31,
         "universidade": "Ole Miss",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4037559",
@@ -438,14 +438,14 @@
         "idade": 23,
         "universidade": "Texas A&M",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4039007",
         "nome": "Taylor Rapp",
         "camisa": "30",
         "posicao": "S",
-        "idade": 28,
+        "idade": 29,
         "universidade": "Washington",
         "experiencia": 8,
         "lesao": null
@@ -468,7 +468,7 @@
         "idade": 28,
         "universidade": "Texas",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4692048",
@@ -498,7 +498,7 @@
         "idade": 25,
         "universidade": "Boise State",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3919548",
@@ -548,7 +548,7 @@
         "idade": 28,
         "universidade": "Iowa State",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       }
     ],
     "especiais": [
