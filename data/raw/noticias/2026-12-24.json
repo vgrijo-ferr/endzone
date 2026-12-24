@@ -1,0 +1,105 @@
+{
+  "dia": "2026-12-24",
+  "itens": [
+    {
+      "id": "caea426c33ea",
+      "titulo": "Packers LB Ty'Ron Hopper got his teeth fixed, vows to wear mouthguard",
+      "descricao": "All Packers linebacker Ty'Ron Hopper wanted was his two front teeth.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-lb-tyron-hopper-got-his-teeth-fixed-vows-to-wear-mouthguard",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T04:04Z",
+      "autor": "Charean Williams",
+      "times": [
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4567406",
+          "nome": "Ty'Ron Hopper",
+          "abrev": "GB",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c8123d46e785",
+      "titulo": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
+      "descricao": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
+      "link": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T03:26Z",
+      "autor": "Rob Demovsky",
+      "times": [
+        "GB",
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4361423",
+          "nome": "Micah Parsons",
+          "abrev": "GB",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e47d92fa1617",
+      "titulo": "Seahawks will likely look to Emanuel Wilson vs. the Rams",
+      "descricao": "Brady Henderson explains that with RB Zach Charbonnet unlikely to play, the Seahawks will look to Emanuel Wilson to lead the charge against the Rams on Christmas.",
+      "link": "https://www.espn.com/video/clip/_/id/50870711/seahawks-likely-look-emanuel-wilson-vs-rams",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T03:17Z",
+      "autor": "",
+      "times": [
+        "SEA",
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "4887558",
+          "nome": "Emanuel Wilson",
+          "abrev": "SEA",
+          "posicao": "RB"
+        },
+        {
+          "id": "4426385",
+          "nome": "Zach Charbonnet",
+          "abrev": "SEA",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "67d45239e791",
+      "titulo": "Inside Geno Smith's generous gift to his offensive linemen",
+      "descricao": "Rich Cimini reveals the expensive gift Geno Smith handed out to the offensive linemen on the Jets.",
+      "link": "https://www.espn.com/video/clip/_/id/50870629/inside-geno-smith-generous-gift-offensive-linemen",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T03:02Z",
+      "autor": "",
+      "times": [
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "15864",
+          "nome": "Geno Smith",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    }
+  ]
+}

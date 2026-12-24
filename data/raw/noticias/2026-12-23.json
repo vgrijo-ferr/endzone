@@ -2,6 +2,124 @@
   "dia": "2026-12-23",
   "itens": [
     {
+      "id": "2c412fc4276c",
+      "titulo": "Shane Day says Chargers 'need to fix' turnover issue",
+      "descricao": "Chargers interim offensive coordinator Shane Day issued a straightforward challenge to the offense after several mishaps in their Week 15 loss to the 49ers.",
+      "link": "https://www.espn.com/nfl/story/_/id/50870457/oc-shane-day-says-chargers-need-fix-turnover-issue",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T02:43Z",
+      "autor": "Alanis Thames",
+      "times": [
+        "LAC",
+        "SF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d0789313301f",
+      "titulo": "Kelvin Sheppard: Jack Campbell has his eyes set on a certain goal",
+      "descricao": "Mike Tirico, NBC's play-by-play announcer for Sunday Night Football, updated Jack Campbell's recovery during the Lions-Vikings game.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kelvin-sheppard-jack-campbell-has-his-eyes-set-on-a-certain-goal",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T02:30Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DET",
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "4569465",
+          "nome": "Jack Campbell",
+          "abrev": "DET",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0a18383d66c7",
+      "titulo": "PFT Live takes a break, but multiple episodes of PFTPM are coming",
+      "descricao": "The Christmas holiday has arrived.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pft-live-takes-a-break-but-multiple-episodes-of-pftpm-are-coming",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T02:21Z",
+      "autor": "Mike Florio",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e6ca0b321a85",
+      "titulo": "Carson Beck ready for a second chance to start",
+      "descricao": "Carson Beck was named the Cardinals' starter in Week 10 and was expected to start the team's final eight games.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-ready-for-a-second-chance-to-start",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T02:05Z",
+      "autor": "Charean Williams",
+      "times": [
+        "ARI"
+      ],
+      "atletas": [
+        {
+          "id": "4430841",
+          "nome": "Carson Beck",
+          "abrev": "ARI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "04561ed29a0c",
+      "titulo": "49ers not opening practice window for De'Zhaun Stribling",
+      "descricao": "Nick Wagoner reveals the latest injury setback for WR De'Zhaun Stribling.",
+      "link": "https://www.espn.com/video/clip/_/id/50870405/49ers-not-opening-practice-window-dezhaun-stribling",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T01:59Z",
+      "autor": "",
+      "times": [
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "4710714",
+          "nome": "De'Zhaun Stribling",
+          "abrev": "SF",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "bf600e39c847",
+      "titulo": "Patriots-Chiefs delivers a season-high 23.4 million viewers for Monday Night Football",
+      "descricao": "Monday night's upset of the Chiefs by the Patriots delivered for the umpteen Disney networks that televised the game.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-chiefs-delivers-a-season-high-23-4-million-viewers-for-monday-night-football",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T01:57Z",
+      "autor": "Mike Florio",
+      "times": [
+        "KC",
+        "NE"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "26614235a3a1",
       "titulo": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
       "descricao": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
