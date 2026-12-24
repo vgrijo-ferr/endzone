@@ -2,6 +2,712 @@
   "dia": "2026-12-23",
   "itens": [
     {
+      "id": "26614235a3a1",
+      "titulo": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
+      "descricao": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
+      "link": "https://www.espn.com/nfl/story/_/id/50870060/steelers-qb-howard-eyes-real-run-playoffs",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T01:30Z",
+      "autor": "Brooke Pryor",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4429955",
+          "nome": "Will Howard",
+          "abrev": "PIT",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3f62307d0fe5",
+      "titulo": "Kyle Shanahan doesn't rule out adding a kicker to the practice squad, given Eddy Piñeiro's struggles",
+      "descricao": "The 49ers have fired a shot across the bow at kicker Eddy Piñeiro, working out three kickers (Nick Folk, Dustin Hopkins, Younghoe Koo) but for now signing none of them.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-doesnt-rule-out-adding-a-kicker-to-the-practice-squad-given-eddy-pineiros-struggles",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T01:16Z",
+      "autor": "Mike Florio",
+      "times": [
+        "SF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "442b1fe6b5ba",
+      "titulo": "Lions WR Amon-Ra St. Brown says it's too early to know if he will play Monday",
+      "descricao": "Lions wide receiver Amon-Ra St.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-wr-amon-ra-st-brown-says-its-too-early-to-know-if-he-will-play-monday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T01:11Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4374302",
+          "nome": "Amon-Ra St. Brown",
+          "abrev": "DET",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8d6afb64ca02",
+      "titulo": "Ja'Kobi Lane is the next man up for Ravens receiving corps",
+      "descricao": "Jamison Hensley reports on the status of Rashod Bateman and the increased role Ja'Kobi Lane will have moving forward.",
+      "link": "https://www.espn.com/video/clip/_/id/50870137/jakobi-lane-next-man-ravens-receiving-corps",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T01:04Z",
+      "autor": "",
+      "times": [
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "4870847",
+          "nome": "Ja'Kobi Lane",
+          "abrev": "BAL",
+          "posicao": "WR"
+        },
+        {
+          "id": "4360939",
+          "nome": "Rashod Bateman",
+          "abrev": "BAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e5131d23b5b8",
+      "titulo": "The rewritten Quarterback of the Future is fully posted, and free",
+      "descricao": "Quarterback of the Future is officially in the past.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-rewritten-quarterback-of-the-future-is-fully-posted-and-free",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T00:59Z",
+      "autor": "Mike Florio",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "bf7c0913e8be",
+      "titulo": "Rams rule star WR Davante Adams out for Christmas showdown vs. Seahawks",
+      "descricao": "Rams wide receiver Davante Adams will not be activated from injured reserve this week, sidelining him for Friday's game against the Seahawks.",
+      "link": "https://www.espn.com/nfl/story/_/id/50869338/rams-rule-davante-adams-game-vs-seahawks",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T00:49Z",
+      "autor": "Sarah Barshop",
+      "times": [
+        "LAR",
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "16800",
+          "nome": "Davante Adams",
+          "abrev": "LAR",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "064fb534ce94",
+      "titulo": "Davante Adams ruled out for showdown with Seahawks",
+      "descricao": "Sarah Barshop reports on Davante Adams continuing his recovery from a hamstring injury.",
+      "link": "https://www.espn.com/video/clip/_/id/50870056/davante-adams-ruled-showdown-seahawks",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T00:46Z",
+      "autor": "",
+      "times": [
+        "LAR",
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "16800",
+          "nome": "Davante Adams",
+          "abrev": "LAR",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "257bc378d2c1",
+      "titulo": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
+      "descricao": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
+      "link": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T00:26Z",
+      "autor": "Jeff Legwold",
+      "times": [
+        "DEN",
+        "BUF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d0b23a706d35",
+      "titulo": "Texans rule out four; WR Tank Dell is questionable",
+      "descricao": "The Texans ruled out four players for Thursday's game against the Eagles.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-rule-out-four-wr-tank-dell-is-questionable",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T00:04Z",
+      "autor": "Charean Williams",
+      "times": [
+        "HOU",
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "4366031",
+          "nome": "Tank Dell",
+          "abrev": "HOU",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cd237e58f0f3",
+      "titulo": "Joe Burrow gives Christmas gift to offensive linemen centuries in the making",
+      "descricao": "The Cincinnati Bengals QB had previously given samurai swords and fossils to his protectors.",
+      "link": "https://www.espn.com/nfl/story/_/id/50869068/joe-burrow-crystals-bengals-gift",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T00:01Z",
+      "autor": "Ben Baby",
+      "times": [
+        "CIN"
+      ],
+      "atletas": [
+        {
+          "id": "3915511",
+          "nome": "Joe Burrow",
+          "abrev": "CIN",
+          "posicao": "QB"
+        },
+        {
+          "id": "4431571",
+          "nome": "Amarius Mims",
+          "abrev": "CIN",
+          "posicao": "OT"
+        },
+        {
+          "id": "2576188",
+          "nome": "Ted Karras",
+          "abrev": "CIN",
+          "posicao": "C"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c8123d46e785",
+      "titulo": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
+      "descricao": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
+      "link": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T23:55Z",
+      "autor": "Rob Demovsky",
+      "times": [
+        "GB",
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4361423",
+          "nome": "Micah Parsons",
+          "abrev": "GB",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e8ae9ba259a2",
+      "titulo": "NFL Week 16 injuries: Rams' Davante Adams ruled out, Bijan Robinson misses practice for Falcons",
+      "descricao": "Several stars are dealing with injuries ahead of the NFL's Christmas slate, with key absences confirmed and playoff contenders monitoring important players",
+      "link": "https://www.cbssports.com/nfl/news/nfl-week-16-injuries-rams-davante-adams-ruled-out-2026/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-23T23:52Z",
+      "autor": "Jordan Dajani",
+      "times": [
+        "ATL",
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "16800",
+          "nome": "Davante Adams",
+          "abrev": "LAR",
+          "posicao": "WR"
+        },
+        {
+          "id": "4430807",
+          "nome": "Bijan Robinson",
+          "abrev": "ATL",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "48c672f2c754",
+      "titulo": "How the Commanders are preparing for the Vikings' defense",
+      "descricao": "John Keim explains how the Commanders offense is preparing to take on the Vikings defense on Saturday.",
+      "link": "https://www.espn.com/video/clip/_/id/50869660/how-commanders-preparing-vikings-defense",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T23:46Z",
+      "autor": "",
+      "times": [
+        "WSH",
+        "MIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "687e0a5d3607",
+      "titulo": "Eagles host Texans in Christmas Eve matchup of teams eliminated from playoff race",
+      "descricao": "— The Philadelphia Eagles' final home game of the regular season is usually one of coronation, celebration and the anticipation of the playoffs ahead.",
+      "link": "http://www.espn.com/nfl/preview?gameId=401873140",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T23:35Z",
+      "autor": "",
+      "times": [
+        "PHI",
+        "HOU"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0f7780889707",
+      "titulo": "Daniel Jones: Don't know what future holds, but playing well Sunday helps everybody",
+      "descricao": "Jones will make his first start for the Falcons this week.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/daniel-jones-dont-know-what-future-holds-but-playing-well-sunday-helps-everybody",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T23:31Z",
+      "autor": "Josh Alper",
+      "times": [
+        "ATL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4767a4fdc741",
+      "titulo": "Packers' Ty'Ron Hopper gets new teeth, vows to use mouthguard",
+      "descricao": "Packers linebacker Ty'Ron Hopper, who had his front teeth knocked out in Sunday's win over the Dolphins, said he'll never play without a mouthguard again.",
+      "link": "https://www.espn.com/nfl/story/_/id/50869139/packers-tyron-hopper-gets-new-teeth-vows-use-mouthguard",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T23:25Z",
+      "autor": "Rob Demovsky",
+      "times": [
+        "GB",
+        "MIA"
+      ],
+      "atletas": [
+        {
+          "id": "4567406",
+          "nome": "Ty'Ron Hopper",
+          "abrev": "GB",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "aebe52866ba5",
+      "titulo": "2027 NFL draft rankings: Jordan Reid's top 50 prospects, scouting reports",
+      "descricao": "Now that the playoffs and bowl season are in full swing, Jordan Reid is updating his top 50 list. How does the class look heading into the New Year?",
+      "link": "https://www.espn.com/nfl/draft2027/story/_/id/50068479/2027-nfl-draft-rankings-jordan-reid-top-prospects-players-positions",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T23:17Z",
+      "autor": "Jordan Reid",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "70136837f96a",
+      "titulo": "Myles Garrett remains out of practice; Davante Adams limited but won't play Friday",
+      "descricao": "Rams wide receiver Davante Adams remained limited in Wednesday's practice.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-remains-out-of-practice-davante-adams-limited-again",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T23:16Z",
+      "autor": "Charean Williams",
+      "times": [
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "3122132",
+          "nome": "Myles Garrett",
+          "abrev": "LAR",
+          "posicao": "DE"
+        },
+        {
+          "id": "16800",
+          "nome": "Davante Adams",
+          "abrev": "LAR",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "671ac2173c06",
+      "titulo": "Seahawks OG Quenton Nelson returns to limited participation",
+      "descricao": "Seahawks offensive guard Quenton Nelson (knee) returned to practice Wednesday as a limited participant.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-og-quenton-nelson-returns-to-limited-participation",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T22:52Z",
+      "autor": "Charean Williams",
+      "times": [
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "3129308",
+          "nome": "Quenton Nelson",
+          "abrev": "SEA",
+          "posicao": "G"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "599532547975",
+      "titulo": "Will Colston Loveland play in Week 16?",
+      "descricao": "Courtney Cronin reports on Will Colston's availability for Week 16 after returning to practice.",
+      "link": "https://www.espn.com/video/clip/_/id/50869416/will-colston-loveland-play-week-16",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T22:50Z",
+      "autor": "",
+      "times": [
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4723086",
+          "nome": "Colston Loveland",
+          "abrev": "CHI",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "3a20a24cd225",
+      "titulo": "Daniel Jones takes reins as Falcons' QB1 with focus on Sunday vs. Bucs, future",
+      "descricao": "Daniel Jones will make his debut as the starting quarterback of the Falcons on Sunday with an eye toward the future.",
+      "link": "https://www.espn.com/nfl/story/_/id/50869082/daniel-jones-takes-falcons-qb1-eye-future",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T22:48Z",
+      "autor": "Marc Raimondi",
+      "times": [
+        "ATL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c453dc509772",
+      "titulo": "Alex Singleton, Jonathon Cooper remain out of Broncos practice",
+      "descricao": "The Broncos were missing a number of defensive players at Wednesday's practice.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/alex-singleton-jonathon-cooper-remain-out-of-broncos-practice",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T22:45Z",
+      "autor": "Josh Alper",
+      "times": [
+        "DEN"
+      ],
+      "atletas": [
+        {
+          "id": "2612151",
+          "nome": "Alex Singleton",
+          "abrev": "DEN",
+          "posicao": "LB"
+        },
+        {
+          "id": "4040608",
+          "nome": "Jonathon Cooper",
+          "abrev": "DEN",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d92855401178",
+      "titulo": "Is Dallas still in a competitive mindset?",
+      "descricao": "Todd Archer on what the Cowboys are playing for after being eliminated from the playoffs.",
+      "link": "https://www.espn.com/video/clip/_/id/50869240/is-dallas-competitive-mindset",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T22:34Z",
+      "autor": "",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "69ebcac29a82",
+      "titulo": "Trevor Lawrence expected to return in Week 16",
+      "descricao": "Mike DiRocco reports that Trevor Lawrence seems destined to play this weekend despite not clearing the concussion protocol yet.",
+      "link": "https://www.espn.com/video/clip/_/id/50869201/trevor-lawrence-expected-return-week-16",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T22:30Z",
+      "autor": "",
+      "times": [
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4360310",
+          "nome": "Trevor Lawrence",
+          "abrev": "JAX",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "3008db5d4c76",
+      "titulo": "T.J. Hockenson up to full practice, Kyle Van Noy remains out",
+      "descricao": "Vikings tight end T.J.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/t-j-hockenson-up-to-full-practice-kyle-van-noy-remains-out",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T22:30Z",
+      "autor": "Josh Alper",
+      "times": [
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "4036133",
+          "nome": "T.J. Hockenson",
+          "abrev": "MIN",
+          "posicao": "TE"
+        },
+        {
+          "id": "16772",
+          "nome": "Kyle Van Noy",
+          "abrev": "MIN",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "078a91d2fc0d",
+      "titulo": "Panthers preparing for Will Howard's NFL debut",
+      "descricao": "Mike Kaye reports on how Carolina is preparing for Will Howard and his mobility ahead of Sunday's matchup with the Steelers.",
+      "link": "https://www.espn.com/video/clip/_/id/50869149/panthers-preparing-howard-nfl-debut",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T22:24Z",
+      "autor": "",
+      "times": [
+        "CAR",
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4429955",
+          "nome": "Will Howard",
+          "abrev": "PIT",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "68347a0ccad3",
+      "titulo": "Will Howard: I want to lead the Steelers to the playoffs and make a run",
+      "descricao": "Steelers quarterback Will Howard is set to make the first start of his career on Sunday, and he believes he can keep starting for the Steelers deep into the playoffs.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/will-howard-i-want-to-lead-the-steelers-to-the-playoffs-and-make-a-run",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T22:21Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4429955",
+          "nome": "Will Howard",
+          "abrev": "PIT",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "bf99f56d5fa2",
+      "titulo": "Cardinals make several moves, but none involve Jeremiyah Love",
+      "descricao": "The Cardinals announced a handful of moves Wednesday, but they did not activate running back Jeremiyah Love from injured reserve.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-make-several-moves-but-none-involve-jeremiyah-love",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T22:15Z",
+      "autor": "Charean Williams",
+      "times": [
+        "ARI"
+      ],
+      "atletas": [
+        {
+          "id": "4870808",
+          "nome": "Jeremiyah Love",
+          "abrev": "ARI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "594aef960932",
+      "titulo": "Chiefs C Creed Humphrey did not practice on Wednesday",
+      "descricao": "Chiefs center Creed Humphrey did not practice on Wednesday, but the team is hopeful that he'll be ready to go for Sunday's game against the 49ers.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-c-creed-humphrey-did-not-practice-on-wednesday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T22:09Z",
+      "autor": "Josh Alper",
+      "times": [
+        "KC",
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "4241385",
+          "nome": "Creed Humphrey",
+          "abrev": "KC",
+          "posicao": "C"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9d187cda9fe1",
+      "titulo": "Chiefs workers reportedly receive holiday bonus from Taylor Swift",
+      "descricao": "The pop superstar was in attendance for the Kansas City Chiefs' loss to the New England Patriots on \"Monday Night Football.\"",
+      "link": "https://www.espn.com/nfl/story/_/id/50868121/taylor-swift-100-bills-chiefs",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T22:02Z",
+      "autor": "ESPN staff",
+      "times": [
+        "KC",
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "15847",
+          "nome": "Travis Kelce",
+          "abrev": "KC",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "5d5a85053689",
+      "titulo": "Lions don't expect Cade Mays back this season, unsure on Penei Sewell",
+      "descricao": "Lions head coach Dan Campbell shared updates on a couple of injured offensive linemen on Wednesday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-dont-expect-cade-mays-back-this-season-unsure-on-penei-sewell",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-23T22:01Z",
+      "autor": "Josh Alper",
+      "times": [
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4361788",
+          "nome": "Cade Mays",
+          "abrev": "DET",
+          "posicao": "C"
+        },
+        {
+          "id": "4373825",
+          "nome": "Penei Sewell",
+          "abrev": "DET",
+          "posicao": "OT"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "8b1c239eade7",
       "titulo": "Giants' Dart works on side with trainers but return unlikely",
       "descricao": "Giants quarterback Jaxson Dart worked on the side Wednesday with trainers during practice for the first time since injuring his knee in Week 2 in his latest step in rehab.",
@@ -21,6 +727,29 @@
         }
       ],
       "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e4cfc9880bee",
+      "titulo": "Titans uncertain about Carnell Tate's availability",
+      "descricao": "Turron Davenport reports on Carnell Tate's week-to-week status and how Tennessee could adjust if he can't play Sunday.",
+      "link": "https://www.espn.com/video/clip/_/id/50868938/titans-uncertain-carnell-tate-availability",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-23T21:54Z",
+      "autor": "",
+      "times": [
+        "TEN"
+      ],
+      "atletas": [
+        {
+          "id": "4871023",
+          "nome": "Carnell Tate",
+          "abrev": "TEN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
       "sinal_status": "REPORTADO",
       "idioma": "en"
     },
