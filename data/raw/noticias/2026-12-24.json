@@ -2,6 +2,626 @@
   "dia": "2026-12-24",
   "itens": [
     {
+      "id": "ac0074f8ae9d",
+      "titulo": "Charbonnet out for Seahawks vs. Rams; Wilson set to lead backfield",
+      "descricao": "The Seattle Seahawks ruled out running back Zach Charbonnet on Thursday for their Christmas Day matchup against the Los Angeles Rams due to a concussion.",
+      "link": "https://www.espn.com/nfl/story/_/id/50875170/seahawks-rule-charbonnet-jobe-christmas-game-rams",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T21:58Z",
+      "autor": "Brady Henderson",
+      "times": [
+        "SEA",
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "4426385",
+          "nome": "Zach Charbonnet",
+          "abrev": "SEA",
+          "posicao": "RB"
+        },
+        {
+          "id": "4372020",
+          "nome": "Josh Jobe",
+          "abrev": "SEA",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4733da61e292",
+      "titulo": "Amon-Ra St. Brown: Lions pay me a lot of money, I'll try to play through broken rib",
+      "descricao": "Lions wide receiver Amon-Ra St.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/amon-ra-st-brown-lions-pay-me-a-lot-of-money-ill-try-to-play-through-broken-rib",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T21:54Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4374302",
+          "nome": "Amon-Ra St. Brown",
+          "abrev": "DET",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1f76d63f6bfe",
+      "titulo": "Texans try for first ever win over Eagles",
+      "descricao": "The Texans and the Eagles don't have much to play for, since both teams have been eliminated from postseason contention.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-try-for-first-ever-win-over-eagles",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T21:54Z",
+      "autor": "Mike Florio",
+      "times": [
+        "HOU",
+        "PHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3509c46c443f",
+      "titulo": "Bears TE Colston Loveland set to return Christmas Day against Packers",
+      "descricao": "Bears tight end Colston Loveland, who has been out since injuring his knee on Nov. 26, will make his return on Christmas Day against the Packers.",
+      "link": "https://www.espn.com/nfl/story/_/id/50875118/bears-colston-loveland-set-return-christmas-day-vs-packers",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T21:48Z",
+      "autor": "Courtney Cronin",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4723086",
+          "nome": "Colston Loveland",
+          "abrev": "CHI",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1caed0c19a81",
+      "titulo": "Sources: Broncos' Alex Singleton has ankle procedure, targets playoff return",
+      "descricao": "Broncos LB Alex Singleton, who has an NFL-high 155 tackles, had a procedure on his right ankle and is targeting a return during the playoffs, sources told ESPN.",
+      "link": "https://www.espn.com/nfl/story/_/id/50874973/sources-broncos-alex-singleton-ankle-playoffs",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T21:25Z",
+      "autor": "Jeff Legwold",
+      "times": [
+        "DEN"
+      ],
+      "atletas": [
+        {
+          "id": "2612151",
+          "nome": "Alex Singleton",
+          "abrev": "DEN",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2588d2c79984",
+      "titulo": "Bengals' Chase Brown (ankle) questionable but trending toward playing vs. Colts",
+      "descricao": "Bengals running back Chase Brown (ankle) is questionable but trending toward playing Sunday vs. the Colts after being a full participant at practice on Wednesday.",
+      "link": "https://www.espn.com/nfl/story/_/id/50874917/bengals-rb-chase-brown-ankle-questionable-vs-colts",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T21:24Z",
+      "autor": "Ben Baby",
+      "times": [
+        "CIN",
+        "IND"
+      ],
+      "atletas": [
+        {
+          "id": "4362238",
+          "nome": "Chase Brown",
+          "abrev": "CIN",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "01af9a76eb73",
+      "titulo": "Rams OLB Myles Garrett questionable",
+      "descricao": "Rams outside linebacker Myles Garrett (knee) returned to practice Thursday, getting in limited work ahead of Friday's game against the Seahawks.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-olb-myles-garrett-questionable",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T21:14Z",
+      "autor": "Charean Williams",
+      "times": [
+        "LAR",
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "3122132",
+          "nome": "Myles Garrett",
+          "abrev": "LAR",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ba2e0694de21",
+      "titulo": "Bears elevate C.J. Gardner-Johnson for Friday's game against the Packers",
+      "descricao": "C.J.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-elevate-c-j-gardner-johnson-for-fridays-game-against-the-packers",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T21:12Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "dd486113b682",
+      "titulo": "Seahawks rule out RB Zach Charbonnet",
+      "descricao": "The Seahawks ruled out running back Zach Charbonnet, who was diagnosed with a concussion during Saturday's victory over the Eagles.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-rule-out-rb-zach-charbonnet",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T21:08Z",
+      "autor": "Charean Williams",
+      "times": [
+        "PHI",
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "4426385",
+          "nome": "Zach Charbonnet",
+          "abrev": "SEA",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c652d90d9e05",
+      "titulo": "Jaguars' Trevor Lawrence clears concussion protocol, to start",
+      "descricao": "Jaguars quarterback Trevor Lawrence is out of the NFL's concussion protocol and will return to the field against the Cowboys on Sunday.",
+      "link": "https://www.espn.com/nfl/story/_/id/50874761/jaguars-trevor-lawrence-clears-concussion-protocol-start",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T21:07Z",
+      "autor": "Michael DiRocco",
+      "times": [
+        "JAX",
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "4360310",
+          "nome": "Trevor Lawrence",
+          "abrev": "JAX",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "81f03605192c",
+      "titulo": "Bills list Greg Rousseau as questionable to play on Christmas",
+      "descricao": "The Bills are hoping to get linebacker Greg Rousseau back on the field for their Christmas Day game against the Broncos.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-list-greg-rousseau-as-questionable-to-play-on-christmas",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T21:06Z",
+      "autor": "Josh Alper",
+      "times": [
+        "BUF",
+        "DEN"
+      ],
+      "atletas": [
+        {
+          "id": "4362506",
+          "nome": "Greg Rousseau",
+          "abrev": "BUF",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4bf7c3879ae1",
+      "titulo": "Vikings rule Kyle Van Noy out for Saturday",
+      "descricao": "The Vikings will not have linebacker Kyle Van Noy for Saturday's game against the Commanders.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-rule-kyle-van-noy-out-for-saturday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T21:02Z",
+      "autor": "Josh Alper",
+      "times": [
+        "MIN",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "16772",
+          "nome": "Kyle Van Noy",
+          "abrev": "MIN",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b65c56824f02",
+      "titulo": "Cardinals activate Jeremiyah Love to the active roster",
+      "descricao": "The Cardinals activated running back Jeremiyah Love from injured reserve, the team announced.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-activate-jeremiyah-love-to-the-active-roster",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T20:55Z",
+      "autor": "Charean Williams",
+      "times": [
+        "ARI"
+      ],
+      "atletas": [
+        {
+          "id": "4870808",
+          "nome": "Jeremiyah Love",
+          "abrev": "ARI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "41bc91f746f1",
+      "titulo": "Jalen Coker added to Panthers injury report, does not practice due to a quad injury",
+      "descricao": "Wide receiver Jalen Coker was added to the Panthers' injury report on Thursday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jalen-coker-added-to-panthers-injury-report-does-not-practice-due-to-a-quad-injury",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T20:54Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CAR"
+      ],
+      "atletas": [
+        {
+          "id": "4695883",
+          "nome": "Jalen Coker",
+          "abrev": "CAR",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a962cb5121f1",
+      "titulo": "Cowboys' Jerry Jones laments 'bum rap' about spending on coaches",
+      "descricao": "Cowboys owner Jerry Jones said he has a \"bum rap\" about not spending money on coaching and that nobody in the NFL has spent more than he has.",
+      "link": "https://www.espn.com/nfl/story/_/id/50874641/cowboys-jerry-jones-laments-bum-rap-coach-spending",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T20:51Z",
+      "autor": "Todd Archer",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f1f913779806",
+      "titulo": "'You only get one brain': Lawrence details importance of reporting concussions",
+      "descricao": "'You only get one brain': Lawrence details importance of reporting concussions",
+      "link": "https://www.espn.com/video/clip/_/id/50874908/lawrence-details-importance-reporting-concussions",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T20:46Z",
+      "autor": "",
+      "times": [
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4360310",
+          "nome": "Trevor Lawrence",
+          "abrev": "JAX",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3968c41f1a45",
+      "titulo": "Pat Freiermuth misses second straight Steelers practice",
+      "descricao": "Tight end Pat Freiermuth remained out of practice for the Steelers on Thursday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pat-freiermuth-misses-second-straight-steelers-practice",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T20:43Z",
+      "autor": "Josh Alper",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4361411",
+          "nome": "Pat Freiermuth",
+          "abrev": "PIT",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "fcb1b6261c65",
+      "titulo": "Packers sign DT Mazi Smith from practice squad, activate DT Warren Brinson from IR",
+      "descricao": "The Packers signed defensive tackle Mazi Smith from the practice squad to the active roster, the team announced Thursday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-sign-dt-mazi-smith-from-practice-squad-activate-dt-warren-brinson-from-ir",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T20:42Z",
+      "autor": "Charean Williams",
+      "times": [
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4429136",
+          "nome": "Warren Brinson",
+          "abrev": "GB",
+          "posicao": "DT"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e9efead564dd",
+      "titulo": "Trevor Lawrence status: Jaguars QB clears concussion protocol, to start vs. Cowboys on 'Sunday Night Football'",
+      "descricao": "Lawrence missed a Week 15 win over the Texans after but said Thursday he's 'feeling great now'",
+      "link": "https://www.cbssports.com/nfl/news/trevor-lawrence-jaguars-qb-concussion-protocol-start-vs-cowboys-sunday-night/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-24T20:42Z",
+      "autor": "Zachary Pereles",
+      "times": [
+        "DAL",
+        "HOU",
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4360310",
+          "nome": "Trevor Lawrence",
+          "abrev": "JAX",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a0d830444bab",
+      "titulo": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
+      "descricao": "Here's a look at what each NFL team is wearing in Week 16, led by the Chicago Bears debuting their Rivalries look.",
+      "link": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T20:28Z",
+      "autor": "Anthony Gharib",
+      "times": [
+        "ARI",
+        "ATL",
+        "BAL",
+        "BUF",
+        "CAR",
+        "CHI",
+        "CIN",
+        "CLE",
+        "DAL",
+        "DEN",
+        "DET",
+        "GB",
+        "HOU",
+        "IND",
+        "JAX",
+        "KC",
+        "LV",
+        "LAC",
+        "LAR",
+        "MIA",
+        "MIN",
+        "NE",
+        "NO",
+        "NYG",
+        "NYJ",
+        "PHI",
+        "PIT",
+        "SF",
+        "SEA",
+        "TB",
+        "TEN",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f3825b28a1d7",
+      "titulo": "Colts waive DT Jerry Tillery",
+      "descricao": "The Colts waived defensive tackle Jerry Tillery, the team announced Thursday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-waive-dt-jerry-tillery",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T20:18Z",
+      "autor": "Charean Williams",
+      "times": [
+        "IND"
+      ],
+      "atletas": [
+        {
+          "id": "3863182",
+          "nome": "Jerry Tillery",
+          "abrev": "IND",
+          "posicao": "DT"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4ee45a36a0c0",
+      "titulo": "DK Metcalf on Will Howard: The adjustment has been seamless",
+      "descricao": "Steelers quarterback Will Howard will make his first career start on Sunday when Pittsburgh plays Carolina.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dk-metcalf-on-will-howard-the-adjustment-has-been-seamless",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T19:58Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4047650",
+          "nome": "DK Metcalf",
+          "abrev": "PIT",
+          "posicao": "WR"
+        },
+        {
+          "id": "4429955",
+          "nome": "Will Howard",
+          "abrev": "PIT",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cee4bb064b47",
+      "titulo": "Saints feeling good heading into Week 16",
+      "descricao": "Katherine Terrell discusses the Saints mindset heading into their Week 16 matchup with the Cardinals.",
+      "link": "https://www.espn.com/video/clip/_/id/50874660/saints-feeling-good-heading-week-16",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T19:45Z",
+      "autor": "",
+      "times": [
+        "NO",
+        "ARI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "963cf5988fec",
+      "titulo": "Trevor Lawrence clears concussion protocol, set to start vs. Cowboys",
+      "descricao": "After missing last week's win over Houston, Lawrence is going to play on Sunday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-clears-concussion-protocol-set-to-start-vs-cowboys",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T19:45Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "DAL",
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4360310",
+          "nome": "Trevor Lawrence",
+          "abrev": "JAX",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ebda23bbfed2",
+      "titulo": "Alex Singleton injury: Broncos LB, NFL's leading tackler out until playoffs after ankle surgery, per report",
+      "descricao": "Denver will be without one of its defensive leaders for the foreseeable future",
+      "link": "https://www.cbssports.com/nfl/news/alex-singleton-injury-broncos-lb-leading-tackler-out-playoffs-ankle-surgery-report/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-24T19:16Z",
+      "autor": "Zachary Pereles",
+      "times": [
+        "DEN"
+      ],
+      "atletas": [
+        {
+          "id": "2612151",
+          "nome": "Alex Singleton",
+          "abrev": "DEN",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "aee9747763e4",
+      "titulo": "Packers list DT Warren Brinson as questionable to come off injured reserve for Friday's game",
+      "descricao": "Packers defensive end Warren Brinson could make his season debut in Chicago on Friday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-list-dt-warren-brinson-as-questionable-to-come-off-injured-reserve-for-fridays-game",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T19:16Z",
+      "autor": "Josh Alper",
+      "times": [
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4429136",
+          "nome": "Warren Brinson",
+          "abrev": "GB",
+          "posicao": "DT"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "ae2e8cefedac",
       "titulo": "Colston Loveland has no injury designation, set to play for Bears on Friday",
       "descricao": "Loveland has missed the last three games with a knee injury.",
