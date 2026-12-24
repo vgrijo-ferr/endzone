@@ -2,6 +2,69 @@
   "dia": "2026-12-24",
   "itens": [
     {
+      "id": "0056e899ea59",
+      "titulo": "Why the Patriots' 'street fighter' mentality led to a win",
+      "descricao": "Mike Reiss details the excitement from the Patriots after their thrilling win over the Chiefs.",
+      "link": "https://www.espn.com/video/clip/_/id/50857966/why-patriots-street-fighter-mentality-led-win",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T05:51Z",
+      "autor": "",
+      "times": [
+        "NE",
+        "KC"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f7eff699b03c",
+      "titulo": "Jaxson Dart returns to practice field, but 2026 return remains a \"stretch\"",
+      "descricao": "Dart suffered a knee injury on September 21.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxson-dart-returns-to-practice-field-but-2026-return-remains-a-stretch",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T05:50Z",
+      "autor": "Mike Florio",
+      "times": [
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4689114",
+          "nome": "Jaxson Dart",
+          "abrev": "NYG",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9878f8379a1f",
+      "titulo": "Aidan O'Connell signs 3-year extension",
+      "descricao": "Ryan McFadden reports on the why the Raiders signed Aidan O'Connell to be one of the highest paid backup QBs in the NFL.",
+      "link": "https://www.espn.com/video/clip/_/id/50871205/aidan-oconnell-signs-3-year-extension",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T04:51Z",
+      "autor": "",
+      "times": [
+        "LV"
+      ],
+      "atletas": [
+        {
+          "id": "4260394",
+          "nome": "Aidan O'Connell",
+          "abrev": "LV",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "caea426c33ea",
       "titulo": "Packers LB Ty'Ron Hopper got his teeth fixed, vows to wear mouthguard",
       "descricao": "All Packers linebacker Ty'Ron Hopper wanted was his two front teeth.",
