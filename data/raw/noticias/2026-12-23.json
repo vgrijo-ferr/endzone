@@ -976,6 +976,12 @@
           "nome": "Will Howard",
           "abrev": "PIT",
           "posicao": "QB"
+        },
+        {
+          "id": "2974348",
+          "nome": "Dean Lowry",
+          "abrev": "PIT",
+          "posicao": "DE"
         }
       ],
       "tipo_provavel": "lesao",

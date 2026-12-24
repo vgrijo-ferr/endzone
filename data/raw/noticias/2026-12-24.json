@@ -2,6 +2,29 @@
   "dia": "2026-12-24",
   "itens": [
     {
+      "id": "329846185762",
+      "titulo": "Josh Allen closing in on 6,000 career rushing yards",
+      "descricao": "If Allen runs for 13 yards on Christmas in Denver, he'll have 6,000 yards in his career, counting both the regular season and the playoffs.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-closing-in-on-6-000-career-rushing-yards",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T09:11Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "BUF"
+      ],
+      "atletas": [
+        {
+          "id": "3918298",
+          "nome": "Josh Allen",
+          "abrev": "BUF",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "0056e899ea59",
       "titulo": "Why the Patriots' 'street fighter' mentality led to a win",
       "descricao": "Mike Reiss details the excitement from the Patriots after their thrilling win over the Chiefs.",
