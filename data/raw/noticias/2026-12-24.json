@@ -2,6 +2,452 @@
   "dia": "2026-12-24",
   "itens": [
     {
+      "id": "d6909f7eb9de",
+      "titulo": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
+      "descricao": "Check here for top moments and TDs from Week 16, starting with Thursday's Houston at Philadelphia game.",
+      "link": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T01:30Z",
+      "autor": "NFL Nation",
+      "times": [
+        "PHI",
+        "HOU"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "67f5e32d7d66",
+      "titulo": "Cold weather, bold fashion: Will Anderson Jr. leads NFL Week 16 arrivals",
+      "descricao": "NFL players set the tone in Week 16 by arriving in style.",
+      "link": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T23:59Z",
+      "autor": "ESPN Staff",
+      "times": [
+        "SF",
+        "LAC",
+        "SEA",
+        "PHI",
+        "ARI",
+        "ATL",
+        "BAL",
+        "BUF",
+        "CAR",
+        "CHI",
+        "CIN",
+        "CLE",
+        "DAL",
+        "DEN",
+        "DET",
+        "GB",
+        "HOU",
+        "IND",
+        "JAX",
+        "KC",
+        "LV",
+        "LAR",
+        "MIA",
+        "MIN",
+        "NE",
+        "NO",
+        "NYG",
+        "NYJ",
+        "PIT",
+        "TB",
+        "TEN",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "61f139d94bce",
+      "titulo": "Tank Dell is inactive on Thursday night",
+      "descricao": "The Texans will be missing wide receiver Tank Dell on Thursday night.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tank-dell-is-inactive-on-thursday-night",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T23:55Z",
+      "autor": "Josh Alper",
+      "times": [
+        "HOU"
+      ],
+      "atletas": [
+        {
+          "id": "4366031",
+          "nome": "Tank Dell",
+          "abrev": "HOU",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cf2660ee0f03",
+      "titulo": "Fantasy football Week 16 inactives: Who is playing, who is out for Friday's games",
+      "descricao": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T23:54Z",
+      "autor": "Michael F. Florio",
+      "times": [
+        "CHI",
+        "GB",
+        "LAR",
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "4723086",
+          "nome": "Colston Loveland",
+          "abrev": "CHI",
+          "posicao": "TE"
+        },
+        {
+          "id": "4248528",
+          "nome": "Christian Watson",
+          "abrev": "GB",
+          "posicao": "WR"
+        },
+        {
+          "id": "4047365",
+          "nome": "Josh Jacobs",
+          "abrev": "GB",
+          "posicao": "RB"
+        },
+        {
+          "id": "16800",
+          "nome": "Davante Adams",
+          "abrev": "LAR",
+          "posicao": "WR"
+        },
+        {
+          "id": "4426385",
+          "nome": "Zach Charbonnet",
+          "abrev": "SEA",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c19de4442caf",
+      "titulo": "Mike Evans, Deebo Samuel remain out of 49ers practice",
+      "descricao": "The two wideouts could miss Sunday's game against the Chiefs.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-deebo-samuel-remain-out-of-49ers-practice",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T23:43Z",
+      "autor": "Josh Alper",
+      "times": [
+        "KC",
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "16737",
+          "nome": "Mike Evans",
+          "abrev": "SF",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4caa4ed15376",
+      "titulo": "Jags players getting Christmas Day off",
+      "descricao": "Mike DiRocco explains why Jaguars head coach Liam Coen is giving the entire team Christmas Day off this year.",
+      "link": "https://www.espn.com/video/clip/_/id/50875594/jags-players-getting-christmas-day-off",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T23:36Z",
+      "autor": "",
+      "times": [
+        "JAX"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "075e62d427df",
+      "titulo": "Bears S Dillon Thieneman clears concussion protocol, set to play Friday",
+      "descricao": "The Bears updated their injury report for Friday's game against the Packers on Thursday evening.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-s-dillon-thieneman-clears-concussion-protocol-set-to-play-friday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T23:35Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4954445",
+          "nome": "Dillon Thieneman",
+          "abrev": "CHI",
+          "posicao": "S"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "92826739c8c3",
+      "titulo": "Cardinals' Jeremiyah Love activated from IR, might return Sunday vs. Saints",
+      "descricao": "Cardinals running back Jeremiyah Love was a limited participant at Thursday's practice and could return from a six-game absence Sunday against the Saints.",
+      "link": "https://www.espn.com/nfl/story/_/id/50875333/cardinals-jeremiyah-love-activated-ir-return-vs-saints",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T23:29Z",
+      "autor": "Josh Weinfuss",
+      "times": [
+        "ARI",
+        "NO"
+      ],
+      "atletas": [
+        {
+          "id": "4870808",
+          "nome": "Jeremiyah Love",
+          "abrev": "ARI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "12fc875eb6d1",
+      "titulo": "TreVeyon Henderson's return from IR has taken a turn",
+      "descricao": "Mike Reiss reports on how TreVeyon Henderson's return has taken a turn for the worse after missing practice this week.",
+      "link": "https://www.espn.com/video/clip/_/id/50875483/treveyon-henderson-return-ir-taken-turn",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T23:14Z",
+      "autor": "",
+      "times": [
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4432710",
+          "nome": "TreVeyon Henderson",
+          "abrev": "NE",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "dae6b3826ab2",
+      "titulo": "Zach Charbonnet (concussion) ruled out, Joe Mixon likely to make Seahawks debut on Christmas vs. Rams",
+      "descricao": "Mixon has not played since the end of the 2024 season",
+      "link": "https://www.cbssports.com/nfl/news/zach-charbonnet-concussion-ruled-out-joe-mixon-seahawks-debut-christmas-rams/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-24T22:45Z",
+      "autor": "Zachary Pereles",
+      "times": [
+        "LAR",
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "4426385",
+          "nome": "Zach Charbonnet",
+          "abrev": "SEA",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "be6ac03c5b78",
+      "titulo": "Bears getting reinforcements ahead of game vs. Packers",
+      "descricao": "Courtney Cronin reports on Bears TE Colston Loveland returning to play for the Bears and Dillon Thieneman being questionable to return.",
+      "link": "https://www.espn.com/video/clip/_/id/50875274/bears-getting-reinforcements-ahead-game-vs-packers",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T22:41Z",
+      "autor": "",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4723086",
+          "nome": "Colston Loveland",
+          "abrev": "CHI",
+          "posicao": "TE"
+        },
+        {
+          "id": "4954445",
+          "nome": "Dillon Thieneman",
+          "abrev": "CHI",
+          "posicao": "S"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4b47203ba54f",
+      "titulo": "Lions' Amon-Ra St. Brown hopes to play through broken rib against Giants",
+      "descricao": "Lions receiver Amon-Ra St. Brown said he suffered a broken rib last week against the Vikings but will \"do everything I can to be out there\" Monday night against the Giants.",
+      "link": "https://www.espn.com/nfl/story/_/id/50875230/lions-amon-ra-st-brown-hopes-play-broken-rib-vs-giants",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T22:41Z",
+      "autor": "",
+      "times": [
+        "DET",
+        "MIN",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4374302",
+          "nome": "Amon-Ra St. Brown",
+          "abrev": "DET",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4cebae0e1bb1",
+      "titulo": "Chiefs C Creed Humphrey remains out of practice",
+      "descricao": "The Chiefs' injury report remained unchanged Thursday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-c-creed-humphrey-remains-out-of-practice",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T22:33Z",
+      "autor": "Charean Williams",
+      "times": [
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "4241385",
+          "nome": "Creed Humphrey",
+          "abrev": "KC",
+          "posicao": "C"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ecdc8672d7b5",
+      "titulo": "Broncos elevate ILB Red Murdock, OLB Johnny Walker Jr. from practice squad",
+      "descricao": "The Broncos elevated inside linebacker Red Murdock and outside linebacker Johnny Walker Jr. from the practice squad to the active roster for Friday's game, the team announced Thursday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-elevate-ilb-red-murdock-olb-johnny-walker-jr-from-practice-squad",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T22:19Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DEN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7657814a5d20",
+      "titulo": "Cowboys looking to change their home luck vs. Jaguars",
+      "descricao": "Todd Archer outlines the struggles the Cowboys have had at home his season.",
+      "link": "https://www.espn.com/video/clip/_/id/50875212/cowboys-looking-change-their-home-luck-vs-jaguars",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T22:19Z",
+      "autor": "",
+      "times": [
+        "DAL",
+        "JAX"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "862c589ce170",
+      "titulo": "Is Saturday a statement game for Brown?",
+      "descricao": "Ben Baby on why the Colts' matchup is a big game for RB Chase Brown.",
+      "link": "https://www.espn.com/video/clip/_/id/50875205/is-saturday-statement-game-brown",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T22:17Z",
+      "autor": "",
+      "times": [
+        "CIN",
+        "IND"
+      ],
+      "atletas": [
+        {
+          "id": "4362238",
+          "nome": "Chase Brown",
+          "abrev": "CIN",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "d711a5c80731",
+      "titulo": "Should O'Connell continue calling plays?",
+      "descricao": "Kevin Seifert on the questions surrounding the Vikings' offensive playcalling.",
+      "link": "https://www.espn.com/video/clip/_/id/50875192/should-oconnell-continue-calling-plays",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T22:12Z",
+      "autor": "",
+      "times": [
+        "MIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "5cdefa197414",
+      "titulo": "Broncos OT Mike McGlinchey is questionable",
+      "descricao": "Broncos right tackle Mike McGlinchey has a high-ankle sprain, but he returned to full participation in Thursday's practice.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-ot-mike-mcglinchey-is-questionable",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-24T22:09Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DEN"
+      ],
+      "atletas": [
+        {
+          "id": "3052885",
+          "nome": "Mike McGlinchey",
+          "abrev": "DEN",
+          "posicao": "OT"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "ac0074f8ae9d",
       "titulo": "Charbonnet out for Seahawks vs. Rams; Wilson set to lead backfield",
       "descricao": "The Seattle Seahawks ruled out running back Zach Charbonnet on Thursday for their Christmas Day matchup against the Los Angeles Rams due to a concussion.",
@@ -480,6 +926,22 @@
       "atletas": [],
       "tipo_provavel": "noticia_geral",
       "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f76817d899c0",
+      "titulo": "Can the Commanders pressure Cousins?",
+      "descricao": "John Keim reports on the Commanders needing a more aggressive pass rush.",
+      "link": "https://www.espn.com/video/clip/_/id/50874848/can-commanders-pressure-cousins",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-24T20:23Z",
+      "autor": "",
+      "times": [
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
       "idioma": "en"
     },
     {
