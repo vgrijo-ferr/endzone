@@ -2,6 +2,29 @@
   "dia": "2026-12-25",
   "itens": [
     {
+      "id": "338dcdfe98bd",
+      "titulo": "Nick Sirianni: I take responsibility for Zach Ertz not getting the Eagles receptions record",
+      "descricao": "Ertz needs one catch to break the Eagles' career record. He got no targets in Thursday night's home finale.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nick-sirianni-i-take-responsibility-for-zach-ertz-not-getting-the-eagles-receptions-record",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T09:56Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "15835",
+          "nome": "Zach Ertz",
+          "abrev": "PHI",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "27829c93c90d",
       "titulo": "Zach Ertz gets no targets, denied shot at Eagles record in likely home finale",
       "descricao": "Eagles coach Nick Sirianni took the heat after tight end Zach Ertz, who needed one catch to set the franchise career receptions record, was inexplicably blanked in Thursday's 17-13 loss to the Texans.",

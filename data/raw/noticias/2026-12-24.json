@@ -395,7 +395,20 @@
       "times": [
         "DEN"
       ],
-      "atletas": [],
+      "atletas": [
+        {
+          "id": "4912190",
+          "nome": "Red Murdock",
+          "abrev": "DEN",
+          "posicao": "LB"
+        },
+        {
+          "id": "4430973",
+          "nome": "Johnny Walker",
+          "abrev": "DEN",
+          "posicao": "LB"
+        }
+      ],
       "tipo_provavel": "transacao",
       "sinal_status": "CONFIRMADO",
       "idioma": "en"
@@ -657,7 +670,14 @@
         "CHI",
         "GB"
       ],
-      "atletas": [],
+      "atletas": [
+        {
+          "id": "4034953",
+          "nome": "C.J. Gardner-Johnson",
+          "abrev": "CHI",
+          "posicao": "S"
+        }
+      ],
       "tipo_provavel": "noticia_geral",
       "sinal_status": "REPORTADO",
       "idioma": "en"
@@ -881,6 +901,12 @@
         {
           "id": "4429136",
           "nome": "Warren Brinson",
+          "abrev": "GB",
+          "posicao": "DT"
+        },
+        {
+          "id": "4426347",
+          "nome": "Mazi Smith",
           "abrev": "GB",
           "posicao": "DT"
         }
