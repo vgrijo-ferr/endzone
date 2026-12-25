@@ -2,6 +2,618 @@
   "dia": "2026-12-25",
   "itens": [
     {
+      "id": "4c51111eea9d",
+      "titulo": "Receivers Evans, Samuel among four 49ers ruled out Sunday",
+      "descricao": "The 49ers will be without four key starters for Sunday afternoon's showdown with the Chiefs including receivers Mike Evans and Deebo Samuel.",
+      "link": "https://www.espn.com/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T21:52Z",
+      "autor": "Nick Wagoner",
+      "times": [
+        "SF",
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "16737",
+          "nome": "Mike Evans",
+          "abrev": "SF",
+          "posicao": "WR"
+        },
+        {
+          "id": "5092959",
+          "nome": "Dominick Puni",
+          "abrev": "SF",
+          "posicao": "G"
+        },
+        {
+          "id": "4242488",
+          "nome": "Deommodore Lenoir",
+          "abrev": "SF",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "056207684958",
+      "titulo": "Kyle Monangai injury: Bears RB carted off after Zaire Franklin yanks his leg following tackle",
+      "descricao": "Chicago quickly ruled Monangai out with a knee injury",
+      "link": "https://www.cbssports.com/nfl/news/kyle-monangai-injury-bears-rb-carted-off-zaire-franklin-yanks-leg-tackle/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-25T21:46Z",
+      "autor": "Zachary Pereles",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4608686",
+          "nome": "Kyle Monangai",
+          "abrev": "CHI",
+          "posicao": "RB"
+        },
+        {
+          "id": "3124005",
+          "nome": "Zaire Franklin",
+          "abrev": "GB",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2a88d3992c89",
+      "titulo": "Patriots list Tommy DeVito, Rhamondre Stevenson as questionable",
+      "descricao": "Patriots quarterback Tommy DeVito will carry a questionable designation into Sunday's game against the Jets.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-list-tommy-devito-rhamondre-stevenson-as-questionable",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T21:42Z",
+      "autor": "Josh Alper",
+      "times": [
+        "NE",
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "4240391",
+          "nome": "Tommy DeVito",
+          "abrev": "NE",
+          "posicao": "QB"
+        },
+        {
+          "id": "4569173",
+          "nome": "Rhamondre Stevenson",
+          "abrev": "NE",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "5fe5bdc2c60b",
+      "titulo": "Bears clinch playoff berth with wild win over Packers",
+      "descricao": "The Bears took an early lead but had to hold on by denying a 2-point conversion attempt.",
+      "link": "https://www.espn.com/nfl/story/_/id/50878714/bears-caleb-williams-packers-jordan-love",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T21:41Z",
+      "autor": "Courtney Cronin and Rob Demovsky",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        },
+        {
+          "id": "4036378",
+          "nome": "Jordan Love",
+          "abrev": "GB",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "37a03dca0686",
+      "titulo": "Browns RB Judkins to return from 2-game absence vs. Ravens",
+      "descricao": "Browns running back Quinshon Judkins will return to the lineup and play in Sunday's road game against the Ravens after missing the last two games because of a concussion.",
+      "link": "https://www.espn.com/nfl/story/_/id/50879760/browns-rb-judkins-return-2-game-absence-vs-ravens",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T21:41Z",
+      "autor": "Daniel Oyefusi",
+      "times": [
+        "CLE",
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "4685702",
+          "nome": "Quinshon Judkins",
+          "abrev": "CLE",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "741214d946a4",
+      "titulo": "Lions clinch playoff berth due to Packers loss",
+      "descricao": "The Lions will take the field on Monday night knowing that they will be in the postseason.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-clinch-playoff-berth-due-to-packers-loss",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T21:33Z",
+      "autor": "Josh Alper",
+      "times": [
+        "DET",
+        "GB"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4c430545987e",
+      "titulo": "Green Bay Packers vs. Chicago Bears Game Highlights",
+      "descricao": "Green Bay Packers vs. Chicago Bears Game Highlights",
+      "link": "https://www.espn.com/video/clip/_/id/50879793/green-bay-packers-vs-chicago-bears-game-highlights",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T21:20Z",
+      "autor": "",
+      "times": [
+        "GB",
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        },
+        {
+          "id": "4259545",
+          "nome": "D'Andre Swift",
+          "abrev": "CHI",
+          "posicao": "RB"
+        },
+        {
+          "id": "4036378",
+          "nome": "Jordan Love",
+          "abrev": "GB",
+          "posicao": "QB"
+        },
+        {
+          "id": "4701936",
+          "nome": "Matthew Golden",
+          "abrev": "GB",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3fe1aa89954f",
+      "titulo": "Falcons without star RB Bijan Robinson, WR Drake London vs. Buccaneers",
+      "descricao": "Running back Bijan Robinson and wide receiver Drake London have both been ruled out for the Falcons for their game Sunday against the Buccaneers.",
+      "link": "https://www.espn.com/nfl/story/_/id/50879618/falcons-star-rb-robinson-wr-london-vs-buccaneers",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T21:19Z",
+      "autor": "",
+      "times": [
+        "ATL",
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "4430807",
+          "nome": "Bijan Robinson",
+          "abrev": "ATL",
+          "posicao": "RB"
+        },
+        {
+          "id": "4426502",
+          "nome": "Drake London",
+          "abrev": "ATL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "240c32f7d137",
+      "titulo": "Mike Evans, Deebo Samuel ruled out for Sunday",
+      "descricao": "The 49ers will be without both wideouts against the Chiefs",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-deebo-samuel-ruled-out-for-sunday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T21:16Z",
+      "autor": "Josh Alper",
+      "times": [
+        "KC",
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "16737",
+          "nome": "Mike Evans",
+          "abrev": "SF",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "5fbbf53d68e2",
+      "titulo": "Bears remain in control of the NFC North with Christmas Day win over Packers",
+      "descricao": "In a hard-fought game in Chicago, the Bears beat their rivals to stay on top of the division with two games to go.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-remain-in-control-of-the-nfc-north-with-christmas-day-win-over-packers",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T21:10Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "26bc77857333",
+      "titulo": "Ravens sack leader Green ruled out vs. Browns with foot injury",
+      "descricao": "Ravens sacks leader Mike Green has been ruled out for Sunday's game against the Browns.",
+      "link": "https://www.espn.com/nfl/story/_/id/50879594/ravens-sack-leader-green-ruled-vs-browns-foot-injury",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T21:08Z",
+      "autor": "Jamison Hensley",
+      "times": [
+        "BAL",
+        "CLE"
+      ],
+      "atletas": [
+        {
+          "id": "4683188",
+          "nome": "Mike Green",
+          "abrev": "BAL",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1d0a49e446bb",
+      "titulo": "Kyle Monangai injured when Zaire Franklin twists his leg after the play was over",
+      "descricao": "The Bears were furious at the Packers' linebacker after the play.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-monangai-injured-when-zaire-franklin-twists-his-leg-after-the-play-was-over",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T20:59Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4608686",
+          "nome": "Kyle Monangai",
+          "abrev": "CHI",
+          "posicao": "RB"
+        },
+        {
+          "id": "3124005",
+          "nome": "Zaire Franklin",
+          "abrev": "GB",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "19b1f9318900",
+      "titulo": "Titans rookie WR Carnell Tate ruled out vs. Raiders with ankle injury",
+      "descricao": "The Titans will be without rookie wide receiver Carnell Tate when they face the Raiders on Sunday. Tate was ruled out after missing practice this week due to an ankle injury.",
+      "link": "https://www.espn.com/nfl/story/_/id/50879568/titans-rookie-wr-carnell-tate-ruled-ankle-injury",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T20:56Z",
+      "autor": "Turron Davenport",
+      "times": [
+        "TEN",
+        "LV"
+      ],
+      "atletas": [
+        {
+          "id": "4871023",
+          "nome": "Carnell Tate",
+          "abrev": "TEN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "583c607c756b",
+      "titulo": "Patriots looking to lighten Rhamondre Stevenson's workload",
+      "descricao": "Patriots RB coach Tony Dews says he needs to do a better job lightening Rhamondre Stevenson's workload.",
+      "link": "https://www.espn.com/video/clip/_/id/50879573/patriots-looking-lighten-rhamondre-stevenson-workload",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T20:38Z",
+      "autor": "",
+      "times": [
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4569173",
+          "nome": "Rhamondre Stevenson",
+          "abrev": "NE",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "876c867bca12",
+      "titulo": "Bears convert two more fourth downs, score another touchdown to lead 21-10",
+      "descricao": "The Bears are now 4-for-4 on fourth downs today against the Packers.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-convert-two-more-fourth-downs-score-another-touchdown-to-lead-21-10",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T20:32Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0354dcd7da48",
+      "titulo": "Jeremiyah Love will play for the Cardinals on Sunday",
+      "descricao": "When the Cardinals activated running back Jeremiyah Love from injured reserve on Thursday, they did not commit to playing him in Sunday's game against the Saints.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeremiyah-love-will-play-for-the-cardinals-on-sunday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T20:31Z",
+      "autor": "Josh Alper",
+      "times": [
+        "ARI",
+        "NO"
+      ],
+      "atletas": [
+        {
+          "id": "4870808",
+          "nome": "Jeremiyah Love",
+          "abrev": "ARI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "5e776e8dbd9a",
+      "titulo": "Mike Green ruled out, Kyle Hamilton listed as questionable for Ravens",
+      "descricao": "The Ravens are banged up on defense heading into Sunday's game against the Browns.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-green-ruled-out-kyle-hamilton-listed-as-questionable-for-ravens",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T20:23Z",
+      "autor": "Josh Alper",
+      "times": [
+        "BAL",
+        "CLE"
+      ],
+      "atletas": [
+        {
+          "id": "4683188",
+          "nome": "Mike Green",
+          "abrev": "BAL",
+          "posicao": "LB"
+        },
+        {
+          "id": "4575517",
+          "nome": "Kyle Hamilton",
+          "abrev": "BAL",
+          "posicao": "S"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "5ac46e60af3c",
+      "titulo": "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints",
+      "descricao": "Cardinals rookie running back Jeremiyah Love was activated to the 53-man roster Friday, and the plan is for him to play Sunday against the Saints, albeit under a watchful eye, coach Mike LaFleur said Friday.",
+      "link": "https://www.espn.com/nfl/story/_/id/50879364/cardinals-rb-jeremiyah-love-play-play-count",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T20:18Z",
+      "autor": "Josh Weinfuss",
+      "times": [
+        "ARI",
+        "NO"
+      ],
+      "atletas": [
+        {
+          "id": "4870808",
+          "nome": "Jeremiyah Love",
+          "abrev": "ARI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6f0203b1a931",
+      "titulo": "Greg Rousseau is active for the Bills against the Broncos",
+      "descricao": "Rousseau missed the last two games with a knee injury, but is back on Christmas.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/greg-rousseau-is-active-for-the-bills-against-the-broncos",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T20:16Z",
+      "autor": "Josh Alper",
+      "times": [
+        "BUF",
+        "DEN"
+      ],
+      "atletas": [
+        {
+          "id": "4362506",
+          "nome": "Greg Rousseau",
+          "abrev": "BUF",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "44f1fc1a541d",
+      "titulo": "Ben Johnson takes points off the board, converts two fourth downs to take 14-10 lead",
+      "descricao": "Johnson took a risk but made the right call when the Packers were offside on a Bears field goal.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-johnson-takes-points-off-the-board-converts-two-fourth-downs-to-take-14-10-lead",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T20:04Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ddf8633b5af1",
+      "titulo": "Bears center Jones replaces Bradbury, makes first NFL start",
+      "descricao": "Bears rookie center Logan Jones replaced veteran Garrett Bradbury in the lineup and started his first NFL game against the Packers on Friday.",
+      "link": "https://www.espn.com/nfl/story/_/id/50879280/bears-center-jones-replaces-bradbury-makes-first-nfl-start",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T20:00Z",
+      "autor": "Courtney Cronin",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "3116729",
+          "nome": "Garrett Bradbury",
+          "abrev": "CHI",
+          "posicao": "C"
+        },
+        {
+          "id": "4686907",
+          "nome": "Logan Jones",
+          "abrev": "CHI",
+          "posicao": "C"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1a9dc9985086",
+      "titulo": "Will Joe Burrow play on Saturday?",
+      "descricao": "Ben Baby provides an update to Joe Burrow's injury status.",
+      "link": "https://www.espn.com/video/clip/_/id/50879339/will-joe-burrow-play-saturday",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T19:33Z",
+      "autor": "",
+      "times": [
+        "CIN"
+      ],
+      "atletas": [
+        {
+          "id": "3915511",
+          "nome": "Joe Burrow",
+          "abrev": "CIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "058ef448c621",
+      "titulo": "Micah Parsons forces Caleb Williams fumble, Jordan Love to Matthew Golden TD ties game 7-7",
+      "descricao": "The Packers have tied it up in Chicago.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/micah-parsons-forces-caleb-williams-fumble-jordan-love-to-matthew-golden-td-ties-game-7-7",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T19:14Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "GB",
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4361423",
+          "nome": "Micah Parsons",
+          "abrev": "GB",
+          "posicao": "DE"
+        },
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        },
+        {
+          "id": "4036378",
+          "nome": "Jordan Love",
+          "abrev": "GB",
+          "posicao": "QB"
+        },
+        {
+          "id": "4701936",
+          "nome": "Matthew Golden",
+          "abrev": "GB",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "5b41a65d7909",
       "titulo": "Refs give the Bears some Christmas gifts on 17-play, 94-yard opening touchdown drive",
       "descricao": "The officiating will be scrutinized after the Bears jumped out to a 7-0 lead over the Packers.",
@@ -117,7 +729,14 @@
         "TEN",
         "WSH"
       ],
-      "atletas": [],
+      "atletas": [
+        {
+          "id": "4361423",
+          "nome": "Micah Parsons",
+          "abrev": "GB",
+          "posicao": "DE"
+        }
+      ],
       "tipo_provavel": "noticia_geral",
       "sinal_status": "REPORTADO",
       "idioma": "en"
@@ -252,7 +871,9 @@
       "autor": "",
       "times": [
         "DEN",
-        "BUF"
+        "BUF",
+        "ATL",
+        "TB"
       ],
       "atletas": [
         {
@@ -795,7 +1416,10 @@
       "fonte": "ProFootballTalk",
       "publicado_utc": "2026-12-25T10:48Z",
       "autor": "Michael David Smith",
-      "times": [],
+      "times": [
+        "CHI",
+        "GB"
+      ],
       "atletas": [],
       "tipo_provavel": "noticia_geral",
       "sinal_status": "REPORTADO",
