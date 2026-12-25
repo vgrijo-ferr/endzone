@@ -2,6 +2,230 @@
   "dia": "2026-12-25",
   "itens": [
     {
+      "id": "0b14203c82ff",
+      "titulo": "Buyout complicates potential coaching change in Pittsburgh",
+      "descricao": "For the first time in the modern era of the NFL, the Steelers face the prospect of owing a coach millions.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/buyout-complicates-potential-coaching-change-in-pittsburgh",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T15:56Z",
+      "autor": "Mike Florio",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "7fcf6159b964",
+      "titulo": "Why Tannenbaum, Whitner expect Chiefs to be one-and-done in playoffs",
+      "descricao": "Why Tannenbaum, Whitner expect Chiefs to be one-and-done in playoffs",
+      "link": "https://www.espn.com/video/clip/_/id/50878404/why-tannenbaum-whitner-expect-chiefs-one-done-playoffs",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T14:52Z",
+      "autor": "",
+      "times": [
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "4567048",
+          "nome": "Kenneth Walker III",
+          "abrev": "KC",
+          "posicao": "RB"
+        },
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        },
+        {
+          "id": "15847",
+          "nome": "Travis Kelce",
+          "abrev": "KC",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0b1e826215f3",
+      "titulo": "Source: Seahawks currently plan to start RB Joe Mixon vs. Rams",
+      "descricao": "Running back Joe Mixon has 113 career starts, including the postseason.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/source-seahawks-currently-plan-to-start-rb-joe-mixon-vs-rams",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T14:18Z",
+      "autor": "Mike Florio",
+      "times": [
+        "LAR",
+        "SEA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "09a1f45806dc",
+      "titulo": "Fantasy football rankings for Week 16: IDP",
+      "descricao": "Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855235/nfl-fantasy-football-rankings-2026-idp",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T13:53Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6fea195e28f4",
+      "titulo": "Fantasy football rankings for Week 16: Tight end",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50854954/nfl-fantasy-football-rankings-2026-te-tight-end",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T13:50Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "09e163c083c1",
+      "titulo": "Fantasy football rankings for Week 16: Wide receiver",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850471/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T13:49Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "17abbb9b5032",
+      "titulo": "Fantasy football rankings for Week 16: Running back",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850321/nfl-fantasy-football-rankings-2026-rb-running-back",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T13:48Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cdeefd8d7341",
+      "titulo": "Fantasy football rankings for Week 16: Quarterback",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850131/nfl-fantasy-football-rankings-2026-qb-quarterback",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T13:47Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "31cbe56f40b1",
+      "titulo": "Fantasy football flex and superflex rankings for Week 16",
+      "descricao": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/50850544/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T13:44Z",
+      "autor": "Eric Karabell",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "df7764db97e0",
+      "titulo": "Fantasy football rankings Week 16: PPR and superflex",
+      "descricao": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T13:43Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f835ae9f6b01",
+      "titulo": "Fantasy football rankings for Week 16: D/ST",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855167/nfl-fantasy-football-rankings-2026-dst-defense",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T13:41Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "79323c372263",
+      "titulo": "Fantasy football rankings for Week 16: Kicker",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855070/nfl-fantasy-football-rankings-2026-k-kicker",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T13:40Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "03a65a330472",
+      "titulo": "Dillon Thieneman returns, six days after concussion that sparked fencing posture",
+      "descricao": "After Eagles quarterback Jalen Hurts was diagnosed with blood clots in his lungs following a trip to London with a blood clot in his leg, a game in London with a blood clot in his leg, and a flight back from London with a blood clot in his leg, NFL chief medical officer Allen Sills downplayed the situation by insisting that Hurts received medical care that was \"very conservative, very…",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dillon-thieneman-returns-six-days-after-concussion-that-sparked-fencing-posture",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T13:37Z",
+      "autor": "Mike Florio",
+      "times": [
+        "PHI",
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4954445",
+          "nome": "Dillon Thieneman",
+          "abrev": "CHI",
+          "posicao": "S"
+        },
+        {
+          "id": "4040715",
+          "nome": "Jalen Hurts",
+          "abrev": "PHI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "8d2dcabda6fc",
       "titulo": "After Texans' first win over Eagles, Vikings are the last team Houston hasn't beaten",
       "descricao": "On Thursday night, the Texans beat the Eagles for the first time ever, ending an 0-6 streak since entering the NFL in 2002.",
