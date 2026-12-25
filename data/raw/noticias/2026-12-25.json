@@ -2,6 +2,327 @@
   "dia": "2026-12-25",
   "itens": [
     {
+      "id": "8d2dcabda6fc",
+      "titulo": "After Texans' first win over Eagles, Vikings are the last team Houston hasn't beaten",
+      "descricao": "On Thursday night, the Texans beat the Eagles for the first time ever, ending an 0-6 streak since entering the NFL in 2002.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/after-texans-first-win-over-eagles-vikings-are-the-last-team-houston-hasnt-beaten",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T13:06Z",
+      "autor": "Mike Florio",
+      "times": [
+        "HOU",
+        "MIN",
+        "PHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0d2cedf33fe1",
+      "titulo": "Texans snap 3-game skid on Stroud's late TD toss to ex-Buckeyes buddy Harrison",
+      "descricao": "On a gloomy wet night, C.J. Stroud saved his best for last, throwing the game-winning touchdown pass in the Texans' 17-13 win over the Eagles, snapping a three-game losing streak.",
+      "link": "https://www.espn.com/nfl/story/_/id/50877980/texans-snap-3-game-skid-stroud-late-td-toss-harrison",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T13:05Z",
+      "autor": "DJ Bien-Aime",
+      "times": [
+        "HOU",
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "4432577",
+          "nome": "C.J. Stroud",
+          "abrev": "HOU",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a8cecf471b96",
+      "titulo": "Joe Mixon is on track to play for first time since January 2025",
+      "descricao": "Running back Joe Mixon last played in an NFL game nearly two years ago.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-mixon-is-on-track-to-play-for-first-time-since-january-2025",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T12:48Z",
+      "autor": "Mike Florio",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cf2660ee0f03",
+      "titulo": "Fantasy football Week 16 inactives: Who is playing, who is out for Friday's games",
+      "descricao": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T12:47Z",
+      "autor": "Michael F. Florio",
+      "times": [
+        "CHI",
+        "GB",
+        "LAR",
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "4723086",
+          "nome": "Colston Loveland",
+          "abrev": "CHI",
+          "posicao": "TE"
+        },
+        {
+          "id": "4248528",
+          "nome": "Christian Watson",
+          "abrev": "GB",
+          "posicao": "WR"
+        },
+        {
+          "id": "4047365",
+          "nome": "Josh Jacobs",
+          "abrev": "GB",
+          "posicao": "RB"
+        },
+        {
+          "id": "16800",
+          "nome": "Davante Adams",
+          "abrev": "LAR",
+          "posicao": "WR"
+        },
+        {
+          "id": "4426385",
+          "nome": "Zach Charbonnet",
+          "abrev": "SEA",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7f027ebe3529",
+      "titulo": "Fantasy playbook: Week 16's lineup locks and projected scores for each game",
+      "descricao": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/50857690/fantasy-playbook-projections-lineup-locks-week-16-shadow",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T12:44Z",
+      "autor": "Mike Clay",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "907fa7ebbf72",
+      "titulo": "With six catches for 66 yards, Marvin Harrison Jr. had his best game in more than a year",
+      "descricao": "Marvin Harrison Jr. had his best game with the Texans in Thursday night's win over the Eagles.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-six-catches-for-66-yards-marvin-harrison-jr-had-his-best-game-in-more-than-a-year",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T12:26Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "HOU",
+        "PHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ae16ce11e481",
+      "titulo": "2026 NFL playoff picture: Chances to make it, risers and fallers in Week 16",
+      "descricao": "With Week 16 underway, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
+      "link": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T11:40Z",
+      "autor": "ESPN staff",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "260355f8e554",
+      "titulo": "2027 NFL draft order projections for Round 1, chances for top pick in Week 16",
+      "descricao": "ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 16, and Chargers-Dolphins will impact the No. 1 pick race.",
+      "link": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T11:39Z",
+      "autor": "ESPN staff",
+      "times": [
+        "ARI",
+        "ATL",
+        "BAL",
+        "BUF",
+        "CAR",
+        "CIN",
+        "CLE",
+        "DAL",
+        "DEN",
+        "DET",
+        "HOU",
+        "KC",
+        "LV",
+        "LAC",
+        "MIA",
+        "MIN",
+        "NE",
+        "NO",
+        "NYG",
+        "NYJ",
+        "PHI",
+        "PIT",
+        "SF",
+        "SEA",
+        "TB",
+        "TEN",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4bb59a5bec32",
+      "titulo": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
+      "descricao": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
+      "link": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T11:38Z",
+      "autor": "",
+      "times": [
+        "BUF",
+        "CAR",
+        "CHI",
+        "CIN",
+        "CLE",
+        "DEN",
+        "DET",
+        "GB",
+        "JAX",
+        "KC",
+        "LAR",
+        "MIN",
+        "NE",
+        "NYG",
+        "PIT",
+        "SF",
+        "SEA",
+        "WSH",
+        "MIA",
+        "LAC",
+        "TEN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "5d67a634ef69",
+      "titulo": "NFL holiday gift exchanges: The rules, best gifts and quarterbacks who spend big",
+      "descricao": "Whether playing it for fun or sentiment, NFL gift exchanges can mean a lot to a locker room.",
+      "link": "https://www.espn.com/nfl/story/_/id/50860995/nfl-holiday-gift-exchanges-christmas-presents",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T11:00Z",
+      "autor": "John Keim",
+      "times": [
+        "CIN",
+        "WSH",
+        "NO",
+        "DAL",
+        "DEN",
+        "CAR",
+        "KC",
+        "PHI",
+        "NYG",
+        "CHI",
+        "GB",
+        "DET",
+        "MIN",
+        "ATL",
+        "TB",
+        "SEA",
+        "LAR",
+        "ARI",
+        "SF",
+        "LAC",
+        "LV",
+        "CLE",
+        "PIT",
+        "BAL",
+        "HOU",
+        "TEN",
+        "IND",
+        "JAX",
+        "NYJ",
+        "BUF",
+        "MIA",
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "3115922",
+          "nome": "Nick Allegretti",
+          "abrev": "WSH",
+          "posicao": "G"
+        },
+        {
+          "id": "4426663",
+          "nome": "Cooper Beebe",
+          "abrev": "DAL",
+          "posicao": "C"
+        },
+        {
+          "id": "4426338",
+          "nome": "Bo Nix",
+          "abrev": "DEN",
+          "posicao": "QB"
+        },
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        },
+        {
+          "id": "3917853",
+          "nome": "Mike Jackson",
+          "abrev": "CAR",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "858c281d2ff1",
+      "titulo": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+      "descricao": "All three Christmas Day NFL games have major playoff implications for both teams.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T10:48Z",
+      "autor": "Michael David Smith",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "338dcdfe98bd",
       "titulo": "Nick Sirianni: I take responsibility for Zach Ertz not getting the Eagles receptions record",
       "descricao": "Ertz needs one catch to break the Eagles' career record. He got no targets in Thursday night's home finale.",
