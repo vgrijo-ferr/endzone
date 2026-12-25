@@ -2,6 +2,157 @@
   "dia": "2026-12-25",
   "itens": [
     {
+      "id": "27829c93c90d",
+      "titulo": "Zach Ertz gets no targets, denied shot at Eagles record in likely home finale",
+      "descricao": "Eagles coach Nick Sirianni took the heat after tight end Zach Ertz, who needed one catch to set the franchise career receptions record, was inexplicably blanked in Thursday's 17-13 loss to the Texans.",
+      "link": "https://www.espn.com/nfl/story/_/id/50877228/zach-ertz-gets-no-targets-stays-one-catch-shy-eagles-mark",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T06:38Z",
+      "autor": "",
+      "times": [
+        "PHI",
+        "HOU"
+      ],
+      "atletas": [
+        {
+          "id": "15835",
+          "nome": "Zach Ertz",
+          "abrev": "PHI",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0df51aacc07d",
+      "titulo": "Stroud connects with Harrison to rally Texans past Eagles 17-13 in rainy Philly",
+      "descricao": "— A chance to win on the road in a dreary, sloppy game in front of not much more than a few thousand fans was there for the Texans.",
+      "link": "http://www.espn.com/nfl/recap?gameId=401873140",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T05:58Z",
+      "autor": "",
+      "times": [
+        "PHI",
+        "HOU"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "30c389376bd8",
+      "titulo": "Houston Texans vs. Philadelphia Eagles: Game Highlights",
+      "descricao": "Houston Texans vs. Philadelphia Eagles: Game Highlights",
+      "link": "https://www.espn.com/video/clip/_/id/50876954/game-highlights",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T05:56Z",
+      "autor": "",
+      "times": [
+        "HOU",
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "4429013",
+          "nome": "Tank Bigsby",
+          "abrev": "PHI",
+          "posicao": "RB"
+        },
+        {
+          "id": "3843945",
+          "nome": "Foster Moreau",
+          "abrev": "HOU",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2b99c5664a7a",
+      "titulo": "Texans score late to beat Eagles in sloppy Christmas Eve game",
+      "descricao": "Houston snapped a three-game losing streak in a comeback win over Philadelphia. Here's what we learned.﻿",
+      "link": "https://www.espn.com/nfl/story/_/id/50874851/2026-nfl-philadelphia-eagles-houston-texans-christmas-eve",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T05:29Z",
+      "autor": "Tim McManus and DJ Bien-Aime",
+      "times": [
+        "PHI",
+        "HOU"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "be78e884cdd5",
+      "titulo": "Jerry Jones defends his willingness to pay coaches, while also floating a performance-based system",
+      "descricao": "The fact that Cowboys owner and G.M.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-defends-his-willingness-to-pay-coaches-while-also-floating-a-performance-based-system",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T04:38Z",
+      "autor": "Mike Florio",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f2153453752b",
+      "titulo": "49ers sticking with Eddy Pineiro for now",
+      "descricao": "Nick Wagoner explains why the 49ers didn't sign any of the three veteran kickers they brought in for tryouts, despite Pineiro's struggles. (edited)",
+      "link": "https://www.espn.com/video/clip/_/id/50876990/49ers-sticking-eddy-pineiro-now",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T04:36Z",
+      "autor": "",
+      "times": [
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "4034949",
+          "nome": "Eddy Pineiro",
+          "abrev": "SF",
+          "posicao": "PK"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "173eea7809aa",
+      "titulo": "Thursday Night Football: Texans score late to beat Eagles 17-13",
+      "descricao": "C.J. Stroud threw a 29-yard touchdown to Marvin Harrison Jr. with 46 seconds left.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-texans-score-late-to-beat-eagles-17-13",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T04:34Z",
+      "autor": "Charean Williams",
+      "times": [
+        "HOU",
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "4432577",
+          "nome": "C.J. Stroud",
+          "abrev": "HOU",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "d6909f7eb9de",
       "titulo": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
       "descricao": "Check here for top moments and TDs from Week 16, starting with Thursday's Houston at Philadelphia game.",
