@@ -1,0 +1,132 @@
+{
+  "dia": "2026-12-25",
+  "itens": [
+    {
+      "id": "d6909f7eb9de",
+      "titulo": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
+      "descricao": "Check here for top moments and TDs from Week 16, starting with Thursday's Houston at Philadelphia game.",
+      "link": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T04:10Z",
+      "autor": "NFL Nation",
+      "times": [
+        "PHI",
+        "HOU"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d56a2a1a88cb",
+      "titulo": "Mike McDaniel will participate in Netflix's Christmas Day broadcast",
+      "descricao": "Former Dolphins head coach and Chargers offensive coordinator Mike McDaniel doesn't currently have a job with an NFL team.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mcdaniel-will-participate-in-netflixs-christmas-day-broadcast",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T03:32Z",
+      "autor": "Mike Florio",
+      "times": [
+        "LAC",
+        "MIA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c31ee3759471",
+      "titulo": "University of New Mexico finds Cowboys' game plan before bowl game at The Ford Center",
+      "descricao": "The University of New Mexico beat Liberty 34-20 in the Frisco Bowl on Wednesday night.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/university-of-new-mexico-finds-cowboys-game-plan-before-bowl-game-at-the-ford-center",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T03:18Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "db65e05d2986",
+      "titulo": "George Kittle takes over as Comeback Player of the Year favorite",
+      "descricao": "For most of the season, Chiefs quarterback Patrick Mahomes was the clear favorite to win the NFL's Comeback Player of the Year award.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/george-kittle-takes-over-as-comeback-player-of-the-year-favorite",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T03:09Z",
+      "autor": "Mike Florio",
+      "times": [
+        "KC",
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "3040151",
+          "nome": "George Kittle",
+          "abrev": "SF",
+          "posicao": "TE"
+        },
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a0d830444bab",
+      "titulo": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
+      "descricao": "Here's a look at what each NFL team is wearing in Week 16, led by the Chicago Bears debuting their Rivalries look.",
+      "link": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T03:04Z",
+      "autor": "Anthony Gharib",
+      "times": [
+        "ARI",
+        "ATL",
+        "BAL",
+        "BUF",
+        "CAR",
+        "CHI",
+        "CIN",
+        "CLE",
+        "DAL",
+        "DEN",
+        "DET",
+        "GB",
+        "HOU",
+        "IND",
+        "JAX",
+        "KC",
+        "LV",
+        "LAC",
+        "LAR",
+        "MIA",
+        "MIN",
+        "NE",
+        "NO",
+        "NYG",
+        "NYJ",
+        "PHI",
+        "PIT",
+        "SF",
+        "SEA",
+        "TB",
+        "TEN",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    }
+  ]
+}

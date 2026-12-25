@@ -2,6 +2,39 @@
   "dia": "2026-12-24",
   "itens": [
     {
+      "id": "e19174d9373e",
+      "titulo": "Eagles LB Jeremiah Trotter Jr. carted off with knee injury, ruled out vs. Texans",
+      "descricao": "Eagles linebacker Jeremiah Trotter Jr. was carted off after injuring a knee in the second quarter of Thursday night's game against the Texans.",
+      "link": "https://www.espn.com/nfl/story/_/id/50876393/eagles-lb-jeremiah-trotter-carted-knee-injury-vs-texans",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T02:48Z",
+      "autor": "Tim McManus",
+      "times": [
+        "PHI",
+        "HOU"
+      ],
+      "atletas": [],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8863f60bb145",
+      "titulo": "Eagles LB Jeremiah Trotter Jr. ruled out with knee injury",
+      "descricao": "Eagles linebacker Jeremiah Trotter Jr. was carted to the training room in the second quarter.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-lb-jeremiah-trotter-jr-ruled-out-with-knee-injury",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T02:16Z",
+      "autor": "Charean Williams",
+      "times": [
+        "PHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
       "id": "d6909f7eb9de",
       "titulo": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
       "descricao": "Check here for top moments and TDs from Week 16, starting with Thursday's Houston at Philadelphia game.",
