@@ -146,7 +146,7 @@
         "idade": 27,
         "universidade": "Clemson",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3916433",
@@ -206,7 +206,7 @@
         "idade": 27,
         "universidade": "Kentucky",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4430539",

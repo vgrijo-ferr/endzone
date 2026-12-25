@@ -36,7 +36,7 @@
         "idade": 24,
         "universidade": "Georgia",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4362999",
@@ -288,7 +288,7 @@
         "idade": 32,
         "universidade": "Vanderbilt",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4043169",

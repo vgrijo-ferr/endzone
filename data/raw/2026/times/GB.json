@@ -86,7 +86,7 @@
         "idade": 28,
         "universidade": "Alabama",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4360887",
@@ -236,7 +236,7 @@
         "idade": 27,
         "universidade": "North Dakota State",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "2312707",
@@ -271,6 +271,16 @@
     ],
     "defesa": [
       {
+        "id": "4429136",
+        "nome": "Warren Brinson",
+        "camisa": "91",
+        "posicao": "DT",
+        "idade": 24,
+        "universidade": "Georgia",
+        "experiencia": 2,
+        "lesao": "Questionable"
+      },
+      {
         "id": "4688930",
         "nome": "Javon Bullard",
         "camisa": "7",
@@ -298,7 +308,7 @@
         "idade": 21,
         "universidade": "South Carolina",
         "experiencia": 0,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "4361776",
@@ -321,16 +331,6 @@
         "lesao": null
       },
       {
-        "id": "4259762",
-        "nome": "Jonathan Ford",
-        "camisa": "96",
-        "posicao": "DT",
-        "idade": 28,
-        "universidade": "Miami",
-        "experiencia": 4,
-        "lesao": null
-      },
-      {
         "id": "3124005",
         "nome": "Zaire Franklin",
         "camisa": "44",
@@ -348,7 +348,7 @@
         "idade": 25,
         "universidade": "Tennessee",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4567406",
@@ -431,6 +431,26 @@
         "lesao": null
       },
       {
+        "id": "4240706",
+        "nome": "Jason Pinnock",
+        "camisa": null,
+        "posicao": "S",
+        "idade": 27,
+        "universidade": "Pittsburgh",
+        "experiencia": 6,
+        "lesao": null
+      },
+      {
+        "id": "4426347",
+        "nome": "Mazi Smith",
+        "camisa": "63",
+        "posicao": "DT",
+        "idade": 25,
+        "universidade": "Michigan",
+        "experiencia": 5,
+        "lesao": null
+      },
+      {
         "id": "4683643",
         "nome": "Barryn Sorrell",
         "camisa": "99",
@@ -468,7 +488,7 @@
         "idade": 25,
         "universidade": "Iowa",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4036153",
@@ -552,16 +572,6 @@
         "idade": 23,
         "universidade": "UNLV",
         "experiencia": 1,
-        "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4429136",
-        "nome": "Warren Brinson",
-        "camisa": "91",
-        "posicao": "DT",
-        "idade": 24,
-        "universidade": "Georgia",
-        "experiencia": 2,
         "lesao": "Injured Reserve"
       },
       {

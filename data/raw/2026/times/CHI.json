@@ -311,6 +311,16 @@
         "lesao": null
       },
       {
+        "id": "4034953",
+        "nome": "C.J. Gardner-Johnson",
+        "camisa": "35",
+        "posicao": "S",
+        "idade": 29,
+        "universidade": "Florida",
+        "experiencia": 7,
+        "lesao": null
+      },
+      {
         "id": "4361093",
         "nome": "Kyler Gordon",
         "camisa": "6",
@@ -318,7 +328,7 @@
         "idade": 27,
         "universidade": "Washington",
         "experiencia": 5,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "4365629",
@@ -329,16 +339,6 @@
         "universidade": "Montana State",
         "experiencia": 4,
         "lesao": null
-      },
-      {
-        "id": "4242402",
-        "nome": "Elijah Hicks",
-        "camisa": "22",
-        "posicao": "S",
-        "idade": 27,
-        "universidade": "California",
-        "experiencia": 5,
-        "lesao": "Doubtful"
       },
       {
         "id": "4241007",
@@ -368,7 +368,7 @@
         "idade": 27,
         "universidade": "Texas A&M",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4243253",
@@ -378,6 +378,16 @@
         "idade": 27,
         "universidade": "Utah",
         "experiencia": 7,
+        "lesao": null
+      },
+      {
+        "id": "4360203",
+        "nome": "Elijah Jones",
+        "camisa": "37",
+        "posicao": "CB",
+        "idade": 26,
+        "universidade": "Boston College",
+        "experiencia": 3,
         "lesao": null
       },
       {
@@ -428,7 +438,7 @@
         "idade": 25,
         "universidade": "Utah",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4372576",
@@ -488,7 +498,7 @@
         "idade": 22,
         "universidade": "Oregon",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4879561",
@@ -632,6 +642,16 @@
         "idade": 29,
         "universidade": "Pittsburg State",
         "experiencia": 4,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4242402",
+        "nome": "Elijah Hicks",
+        "camisa": "22",
+        "posicao": "S",
+        "idade": 27,
+        "universidade": "California",
+        "experiencia": 5,
         "lesao": "Injured Reserve"
       },
       {

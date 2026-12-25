@@ -348,7 +348,7 @@
         "idade": 28,
         "universidade": "Ohio State",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4565769",
@@ -398,7 +398,7 @@
         "idade": 31,
         "universidade": "Ole Miss",
         "experiencia": 10,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4037559",
@@ -431,6 +431,16 @@
         "lesao": null
       },
       {
+        "id": "4912190",
+        "nome": "Red Murdock",
+        "camisa": "50",
+        "posicao": "LB",
+        "idade": 23,
+        "universidade": "Buffalo",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
         "id": "4683535",
         "nome": "Tyler Onyedim",
         "camisa": "98",
@@ -438,7 +448,7 @@
         "idade": 23,
         "universidade": "Texas A&M",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4039007",
@@ -488,7 +498,7 @@
         "idade": 33,
         "universidade": "Montana State",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4428503",
@@ -548,6 +558,16 @@
         "idade": 28,
         "universidade": "Iowa State",
         "experiencia": 4,
+        "lesao": null
+      },
+      {
+        "id": "4430973",
+        "nome": "Johnny Walker",
+        "camisa": "59",
+        "posicao": "LB",
+        "idade": 25,
+        "universidade": "Missouri",
+        "experiencia": 2,
         "lesao": null
       }
     ],

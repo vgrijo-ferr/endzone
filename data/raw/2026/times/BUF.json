@@ -196,7 +196,7 @@
         "idade": 24,
         "universidade": "Washington",
         "experiencia": 1,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4033748",
@@ -358,7 +358,7 @@
         "idade": 30,
         "universidade": "Washington",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": "Injured Reserve"
       },
       {
         "id": "4688931",
@@ -428,7 +428,7 @@
         "idade": 23,
         "universidade": "Arkansas",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "5076951",
@@ -438,6 +438,16 @@
         "idade": 21,
         "universidade": "South Carolina",
         "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "4241468",
+        "nome": "Phidarian Mathis",
+        "camisa": "72",
+        "posicao": "DT",
+        "idade": 28,
+        "universidade": "Alabama",
+        "experiencia": 5,
         "lesao": null
       },
       {
@@ -508,6 +518,16 @@
         "idade": 22,
         "universidade": "Kentucky",
         "experiencia": 2,
+        "lesao": null
+      },
+      {
+        "id": "3042717",
+        "nome": "Tre'Davious White",
+        "camisa": "27",
+        "posicao": "CB",
+        "idade": 31,
+        "universidade": "LSU",
+        "experiencia": 9,
         "lesao": null
       },
       {

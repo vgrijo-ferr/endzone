@@ -26,7 +26,7 @@
         "idade": 25,
         "universidade": "UCLA",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "3929636",
@@ -176,7 +176,7 @@
         "idade": 30,
         "universidade": "Notre Dame",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4370807",
@@ -338,7 +338,7 @@
         "idade": 28,
         "universidade": "Alabama",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4362851",

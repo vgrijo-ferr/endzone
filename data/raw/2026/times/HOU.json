@@ -42,7 +42,7 @@
         "id": "3128412",
         "nome": "Evan Brown",
         "camisa": "63",
-        "posicao": "G",
+        "posicao": "C",
         "idade": 30,
         "universidade": "SMU",
         "experiencia": 8,
@@ -76,7 +76,7 @@
         "idade": 27,
         "universidade": "Houston",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4362478",
@@ -199,6 +199,16 @@
         "lesao": null
       },
       {
+        "id": "5094042",
+        "nome": "Josh Pitsenberger",
+        "camisa": "31",
+        "posicao": "RB",
+        "idade": 23,
+        "universidade": "Yale",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
         "id": "4372716",
         "nome": "Nikko Remigio",
         "camisa": "88",
@@ -266,7 +276,7 @@
         "idade": 32,
         "universidade": "Virginia Tech",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4428656",
@@ -338,7 +348,7 @@
         "idade": 26,
         "universidade": "Mississippi State",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4037584",
@@ -368,6 +378,16 @@
         "idade": 28,
         "universidade": "Illinois",
         "experiencia": 5,
+        "lesao": null
+      },
+      {
+        "id": "4699802",
+        "nome": "Sabastian Harsh",
+        "camisa": "54",
+        "posicao": "DE",
+        "idade": 25,
+        "universidade": "NC State",
+        "experiencia": 0,
         "lesao": null
       },
       {
@@ -912,10 +932,10 @@
       "data_utc": "2026-12-25T01:15Z",
       "em_casa": false,
       "adversario": "PHI",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 17,
+      "placar_adv": 13,
+      "resultado": "V"
     },
     {
       "id": "401873171",
@@ -948,35 +968,35 @@
       "nome": "C.J. Stroud",
       "camisa": "7",
       "posicao": "QB",
-      "valor": "332/523, 3729 jardas, 27 TD, 8 INT"
+      "valor": "348/551, 3843 jardas, 29 TD, 8 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Woody Marks",
       "camisa": "4",
       "posicao": "RB",
-      "valor": "141 corridas, 496 jardas, 2 TD"
+      "valor": "158 corridas, 564 jardas, 2 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Nico Collins",
       "camisa": "12",
       "posicao": "WR",
-      "valor": "61 recepções, 773 jardas, 6 TD"
+      "valor": "64 recepções, 781 jardas, 6 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Reed Blankenship",
       "camisa": "6",
       "posicao": "S",
-      "valor": "84"
+      "valor": "91"
     },
     {
       "categoria": "Sacks",
       "nome": "Will Anderson Jr.",
       "camisa": "51",
       "posicao": "DE",
-      "valor": "11.5"
+      "valor": "12.5"
     },
     {
       "categoria": "Interceptações",

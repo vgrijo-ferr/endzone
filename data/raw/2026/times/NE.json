@@ -86,7 +86,7 @@
         "idade": 26,
         "universidade": "Liberty",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4039505",
@@ -629,7 +629,7 @@
         "nome": "Caleb Lomu",
         "camisa": "74",
         "posicao": "OT",
-        "idade": 21,
+        "idade": 22,
         "universidade": "Utah",
         "experiencia": 0,
         "lesao": "Injured Reserve"

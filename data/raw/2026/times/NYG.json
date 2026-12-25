@@ -136,7 +136,7 @@
         "idade": 34,
         "universidade": "Canisius",
         "experiencia": 11,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4870914",
@@ -146,7 +146,7 @@
         "idade": 21,
         "universidade": "Miami",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4686362",
@@ -538,7 +538,7 @@
         "idade": 26,
         "universidade": "Oregon",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4362492",

@@ -56,7 +56,7 @@
         "idade": 30,
         "universidade": "LSU",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4362628",
@@ -216,7 +216,7 @@
         "idade": 31,
         "universidade": "Oklahoma",
         "experiencia": 10,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3125082",
@@ -278,7 +278,7 @@
         "idade": 31,
         "universidade": "Alabama",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4567098",
@@ -348,7 +348,7 @@
         "idade": 30,
         "universidade": "Lenoir Rhyne",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "3917797",
@@ -468,7 +468,7 @@
         "idade": 28,
         "universidade": "Minnesota",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4428985",

@@ -36,7 +36,7 @@
         "idade": 28,
         "universidade": "SMU",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4715355",
@@ -56,7 +56,7 @@
         "idade": 24,
         "universidade": "Oregon",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3926231",
@@ -99,6 +99,16 @@
         "lesao": null
       },
       {
+        "id": "4362186",
+        "nome": "Erik Ezukanma",
+        "camisa": "82",
+        "posicao": "WR",
+        "idade": 26,
+        "universidade": "Texas Tech",
+        "experiencia": 4,
+        "lesao": null
+      },
+      {
         "id": "3121023",
         "nome": "Dallas Goedert",
         "camisa": "88",
@@ -107,6 +117,16 @@
         "universidade": "South Dakota State",
         "experiencia": 9,
         "lesao": null
+      },
+      {
+        "id": "15797",
+        "nome": "Lane Johnson",
+        "camisa": "65",
+        "posicao": "OT",
+        "idade": 36,
+        "universidade": "Oklahoma",
+        "experiencia": 14,
+        "lesao": "Out"
       },
       {
         "id": "4567802",
@@ -229,6 +249,16 @@
         "lesao": null
       },
       {
+        "id": "4714365",
+        "nome": "Carson Steele",
+        "camisa": "34",
+        "posicao": "RB",
+        "idade": 24,
+        "universidade": "UCLA",
+        "experiencia": 2,
+        "lesao": null
+      },
+      {
         "id": "4362805",
         "nome": "Tyler Steen",
         "camisa": "56",
@@ -278,7 +308,7 @@
         "idade": 25,
         "universidade": "Georgia",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4240456",
@@ -358,7 +388,7 @@
         "idade": 33,
         "universidade": "Auburn",
         "experiencia": 11,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4689651",
@@ -438,7 +468,7 @@
         "idade": 24,
         "universidade": "Georgia",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4569586",
@@ -465,10 +495,10 @@
         "nome": "Jeremiah Trotter Jr.",
         "camisa": "54",
         "posicao": "LB",
-        "idade": 23,
+        "idade": 24,
         "universidade": "Clemson",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4872850",
@@ -822,10 +852,10 @@
       "data_utc": "2026-12-25T01:15Z",
       "em_casa": true,
       "adversario": "HOU",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 13,
+      "placar_adv": 17,
+      "resultado": "D"
     },
     {
       "id": "401873170",
@@ -872,14 +902,14 @@
       "nome": "DeVonta Smith",
       "camisa": "6",
       "posicao": "WR",
-      "valor": "50 recepções, 710 jardas, 6 TD"
+      "valor": "53 recepções, 754 jardas, 6 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Jihaad Campbell",
       "camisa": "11",
       "posicao": "LB",
-      "valor": "98"
+      "valor": "103"
     },
     {
       "categoria": "Sacks",

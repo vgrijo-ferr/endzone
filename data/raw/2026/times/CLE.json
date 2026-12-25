@@ -348,7 +348,7 @@
         "idade": 23,
         "universidade": "Michigan",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4600415",

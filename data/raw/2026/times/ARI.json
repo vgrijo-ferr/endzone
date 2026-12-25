@@ -186,7 +186,7 @@
         "idade": 33,
         "universidade": "Oregon State",
         "experiencia": 11,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4428512",
@@ -652,7 +652,7 @@
         "idade": 21,
         "universidade": "Notre Dame",
         "experiencia": 0,
-        "lesao": "Injured Reserve"
+        "lesao": "Questionable"
       },
       {
         "id": "4686338",

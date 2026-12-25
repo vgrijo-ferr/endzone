@@ -318,7 +318,7 @@
         "idade": 23,
         "universidade": "Texas",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "11284",
@@ -328,7 +328,7 @@
         "idade": 40,
         "universidade": "Miami",
         "experiencia": 19,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4683188",
@@ -358,7 +358,7 @@
         "idade": 29,
         "universidade": "California",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4565350",
