@@ -2,6 +2,231 @@
   "dia": "2026-12-25",
   "itens": [
     {
+      "id": "5b41a65d7909",
+      "titulo": "Refs give the Bears some Christmas gifts on 17-play, 94-yard opening touchdown drive",
+      "descricao": "The officiating will be scrutinized after the Bears jumped out to a 7-0 lead over the Packers.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/refs-give-the-bears-some-christmas-gifts-on-17-play-94-yard-opening-touchdown-drive",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T18:37Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1ed59cc2854d",
+      "titulo": "Packers' Micah Parsons in Grinch mode for Bears game, affirms anti-Santa stance",
+      "descricao": "The Packers' Micah Parsons seemed to reaffirm his anti-Santa stance when he arrived for the Christmas Day game against the Chicago Bears wearing a Grinch mask.",
+      "link": "https://www.espn.com/nfl/story/_/id/50878816/packers-micah-parsons-goes-grinch-reaffirms-anti-santa",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T18:20Z",
+      "autor": "Rob Demovsky",
+      "times": [
+        "GB",
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4361423",
+          "nome": "Micah Parsons",
+          "abrev": "GB",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4051748e6c79",
+      "titulo": "Troy Aikman has gotten calls from Commissioner Roger Goodell over in-game commentary",
+      "descricao": "During his many years of calling NFL games, ESPN's Troy Aikman hasn't bitten his tongue when it comes to making critical comments about officiating.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/troy-aikman-has-gotten-calls-from-commissioner-roger-goodell-over-in-game-commentary",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T17:56Z",
+      "autor": "Mike Florio",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "eff425c7fe26",
+      "titulo": "NFL Week 16 picks: Our experts face off on Packers at Bears, Bills at Broncos and more",
+      "descricao": "CBS Sports writers Jordan Dajani and Jared Dubin predict this weekend's top games",
+      "link": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-expert-picks-packers-bears-bills-broncos-more/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-25T17:28Z",
+      "autor": "Jordan Dajani",
+      "times": [
+        "BUF",
+        "CHI",
+        "DEN",
+        "GB"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "67f5e32d7d66",
+      "titulo": "Cold weather, bold fashion: Will Anderson Jr. leads NFL Week 16 arrivals",
+      "descricao": "NFL players set the tone in Week 16 by arriving in style.",
+      "link": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T17:17Z",
+      "autor": "ESPN Staff",
+      "times": [
+        "SF",
+        "LAC",
+        "SEA",
+        "PHI",
+        "ARI",
+        "ATL",
+        "BAL",
+        "BUF",
+        "CAR",
+        "CHI",
+        "CIN",
+        "CLE",
+        "DAL",
+        "DEN",
+        "DET",
+        "GB",
+        "HOU",
+        "IND",
+        "JAX",
+        "KC",
+        "LV",
+        "LAR",
+        "MIA",
+        "MIN",
+        "NE",
+        "NO",
+        "NYG",
+        "NYJ",
+        "PIT",
+        "TB",
+        "TEN",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8ed919766f12",
+      "titulo": "Micah Parsons arrives as the Grinch to pivotal Packers' matchup in Chicago",
+      "descricao": "Micah Parsons arrives as the Grinch to pivotal Packers' matchup in Chicago",
+      "link": "https://www.espn.com/video/clip/_/id/50878745/micah-parsons-arrives-grinch-pivotal-packers-matchup-chicago",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T16:49Z",
+      "autor": "",
+      "times": [
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4361423",
+          "nome": "Micah Parsons",
+          "abrev": "GB",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e0c2162035c9",
+      "titulo": "Packers DT Warren Brinson active for first time this season, will play vs. Bears",
+      "descricao": "For the first time this season, Packers defensive tackle Warren Brinson is ready to play.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-dt-warren-brinson-active-for-first-time-this-season-will-play-vs-bears",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T16:44Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4429136",
+          "nome": "Warren Brinson",
+          "abrev": "GB",
+          "posicao": "DT"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b47983fdb86b",
+      "titulo": "Eagles fail to capitalize against Texans",
+      "descricao": "Timothy McManus recaps the Eagles' loss to the Texans on Christmas Eve.",
+      "link": "https://www.espn.com/video/clip/_/id/50878690/eagles-fail-capitalize-texans",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T16:25Z",
+      "autor": "",
+      "times": [
+        "PHI",
+        "HOU"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3482d765301e",
+      "titulo": "What do Steelers expect Will Howard to bring to offense?",
+      "descricao": "Brooke Pryor details what the Steelers expect Will Howard to bring to the offense as the starter.",
+      "link": "https://www.espn.com/video/clip/_/id/50878645/what-do-steelers-expect-howard-bring-offense",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T16:09Z",
+      "autor": "",
+      "times": [
+        "CHI",
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4429955",
+          "nome": "Will Howard",
+          "abrev": "PIT",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "5d7ce3cbb16c",
+      "titulo": "'First Take' crew criticizes Sirianni after Ertz doesn't get Eagles' record",
+      "descricao": "'First Take' crew criticizes Sirianni after Ertz doesn't get Eagles' record",
+      "link": "https://www.espn.com/video/clip/_/id/50878577/first-take-crew-criticizes-sirianni-ertz-get-eagles-record",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T16:01Z",
+      "autor": "",
+      "times": [
+        "PHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "0b14203c82ff",
       "titulo": "Buyout complicates potential coaching change in Pittsburgh",
       "descricao": "For the first time in the modern era of the NFL, the Steelers face the prospect of owing a coach millions.",
@@ -15,6 +240,36 @@
       "atletas": [],
       "tipo_provavel": "noticia_geral",
       "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "687e0a5d3607",
+      "titulo": "A year after wild OT playoff finish, Broncos' Bo Nix and Bills' Josh Allen hit their stride again",
+      "descricao": "— Heading into the Christmas Day showdown with Josh Allen and the Buffalo Bills, Denver Broncos quarterback Bo Nix finally looks like he's all the...",
+      "link": "http://www.espn.com/nfl/preview?gameId=401873142",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T15:42Z",
+      "autor": "",
+      "times": [
+        "DEN",
+        "BUF"
+      ],
+      "atletas": [
+        {
+          "id": "4426338",
+          "nome": "Bo Nix",
+          "abrev": "DEN",
+          "posicao": "QB"
+        },
+        {
+          "id": "3918298",
+          "nome": "Josh Allen",
+          "abrev": "BUF",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
       "idioma": "en"
     },
     {
@@ -730,7 +985,9 @@
       "autor": "NFL Nation",
       "times": [
         "PHI",
-        "HOU"
+        "HOU",
+        "CHI",
+        "GB"
       ],
       "atletas": [],
       "tipo_provavel": "noticia_geral",
