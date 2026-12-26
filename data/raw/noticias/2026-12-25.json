@@ -497,7 +497,14 @@
         "SEA",
         "LAR"
       ],
-      "atletas": [],
+      "atletas": [
+        {
+          "id": "3116385",
+          "nome": "Joe Mixon",
+          "abrev": "SEA",
+          "posicao": "RB"
+        }
+      ],
       "tipo_provavel": "transacao",
       "sinal_status": "REPORTADO",
       "idioma": "en"

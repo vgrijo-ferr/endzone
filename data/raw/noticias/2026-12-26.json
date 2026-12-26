@@ -2,6 +2,52 @@
   "dia": "2026-12-26",
   "itens": [
     {
+      "id": "f101209d31db",
+      "titulo": "Sean McVay: Rams' loss is on me, no excuse for the fourth down quarterback sneak I called",
+      "descricao": "McVay said the players were good enough to win on Christmas night, but he wasn't.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-mcvay-rams-loss-is-on-me-no-excuse-for-the-fourth-down-quarterback-sneak-i-called",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T09:17Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "LAR"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0df51aacc07d",
+      "titulo": "Josh Allen’s late 46-yard TD stuns the Broncos, snapping Denver’s 18-game one-score streak",
+      "descricao": "— Bo Nix and the Denver Broncos don't own the fourth-quarter magic anymore and neither do they have the inside track at the AFC's top playoff seed, which belongs to Josh Allen and the Buffalo Bills, who rallied for a 24-20 Christmas Day win in the...",
+      "link": "http://www.espn.com/nfl/recap?gameId=401873142",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T07:53Z",
+      "autor": "",
+      "times": [
+        "DEN",
+        "BUF"
+      ],
+      "atletas": [
+        {
+          "id": "3918298",
+          "nome": "Josh Allen",
+          "abrev": "BUF",
+          "posicao": "QB"
+        },
+        {
+          "id": "4426338",
+          "nome": "Bo Nix",
+          "abrev": "DEN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "4d51b55ab2ba",
       "titulo": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
       "descricao": "Seahawks star WR Jaxon Smith-Njigba made more history after torching All-Pro CB Trent McDuffie for 121 yards and the go-ahead TD.",
@@ -116,6 +162,23 @@
           "posicao": "QB"
         }
       ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "858c281d2ff1",
+      "titulo": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+      "descricao": "The Seahawks' win over the Rams puts the defending Super Bowl champions in Seattle in great shape to return to the playoffs, and leaves the preseason Super Bowl favorites in Los Angeles with almost no chance of making the playoffs.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T05:50Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "LAR",
+        "SEA"
+      ],
+      "atletas": [],
       "tipo_provavel": "noticia_geral",
       "sinal_status": "REPORTADO",
       "idioma": "en"
