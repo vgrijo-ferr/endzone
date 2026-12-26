@@ -2,6 +2,286 @@
   "dia": "2026-12-26",
   "itens": [
     {
+      "id": "f47ef16f5f8e",
+      "titulo": "Jevon Kearse rooting for Jets' David Bailey to break his rookie sack record",
+      "descricao": "Jevon Kearse is amazed that his single-season sack record for rookies has stood for 26 seasons, and now he's ready to hand it off. His message to Jets edge rusher David Bailey: Come get it, kid.",
+      "link": "https://www.espn.com/nfl/story/_/id/50885422/kearse-rooting-jets-bailey-break-rookie-sack-record",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T18:55Z",
+      "autor": "Rich Cimini",
+      "times": [
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "4685248",
+          "nome": "David Bailey",
+          "abrev": "NYJ",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d09e735d6967",
+      "titulo": "Agent issues statement defending Packers LB Zaire Franklin",
+      "descricao": "Drew Rosenhaus insists Franklin did not intend to injure Bears RB Kyle Monangai.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/agent-issues-statement-defending-packers-lb-zaire-franklin",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T18:43Z",
+      "autor": "Mike Florio",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "3124005",
+          "nome": "Zaire Franklin",
+          "abrev": "GB",
+          "posicao": "LB"
+        },
+        {
+          "id": "4608686",
+          "nome": "Kyle Monangai",
+          "abrev": "CHI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f49a779b7860",
+      "titulo": "Steelers rule out TE Pat Freiermuth (knee, hamstring)",
+      "descricao": "Steelers tight end Pat Freiermuth has been downgraded to out for Sunday's game against the Panthers with knee and hamstring injuries.",
+      "link": "https://www.espn.com/nfl/story/_/id/50885262/steelers-rule-te-pat-freiermuth-knee-hamstring",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T18:29Z",
+      "autor": "Brooke Pryor",
+      "times": [
+        "PIT",
+        "CAR"
+      ],
+      "atletas": [
+        {
+          "id": "4361411",
+          "nome": "Pat Freiermuth",
+          "abrev": "PIT",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "38beb3c733af",
+      "titulo": "Steelers downgrade TE Pat Freiermuth to out for Sunday vs. Panthers",
+      "descricao": "The Steelers will be without another key starting member of the offense for Sunday's game against the Panthers.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-downgrade-te-pat-freiermuth-to-out-for-sunday-vs-panthers",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T18:26Z",
+      "autor": "Mike Florio",
+      "times": [
+        "CAR",
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4361411",
+          "nome": "Pat Freiermuth",
+          "abrev": "PIT",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7f027ebe3529",
+      "titulo": "Fantasy playbook: Week 16's lineup locks and projected scores for each game",
+      "descricao": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/50857690/fantasy-playbook-projections-lineup-locks-week-16-shadow",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T17:44Z",
+      "autor": "Mike Clay",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "74d9083b26c3",
+      "titulo": "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai",
+      "descricao": "Packers LB Zaire Franklin was adamant he didn't twist RB Kyle Monangai's leg in a play that many Bears players called dirty and that resulted in a knee injury.",
+      "link": "https://www.espn.com/nfl/story/_/id/50880467/packers-franklin-adamant-did-not-try-injure-monangai",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T17:41Z",
+      "autor": "Rob Demovsky and Courtney Cronin",
+      "times": [
+        "GB",
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "3124005",
+          "nome": "Zaire Franklin",
+          "abrev": "GB",
+          "posicao": "LB"
+        },
+        {
+          "id": "4608686",
+          "nome": "Kyle Monangai",
+          "abrev": "CHI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "df7764db97e0",
+      "titulo": "Fantasy football rankings Week 16: PPR and superflex",
+      "descricao": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T17:06Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cdeefd8d7341",
+      "titulo": "Fantasy football rankings for Week 16: Quarterback",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850131/nfl-fantasy-football-rankings-2026-qb-quarterback",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T17:06Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f835ae9f6b01",
+      "titulo": "Fantasy football rankings for Week 16: D/ST",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855167/nfl-fantasy-football-rankings-2026-dst-defense",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T17:01Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "17abbb9b5032",
+      "titulo": "Fantasy football rankings for Week 16: Running back",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850321/nfl-fantasy-football-rankings-2026-rb-running-back",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T17:01Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "09e163c083c1",
+      "titulo": "Fantasy football rankings for Week 16: Wide receiver",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850471/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T17:01Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6fea195e28f4",
+      "titulo": "Fantasy football rankings for Week 16: Tight end",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50854954/nfl-fantasy-football-rankings-2026-te-tight-end",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T17:00Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "79323c372263",
+      "titulo": "Fantasy football rankings for Week 16: Kicker",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855070/nfl-fantasy-football-rankings-2026-k-kicker",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T16:59Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "09a1f45806dc",
+      "titulo": "Fantasy football rankings for Week 16: IDP",
+      "descricao": "Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855235/nfl-fantasy-football-rankings-2026-idp",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T16:59Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "03b8ea5cd11c",
+      "titulo": "This young fan is stoked to get an Amon-Ra St. Brown jersey for Christmas",
+      "descricao": "This young fan is stoked to get an Amon-Ra St. Brown jersey for Christmas",
+      "link": "https://www.espn.com/video/clip/_/id/50884613/this-young-fan-stoked-get-amon-ra-st-brown-jersey-christmas",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T16:04Z",
+      "autor": "",
+      "times": [
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4374302",
+          "nome": "Amon-Ra St. Brown",
+          "abrev": "DET",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "a1e2ef01ad59",
       "titulo": "Matt LaFleur: Penalties were killer for us on Friday",
       "descricao": "Penalties have been a problem for the Packers throughout the 2026 season and that remained the case in Friday's loss to the Bears.",
@@ -54,6 +334,23 @@
       "atletas": [],
       "tipo_provavel": "noticia_geral",
       "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ab951c7230d9",
+      "titulo": "Win and in for the Seahawks",
+      "descricao": "Brady Henderson reports on the Seahawks' playoff situation after their win vs. the Rams.",
+      "link": "https://www.espn.com/video/clip/_/id/50884535/win-the-seahawks",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T15:39Z",
+      "autor": "",
+      "times": [
+        "SEA",
+        "LAR"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
       "idioma": "en"
     },
     {
