@@ -1,0 +1,589 @@
+{
+  "id": "401873141",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 16,
+  "data_utc": "2026-12-25T18:00Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Soldier Field",
+    "cidade": "Chicago",
+    "estado": "IL",
+    "publico": 60188
+  },
+  "casa": {
+    "id": "3",
+    "abrev": "CHI",
+    "nome": "Chicago Bears",
+    "nome_curto": "Bears",
+    "cor": "#0b1c3a",
+    "cor_alt": "#e64100",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+    "placar": 21,
+    "vencedor": true,
+    "parciais": [
+      7,
+      0,
+      7,
+      7
+    ],
+    "recorde": "12-3"
+  },
+  "visitante": {
+    "id": "9",
+    "abrev": "GB",
+    "nome": "Green Bay Packers",
+    "nome_curto": "Packers",
+    "cor": "#204e32",
+    "cor_alt": "#ffb612",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+    "placar": 19,
+    "vencedor": false,
+    "parciais": [
+      0,
+      10,
+      0,
+      9
+    ],
+    "recorde": "8-7"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "3:27",
+      "time": "CHI",
+      "tipo": "TD",
+      "texto": "Rome Odunze 1 Yd pass from Caleb Williams (Cairo Santos Kick)",
+      "placar_casa": 7,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 2,
+      "relogio": "5:00",
+      "time": "GB",
+      "tipo": "TD",
+      "texto": "Matthew Golden 22 Yd pass from Jordan Love (Trey Smack Kick)",
+      "placar_casa": 7,
+      "placar_visitante": 7
+    },
+    {
+      "quarto": 2,
+      "relogio": "0:00",
+      "time": "GB",
+      "tipo": "FG",
+      "texto": "Trey Smack 22 Yd Field Goal ",
+      "placar_casa": 7,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 3,
+      "relogio": "3:58",
+      "time": "CHI",
+      "tipo": "TD",
+      "texto": "D'Andre Swift 1 Yd Rush (Cairo Santos Kick)",
+      "placar_casa": 14,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 4,
+      "relogio": "9:32",
+      "time": "CHI",
+      "tipo": "TD",
+      "texto": "D'Andre Swift 19 Yd Rush (Cairo Santos Kick)",
+      "placar_casa": 21,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 4,
+      "relogio": "3:51",
+      "time": "GB",
+      "tipo": "FG",
+      "texto": "Trey Smack 49 Yd Field Goal ",
+      "placar_casa": 21,
+      "placar_visitante": 13
+    },
+    {
+      "quarto": 4,
+      "relogio": "1:16",
+      "time": "GB",
+      "tipo": "TD",
+      "texto": "Savion Williams 14 Yd pass from Jordan Love (Two-Point Pass Conversion Failed)",
+      "placar_casa": 21,
+      "placar_visitante": 19
+    }
+  ],
+  "jogadores": {
+    "GB": {
+      "passe": [
+        {
+          "id": "4036378",
+          "nome": "Jordan Love",
+          "camisa": "10",
+          "stats": {
+            "C/ATT": "21/37",
+            "YDS": "270",
+            "AVG": "7.3",
+            "TD": "2",
+            "INT": "2",
+            "SACKS": "2-15",
+            "QBR": "67.9",
+            "RTG": "75.3"
+          }
+        },
+        {
+          "id": "4248528",
+          "nome": "Christian Watson",
+          "camisa": "9",
+          "stats": {
+            "C/ATT": "1/1",
+            "YDS": "9",
+            "AVG": "9.0",
+            "TD": "0",
+            "INT": "0",
+            "SACKS": "0-0",
+            "QBR": "0.9",
+            "RTG": "104.2"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "id": "4047365",
+          "nome": "Josh Jacobs",
+          "camisa": "8",
+          "stats": {
+            "CAR": "16",
+            "YDS": "29",
+            "AVG": "1.8",
+            "TD": "0",
+            "LONG": "5"
+          }
+        },
+        {
+          "id": "4036378",
+          "nome": "Jordan Love",
+          "camisa": "10",
+          "stats": {
+            "CAR": "1",
+            "YDS": "4",
+            "AVG": "4.0",
+            "TD": "0",
+            "LONG": "4"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "id": "4431487",
+          "nome": "Savion Williams",
+          "camisa": "83",
+          "stats": {
+            "REC": "6",
+            "YDS": "105",
+            "AVG": "17.5",
+            "TD": "1",
+            "LONG": "25",
+            "TGTS": "8"
+          }
+        },
+        {
+          "id": "4701936",
+          "nome": "Matthew Golden",
+          "camisa": "0",
+          "stats": {
+            "REC": "4",
+            "YDS": "65",
+            "AVG": "16.3",
+            "TD": "1",
+            "LONG": "22",
+            "TGTS": "6"
+          }
+        },
+        {
+          "id": "4248528",
+          "nome": "Christian Watson",
+          "camisa": "9",
+          "stats": {
+            "REC": "4",
+            "YDS": "57",
+            "AVG": "14.3",
+            "TD": "0",
+            "LONG": "25",
+            "TGTS": "8"
+          }
+        },
+        {
+          "id": "3054212",
+          "nome": "Jonnu Smith",
+          "camisa": "18",
+          "stats": {
+            "REC": "5",
+            "YDS": "35",
+            "AVG": "7.0",
+            "TD": "0",
+            "LONG": "17",
+            "TGTS": "6"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "id": "4428863",
+          "nome": "Evan Williams",
+          "camisa": "33",
+          "stats": {
+            "TOT": "11",
+            "SOLO": "6",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "3124005",
+          "nome": "Zaire Franklin",
+          "camisa": "44",
+          "stats": {
+            "TOT": "10",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4567406",
+          "nome": "Ty'Ron Hopper",
+          "camisa": "59",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "6",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4241470",
+          "nome": "Xavier McKinney",
+          "camisa": "29",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4361423",
+          "nome": "Micah Parsons",
+          "camisa": "1",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "3",
+            "SACKS": "2",
+            "TFL": "2",
+            "PD": "0",
+            "QB HTS": "3",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4259493",
+          "nome": "Keisean Nixon",
+          "camisa": "25",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [],
+      "chutes": [
+        {
+          "id": "4869461",
+          "nome": "Trey Smack",
+          "camisa": "28",
+          "stats": {
+            "FG": "2/2",
+            "PCT": "100.0",
+            "LONG": "49",
+            "XP": "1/1",
+            "PTS": "7"
+          }
+        }
+      ]
+    },
+    "CHI": {
+      "passe": [
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "camisa": "18",
+          "stats": {
+            "C/ATT": "17/28",
+            "YDS": "120",
+            "AVG": "4.3",
+            "TD": "1",
+            "INT": "0",
+            "SACKS": "3-13",
+            "QBR": "36.7",
+            "RTG": "82.4"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "id": "4259545",
+          "nome": "D'Andre Swift",
+          "camisa": "4",
+          "stats": {
+            "CAR": "19",
+            "YDS": "63",
+            "AVG": "3.3",
+            "TD": "2",
+            "LONG": "19"
+          }
+        },
+        {
+          "id": "4608686",
+          "nome": "Kyle Monangai",
+          "camisa": "25",
+          "stats": {
+            "CAR": "13",
+            "YDS": "54",
+            "AVG": "4.2",
+            "TD": "0",
+            "LONG": "12"
+          }
+        },
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "camisa": "18",
+          "stats": {
+            "CAR": "5",
+            "YDS": "6",
+            "AVG": "1.2",
+            "TD": "0",
+            "LONG": "6"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "id": "4685278",
+          "nome": "Luther Burden III",
+          "camisa": "10",
+          "stats": {
+            "REC": "3",
+            "YDS": "22",
+            "AVG": "7.3",
+            "TD": "0",
+            "LONG": "14",
+            "TGTS": "4"
+          }
+        },
+        {
+          "id": "4723086",
+          "nome": "Colston Loveland",
+          "camisa": "84",
+          "stats": {
+            "REC": "3",
+            "YDS": "22",
+            "AVG": "7.3",
+            "TD": "0",
+            "LONG": "13",
+            "TGTS": "5"
+          }
+        },
+        {
+          "id": "4259545",
+          "nome": "D'Andre Swift",
+          "camisa": "4",
+          "stats": {
+            "REC": "2",
+            "YDS": "17",
+            "AVG": "8.5",
+            "TD": "0",
+            "LONG": "10",
+            "TGTS": "2"
+          }
+        },
+        {
+          "id": "4431299",
+          "nome": "Rome Odunze",
+          "camisa": "15",
+          "stats": {
+            "REC": "2",
+            "YDS": "16",
+            "AVG": "8.0",
+            "TD": "1",
+            "LONG": "15",
+            "TGTS": "2"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "id": "4035369",
+          "nome": "Jeffery Simmons",
+          "camisa": "99",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "2",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "2",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4241007",
+          "nome": "D'Marco Jackson",
+          "camisa": "48",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "3916577",
+          "nome": "Cam Lewis",
+          "camisa": "21",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "2",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4954445",
+          "nome": "Dillon Thieneman",
+          "camisa": "31",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4870953",
+          "nome": "Malik Muhammad II",
+          "camisa": "24",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "1",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4243253",
+          "nome": "Jaylon Johnson",
+          "camisa": "1",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "2",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "id": "4954445",
+          "nome": "Dillon Thieneman",
+          "camisa": "31",
+          "stats": {
+            "INT": "1",
+            "YDS": "17",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "3916577",
+          "nome": "Cam Lewis",
+          "camisa": "21",
+          "stats": {
+            "INT": "1",
+            "YDS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "id": "17427",
+          "nome": "Cairo Santos",
+          "camisa": "8",
+          "stats": {
+            "FG": "0/0",
+            "PCT": "0.0",
+            "LONG": "0",
+            "XP": "3/3",
+            "PTS": "3"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "GB": {
+      "firstDowns": "19",
+      "thirdDownEff": "6-11",
+      "totalYards": "297",
+      "netPassingYards": "264",
+      "rushingYards": "33",
+      "turnovers": "2",
+      "possessionTime": "23:41"
+    },
+    "CHI": {
+      "firstDowns": "21",
+      "thirdDownEff": "5-14",
+      "totalYards": "230",
+      "netPassingYards": "107",
+      "rushingYards": "123",
+      "turnovers": "1",
+      "possessionTime": "36:19"
+    }
+  }
+}
