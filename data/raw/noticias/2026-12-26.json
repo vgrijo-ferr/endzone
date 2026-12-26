@@ -2,6 +2,287 @@
   "dia": "2026-12-26",
   "itens": [
     {
+      "id": "a1e2ef01ad59",
+      "titulo": "Matt LaFleur: Penalties were killer for us on Friday",
+      "descricao": "Penalties have been a problem for the Packers throughout the 2026 season and that remained the case in Friday's loss to the Bears.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-lafleur-penalties-were-killer-for-us-on-friday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T15:53Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7a8eab4e15c2",
+      "titulo": "Stefon Diggs goes for first win over Vikings",
+      "descricao": "Stefon Diggs spent only five years with the Vikings.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/stefon-diggs-goes-for-first-win-over-vikings",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T15:47Z",
+      "autor": "Mike Florio",
+      "times": [
+        "MIN",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "2976212",
+          "nome": "Stefon Diggs",
+          "abrev": "WSH",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e5131d23b5b8",
+      "titulo": "The rewritten Quarterback of the Future is fully posted, and free",
+      "descricao": "Quarterback of the Future is officially in the past.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-rewritten-quarterback-of-the-future-is-fully-posted-and-free",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T15:43Z",
+      "autor": "Mike Florio",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "673c67f71673",
+      "titulo": "How the Bills shined in their win over the Broncos",
+      "descricao": "Nick Suss breaks down the two biggest moments in the Bills win over the Broncos.",
+      "link": "https://www.espn.com/video/clip/_/id/50884325/how-bills-shined-their-win-broncos",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T15:10Z",
+      "autor": "",
+      "times": [
+        "BUF",
+        "DEN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "edcde861ac5f",
+      "titulo": "Micah Parsons defends decision to not speak to reporters after loss to Bears",
+      "descricao": "Packers linebacker Micah Parsons exited Soldier Field after Friday's loss to the Bears without speaking to reporters, for the second time in three games.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/micah-parsons-defends-decision-to-not-speak-to-reporters-after-loss-to-bears",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T15:08Z",
+      "autor": "Mike Florio",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4361423",
+          "nome": "Micah Parsons",
+          "abrev": "GB",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cf2660ee0f03",
+      "titulo": "Fantasy football Week 16 inactives: Who is playing, who is out for Saturday's games",
+      "descricao": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T15:06Z",
+      "autor": "Michael F. Florio",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7b8a543875b7",
+      "titulo": "DJ Moore credits \"pure willpower\" for coming back from knee injury to catch game-winning pass",
+      "descricao": "The second half of Saturday's game in Denver was a rollercoaster ride for Bills wide receiver DJ Moore.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dj-moore-credits-pure-willpower-for-coming-back-from-knee-injury-to-catch-game-winning-pass",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T14:45Z",
+      "autor": "Josh Alper",
+      "times": [
+        "BUF"
+      ],
+      "atletas": [
+        {
+          "id": "3915416",
+          "nome": "DJ Moore",
+          "abrev": "BUF",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7abfe6bde608",
+      "titulo": "Broncos hoping not to dwell on loss to Bills",
+      "descricao": "Jeff Legwold breaks down how the Broncos will try and flush the loss to the Bills.",
+      "link": "https://www.espn.com/video/clip/_/id/50884187/broncos-hoping-not-dwell-loss-bills",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T14:43Z",
+      "autor": "",
+      "times": [
+        "DEN",
+        "BUF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1c785fd47166",
+      "titulo": "Cowboys' game plan vs. Jaguars compromised? Brian Schottenheimer explains what really happened",
+      "descricao": "Dallas hopes to snap a three-game losing streak against the Jacksonville Jaguars on Sunday night",
+      "link": "https://www.cbssports.com/nfl/news/cowboys-game-plan-vs-jaguars-compromised-brian-schottenheimer-explains-what-happened/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-26T14:42Z",
+      "autor": "Brad Crawford",
+      "times": [
+        "DAL",
+        "JAX"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "36d9f682ade4",
+      "titulo": "Cal coach/G.M. Ron Rivera will continue to serve as an NFL hearing officer",
+      "descricao": "If AI doesn't take all the jobs, Ron Rivera will.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cal-coach-g-m-ron-rivera-will-continue-to-serve-as-an-nfl-hearing-officer",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T14:40Z",
+      "autor": "Mike Florio",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6e81b05602e5",
+      "titulo": "Prisco's Week 16 NFL picks: Vikings edge Commanders, Colts scare Bengals",
+      "descricao": "Pete Prisco reveals all of his Week 16 picks, including the Patriots to top the Jets on the road",
+      "link": "https://www.cbssports.com/nfl/news/priscos-week-16-nfl-picks-odds-predictions/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-26T14:06Z",
+      "autor": "Pete Prisco",
+      "times": [
+        "CIN",
+        "IND",
+        "MIN",
+        "NE",
+        "NYJ",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2757752543b1",
+      "titulo": "Caleb Williams breaks Aaron Rodgers' record for lowest interception percentage",
+      "descricao": "There's a new all-time NFL record holder for the lowest interception percentage in league history: Bears quarterback Caleb Williams.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/caleb-williams-breaks-aaron-rodgers-record-for-lowest-interception-percentage",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T13:49Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ae16ce11e481",
+      "titulo": "2026 NFL playoff picture: Chances to make it, risers and fallers in Week 16",
+      "descricao": "We're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
+      "link": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T13:23Z",
+      "autor": "ESPN staff",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "260355f8e554",
+      "titulo": "2027 NFL draft order projections for Round 1, chances for top pick in Week 16",
+      "descricao": "ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 16, and Chargers-Dolphins will impact the No. 1 pick race.",
+      "link": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T13:20Z",
+      "autor": "ESPN staff",
+      "times": [
+        "ARI",
+        "ATL",
+        "BAL",
+        "BUF",
+        "CAR",
+        "CIN",
+        "CLE",
+        "DAL",
+        "DEN",
+        "DET",
+        "HOU",
+        "KC",
+        "LV",
+        "LAC",
+        "MIA",
+        "MIN",
+        "NE",
+        "NO",
+        "NYG",
+        "NYJ",
+        "PHI",
+        "PIT",
+        "SF",
+        "SEA",
+        "TB",
+        "TEN",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "4421085efbbf",
       "titulo": "Jaxon Smith-Njigba on pace for a record 1,965 receiving yards",
       "descricao": "Seahawks receiver Jaxon Smith-Njigba continues to have a great season.",
