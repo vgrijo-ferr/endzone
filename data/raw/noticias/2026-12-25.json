@@ -2,6 +2,508 @@
   "dia": "2026-12-25",
   "itens": [
     {
+      "id": "74d9083b26c3",
+      "titulo": "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai",
+      "descricao": "Packers LB Zaire Franklin was adamant he didn't twist RB Kyle Monangai's leg in a play that many Bears players called dirty and that resulted in a knee injury.",
+      "link": "https://www.espn.com/nfl/story/_/id/50880467/packers-franklin-adamant-did-not-try-injure-monangai",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T01:23Z",
+      "autor": "Rob Demovsky and Courtney Cronin",
+      "times": [
+        "GB",
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "3124005",
+          "nome": "Zaire Franklin",
+          "abrev": "GB",
+          "posicao": "LB"
+        },
+        {
+          "id": "4608686",
+          "nome": "Kyle Monangai",
+          "abrev": "CHI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e55c2286bce8",
+      "titulo": "Bills clear path to No. 1 seed with thrilling win over Broncos",
+      "descricao": "Buffalo just needs one win or a Denver loss in the final two games to wrap up the No. 1 seed.",
+      "link": "https://www.espn.com/nfl/story/_/id/50880329/broncos-bills-christmas-day-afc-top-seed",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T01:22Z",
+      "autor": "Nick Suss and Jeff Legwold",
+      "times": [
+        "BUF",
+        "DEN"
+      ],
+      "atletas": [
+        {
+          "id": "3918298",
+          "nome": "Josh Allen",
+          "abrev": "BUF",
+          "posicao": "QB"
+        },
+        {
+          "id": "4426338",
+          "nome": "Bo Nix",
+          "abrev": "DEN",
+          "posicao": "QB"
+        },
+        {
+          "id": "3915416",
+          "nome": "DJ Moore",
+          "abrev": "BUF",
+          "posicao": "WR"
+        },
+        {
+          "id": "4379399",
+          "nome": "James Cook III",
+          "abrev": "BUF",
+          "posicao": "RB"
+        },
+        {
+          "id": "4702555",
+          "nome": "Jonah Coleman",
+          "abrev": "DEN",
+          "posicao": "RB"
+        },
+        {
+          "id": "4431280",
+          "nome": "Troy Franklin",
+          "abrev": "DEN",
+          "posicao": "WR"
+        },
+        {
+          "id": "4372012",
+          "nome": "Pat Surtain II",
+          "abrev": "DEN",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2fb9670af528",
+      "titulo": "Packers not happy with calls, mistakes after loss to Bears",
+      "descricao": "The loss put the Packers at the brink of being eliminated from the playoffs, and it gave them a lot to lament.",
+      "link": "https://www.espn.com/nfl/story/_/id/50880864/packers-bears-referees-calls-xavier-mckinney",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T01:12Z",
+      "autor": "Rob Demovsky",
+      "times": [
+        "GB",
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4241470",
+          "nome": "Xavier McKinney",
+          "abrev": "GB",
+          "posicao": "S"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d55154480c37",
+      "titulo": "Buffalo Bills vs. Denver Broncos Game Highlights",
+      "descricao": "Buffalo Bills vs. Denver Broncos Game Highlights",
+      "link": "https://www.espn.com/video/clip/_/id/50881136/buffalo-bills-vs-denver-broncos-game-highlights",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T01:11Z",
+      "autor": "",
+      "times": [
+        "DEN",
+        "BUF"
+      ],
+      "atletas": [
+        {
+          "id": "3918298",
+          "nome": "Josh Allen",
+          "abrev": "BUF",
+          "posicao": "QB"
+        },
+        {
+          "id": "4426338",
+          "nome": "Bo Nix",
+          "abrev": "DEN",
+          "posicao": "QB"
+        },
+        {
+          "id": "4259166",
+          "nome": "Terrel Bernard",
+          "abrev": "BUF",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9252416a3514",
+      "titulo": "NFL Week 16 injuries: Jeremiyah Love to return, Cleveland defense facing injuries amid playoff push",
+      "descricao": "After some Christmas Eve and Christmas Day action, teams are gearing up for another full weekend of NFL action.",
+      "link": "https://www.cbssports.com/nfl/news/nfl-week-16-injuries-jeremiyah-love-return-cleveland-defense-injuries-playoff-push/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-26T00:59Z",
+      "autor": "Jared Dubin",
+      "times": [
+        "ARI"
+      ],
+      "atletas": [
+        {
+          "id": "4870808",
+          "nome": "Jeremiyah Love",
+          "abrev": "ARI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a3da995949b7",
+      "titulo": "Bills come through late, beat Broncos 24-20",
+      "descricao": "The Broncos' run of success in one-score games came to an end on Christmas.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-come-through-late-beat-broncos-24-20",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T00:54Z",
+      "autor": "Josh Alper",
+      "times": [
+        "BUF",
+        "DEN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a78fbe42cacc",
+      "titulo": "49ers look to finally take down Mahomes in Week 16",
+      "descricao": "Nick Wagoner discusses San Francisco's latest opportunity to get a win over Kansas City while pursuing the NFC's top seed.",
+      "link": "https://www.espn.com/video/clip/_/id/50880774/49ers-look-take-mahomes-week-16",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T00:29Z",
+      "autor": "",
+      "times": [
+        "SF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6a0b233c675b",
+      "titulo": "Schottenheimer: Cowboys' scout team cards found, not game plan",
+      "descricao": "Cowboys coach Brian Schottenheimer said the team left a packet of scout team cards inside Ford Field, not their game plan, as had been previously reported.",
+      "link": "https://www.espn.com/nfl/story/_/id/50880331/schottenheimer-cowboys-scout-team-cards-found-not-game-plan",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T00:09Z",
+      "autor": "Todd Archer and Michael Dirocco",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b244edaff82b",
+      "titulo": "Broncos take 17-10 lead on Pat Bryant touchdown catch",
+      "descricao": "A questionable pass interference call set up the first Denver TD of the day.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-take-17-10-lead-on-pat-bryant-touchdown-catch",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T00:07Z",
+      "autor": "Josh Alper",
+      "times": [
+        "DEN"
+      ],
+      "atletas": [
+        {
+          "id": "4600981",
+          "nome": "Pat Bryant",
+          "abrev": "DEN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "dd171cf30206",
+      "titulo": "Myles Garrett is active for Rams-Seahawks on Christmas",
+      "descricao": "Rams edge rusher Myles Garrett is officially active for the final Christmas Day matchup between Los Angeles and Seattle.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-is-active-for-rams-seahawks-on-christmas",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T23:57Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "LAR",
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "3122132",
+          "nome": "Myles Garrett",
+          "abrev": "LAR",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "79d54e547db0",
+      "titulo": "Broncos close within 10-9 after DJ Moore fumble",
+      "descricao": "Moore was hurt on the play, but able to return.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-close-within-10-9-after-dj-moore-fumble",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T23:45Z",
+      "autor": "Josh Alper",
+      "times": [
+        "DEN",
+        "BUF"
+      ],
+      "atletas": [
+        {
+          "id": "3915416",
+          "nome": "DJ Moore",
+          "abrev": "BUF",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1b540b7a31e5",
+      "titulo": "Report: Bears concerned about possible MCL, meniscus injuries for Kyle Monangai",
+      "descricao": "The Bears saw running back Kyle Monangai leave Friday's win over the Packers on a cart after having his left leg twisted by Packers linebacker Zaire Franklin after a catch and the team is reportedly concerned about two possible injuries to his knee.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-bears-concerned-about-possible-mcl-meniscus-injuries-for-kyle-monangai",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T23:18Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4608686",
+          "nome": "Kyle Monangai",
+          "abrev": "CHI",
+          "posicao": "RB"
+        },
+        {
+          "id": "3124005",
+          "nome": "Zaire Franklin",
+          "abrev": "GB",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "b48119ce4260",
+      "titulo": "Bills lead Broncos 10-6 at halftime",
+      "descricao": "Bills TE Dalton Kincaid had the only touchdown of the first half.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-lead-broncos-10-6-at-halftime",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T23:11Z",
+      "autor": "Josh Alper",
+      "times": [
+        "BUF",
+        "DEN"
+      ],
+      "atletas": [
+        {
+          "id": "4385690",
+          "nome": "Dalton Kincaid",
+          "abrev": "BUF",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "eebde77d3639",
+      "titulo": "Seahawks elevate RB Joe Mixon off practice squad to play vs. Rams",
+      "descricao": "Seahawks elevated RB Joe Mixon off their practice squad, and he is in line to start against the Rams on Friday night.",
+      "link": "https://www.espn.com/nfl/story/_/id/50880005/seahawks-elevate-mixon-practice-squad-play-vs-rams",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T22:48Z",
+      "autor": "Brady Henderson",
+      "times": [
+        "SEA",
+        "LAR"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d1f6a18e097d",
+      "titulo": "Josh Allen hits Dalton Kincaid to give Bills 10-3 lead",
+      "descricao": "Neither the Bills nor the Broncos found the end zone in the first quarter and it looked like the entire first half might pass before anyone scored a touchdown, but the Bills were able to put that thought to rest late in the second quarter.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-hits-dalton-kincaid-to-give-bills-10-3-lead",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T22:47Z",
+      "autor": "Josh Alper",
+      "times": [
+        "BUF",
+        "DEN"
+      ],
+      "atletas": [
+        {
+          "id": "3918298",
+          "nome": "Josh Allen",
+          "abrev": "BUF",
+          "posicao": "QB"
+        },
+        {
+          "id": "4385690",
+          "nome": "Dalton Kincaid",
+          "abrev": "BUF",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "43566066905d",
+      "titulo": "Zaire Franklin defends himself after Kyle Monangai's injury",
+      "descricao": "Zaire Franklin defends himself after Kyle Monangai's injury",
+      "link": "https://www.espn.com/video/clip/_/id/50880246/zaire-franklin-defends-kyle-monangai-injury",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T22:47Z",
+      "autor": "",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "3124005",
+          "nome": "Zaire Franklin",
+          "abrev": "GB",
+          "posicao": "LB"
+        },
+        {
+          "id": "4608686",
+          "nome": "Kyle Monangai",
+          "abrev": "CHI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2679dd41366f",
+      "titulo": "Love set to return vs. Saints",
+      "descricao": "Josh Weinfuss reports on Jeremiyah Love's return and how much he's expected to play.",
+      "link": "https://www.espn.com/video/clip/_/id/50880125/love-set-return-vs-saints",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T22:23Z",
+      "autor": "",
+      "times": [
+        "ARI",
+        "NO"
+      ],
+      "atletas": [
+        {
+          "id": "4870808",
+          "nome": "Jeremiyah Love",
+          "abrev": "ARI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "35ee4a1b43de",
+      "titulo": "Steelers list Chris Boswell, Pat Freiermuth as questionable",
+      "descricao": "Steelers kicker Chris Boswell did not play in Week 15 and his status for Sunday's game against the Panthers remains uncertain.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-list-chris-boswell-pat-freiermuth-as-questionable",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-25T22:18Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CAR",
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "17372",
+          "nome": "Chris Boswell",
+          "abrev": "PIT",
+          "posicao": "PK"
+        },
+        {
+          "id": "4361411",
+          "nome": "Pat Freiermuth",
+          "abrev": "PIT",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ad5b951c2f98",
+      "titulo": "Will Coker play vs. Steelers?",
+      "descricao": "Mike Kaye reports on Jalen Coker's availability and who might play if he can't.",
+      "link": "https://www.espn.com/video/clip/_/id/50880088/will-coker-play-vs-steelers",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-25T22:15Z",
+      "autor": "",
+      "times": [
+        "CAR",
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4695883",
+          "nome": "Jalen Coker",
+          "abrev": "CAR",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
       "id": "4c51111eea9d",
       "titulo": "Receivers Evans, Samuel among four 49ers ruled out Sunday",
       "descricao": "The 49ers will be without four key starters for Sunday afternoon's showdown with the Chiefs including receivers Mike Evans and Deebo Samuel.",
@@ -1418,7 +1920,9 @@
       "autor": "Michael David Smith",
       "times": [
         "CHI",
-        "GB"
+        "GB",
+        "BUF",
+        "DEN"
       ],
       "atletas": [],
       "tipo_provavel": "noticia_geral",
@@ -1611,7 +2115,9 @@
         "PHI",
         "HOU",
         "CHI",
-        "GB"
+        "GB",
+        "SEA",
+        "LAR"
       ],
       "atletas": [],
       "tipo_provavel": "noticia_geral",
