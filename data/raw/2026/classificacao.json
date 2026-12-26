@@ -430,27 +430,27 @@
       {
         "abrev": "SEA",
         "nome": "Seattle Seahawks",
-        "differential": "+107",
+        "differential": "+114",
         "losses": "5",
         "playoffSeed": "7",
-        "pointsAgainst": "232",
-        "pointsFor": "339",
-        "streak": "W3",
+        "pointsAgainst": "245",
+        "pointsFor": "359",
+        "streak": "W4",
         "ties": "0",
-        "winPercent": ".643",
-        "wins": "9"
+        "winPercent": ".667",
+        "wins": "10"
       },
       {
         "abrev": "LAR",
         "nome": "Los Angeles Rams",
-        "differential": "+59",
-        "losses": "6",
+        "differential": "+52",
+        "losses": "7",
         "playoffSeed": "8",
-        "pointsAgainst": "267",
-        "pointsFor": "326",
-        "streak": "W1",
+        "pointsAgainst": "287",
+        "pointsFor": "339",
+        "streak": "L1",
         "ties": "0",
-        "winPercent": ".571",
+        "winPercent": ".533",
         "wins": "8"
       }
     ]
