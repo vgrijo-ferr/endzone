@@ -2,6 +2,220 @@
   "dia": "2026-12-26",
   "itens": [
     {
+      "id": "4d51b55ab2ba",
+      "titulo": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
+      "descricao": "Seahawks star WR Jaxon Smith-Njigba made more history after torching All-Pro CB Trent McDuffie for 121 yards and the go-ahead TD.",
+      "link": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T07:27Z",
+      "autor": "Brady Henderson",
+      "times": [
+        "SEA",
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "4430878",
+          "nome": "Jaxon Smith-Njigba",
+          "abrev": "SEA",
+          "posicao": "WR"
+        },
+        {
+          "id": "4426405",
+          "nome": "Trent McDuffie",
+          "abrev": "LAR",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4c51111eea9d",
+      "titulo": "Receivers Evans, Samuel among four 49ers ruled out Sunday",
+      "descricao": "The 49ers will be without four key starters for Sunday afternoon's game against the Chiefs, including receivers Mike Evans and Deebo Samuel.",
+      "link": "https://www.espn.com/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T06:09Z",
+      "autor": "Nick Wagoner",
+      "times": [
+        "SF",
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "16737",
+          "nome": "Mike Evans",
+          "abrev": "SF",
+          "posicao": "WR"
+        },
+        {
+          "id": "5092959",
+          "nome": "Dominick Puni",
+          "abrev": "SF",
+          "posicao": "G"
+        },
+        {
+          "id": "4242488",
+          "nome": "Deommodore Lenoir",
+          "abrev": "SF",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cf876edd0d97",
+      "titulo": "Seahawks gift coal to Rams, troll rivals multiple times after Christmas win",
+      "descricao": "The Seattle Seahawks made sure to rub salt in the Los Angeles Rams' wounds after a Christmas victory.",
+      "link": "https://www.espn.com/nfl/story/_/id/50882069/seahawks-troll-rams-christmas",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T06:02Z",
+      "autor": "Anthony Gharib",
+      "times": [
+        "LAR",
+        "SEA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8da511f9b396",
+      "titulo": "JSN's performance helps lift Seahawks to win, hurting Rams' playoff hopes",
+      "descricao": "Can the Rams still make the playoffs? Has Seattle found its winning formula? What to know after Friday night's game.",
+      "link": "https://www.espn.com/nfl/story/_/id/50882023/rams-seahawks-christmas-playoffs-darnold-jsn-stafford",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T05:53Z",
+      "autor": "Brady Henderson and Sarah Barshop",
+      "times": [
+        "SEA",
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "3912547",
+          "nome": "Sam Darnold",
+          "abrev": "SEA",
+          "posicao": "QB"
+        },
+        {
+          "id": "4430878",
+          "nome": "Jaxon Smith-Njigba",
+          "abrev": "SEA",
+          "posicao": "WR"
+        },
+        {
+          "id": "12483",
+          "nome": "Matthew Stafford",
+          "abrev": "LAR",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "aad49293ce35",
+      "titulo": "Jaxon Smith-Njigba's pace to break NFL receiving record: First WR to 2,000 yards?",
+      "descricao": "JSN has 1,734 receiving yards through 15 games. We are tracking how close he comes to breaking Calvin Johnson's record of 1,964 yards.",
+      "link": "https://www.espn.com/nfl/story/_/id/50646627/receiving-record-jaxon-smith-njigba-calvin-johnson",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T04:39Z",
+      "autor": "Brady Henderson",
+      "times": [
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "4430878",
+          "nome": "Jaxon Smith-Njigba",
+          "abrev": "SEA",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "12ebca9bdc18",
+      "titulo": "Seahawks take down Rams to secure third straight 10-win season",
+      "descricao": "Seahawks take down Rams to secure third straight 10-win season",
+      "link": "https://www.espn.com/video/clip/_/id/50882037/seahawks-take-rams-secure-third-straight-10-win-season",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T04:36Z",
+      "autor": "",
+      "times": [
+        "SEA",
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "4576297",
+          "nome": "AJ Barner",
+          "abrev": "SEA",
+          "posicao": "TE"
+        },
+        {
+          "id": "3912547",
+          "nome": "Sam Darnold",
+          "abrev": "SEA",
+          "posicao": "QB"
+        },
+        {
+          "id": "4429096",
+          "nome": "Blake Corum",
+          "abrev": "LAR",
+          "posicao": "RB"
+        },
+        {
+          "id": "4575431",
+          "nome": "Devon Witherspoon",
+          "abrev": "SEA",
+          "posicao": "CB"
+        },
+        {
+          "id": "12483",
+          "nome": "Matthew Stafford",
+          "abrev": "LAR",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b817a3696534",
+      "titulo": "Jaxon Smith-Njigba goes off again, Seahawks beat Rams 20-13 on Christmas night",
+      "descricao": "Seattle all but extinguished Los Angeles' postseason hopes with a big victory on Friday. Smith-Njigba finished with 121 yards and a touchdown.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxon-smith-njigba-goes-off-again-seahawks-beat-rams-20-13-on-christmas-night",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T04:25Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "LAR",
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "4430878",
+          "nome": "Jaxon Smith-Njigba",
+          "abrev": "SEA",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "ab347f1506a4",
       "titulo": "Pat Bryant II on game-ending fumble: \"I can't let it haunt me\"",
       "descricao": "Broncos receiver Pat Bryant II had a strong performance on Friday, catching 10 passes for 131 yards and a touchdown.",
