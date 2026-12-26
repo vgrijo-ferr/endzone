@@ -2,6 +2,143 @@
   "dia": "2026-12-25",
   "itens": [
     {
+      "id": "95caab02d862",
+      "titulo": "Rams, Seahawks tied 10-10 at halftime on Christmas night",
+      "descricao": "Los Angeles got a 31-yard field goal as time expired in the second quarter to tie the game.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-seahawks-tied-10-10-at-halftime-on-christmas-night",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T02:47Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "LAR",
+        "SEA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "376fc1b3df4e",
+      "titulo": "Bears clinch playoff berth with Christmas Day win",
+      "descricao": "Courtney Cronin reports on the Bears after their 21-19 win over the Packers.",
+      "link": "https://www.espn.com/video/clip/_/id/50881646/bears-clinch-playoff-berth-christmas-day-win",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T02:44Z",
+      "autor": "",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "823a73108529",
+      "titulo": "Mike Pettine moves upstairs for final three Cowboys games",
+      "descricao": "The Cowboys are cooked for 2026.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-pettine-moves-upstairs-for-final-three-cowboys-games",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T02:30Z",
+      "autor": "Mike Florio",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "31fb883a60f0",
+      "titulo": "Brian Schottenheimer admits \"scout team packet\" of Jaguars plays was left on bench before Frisco Bowl",
+      "descricao": "At a time when the status of Cowboys coach Brian Schottenheimer is undecided at best, someone on his staff got sloppy.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brian-schottenheimer-admits-scout-team-packet-of-jaguars-plays-was-left-on-bench-before-frisco-bowl",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T02:14Z",
+      "autor": "Mike Florio",
+      "times": [
+        "DAL",
+        "JAX"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "98d0fee7d81e",
+      "titulo": "Zaire Franklin denies cheap shot on Kyle Monangai",
+      "descricao": "Friday's win by the Bears over the Packers came with a cost.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zaire-franklin-denies-cheap-shot-on-kyle-monangai",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T01:54Z",
+      "autor": "Mike Florio",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "3124005",
+          "nome": "Zaire Franklin",
+          "abrev": "GB",
+          "posicao": "LB"
+        },
+        {
+          "id": "4608686",
+          "nome": "Kyle Monangai",
+          "abrev": "CHI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "eaeb3abb64de",
+      "titulo": "Tracking Ann Michael Maye's 'Bakemas' recipes",
+      "descricao": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+      "link": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T01:53Z",
+      "autor": "ESPN",
+      "times": [
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4431452",
+          "nome": "Drake Maye",
+          "abrev": "NE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a6bd6b561afc",
+      "titulo": "Rams take advantage of Seahawks penalties, score for early 7-0 lead",
+      "descricao": "For the first time in 19 games, the Rams have scored a touchdown on their opening possession.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-take-advantage-of-seahawks-penalties-score-for-early-7-0-lead",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T01:32Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "LAR",
+        "SEA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "74d9083b26c3",
       "titulo": "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai",
       "descricao": "Packers LB Zaire Franklin was adamant he didn't twist RB Kyle Monangai's leg in a play that many Bears players called dirty and that resulted in a knee injury.",

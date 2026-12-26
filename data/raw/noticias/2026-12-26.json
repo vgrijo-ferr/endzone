@@ -1,0 +1,315 @@
+{
+  "dia": "2026-12-26",
+  "itens": [
+    {
+      "id": "ab347f1506a4",
+      "titulo": "Pat Bryant II on game-ending fumble: \"I can't let it haunt me\"",
+      "descricao": "Broncos receiver Pat Bryant II had a strong performance on Friday, catching 10 passes for 131 yards and a touchdown.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pat-bryant-ii-on-game-ending-fumble-i-cant-let-it-haunt-me",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T04:05Z",
+      "autor": "Mike Florio",
+      "times": [
+        "DEN"
+      ],
+      "atletas": [
+        {
+          "id": "4600981",
+          "nome": "Pat Bryant",
+          "abrev": "DEN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d6909f7eb9de",
+      "titulo": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
+      "descricao": "Check here for top moments and TDs from Week 16.",
+      "link": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T04:02Z",
+      "autor": "NFL Nation",
+      "times": [
+        "PHI",
+        "HOU",
+        "CHI",
+        "GB",
+        "SEA",
+        "LAR"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1fac7a22a46f",
+      "titulo": "Bills' DJ Moore returns from injury scare to catch game-winning TD",
+      "descricao": "DJ Moore bounced back from what looked like a terrible injury to catch the game-deciding TD off a 46-yard heave from Josh Allen.",
+      "link": "https://www.espn.com/nfl/story/_/id/50881668/bills-wr-dj-moore-returns-injury-scare-catch-key-td",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T03:50Z",
+      "autor": "Nick Suss",
+      "times": [
+        "BUF"
+      ],
+      "atletas": [
+        {
+          "id": "3915416",
+          "nome": "DJ Moore",
+          "abrev": "BUF",
+          "posicao": "WR"
+        },
+        {
+          "id": "3918298",
+          "nome": "Josh Allen",
+          "abrev": "BUF",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ff53f873d802",
+      "titulo": "Packers playoff hopes take a hit in Chicago",
+      "descricao": "Robert Demovsky discusses the ramifications of Green Bay's loss to the Bears on Christmas Day.",
+      "link": "https://www.espn.com/video/clip/_/id/50881884/packers-playoff-hopes-take-hit-chicago",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T03:47Z",
+      "autor": "",
+      "times": [
+        "GB",
+        "CHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "29c37da7e9f2",
+      "titulo": "Packers clinch last place in NFC North for the first time since 2005",
+      "descricao": "The Packers could still finish the 2026 season with a playoff berth.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-clinch-last-place-in-nfc-north-for-the-first-time-since-2005",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T03:43Z",
+      "autor": "Mike Florio",
+      "times": [
+        "GB"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a774b7c7b0fc",
+      "titulo": "After Rams failed QB sneak, Jaxon Smith-Njigba scores to give Seahawks 17-10 lead",
+      "descricao": "Rams HC Sean McVay made a poor decision to sneak it with Matthew stafford deep in Rams territory and Los Angeles paid the price.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/after-rams-failed-qb-sneak-jaxon-smith-njigba-scores-to-give-seahawks-17-10-lead",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T03:40Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "LAR",
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "4430878",
+          "nome": "Jaxon Smith-Njigba",
+          "abrev": "SEA",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9a309ad5809b",
+      "titulo": "Will Maxx Crosby suit up in Week 16?",
+      "descricao": "Ryan McFadden breaks down the Raiders' injury report ahead of their Week 16 matchup with the Titans.",
+      "link": "https://www.espn.com/video/clip/_/id/50881804/will-maxx-crosby-suit-week-16",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T03:26Z",
+      "autor": "",
+      "times": [
+        "LV",
+        "TEN"
+      ],
+      "atletas": [
+        {
+          "id": "3916655",
+          "nome": "Maxx Crosby",
+          "abrev": "LV",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "4bb59a5bec32",
+      "titulo": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
+      "descricao": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
+      "link": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T03:22Z",
+      "autor": "",
+      "times": [
+        "BUF",
+        "CAR",
+        "CHI",
+        "CIN",
+        "CLE",
+        "DEN",
+        "DET",
+        "GB",
+        "JAX",
+        "KC",
+        "LAR",
+        "MIN",
+        "NE",
+        "NYG",
+        "PIT",
+        "SF",
+        "SEA",
+        "WSH",
+        "MIA",
+        "LAC",
+        "TEN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e55c2286bce8",
+      "titulo": "Bills clear path to No. 1 seed with thrilling win over Broncos",
+      "descricao": "Buffalo just needs one win or a Denver loss in the final two games to wrap up the top seed.",
+      "link": "https://www.espn.com/nfl/story/_/id/50880329/broncos-bills-christmas-day-afc-top-seed",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T03:20Z",
+      "autor": "Nick Suss and Jeff Legwold",
+      "times": [
+        "BUF",
+        "DEN"
+      ],
+      "atletas": [
+        {
+          "id": "3918298",
+          "nome": "Josh Allen",
+          "abrev": "BUF",
+          "posicao": "QB"
+        },
+        {
+          "id": "4426338",
+          "nome": "Bo Nix",
+          "abrev": "DEN",
+          "posicao": "QB"
+        },
+        {
+          "id": "3915416",
+          "nome": "DJ Moore",
+          "abrev": "BUF",
+          "posicao": "WR"
+        },
+        {
+          "id": "4379399",
+          "nome": "James Cook III",
+          "abrev": "BUF",
+          "posicao": "RB"
+        },
+        {
+          "id": "4702555",
+          "nome": "Jonah Coleman",
+          "abrev": "DEN",
+          "posicao": "RB"
+        },
+        {
+          "id": "4431280",
+          "nome": "Troy Franklin",
+          "abrev": "DEN",
+          "posicao": "WR"
+        },
+        {
+          "id": "4372012",
+          "nome": "Pat Surtain II",
+          "abrev": "DEN",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1a782f696a61",
+      "titulo": "Broncos' Pat Bryant owns late fumble, Bo Nix expresses faith in WR",
+      "descricao": "Pat Bryant took responsibility after his fumble ended a late Broncos rally in a loss to the Bills and QB Bo Nix said he'll have no hesitation going back to Bryant in a big moment.",
+      "link": "https://www.espn.com/nfl/story/_/id/50881598/broncos-bryant-owns-late-fumble-nix-expresses-faith-wr",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T03:14Z",
+      "autor": "Jeff Legwold",
+      "times": [
+        "DEN",
+        "BUF"
+      ],
+      "atletas": [
+        {
+          "id": "4600981",
+          "nome": "Pat Bryant",
+          "abrev": "DEN",
+          "posicao": "WR"
+        },
+        {
+          "id": "4426338",
+          "nome": "Bo Nix",
+          "abrev": "DEN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c46e584e246f",
+      "titulo": "Micah Parsons didn't talk to reporters after loss to Bears",
+      "descricao": "Packers linebacker Micah Parsons made plenty of noise during Friday's game against the Bears, with two sacks and a forced fumble by quarterback Caleb Williams.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/micah-parsons-didnt-talk-to-reporters-after-loss-to-bears",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T03:07Z",
+      "autor": "Mike Florio",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4361423",
+          "nome": "Micah Parsons",
+          "abrev": "GB",
+          "posicao": "DE"
+        },
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    }
+  ]
+}
