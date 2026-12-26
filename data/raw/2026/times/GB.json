@@ -56,7 +56,7 @@
         "idade": 24,
         "universidade": "Kentucky",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4361904",
@@ -66,7 +66,7 @@
         "idade": 26,
         "universidade": "Georgia State",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4701936",
@@ -96,7 +96,7 @@
         "idade": 27,
         "universidade": "South Florida",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4819231",
@@ -106,7 +106,7 @@
         "idade": 23,
         "universidade": "Iowa",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4429023",
@@ -266,7 +266,7 @@
         "idade": 36,
         "universidade": "Wisconsin",
         "experiencia": 14,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "defesa": [
@@ -278,7 +278,7 @@
         "idade": 24,
         "universidade": "Georgia",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4688930",
@@ -842,10 +842,10 @@
       "data_utc": "2026-12-25T18:00Z",
       "em_casa": false,
       "adversario": "CHI",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 19,
+      "placar_adv": 21,
+      "resultado": "D"
     },
     {
       "id": "401873171",
@@ -878,28 +878,28 @@
       "nome": "Jordan Love",
       "camisa": "10",
       "posicao": "QB",
-      "valor": "314/494, 3877 jardas, 29 TD, 10 INT"
+      "valor": "335/531, 4147 jardas, 31 TD, 12 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Josh Jacobs",
       "camisa": "8",
       "posicao": "RB",
-      "valor": "95 corridas, 307 jardas, 3 TD"
+      "valor": "111 corridas, 336 jardas, 3 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Christian Watson",
       "camisa": "9",
       "posicao": "WR",
-      "valor": "72 recepções, 1188 jardas, 11 TD"
+      "valor": "76 recepções, 1245 jardas, 11 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Evan Williams",
       "camisa": "33",
       "posicao": "S",
-      "valor": "111"
+      "valor": "122"
     },
     {
       "categoria": "Sacks",

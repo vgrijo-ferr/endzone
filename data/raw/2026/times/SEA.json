@@ -36,7 +36,7 @@
         "idade": 29,
         "universidade": "IU Pennsylvania",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4426376",
@@ -76,7 +76,7 @@
         "idade": 32,
         "universidade": "Florida State",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4597703",
@@ -146,7 +146,7 @@
         "idade": 26,
         "universidade": "UConn",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4432734",
@@ -159,6 +159,16 @@
         "lesao": null
       },
       {
+        "id": "3116385",
+        "nome": "Joe Mixon",
+        "camisa": "25",
+        "posicao": "RB",
+        "idade": 30,
+        "universidade": "Oklahoma",
+        "experiencia": 10,
+        "lesao": null
+      },
+      {
         "id": "3059989",
         "nome": "Nick Mullens",
         "camisa": "17",
@@ -166,7 +176,7 @@
         "idade": 31,
         "universidade": "Southern Miss",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3129308",
@@ -281,6 +291,16 @@
         "lesao": "Out"
       },
       {
+        "id": "2094390",
+        "nome": "Michael Dansby",
+        "camisa": "37",
+        "posicao": "CB",
+        "idade": 22,
+        "universidade": "Arizona",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
         "id": "4040966",
         "nome": "Trevon Diggs",
         "camisa": "16",
@@ -298,7 +318,7 @@
         "idade": 23,
         "universidade": "Minnesota",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4869523",
@@ -852,10 +872,10 @@
       "data_utc": "2026-12-26T01:15Z",
       "em_casa": true,
       "adversario": "LAR",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 20,
+      "placar_adv": 13,
+      "resultado": "V"
     },
     {
       "id": "401873167",
@@ -888,28 +908,28 @@
       "nome": "Sam Darnold",
       "camisa": "14",
       "posicao": "QB",
-      "valor": "191/298, 2281 jardas, 19 TD, 11 INT"
+      "valor": "210/321, 2454 jardas, 20 TD, 11 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Emanuel Wilson",
       "camisa": "23",
       "posicao": "RB",
-      "valor": "144 corridas, 611 jardas, 3 TD"
+      "valor": "168 corridas, 724 jardas, 3 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Jaxon Smith-Njigba",
       "camisa": "11",
       "posicao": "WR",
-      "valor": "100 recepções, 1613 jardas, 15 TD"
+      "valor": "109 recepções, 1734 jardas, 16 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Ernest Jones IV",
       "camisa": "13",
       "posicao": "LB",
-      "valor": "129"
+      "valor": "142"
     },
     {
       "categoria": "Sacks",

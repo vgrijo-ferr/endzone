@@ -36,7 +36,7 @@
         "idade": 22,
         "universidade": "Georgia Southern",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "5083754",
@@ -318,7 +318,7 @@
         "idade": 28,
         "universidade": "South Carolina State",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4683848",
@@ -468,7 +468,7 @@
         "idade": 25,
         "universidade": "East Carolina",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4259546",

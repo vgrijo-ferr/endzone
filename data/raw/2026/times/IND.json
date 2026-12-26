@@ -321,6 +321,16 @@
         "lesao": null
       },
       {
+        "id": "3917142",
+        "nome": "Akeem Davis-Gaither",
+        "camisa": "51",
+        "posicao": "LB",
+        "idade": 29,
+        "universidade": "App State",
+        "experiencia": 7,
+        "lesao": null
+      },
+      {
         "id": "4695991",
         "nome": "Johnathan Edwards",
         "camisa": "35",
@@ -572,16 +582,6 @@
         "idade": 23,
         "universidade": "Ohio State",
         "experiencia": 0,
-        "lesao": "Injured Reserve"
-      },
-      {
-        "id": "3917142",
-        "nome": "Akeem Davis-Gaither",
-        "camisa": "51",
-        "posicao": "LB",
-        "idade": 29,
-        "universidade": "App State",
-        "experiencia": 7,
         "lesao": "Injured Reserve"
       },
       {

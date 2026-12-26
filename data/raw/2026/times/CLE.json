@@ -76,7 +76,7 @@
         "idade": 22,
         "universidade": "Texas A&M",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4613104",
@@ -86,7 +86,7 @@
         "idade": 24,
         "universidade": "Western Kentucky",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "5083076",
@@ -156,7 +156,7 @@
         "idade": 30,
         "universidade": "Mississippi State",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4241463",
@@ -196,7 +196,7 @@
         "idade": 23,
         "universidade": "Ohio State",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4876006",
@@ -318,7 +318,7 @@
         "idade": 26,
         "universidade": "Georgia",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "3040471",
@@ -328,7 +328,7 @@
         "idade": 31,
         "universidade": "Nebraska",
         "experiencia": 11,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4242208",
@@ -358,7 +358,7 @@
         "idade": 23,
         "universidade": "Ohio State",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4695783",
@@ -368,7 +368,7 @@
         "idade": 25,
         "universidade": "South Dakota",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4569620",
@@ -458,7 +458,7 @@
         "idade": 22,
         "universidade": "Toledo",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4698598",
@@ -498,7 +498,7 @@
         "idade": 26,
         "universidade": "Florida State",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3915535",
@@ -528,7 +528,7 @@
         "idade": 27,
         "universidade": "Ole Miss",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       }
     ],
     "especiais": [

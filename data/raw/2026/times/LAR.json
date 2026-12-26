@@ -146,7 +146,7 @@
         "idade": 24,
         "universidade": "Oklahoma State",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "15946",
@@ -186,7 +186,7 @@
         "idade": 24,
         "universidade": "Alabama",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4386544",
@@ -308,7 +308,7 @@
         "idade": 25,
         "universidade": "Mississippi State",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3122132",
@@ -318,7 +318,7 @@
         "idade": 30,
         "universidade": "Texas A&M",
         "experiencia": 10,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4431118",
@@ -338,7 +338,7 @@
         "idade": 27,
         "universidade": "Toledo",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4596363",
@@ -408,7 +408,7 @@
         "idade": 29,
         "universidade": "NC State",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4598574",
@@ -428,6 +428,16 @@
         "idade": 24,
         "universidade": "Wofford",
         "experiencia": 0,
+        "lesao": "Out"
+      },
+      {
+        "id": "4258485",
+        "nome": "Jon Rhattigan",
+        "camisa": "58",
+        "posicao": "LB",
+        "idade": 27,
+        "universidade": "Army",
+        "experiencia": 6,
         "lesao": null
       },
       {
@@ -549,7 +559,7 @@
         "nome": "Davante Adams",
         "camisa": "17",
         "posicao": "WR",
-        "idade": 33,
+        "idade": 34,
         "universidade": "Fresno State",
         "experiencia": 13,
         "lesao": "Injured Reserve"
@@ -902,10 +912,10 @@
       "data_utc": "2026-12-26T01:15Z",
       "em_casa": false,
       "adversario": "SEA",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 13,
+      "placar_adv": 20,
+      "resultado": "D"
     },
     {
       "id": "401873159",
@@ -938,14 +948,14 @@
       "nome": "Matthew Stafford",
       "camisa": "9",
       "posicao": "QB",
-      "valor": "322/479, 3305 jardas, 22 TD, 13 INT"
+      "valor": "346/520, 3496 jardas, 22 TD, 15 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Blake Corum",
       "camisa": "24",
       "posicao": "RB",
-      "valor": "192 corridas, 1080 jardas, 7 TD"
+      "valor": "205 corridas, 1136 jardas, 8 TD"
     },
     {
       "categoria": "Recepção",
@@ -959,7 +969,7 @@
       "nome": "Quentin Lake",
       "camisa": "37",
       "posicao": "S",
-      "valor": "95"
+      "valor": "101"
     },
     {
       "categoria": "Sacks",

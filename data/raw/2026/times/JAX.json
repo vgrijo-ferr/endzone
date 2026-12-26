@@ -26,7 +26,7 @@
         "idade": 22,
         "universidade": "Syracuse",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4686248",
@@ -96,7 +96,7 @@
         "idade": 23,
         "universidade": "Texas",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4360964",
@@ -236,7 +236,7 @@
         "idade": 23,
         "universidade": "Virginia Tech",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4432620",
@@ -358,7 +358,7 @@
         "idade": 25,
         "universidade": "Texas A&M",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4047655",
@@ -398,7 +398,7 @@
         "idade": 24,
         "universidade": "Auburn",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4360502",

@@ -246,7 +246,7 @@
         "idade": 21,
         "universidade": "Ohio State",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "3039707",
@@ -358,7 +358,7 @@
         "idade": 30,
         "universidade": "Stephen F. Austin",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4429834",
@@ -408,7 +408,7 @@
         "idade": 26,
         "universidade": "Harvard",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4373956",

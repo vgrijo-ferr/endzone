@@ -408,7 +408,7 @@
         "idade": 29,
         "universidade": "Central Michigan",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4240759",
@@ -530,7 +530,7 @@
         "idade": 35,
         "universidade": "Rice",
         "experiencia": 12,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3051397",

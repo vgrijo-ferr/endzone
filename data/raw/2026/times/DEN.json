@@ -36,7 +36,7 @@
         "idade": 25,
         "universidade": "Utah",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4035662",
@@ -66,7 +66,7 @@
         "idade": 23,
         "universidade": "Boise State",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4702555",
@@ -86,7 +86,7 @@
         "idade": 28,
         "universidade": "Texas",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3051876",
@@ -146,7 +146,7 @@
         "idade": 31,
         "universidade": "Notre Dame",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4608138",
@@ -428,7 +428,7 @@
         "idade": 26,
         "universidade": "Iowa",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4912190",
@@ -448,7 +448,7 @@
         "idade": 23,
         "universidade": "Texas A&M",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4039007",
@@ -458,7 +458,7 @@
         "idade": 29,
         "universidade": "Washington",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4875336",
@@ -478,7 +478,7 @@
         "idade": 28,
         "universidade": "Texas",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4692048",
@@ -862,10 +862,10 @@
       "data_utc": "2026-12-25T21:30Z",
       "em_casa": true,
       "adversario": "BUF",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 20,
+      "placar_adv": 24,
+      "resultado": "D"
     },
     {
       "id": "401873157",
@@ -898,21 +898,21 @@
       "nome": "Bo Nix",
       "camisa": "10",
       "posicao": "QB",
-      "valor": "292/468, 3022 jardas, 19 TD, 10 INT"
+      "valor": "320/514, 3333 jardas, 20 TD, 10 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Jonah Coleman",
       "camisa": "20",
       "posicao": "RB",
-      "valor": "128 corridas, 505 jardas, 9 TD"
+      "valor": "138 corridas, 535 jardas, 9 TD"
     },
     {
       "categoria": "Recepção",
-      "nome": "Jaylen Waddle",
-      "camisa": "17",
+      "nome": "Pat Bryant",
+      "camisa": "13",
       "posicao": "WR",
-      "valor": "50 recepções, 566 jardas, 3 TD"
+      "valor": "49 recepções, 672 jardas, 7 TD"
     },
     {
       "categoria": "Tackles",

@@ -126,7 +126,7 @@
         "idade": 24,
         "universidade": "Ole Miss",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4038941",
@@ -216,7 +216,7 @@
         "idade": 30,
         "universidade": "Miami",
         "experiencia": 12,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4411189",
@@ -388,7 +388,7 @@
         "idade": 27,
         "universidade": "Washington State",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "3843769",

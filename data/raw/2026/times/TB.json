@@ -116,7 +116,7 @@
         "idade": 24,
         "universidade": "Oregon",
         "experiencia": 3,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "4608810",
@@ -425,7 +425,7 @@
         "nome": "Elijah Roberts",
         "camisa": "95",
         "posicao": "DE",
-        "idade": 24,
+        "idade": 25,
         "universidade": "SMU",
         "experiencia": 2,
         "lesao": null
@@ -518,7 +518,7 @@
         "idade": 28,
         "universidade": "Minnesota",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": "Out"
       }
     ],
     "especiais": [

@@ -56,7 +56,7 @@
         "idade": 24,
         "universidade": "Alabama",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4039050",
@@ -236,7 +236,7 @@
         "idade": 24,
         "universidade": "Washington",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "5088338",
@@ -338,7 +338,7 @@
         "idade": 23,
         "universidade": "Marshall",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4575517",
@@ -358,7 +358,7 @@
         "idade": 29,
         "universidade": "California",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4565350",
@@ -548,7 +548,7 @@
         "idade": 23,
         "universidade": "Clemson",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": "Doubtful"
       },
       {
         "id": "4839501",

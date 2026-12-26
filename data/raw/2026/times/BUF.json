@@ -46,7 +46,7 @@
         "idade": 24,
         "universidade": "UConn",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4869533",
@@ -56,7 +56,7 @@
         "idade": 23,
         "universidade": "Boston College",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4030899",
@@ -176,7 +176,7 @@
         "idade": 27,
         "universidade": "Utah",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3930086",
@@ -216,7 +216,7 @@
         "idade": 29,
         "universidade": "Maryland",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4373678",
@@ -328,7 +328,7 @@
         "idade": 29,
         "universidade": "Michigan",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4594321",
@@ -438,7 +438,7 @@
         "idade": 21,
         "universidade": "South Carolina",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4241468",
@@ -478,7 +478,7 @@
         "idade": 26,
         "universidade": "Miami",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4684527",
@@ -802,10 +802,10 @@
       "data_utc": "2026-12-25T21:30Z",
       "em_casa": false,
       "adversario": "DEN",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 24,
+      "placar_adv": 20,
+      "resultado": "V"
     },
     {
       "id": "401873161",
@@ -838,28 +838,28 @@
       "nome": "Josh Allen",
       "camisa": "17",
       "posicao": "QB",
-      "valor": "267/416, 3377 jardas, 24 TD, 14 INT"
+      "valor": "293/455, 3668 jardas, 27 TD, 14 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "James Cook III",
       "camisa": "4",
       "posicao": "RB",
-      "valor": "290 corridas, 1441 jardas, 13 TD"
+      "valor": "306 corridas, 1497 jardas, 13 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Khalil Shakir",
       "camisa": "10",
       "posicao": "WR",
-      "valor": "60 recepções, 860 jardas, 4 TD"
+      "valor": "67 recepções, 963 jardas, 5 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Terrel Bernard",
       "camisa": "8",
       "posicao": "LB",
-      "valor": "94"
+      "valor": "101"
     },
     {
       "categoria": "Sacks",

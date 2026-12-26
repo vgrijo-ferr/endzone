@@ -258,7 +258,7 @@
         "idade": 24,
         "universidade": "Kansas State",
         "experiencia": 4,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "4602389",
@@ -418,7 +418,7 @@
         "idade": 24,
         "universidade": "Tennessee",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4685491",
@@ -448,7 +448,7 @@
         "idade": 29,
         "universidade": "Louisiana Tech",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "5081927",

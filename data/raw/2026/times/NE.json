@@ -96,7 +96,7 @@
         "idade": 29,
         "universidade": "Toledo",
         "experiencia": 7,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "3046439",
@@ -176,7 +176,7 @@
         "idade": 35,
         "universidade": "Virginia",
         "experiencia": 13,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3055886",
@@ -445,7 +445,7 @@
         "nome": "Karon Prunty",
         "camisa": "21",
         "posicao": "CB",
-        "idade": 24,
+        "idade": 25,
         "universidade": "Wake Forest",
         "experiencia": 0,
         "lesao": null

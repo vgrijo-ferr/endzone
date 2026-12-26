@@ -196,7 +196,7 @@
         "idade": 25,
         "universidade": "BYU",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4869132",
@@ -408,7 +408,7 @@
         "idade": 23,
         "universidade": "Iowa",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4429071",
@@ -418,7 +418,7 @@
         "idade": 24,
         "universidade": "Ohio State",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4362225",
@@ -652,7 +652,7 @@
         "idade": 21,
         "universidade": "Notre Dame",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4686338",

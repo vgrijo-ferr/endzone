@@ -189,6 +189,16 @@
         "lesao": null
       },
       {
+        "id": "4429012",
+        "nome": "Kendall Milton",
+        "camisa": "36",
+        "posicao": "RB",
+        "idade": 24,
+        "universidade": "Georgia",
+        "experiencia": 1,
+        "lesao": null
+      },
+      {
         "id": "4431571",
         "nome": "Amarius Mims",
         "camisa": "71",
@@ -301,6 +311,16 @@
         "lesao": "Out"
       },
       {
+        "id": "3051746",
+        "nome": "Oren Burks",
+        "camisa": "42",
+        "posicao": "LB",
+        "idade": 31,
+        "universidade": "Vanderbilt",
+        "experiencia": 9,
+        "lesao": "Questionable"
+      },
+      {
         "id": "4431519",
         "nome": "Barrett Carter",
         "camisa": "49",
@@ -341,14 +361,14 @@
         "lesao": null
       },
       {
-        "id": "4401811",
-        "nome": "Kyle Dugger",
-        "camisa": "29",
-        "posicao": "S",
-        "idade": 30,
-        "universidade": "Lenoir Rhyne",
-        "experiencia": 7,
-        "lesao": "Out"
+        "id": "4426457",
+        "nome": "Isaiah Foskey",
+        "camisa": "51",
+        "posicao": "DE",
+        "idade": 26,
+        "universidade": "Notre Dame",
+        "experiencia": 4,
+        "lesao": null
       },
       {
         "id": "3917797",
@@ -529,6 +549,16 @@
         "universidade": "Michigan",
         "experiencia": 4,
         "lesao": null
+      },
+      {
+        "id": "4240071",
+        "nome": "Russ Yeast",
+        "camisa": "22",
+        "posicao": "S",
+        "idade": 27,
+        "universidade": "Kansas State",
+        "experiencia": 3,
+        "lesao": null
       }
     ],
     "especiais": [
@@ -575,13 +605,13 @@
         "lesao": "Injured Reserve"
       },
       {
-        "id": "3051746",
-        "nome": "Oren Burks",
-        "camisa": "42",
-        "posicao": "LB",
-        "idade": 31,
-        "universidade": "Vanderbilt",
-        "experiencia": 9,
+        "id": "4401811",
+        "nome": "Kyle Dugger",
+        "camisa": "29",
+        "posicao": "S",
+        "idade": 30,
+        "universidade": "Lenoir Rhyne",
+        "experiencia": 7,
         "lesao": "Injured Reserve"
       },
       {

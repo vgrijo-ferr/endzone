@@ -16,7 +16,7 @@
         "idade": 27,
         "universidade": "Washington",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4434153",
@@ -86,7 +86,7 @@
         "idade": 29,
         "universidade": "Ohio State",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4426386",
@@ -116,7 +116,7 @@
         "idade": 38,
         "universidade": "Houston",
         "experiencia": 14,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "5150662",
@@ -156,7 +156,7 @@
         "idade": 24,
         "universidade": "Rutgers",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4695895",
@@ -391,6 +391,16 @@
         "lesao": null
       },
       {
+        "id": "4372463",
+        "nome": "Jamree Kromah",
+        "camisa": "59",
+        "posicao": "DE",
+        "idade": 26,
+        "universidade": "James Madison",
+        "experiencia": 1,
+        "lesao": null
+      },
+      {
         "id": "3916577",
         "nome": "Cam Lewis",
         "camisa": "21",
@@ -528,7 +538,7 @@
         "idade": 24,
         "universidade": "Georgia Tech",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3122797",
@@ -922,10 +932,10 @@
       "data_utc": "2026-12-25T18:00Z",
       "em_casa": true,
       "adversario": "GB",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 21,
+      "placar_adv": 19,
+      "resultado": "V"
     },
     {
       "id": "401873169",
@@ -958,42 +968,42 @@
       "nome": "Caleb Williams",
       "camisa": "18",
       "posicao": "QB",
-      "valor": "235/357, 2919 jardas, 18 TD, 7 INT"
+      "valor": "252/385, 3039 jardas, 19 TD, 7 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "D'Andre Swift",
       "camisa": "4",
       "posicao": "RB",
-      "valor": "198 corridas, 752 jardas, 12 TD"
+      "valor": "217 corridas, 815 jardas, 14 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Rome Odunze",
       "camisa": "15",
       "posicao": "WR",
-      "valor": "56 recepções, 954 jardas, 5 TD"
+      "valor": "58 recepções, 970 jardas, 6 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Dillon Thieneman",
       "camisa": "31",
       "posicao": "S",
-      "valor": "97"
+      "valor": "102"
     },
     {
       "categoria": "Sacks",
-      "nome": "Montez Sweat",
-      "camisa": "98",
-      "posicao": "DE",
-      "valor": "6"
+      "nome": "Jeffery Simmons",
+      "camisa": "99",
+      "posicao": "DT",
+      "valor": "7"
     },
     {
       "categoria": "Interceptações",
       "nome": "Dillon Thieneman",
       "camisa": "31",
       "posicao": "S",
-      "valor": "4"
+      "valor": "5"
     }
   ],
   "fonte": "ESPN"
