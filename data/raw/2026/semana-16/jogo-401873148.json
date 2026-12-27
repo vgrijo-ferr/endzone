@@ -1,0 +1,622 @@
+{
+  "id": "401873148",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 16,
+  "data_utc": "2026-12-27T18:00Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Caesars Superdome",
+    "cidade": "New Orleans",
+    "estado": "LA",
+    "publico": 70076
+  },
+  "casa": {
+    "id": "18",
+    "abrev": "NO",
+    "nome": "New Orleans Saints",
+    "nome_curto": "Saints",
+    "cor": "#d3bc8d",
+    "cor_alt": "#000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
+    "placar": 41,
+    "vencedor": true,
+    "parciais": [
+      7,
+      14,
+      10,
+      10
+    ],
+    "recorde": "5-10"
+  },
+  "visitante": {
+    "id": "22",
+    "abrev": "ARI",
+    "nome": "Arizona Cardinals",
+    "nome_curto": "Cardinals",
+    "cor": "#a40227",
+    "cor_alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
+    "placar": 16,
+    "vencedor": false,
+    "parciais": [
+      3,
+      13,
+      0,
+      0
+    ],
+    "recorde": "4-11"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "9:30",
+      "time": "ARI",
+      "tipo": "FG",
+      "texto": "Chad Ryland 29 Yd Field Goal",
+      "placar_casa": 0,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 1,
+      "relogio": "4:25",
+      "time": "NO",
+      "tipo": "TD",
+      "texto": "Audric Estime 3 Yd Rush (Charlie Smyth Kick)",
+      "placar_casa": 7,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 2,
+      "relogio": "14:11",
+      "time": "NO",
+      "tipo": "TD",
+      "texto": "Juwan Johnson 42 Yd pass from Spencer Rattler (Charlie Smyth Kick)",
+      "placar_casa": 14,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 2,
+      "relogio": "9:08",
+      "time": "ARI",
+      "tipo": "FG",
+      "texto": "Chad Ryland 54 Yd Field Goal",
+      "placar_casa": 14,
+      "placar_visitante": 6
+    },
+    {
+      "quarto": 2,
+      "relogio": "3:27",
+      "time": "ARI",
+      "tipo": "TD",
+      "texto": "Tyler Allgeier 16 Yd Rush (Chad Ryland Kick)",
+      "placar_casa": 14,
+      "placar_visitante": 13
+    },
+    {
+      "quarto": 2,
+      "relogio": "0:33",
+      "time": "NO",
+      "tipo": "TD",
+      "texto": "Alvin Kamara 24 Yd pass from Spencer Rattler (Charlie Smyth Kick)",
+      "placar_casa": 21,
+      "placar_visitante": 13
+    },
+    {
+      "quarto": 2,
+      "relogio": "0:00",
+      "time": "ARI",
+      "tipo": "FG",
+      "texto": "Chad Ryland 62 Yd Field Goal",
+      "placar_casa": 21,
+      "placar_visitante": 16
+    },
+    {
+      "quarto": 3,
+      "relogio": "5:31",
+      "time": "NO",
+      "tipo": "TD",
+      "texto": "Chris Olave 6 Yd pass from Spencer Rattler (Charlie Smyth Kick)",
+      "placar_casa": 28,
+      "placar_visitante": 16
+    },
+    {
+      "quarto": 3,
+      "relogio": "1:15",
+      "time": "NO",
+      "tipo": "FG",
+      "texto": "Charlie Smyth 41 Yd Field Goal",
+      "placar_casa": 31,
+      "placar_visitante": 16
+    },
+    {
+      "quarto": 4,
+      "relogio": "11:11",
+      "time": "NO",
+      "tipo": "TD",
+      "texto": "Audric Estime 1 Yd Rush (Charlie Smyth Kick)",
+      "placar_casa": 38,
+      "placar_visitante": 16
+    },
+    {
+      "quarto": 4,
+      "relogio": "2:51",
+      "time": "NO",
+      "tipo": "FG",
+      "texto": "Charlie Smyth 45 Yd Field Goal",
+      "placar_casa": 41,
+      "placar_visitante": 16
+    }
+  ],
+  "jogadores": {
+    "ARI": {
+      "passe": [
+        {
+          "id": "4430841",
+          "nome": "Carson Beck",
+          "camisa": "19",
+          "stats": {
+            "C/ATT": "15/32",
+            "YDS": "146",
+            "AVG": "4.6",
+            "TD": "0",
+            "INT": "3",
+            "SACKS": "2-15",
+            "QBR": "5.0",
+            "RTG": "21.1"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "id": "4373626",
+          "nome": "Tyler Allgeier",
+          "camisa": "22",
+          "stats": {
+            "CAR": "10",
+            "YDS": "71",
+            "AVG": "7.1",
+            "TD": "1",
+            "LONG": "27"
+          }
+        },
+        {
+          "id": "4870808",
+          "nome": "Jeremiyah Love",
+          "camisa": "4",
+          "stats": {
+            "CAR": "13",
+            "YDS": "66",
+            "AVG": "5.1",
+            "TD": "0",
+            "LONG": "17"
+          }
+        },
+        {
+          "id": "4430841",
+          "nome": "Carson Beck",
+          "camisa": "19",
+          "stats": {
+            "CAR": "4",
+            "YDS": "22",
+            "AVG": "5.5",
+            "TD": "0",
+            "LONG": "7"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "id": "4870808",
+          "nome": "Jeremiyah Love",
+          "camisa": "4",
+          "stats": {
+            "REC": "3",
+            "YDS": "42",
+            "AVG": "14.0",
+            "TD": "0",
+            "LONG": "32",
+            "TGTS": "3"
+          }
+        },
+        {
+          "id": "4699354",
+          "nome": "Harrison Wallace III",
+          "camisa": "83",
+          "stats": {
+            "REC": "4",
+            "YDS": "42",
+            "AVG": "10.5",
+            "TD": "0",
+            "LONG": "21",
+            "TGTS": "7"
+          }
+        },
+        {
+          "id": "4869132",
+          "nome": "Reggie Virgil",
+          "camisa": "82",
+          "stats": {
+            "REC": "2",
+            "YDS": "25",
+            "AVG": "12.5",
+            "TD": "0",
+            "LONG": "13",
+            "TGTS": "7"
+          }
+        },
+        {
+          "id": "4361307",
+          "nome": "Trey McBride",
+          "camisa": "85",
+          "stats": {
+            "REC": "2",
+            "YDS": "22",
+            "AVG": "11.0",
+            "TD": "0",
+            "LONG": "16",
+            "TGTS": "9"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "id": "3918331",
+          "nome": "Andrew Wingard",
+          "camisa": "28",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "3127287",
+          "nome": "Budda Baker",
+          "camisa": "3",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4362225",
+          "nome": "Dante Stills",
+          "camisa": "55",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "2",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4432668",
+          "nome": "Denzel Burke",
+          "camisa": "29",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4040983",
+          "nome": "Mack Wilson Sr.",
+          "camisa": "1",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4431433",
+          "nome": "Kalen King",
+          "camisa": "35",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "3",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [],
+      "chutes": [
+        {
+          "id": "4363538",
+          "nome": "Chad Ryland",
+          "camisa": "38",
+          "stats": {
+            "FG": "3/3",
+            "PCT": "100.0",
+            "LONG": "62",
+            "XP": "1/1",
+            "PTS": "10"
+          }
+        }
+      ]
+    },
+    "NO": {
+      "passe": [
+        {
+          "id": "4426339",
+          "nome": "Spencer Rattler",
+          "camisa": "2",
+          "stats": {
+            "C/ATT": "18/27",
+            "YDS": "293",
+            "AVG": "10.9",
+            "TD": "3",
+            "INT": "0",
+            "SACKS": "3-27",
+            "QBR": "82.4",
+            "RTG": "139.9"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "id": "4569682",
+          "nome": "Audric Estime",
+          "camisa": "30",
+          "stats": {
+            "CAR": "15",
+            "YDS": "79",
+            "AVG": "5.3",
+            "TD": "2",
+            "LONG": "19"
+          }
+        },
+        {
+          "id": "4239996",
+          "nome": "Travis Etienne Jr.",
+          "camisa": "3",
+          "stats": {
+            "CAR": "14",
+            "YDS": "55",
+            "AVG": "3.9",
+            "TD": "0",
+            "LONG": "9"
+          }
+        },
+        {
+          "id": "3054850",
+          "nome": "Alvin Kamara",
+          "camisa": "41",
+          "stats": {
+            "CAR": "2",
+            "YDS": "9",
+            "AVG": "4.5",
+            "TD": "0",
+            "LONG": "9"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "id": "4880281",
+          "nome": "Jordyn Tyson",
+          "camisa": "0",
+          "stats": {
+            "REC": "6",
+            "YDS": "86",
+            "AVG": "14.3",
+            "TD": "0",
+            "LONG": "29",
+            "TGTS": "10"
+          }
+        },
+        {
+          "id": "4361370",
+          "nome": "Chris Olave",
+          "camisa": "12",
+          "stats": {
+            "REC": "3",
+            "YDS": "79",
+            "AVG": "26.3",
+            "TD": "1",
+            "LONG": "64",
+            "TGTS": "5"
+          }
+        },
+        {
+          "id": "3929645",
+          "nome": "Juwan Johnson",
+          "camisa": "83",
+          "stats": {
+            "REC": "1",
+            "YDS": "42",
+            "AVG": "42.0",
+            "TD": "1",
+            "LONG": "42",
+            "TGTS": "1"
+          }
+        },
+        {
+          "id": "4036131",
+          "nome": "Noah Fant",
+          "camisa": "87",
+          "stats": {
+            "REC": "1",
+            "YDS": "36",
+            "AVG": "36.0",
+            "TD": "0",
+            "LONG": "36",
+            "TGTS": "1"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "id": "4683215",
+          "nome": "Danny Stutsman",
+          "camisa": "28",
+          "stats": {
+            "TOT": "10",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "3918310",
+          "nome": "Carl Granderson",
+          "camisa": "96",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "5",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4035661",
+          "nome": "Julian Blackmon",
+          "camisa": "23",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "2",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4241993",
+          "nome": "Pete Werner",
+          "camisa": "20",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4433975",
+          "nome": "Kool-Aid McKinstry",
+          "camisa": "1",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "2",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "3124890",
+          "nome": "Kaden Elliss",
+          "camisa": "55",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "1",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "id": "4035661",
+          "nome": "Julian Blackmon",
+          "camisa": "23",
+          "stats": {
+            "INT": "2",
+            "YDS": "25",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "3124890",
+          "nome": "Kaden Elliss",
+          "camisa": "55",
+          "stats": {
+            "INT": "1",
+            "YDS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "id": "5208518",
+          "nome": "Charlie Smyth",
+          "camisa": "39",
+          "stats": {
+            "FG": "2/2",
+            "PCT": "100.0",
+            "LONG": "45",
+            "XP": "5/5",
+            "PTS": "11"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "ARI": {
+      "firstDowns": "15",
+      "thirdDownEff": "5-14",
+      "totalYards": "298",
+      "netPassingYards": "131",
+      "rushingYards": "167",
+      "turnovers": "4",
+      "possessionTime": "29:22"
+    },
+    "NO": {
+      "firstDowns": "21",
+      "thirdDownEff": "8-15",
+      "totalYards": "417",
+      "netPassingYards": "266",
+      "rushingYards": "151",
+      "turnovers": "0",
+      "possessionTime": "30:38"
+    }
+  }
+}

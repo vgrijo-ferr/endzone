@@ -1,0 +1,582 @@
+{
+  "id": "401873146",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 16,
+  "data_utc": "2026-12-27T18:00Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Mercedes-Benz Stadium",
+    "cidade": "Atlanta",
+    "estado": "GA",
+    "publico": 68209
+  },
+  "casa": {
+    "id": "1",
+    "abrev": "ATL",
+    "nome": "Atlanta Falcons",
+    "nome_curto": "Falcons",
+    "cor": "#a71930",
+    "cor_alt": "#000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
+    "placar": 9,
+    "vencedor": false,
+    "parciais": [
+      3,
+      3,
+      3,
+      0
+    ],
+    "recorde": "4-11"
+  },
+  "visitante": {
+    "id": "27",
+    "abrev": "TB",
+    "nome": "Tampa Bay Buccaneers",
+    "nome_curto": "Buccaneers",
+    "cor": "#bd1c36",
+    "cor_alt": "#3e3a35",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
+    "placar": 26,
+    "vencedor": true,
+    "parciais": [
+      7,
+      13,
+      3,
+      3
+    ],
+    "recorde": "6-9"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "7:18",
+      "time": "TB",
+      "tipo": "TD",
+      "texto": "Emeka Egbuka 4 Yd pass from Baker Mayfield (Chase McLaughlin Kick)",
+      "placar_casa": 0,
+      "placar_visitante": 7
+    },
+    {
+      "quarto": 1,
+      "relogio": "3:38",
+      "time": "ATL",
+      "tipo": "FG",
+      "texto": "Jake Moody 30 Yd Field Goal",
+      "placar_casa": 3,
+      "placar_visitante": 7
+    },
+    {
+      "quarto": 2,
+      "relogio": "11:05",
+      "time": "TB",
+      "tipo": "FG",
+      "texto": "Chase McLaughlin 35 Yd Field Goal",
+      "placar_casa": 3,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 2,
+      "relogio": "7:43",
+      "time": "TB",
+      "tipo": "FG",
+      "texto": "Chase McLaughlin 44 Yd Field Goal ",
+      "placar_casa": 3,
+      "placar_visitante": 13
+    },
+    {
+      "quarto": 2,
+      "relogio": "1:03",
+      "time": "TB",
+      "tipo": "TD",
+      "texto": "Sean Tucker 3 Yd Rush (Chase McLaughlin Kick)",
+      "placar_casa": 3,
+      "placar_visitante": 20
+    },
+    {
+      "quarto": 2,
+      "relogio": "0:06",
+      "time": "ATL",
+      "tipo": "FG",
+      "texto": "Jake Moody 64 Yd Field Goal",
+      "placar_casa": 6,
+      "placar_visitante": 20
+    },
+    {
+      "quarto": 3,
+      "relogio": "8:32",
+      "time": "TB",
+      "tipo": "FG",
+      "texto": "Chase McLaughlin 39 Yd Field Goal",
+      "placar_casa": 6,
+      "placar_visitante": 23
+    },
+    {
+      "quarto": 3,
+      "relogio": "2:50",
+      "time": "ATL",
+      "tipo": "FG",
+      "texto": "Jake Moody 41 Yd Field Goal ",
+      "placar_casa": 9,
+      "placar_visitante": 23
+    },
+    {
+      "quarto": 4,
+      "relogio": "3:27",
+      "time": "TB",
+      "tipo": "FG",
+      "texto": "Chase McLaughlin 43 Yd Field Goal ",
+      "placar_casa": 9,
+      "placar_visitante": 26
+    }
+  ],
+  "jogadores": {
+    "TB": {
+      "passe": [
+        {
+          "id": "3052587",
+          "nome": "Baker Mayfield",
+          "camisa": "6",
+          "stats": {
+            "C/ATT": "23/30",
+            "YDS": "212",
+            "AVG": "7.1",
+            "TD": "1",
+            "INT": "0",
+            "SACKS": "1-10",
+            "QBR": "88.7",
+            "RTG": "106.5"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "id": "4430871",
+          "nome": "Sean Tucker",
+          "camisa": "44",
+          "stats": {
+            "CAR": "30",
+            "YDS": "125",
+            "AVG": "4.2",
+            "TD": "1",
+            "LONG": "29"
+          }
+        },
+        {
+          "id": "3052587",
+          "nome": "Baker Mayfield",
+          "camisa": "6",
+          "stats": {
+            "CAR": "3",
+            "YDS": "16",
+            "AVG": "5.3",
+            "TD": "0",
+            "LONG": "11"
+          }
+        },
+        {
+          "id": "3116165",
+          "nome": "Chris Godwin Jr.",
+          "camisa": "14",
+          "stats": {
+            "CAR": "1",
+            "YDS": "12",
+            "AVG": "12.0",
+            "TD": "0",
+            "LONG": "12"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "id": "4567750",
+          "nome": "Emeka Egbuka",
+          "camisa": "2",
+          "stats": {
+            "REC": "8",
+            "YDS": "89",
+            "AVG": "11.1",
+            "TD": "1",
+            "LONG": "39",
+            "TGTS": "9"
+          }
+        },
+        {
+          "id": "5220680",
+          "nome": "Ted Hurst III",
+          "camisa": "17",
+          "stats": {
+            "REC": "5",
+            "YDS": "51",
+            "AVG": "10.2",
+            "TD": "0",
+            "LONG": "22",
+            "TGTS": "8"
+          }
+        },
+        {
+          "id": "3116165",
+          "nome": "Chris Godwin Jr.",
+          "camisa": "14",
+          "stats": {
+            "REC": "3",
+            "YDS": "46",
+            "AVG": "15.3",
+            "TD": "0",
+            "LONG": "22",
+            "TGTS": "5"
+          }
+        },
+        {
+          "id": "4243331",
+          "nome": "Cade Otton",
+          "camisa": "88",
+          "stats": {
+            "REC": "2",
+            "YDS": "26",
+            "AVG": "13.0",
+            "TD": "0",
+            "LONG": "17",
+            "TGTS": "2"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "id": "4428522",
+          "nome": "Tykee Smith",
+          "camisa": "23",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "5093694",
+          "nome": "Keionte Scott",
+          "camisa": "22",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "3043107",
+          "nome": "Alex Anzalone",
+          "camisa": "34",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "2",
+            "SACKS": "1",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "3051942",
+          "nome": "Al-Quadin Muhammad",
+          "camisa": "97",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "2",
+            "SACKS": "1.5",
+            "TFL": "2",
+            "PD": "0",
+            "QB HTS": "2",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4240401",
+          "nome": "Ifeatu Melifonwu",
+          "camisa": "5",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4566165",
+          "nome": "JJ Roberts",
+          "camisa": "36",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "id": "4890885",
+          "nome": "Ayden Garnes",
+          "camisa": "24",
+          "stats": {
+            "INT": "1",
+            "YDS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "id": "3150744",
+          "nome": "Chase McLaughlin",
+          "camisa": "4",
+          "stats": {
+            "FG": "4/4",
+            "PCT": "100.0",
+            "LONG": "44",
+            "XP": "2/2",
+            "PTS": "14"
+          }
+        }
+      ]
+    },
+    "ATL": {
+      "passe": [
+        {
+          "id": "3917792",
+          "nome": "Daniel Jones",
+          "camisa": "6",
+          "stats": {
+            "C/ATT": "20/31",
+            "YDS": "196",
+            "AVG": "6.3",
+            "TD": "0",
+            "INT": "1",
+            "SACKS": "4-30",
+            "QBR": "15.6",
+            "RTG": "68.7"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "id": "4241474",
+          "nome": "Brian Robinson Jr.",
+          "camisa": "15",
+          "stats": {
+            "CAR": "8",
+            "YDS": "29",
+            "AVG": "3.6",
+            "TD": "0",
+            "LONG": "11"
+          }
+        },
+        {
+          "id": "4685477",
+          "nome": "Jam Miller",
+          "camisa": "38",
+          "stats": {
+            "CAR": "2",
+            "YDS": "4",
+            "AVG": "2.0",
+            "TD": "0",
+            "LONG": "8"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "id": "4361409",
+          "nome": "Jahan Dotson",
+          "camisa": "4",
+          "stats": {
+            "REC": "5",
+            "YDS": "77",
+            "AVG": "15.4",
+            "TD": "0",
+            "LONG": "19",
+            "TGTS": "7"
+          }
+        },
+        {
+          "id": "4870612",
+          "nome": "Zachariah Branch",
+          "camisa": "17",
+          "stats": {
+            "REC": "4",
+            "YDS": "39",
+            "AVG": "9.8",
+            "TD": "0",
+            "LONG": "12",
+            "TGTS": "5"
+          }
+        },
+        {
+          "id": "4360248",
+          "nome": "Kyle Pitts Sr.",
+          "camisa": "8",
+          "stats": {
+            "REC": "3",
+            "YDS": "36",
+            "AVG": "12.0",
+            "TD": "0",
+            "LONG": "20",
+            "TGTS": "6"
+          }
+        },
+        {
+          "id": "3917914",
+          "nome": "Olamide Zaccheaus",
+          "camisa": "14",
+          "stats": {
+            "REC": "2",
+            "YDS": "19",
+            "AVG": "9.5",
+            "TD": "0",
+            "LONG": "10",
+            "TGTS": "3"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "id": "4567111",
+          "nome": "DeMarcco Hellams",
+          "camisa": "23",
+          "stats": {
+            "TOT": "13",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4595343",
+          "nome": "Kendal Daniels",
+          "camisa": "53",
+          "stats": {
+            "TOT": "11",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4431005",
+          "nome": "Xavier Watts",
+          "camisa": "31",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "7",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "3045527",
+          "nome": "Samson Ebukam",
+          "camisa": "52",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4685502",
+          "nome": "Harold Perkins Jr.",
+          "camisa": "56",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4239995",
+          "nome": "A.J. Terrell Jr.",
+          "camisa": "24",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [],
+      "chutes": [
+        {
+          "id": "4372066",
+          "nome": "Jake Moody",
+          "camisa": "39",
+          "stats": {
+            "FG": "3/3",
+            "PCT": "100.0",
+            "LONG": "64",
+            "XP": "0/0",
+            "PTS": "9"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "TB": {
+      "firstDowns": "19",
+      "thirdDownEff": "10-17",
+      "totalYards": "360",
+      "netPassingYards": "202",
+      "rushingYards": "158",
+      "turnovers": "0",
+      "possessionTime": "39:10"
+    },
+    "ATL": {
+      "firstDowns": "11",
+      "thirdDownEff": "3-11",
+      "totalYards": "199",
+      "netPassingYards": "166",
+      "rushingYards": "33",
+      "turnovers": "1",
+      "possessionTime": "20:50"
+    }
+  }
+}
