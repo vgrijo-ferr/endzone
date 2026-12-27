@@ -2,6 +2,814 @@
   "dia": "2026-12-26",
   "itens": [
     {
+      "id": "794b0a406f77",
+      "titulo": "Cincinnati Bengals vs. Indianapolis Colts: Game Highlights",
+      "descricao": "Cincinnati Bengals vs. Indianapolis Colts: Game Highlights",
+      "link": "https://www.espn.com/video/clip/_/id/50887739/game-highlights",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T00:46Z",
+      "autor": "",
+      "times": [
+        "CIN",
+        "IND"
+      ],
+      "atletas": [
+        {
+          "id": "4239993",
+          "nome": "Tee Higgins",
+          "abrev": "CIN",
+          "posicao": "WR"
+        },
+        {
+          "id": "3116164",
+          "nome": "Mike Gesicki",
+          "abrev": "CIN",
+          "posicao": "TE"
+        },
+        {
+          "id": "3116389",
+          "nome": "Samaje Perine",
+          "abrev": "CIN",
+          "posicao": "RB"
+        },
+        {
+          "id": "4362628",
+          "nome": "Ja'Marr Chase",
+          "abrev": "CIN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "be2917922d1a",
+      "titulo": "NFL Week 16: Big takeaways, questions and fantasy spin from Saturday games",
+      "descricao": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each game on Saturday.",
+      "link": "https://www.espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T00:45Z",
+      "autor": "NFL Nation",
+      "times": [
+        "IND",
+        "CIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "27820d351d39",
+      "titulo": "Bengals rout Colts 41-23, take another step toward AFC North title",
+      "descricao": "Joe Burrow threw four touchdowns while Anthony Richardson had five turnovers.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-rout-colts-41-23-take-another-step-toward-afc-north-title",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T00:36Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CIN",
+        "IND"
+      ],
+      "atletas": [
+        {
+          "id": "3915511",
+          "nome": "Joe Burrow",
+          "abrev": "CIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "741958d946e8",
+      "titulo": "Bengals lose Shemar Stewart, Dax Hill to injuries in Saturday's game vs. Colt",
+      "descricao": "Bengals defensive end Shemar Stewart went down with a left knee injury and cornerback Dax Hill left with a concussion in Saturday's game against the Colts.",
+      "link": "https://www.espn.com/nfl/story/_/id/50887446/bengals-shemar-stewart-exits-colts-left-knee-injury",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T00:32Z",
+      "autor": "Ben Baby",
+      "times": [
+        "CIN",
+        "IND"
+      ],
+      "atletas": [
+        {
+          "id": "4685562",
+          "nome": "Shemar Stewart",
+          "abrev": "CIN",
+          "posicao": "DE"
+        },
+        {
+          "id": "4426422",
+          "nome": "Dax Hill",
+          "abrev": "CIN",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c4a364651d6f",
+      "titulo": "Photo appears to show Bryant's left knee down in critical play of Broncos' loss",
+      "descricao": "A photo published by The Denver Post appears to show Broncos veteran Pat Bryant's left knee was down, as Buffalo Bills safety Cole Bishop grabbed the receiver's left arm, before a fumble in his team's 24-20 loss to the Buffalo Bills on Friday.",
+      "link": "https://www.espn.com/nfl/story/_/id/50887067/photo-shows-bryant-knee-fumble-broncos-loss",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T00:25Z",
+      "autor": "Jeff Legwold",
+      "times": [
+        "DEN",
+        "BUF"
+      ],
+      "atletas": [
+        {
+          "id": "4600981",
+          "nome": "Pat Bryant",
+          "abrev": "DEN",
+          "posicao": "WR"
+        },
+        {
+          "id": "4676004",
+          "nome": "Cole Bishop",
+          "abrev": "BUF",
+          "posicao": "S"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "441696124219",
+      "titulo": "Refs in Bills-Broncos game may have botched call on late Pat Bryant fumble that led to Buffalo's win",
+      "descricao": "The Broncos' game-ending fumble might not have been a fumble at all",
+      "link": "https://www.cbssports.com/nfl/news/refs-bills-broncos-game-botched-call-late-pat-bryant-fumble/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-27T00:10Z",
+      "autor": "John Breech",
+      "times": [
+        "BUF",
+        "DEN"
+      ],
+      "atletas": [
+        {
+          "id": "4600981",
+          "nome": "Pat Bryant",
+          "abrev": "DEN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "42d989415932",
+      "titulo": "Anthony Richardson returns, but Colts still trail 34-16",
+      "descricao": "It looked like Colts quarterback Anthony Richardson was done for the day when he went to the locker room with an apparent left elbow injury late in the third quarter, but he has returned to Saturday's game against the Colts.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/anthony-richardson-returns-but-colts-still-trail-34-16",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T00:09Z",
+      "autor": "Josh Alper",
+      "times": [
+        "IND"
+      ],
+      "atletas": [],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cacd2187a805",
+      "titulo": "Anthony Richardson goes to locker room after fourth turnover, Bengals lead 34-16",
+      "descricao": "Richardson appeared to hurt his left elbow while losing a fumble.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/anthony-richardson-out-for-colts-after-fourth-turnover-bengals-lead-34-16",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T23:55Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b25e7078db87",
+      "titulo": "Frankie Luvu is active for Commanders-Vikings",
+      "descricao": "The Commanders will have one of their key defenders available as they try to prevent the Vikings from clinching a postseason berth on Saturday night.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/frankie-luvu-is-active-for-commanders-vikings",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T23:54Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "MIN",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "3127273",
+          "nome": "Frankie Luvu",
+          "abrev": "WSH",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "620699082afb",
+      "titulo": "Daniel Jones loses another offensive key piece",
+      "descricao": "Marc Raimondi reports on the latest roster piece missing for the Falcons.",
+      "link": "https://www.espn.com/video/clip/_/id/50887380/daniel-jones-loses-another-offensive-key-piece",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T23:50Z",
+      "autor": "",
+      "times": [
+        "ATL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "70bd995e19cd",
+      "titulo": "First-place Giants will be without Deonte Banks, Paulson Adebo against Lions",
+      "descricao": "The New York Giants, who are closing in on an NFC East title, will be without their three top cornerbacks Monday night against the potent Detroit Lions after Deonte Banks and Paulson Adebo were ruled out because of injuries.",
+      "link": "https://www.espn.com/nfl/story/_/id/50886865/giants-banks-adebo-lions-mnf",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T23:49Z",
+      "autor": "Jordan Raanan",
+      "times": [
+        "DET",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4242547",
+          "nome": "Paulson Adebo",
+          "abrev": "NYG",
+          "posicao": "CB"
+        },
+        {
+          "id": "4428328",
+          "nome": "Deonte Banks",
+          "abrev": "NYG",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b5c09e68f2d2",
+      "titulo": "Illinois beats North Carolina, Bill Belichick finishes his fourth straight losing season",
+      "descricao": "North Carolina made some progress in its second season under head coach Bill Belichick by making a bowl game this year.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/illinois-beats-north-carolina-bill-belichick-finishes-his-fourth-straight-losing-season",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T23:42Z",
+      "autor": "Michael David Smith",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f6e365ce9cf7",
+      "titulo": "Commanders haven't won in Minnesota since 2007",
+      "descricao": "When Washington faces the Vikings tonight in Minnesota, the Commanders will be trying to reverse a trend that goes back nearly two decades.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-havent-won-in-minnesota-since-2007",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T23:41Z",
+      "autor": "Mike Florio",
+      "times": [
+        "MIN",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "05dfb1571bd8",
+      "titulo": "Jeremiyah Love on expectations for return: I want to go out and be Jeremiyah Love",
+      "descricao": "The Cardinals used the third overall pick on running back Jeremiyah Love.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeremiyah-love-on-expectations-for-return-i-want-to-go-out-and-be-jeremiyah-love",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T23:27Z",
+      "autor": "Charean Williams",
+      "times": [
+        "ARI"
+      ],
+      "atletas": [
+        {
+          "id": "4870808",
+          "nome": "Jeremiyah Love",
+          "abrev": "ARI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3441301dd79b",
+      "titulo": "Colts cut Bengals lead to 20-16 before halftime",
+      "descricao": "The Colts and Bengals combined for eight possessions in the first half of Saturday's game in Indianapolis and only one of them ended without points.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-cut-bengals-lead-to-20-16-before-halftime",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T23:04Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CIN",
+        "IND"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "54afba4ac428",
+      "titulo": "Jevon Kearse rooting for David Bailey to break his rookie sacks record",
+      "descricao": "Jevon Kearse's rookie sacks record has stood for 26 seasons.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jevon-kearse-rooting-for-david-bailey-to-break-his-rookie-sacks-record",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T22:48Z",
+      "autor": "Charean Williams",
+      "times": [
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "4685248",
+          "nome": "David Bailey",
+          "abrev": "NYJ",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d2cdd1f7e00e",
+      "titulo": "Falcons elevate Daniel Jones from the practice squad, and he will start Sunday",
+      "descricao": "The Falcons elevated quarterback Daniel Jones and wide receiver Antwane Wells Jr. for Sunday's game against the Buccaneers.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-elevate-daniel-jones-from-the-practice-squad-and-he-will-start-sunday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T22:30Z",
+      "autor": "Charean Williams",
+      "times": [
+        "ATL",
+        "TB"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c97c2c7d4318",
+      "titulo": "Colts answer Bengals with a TD of their own, but trail 7-6",
+      "descricao": "There could be a shootout brewing in Indianapolis.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-answer-bengals-with-a-td-of-their-own-but-trail-7-6",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T21:56Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CIN",
+        "IND"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "70b0cea331a2",
+      "titulo": "Giants rule out CBs Deonte Banks, Paulson Adebo",
+      "descricao": "The Giants are going to be very thin at cornerback against the Lions on Monday night.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-rule-out-cbs-deonte-banks-paulson-adebo",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T21:44Z",
+      "autor": "Josh Alper",
+      "times": [
+        "DET",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4428328",
+          "nome": "Deonte Banks",
+          "abrev": "NYG",
+          "posicao": "CB"
+        },
+        {
+          "id": "4242547",
+          "nome": "Paulson Adebo",
+          "abrev": "NYG",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e826e0384e6b",
+      "titulo": "Bengals strike quickly, lead Colts 7-0",
+      "descricao": "The Bengals don't have running back Chase Brown in the lineup in Indianapolis on Saturday afternoon, but they didn't miss him on their first offensive possession.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-strike-quickly-lead-colts-7-0",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T21:42Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CIN",
+        "IND"
+      ],
+      "atletas": [
+        {
+          "id": "4362238",
+          "nome": "Chase Brown",
+          "abrev": "CIN",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ef7af31510c5",
+      "titulo": "Lions list Amon-Ra St. Brown as questionable for Monday night",
+      "descricao": "St. Brown is trying to play through a broken rib.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-list-amon-ra-st-brown-as-questionable-for-monday-night",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T21:32Z",
+      "autor": "Josh Alper",
+      "times": [
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4374302",
+          "nome": "Amon-Ra St. Brown",
+          "abrev": "DET",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6faa1ca9e071",
+      "titulo": "Bengals' Chase Brown out vs. Colts; Samaje Perine to be RB1",
+      "descricao": "Bengals running back Chase Brown is inactive for Saturday's game against the Colts, and Samaje Perine will serve as the primary option in the backfield.",
+      "link": "https://www.espn.com/nfl/story/_/id/50886237/bengals-chase-brown-vs-colts-samaje-perine-rb1",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T21:24Z",
+      "autor": "Ben Baby",
+      "times": [
+        "CIN",
+        "IND"
+      ],
+      "atletas": [
+        {
+          "id": "4362238",
+          "nome": "Chase Brown",
+          "abrev": "CIN",
+          "posicao": "RB"
+        },
+        {
+          "id": "3116389",
+          "nome": "Samaje Perine",
+          "abrev": "CIN",
+          "posicao": "RB"
+        },
+        {
+          "id": "4429012",
+          "nome": "Kendall Milton",
+          "abrev": "CIN",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b75737eb5ea6",
+      "titulo": "49ers don't activate Isaac Guerendo for Sunday's game",
+      "descricao": "Running back Isaac Guerendo returned to 49ers practice this week, but he will not make his return to game action in Sunday's game against the Chiefs.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-dont-activate-isaac-guerendo-for-sundays-game",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T20:29Z",
+      "autor": "Josh Alper",
+      "times": [
+        "KC",
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "4372561",
+          "nome": "Isaac Guerendo",
+          "abrev": "SF",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b10fa915e804",
+      "titulo": "Ravens rule out CB Nate Wiggins, S Jaylinn Hawkins",
+      "descricao": "The Ravens will not have at least three defensive starters for Sunday's game against the Browns.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-rule-out-cb-nate-wiggins-s-jaylinn-hawkins",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T20:27Z",
+      "autor": "Charean Williams",
+      "times": [
+        "BAL",
+        "CLE"
+      ],
+      "atletas": [
+        {
+          "id": "4601278",
+          "nome": "Nate Wiggins",
+          "abrev": "BAL",
+          "posicao": "CB"
+        },
+        {
+          "id": "3858276",
+          "nome": "Jaylinn Hawkins",
+          "abrev": "BAL",
+          "posicao": "S"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "305847c5e246",
+      "titulo": "Panthers activate veteran lineman Ickey Ekwonu from PUP list",
+      "descricao": "Panthers left tackle Ickey Ekwonu has made his long-awaited return to the 53-man roster in time for Sunday's road matchup against the Steelers.",
+      "link": "https://www.espn.com/nfl/story/_/id/50885837/panthers-activate-veteran-lineman-ickey-ekwonu-pup-list",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T20:21Z",
+      "autor": "Mike Kaye",
+      "times": [
+        "CAR",
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4427132",
+          "nome": "Ikem Ekwonu",
+          "abrev": "CAR",
+          "posicao": "OT"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a9c5de888ce1",
+      "titulo": "NFL playoff picture, standings: Bills inch closer to No. 1 seed, Bears and Lions punch tickets",
+      "descricao": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+      "link": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-26T20:19Z",
+      "autor": "Carter Bahns",
+      "times": [
+        "BUF",
+        "CHI",
+        "DET"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "33281b80d877",
+      "titulo": "Chase Brown is inactive for the Bengals on Saturday afternoon",
+      "descricao": "The Bengals will not have their top running back available as they try to continue their playoff push on Saturday afternoon.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chase-brown-is-inactive-for-the-bengals-on-saturday-afternoon",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T20:08Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CIN"
+      ],
+      "atletas": [
+        {
+          "id": "4362238",
+          "nome": "Chase Brown",
+          "abrev": "CIN",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "76ae442c307a",
+      "titulo": "Browns elevate LB Krys Barnes, DE Khordae Sydnor",
+      "descricao": "The Browns elevated linebacker Krys Barnes and defensive end Khordae Sydnor from the practice squad for Sunday's game against the Ravens.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-elevate-lb-krys-barnes-de-khordae-sydnor",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T20:03Z",
+      "autor": "Charean Williams",
+      "times": [
+        "BAL",
+        "CLE"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "67f5e32d7d66",
+      "titulo": "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
+      "descricao": "NFL players set the tone in Week 16 by arriving in style.",
+      "link": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-26T19:59Z",
+      "autor": "ESPN Staff",
+      "times": [
+        "SF",
+        "LAC",
+        "SEA",
+        "PHI",
+        "ARI",
+        "ATL",
+        "BAL",
+        "BUF",
+        "CAR",
+        "CHI",
+        "CIN",
+        "CLE",
+        "DAL",
+        "DEN",
+        "DET",
+        "GB",
+        "HOU",
+        "IND",
+        "JAX",
+        "KC",
+        "LV",
+        "LAR",
+        "MIA",
+        "MIN",
+        "NE",
+        "NO",
+        "NYG",
+        "NYJ",
+        "PIT",
+        "TB",
+        "TEN",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "4361423",
+          "nome": "Micah Parsons",
+          "abrev": "GB",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "44352cda0480",
+      "titulo": "The failure to notice Pat Bryant II was down could resonate to the Super Bowl",
+      "descricao": "The last time the Bills and Broncos played, the game ended with an obvious controversy regarding a catch turned into an interception.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-failure-to-notice-pat-bryant-ii-was-down-could-resonate-to-the-super-bowl",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T19:59Z",
+      "autor": "Mike Florio",
+      "times": [
+        "BUF",
+        "DEN"
+      ],
+      "atletas": [
+        {
+          "id": "4600981",
+          "nome": "Pat Bryant",
+          "abrev": "DEN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "ec5849e14eee",
+      "titulo": "Patriots call Christian Gonzalez questionable for Sunday's game due to illness",
+      "descricao": "The Patriots added a player to their injury report for Sunday's game against the Jets on Saturday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-call-christian-gonzalez-questionable-for-sundays-game-due-to-illness",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T19:52Z",
+      "autor": "Josh Alper",
+      "times": [
+        "NE",
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "4686772",
+          "nome": "Christian Gonzalez",
+          "abrev": "NE",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "06abfb4039ba",
+      "titulo": "Overreactions from NFL Christmas Eve, Christmas Day games: It's now or never for Josh Allen and the Bills",
+      "descricao": "Are the Rams the most disappointing team of 2026? Pat Bryant no longer 'the guy' in Denver?",
+      "link": "https://www.cbssports.com/nfl/news/overreactions-nfl-christmas-eve-christmas-day-games-josh-allen-bills/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-26T19:42Z",
+      "autor": "Tyler Sullivan",
+      "times": [
+        "BUF",
+        "LAR",
+        "DEN"
+      ],
+      "atletas": [
+        {
+          "id": "3918298",
+          "nome": "Josh Allen",
+          "abrev": "BUF",
+          "posicao": "QB"
+        },
+        {
+          "id": "4600981",
+          "nome": "Pat Bryant",
+          "abrev": "DEN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f124940bb6ef",
+      "titulo": "Panthers activate LT Ikem Ekwonu from PUP; CB Jaycee Horn remains on IR",
+      "descricao": "The Panthers had an open roster spot that they filled Saturday by activating left tackle Ikem Ekwonu from the physically unable to perform list, the team announced.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-activate-lt-ikem-ekwonu-from-pup-cb-jaycee-horn-remains-on-ir",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-26T19:39Z",
+      "autor": "Charean Williams",
+      "times": [
+        "CAR"
+      ],
+      "atletas": [
+        {
+          "id": "4427132",
+          "nome": "Ikem Ekwonu",
+          "abrev": "CAR",
+          "posicao": "OT"
+        },
+        {
+          "id": "4362847",
+          "nome": "Jaycee Horn",
+          "abrev": "CAR",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
       "id": "f47ef16f5f8e",
       "titulo": "Jevon Kearse rooting for Jets' David Bailey to break his rookie sack record",
       "descricao": "Jevon Kearse is amazed that his single-season sack record for rookies has stood for 26 seasons, and now he's ready to hand it off. His message to Jets edge rusher David Bailey: Come get it, kid.",
