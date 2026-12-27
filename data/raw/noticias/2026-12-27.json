@@ -2,6 +2,1325 @@
   "dia": "2026-12-27",
   "itens": [
     {
+      "id": "7c4add468f1d",
+      "titulo": "Fernando Mendoza dealing, Raiders lead Titans 13-0 at halftime",
+      "descricao": "Raiders quarterback Fernando Mendoza has been sharp and the Raiders have a 13-0 lead over the Titans at halftime.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/fernando-mendoza-dealing-raiders-lead-titans-13-0-at-halftime",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T22:25Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "LV",
+        "TEN"
+      ],
+      "atletas": [
+        {
+          "id": "4837248",
+          "nome": "Fernando Mendoza",
+          "abrev": "LV",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b3317f09ed7b",
+      "titulo": "Carolina Panthers vs. Pittsburgh Steelers Game Highlights",
+      "descricao": "Carolina Panthers vs. Pittsburgh Steelers Game Highlights",
+      "link": "https://www.espn.com/video/clip/_/id/50894926/carolina-panthers-vs-pittsburgh-steelers-game-highlights",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T22:18Z",
+      "autor": "",
+      "times": [
+        "CAR",
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4243256",
+          "nome": "Devin Lloyd",
+          "abrev": "CAR",
+          "posicao": "LB"
+        },
+        {
+          "id": "4241416",
+          "nome": "Chuba Hubbard",
+          "abrev": "CAR",
+          "posicao": "RB"
+        },
+        {
+          "id": "4685720",
+          "nome": "Bryce Young",
+          "abrev": "CAR",
+          "posicao": "QB"
+        },
+        {
+          "id": "5151083",
+          "nome": "Will Lee III",
+          "abrev": "CAR",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8fae45fca724",
+      "titulo": "How active NFL players continue to redefine all-time sack list",
+      "descricao": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+      "link": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T22:17Z",
+      "autor": "Sarah Barshop",
+      "times": [
+        "LAR",
+        "PIT",
+        "DAL",
+        "NO",
+        "BAL",
+        "ARI",
+        "ATL",
+        "BUF",
+        "CAR",
+        "CHI",
+        "CIN",
+        "CLE",
+        "DEN",
+        "DET",
+        "GB",
+        "HOU",
+        "IND",
+        "JAX",
+        "KC",
+        "LV",
+        "LAC",
+        "MIA",
+        "MIN",
+        "NE",
+        "NYG",
+        "NYJ",
+        "PHI",
+        "SF",
+        "SEA",
+        "TB",
+        "TEN",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "3122132",
+          "nome": "Myles Garrett",
+          "abrev": "LAR",
+          "posicao": "DE"
+        },
+        {
+          "id": "16716",
+          "nome": "Aaron Donald",
+          "abrev": "LAR",
+          "posicao": "DT"
+        },
+        {
+          "id": "13976",
+          "nome": "Von Miller",
+          "abrev": "NYG",
+          "posicao": "LB"
+        },
+        {
+          "id": "13971",
+          "nome": "Cameron Jordan",
+          "abrev": "NO",
+          "posicao": "DE"
+        },
+        {
+          "id": "11284",
+          "nome": "Calais Campbell",
+          "abrev": "BAL",
+          "posicao": "DE"
+        },
+        {
+          "id": "2976560",
+          "nome": "Danielle Hunter",
+          "abrev": "HOU",
+          "posicao": "DE"
+        },
+        {
+          "id": "16710",
+          "nome": "Khalil Mack",
+          "abrev": "LAC",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "df4bea68f4a7",
+      "titulo": "Steelers plan to start Drew Allar at QB in Week 17",
+      "descricao": "Allar replaced Will Howard late in Sunday's loss to the Panthers.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-plan-to-start-drew-allar-at-qb-in-week-17",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T22:05Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CAR",
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4714771",
+          "nome": "Drew Allar",
+          "abrev": "PIT",
+          "posicao": "QB"
+        },
+        {
+          "id": "4429955",
+          "nome": "Will Howard",
+          "abrev": "PIT",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0f20322c2486",
+      "titulo": "Los Angeles Chargers vs. Miami Dolphins: Game Highlights",
+      "descricao": "Los Angeles Chargers vs. Miami Dolphins: Game Highlights",
+      "link": "https://www.espn.com/video/clip/_/id/50894729/game-highlights",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T22:03Z",
+      "autor": "",
+      "times": [
+        "MIA",
+        "LAC"
+      ],
+      "atletas": [
+        {
+          "id": "3051909",
+          "nome": "Daniel Carlson",
+          "abrev": "MIA",
+          "posicao": "PK"
+        },
+        {
+          "id": "4038941",
+          "nome": "Justin Herbert",
+          "abrev": "LAC",
+          "posicao": "QB"
+        },
+        {
+          "id": "4711533",
+          "nome": "Ollie Gordon II",
+          "abrev": "MIA",
+          "posicao": "RB"
+        },
+        {
+          "id": "4685246",
+          "nome": "Kaytron Allen",
+          "abrev": "MIA",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3fa9d02b6d0b",
+      "titulo": "Ravens pick up first win since October in wild one over the Browns",
+      "descricao": "Ravens pick up first win since October in wild one over the Browns",
+      "link": "https://www.espn.com/video/clip/_/id/50894607/ravens-pick-first-win-october-wild-one-browns",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T21:55Z",
+      "autor": "",
+      "times": [
+        "BAL",
+        "CLE"
+      ],
+      "atletas": [
+        {
+          "id": "4697745",
+          "nome": "Tyler Loop",
+          "abrev": "BAL",
+          "posicao": "PK"
+        },
+        {
+          "id": "3915535",
+          "nome": "Denzel Ward",
+          "abrev": "CLE",
+          "posicao": "CB"
+        },
+        {
+          "id": "4832800",
+          "nome": "Denzel Boston",
+          "abrev": "CLE",
+          "posicao": "WR"
+        },
+        {
+          "id": "4038441",
+          "nome": "Justice Hill",
+          "abrev": "BAL",
+          "posicao": "RB"
+        },
+        {
+          "id": "5088338",
+          "nome": "Elijah Sarratt",
+          "abrev": "BAL",
+          "posicao": "WR"
+        },
+        {
+          "id": "4870847",
+          "nome": "Ja'Kobi Lane",
+          "abrev": "BAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "05dbbc8f86f3",
+      "titulo": "Tampa Bay Buccaneers vs. Atlanta Falcons: Game Highlight",
+      "descricao": "Tampa Bay Buccaneers vs. Atlanta Falcons: Game Highlight",
+      "link": "https://www.espn.com/video/clip/_/id/50894613/game-highlight",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T21:55Z",
+      "autor": "",
+      "times": [
+        "ATL",
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "4372066",
+          "nome": "Jake Moody",
+          "abrev": "ATL",
+          "posicao": "PK"
+        },
+        {
+          "id": "4567750",
+          "nome": "Emeka Egbuka",
+          "abrev": "TB",
+          "posicao": "WR"
+        },
+        {
+          "id": "4430871",
+          "nome": "Sean Tucker",
+          "abrev": "TB",
+          "posicao": "RB"
+        },
+        {
+          "id": "4890885",
+          "nome": "Ayden Garnes",
+          "abrev": "TB",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "91c3cca59eeb",
+      "titulo": "2027 NFL Draft order after Week 16: Dolphins' loss all but assures them of top overall pick",
+      "descricao": "Jets currently have two picks in the top 9 of the draft",
+      "link": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-after-week-16-dolphins-top-overall-pick/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-27T21:54Z",
+      "autor": "Kevin Steimle",
+      "times": [
+        "MIA",
+        "NYJ"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "21fbc55d693f",
+      "titulo": "Ravens get first win since October, beat Browns 23-20 in overtime",
+      "descricao": "It was a wild one in Baltimore, but the Ravens are finally back in the win column.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-get-first-win-since-october-beat-browns-23-20-in-overtime",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T21:53Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "BAL",
+        "CLE"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "97e4a658839a",
+      "titulo": "Fantasy football buzz: Leading scorers in Week 16 through Sunday's early games",
+      "descricao": "The leading scorers in fantasy football for Week 16.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T21:52Z",
+      "autor": "ESPN Fantasy",
+      "times": [
+        "CIN",
+        "SEA",
+        "DEN"
+      ],
+      "atletas": [
+        {
+          "id": "3116389",
+          "nome": "Samaje Perine",
+          "abrev": "CIN",
+          "posicao": "RB"
+        },
+        {
+          "id": "4430878",
+          "nome": "Jaxon Smith-Njigba",
+          "abrev": "SEA",
+          "posicao": "WR"
+        },
+        {
+          "id": "4600981",
+          "nome": "Pat Bryant",
+          "abrev": "DEN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2b44c27b0590",
+      "titulo": "New England Patriots vs New York Jets: Game Highlights",
+      "descricao": "New England Patriots vs New York Jets: Game Highlights",
+      "link": "https://www.espn.com/video/clip/_/id/50894556/game-highlights",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T21:46Z",
+      "autor": "",
+      "times": [
+        "NE",
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "4685413",
+          "nome": "Cade Klubnik",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        },
+        {
+          "id": "15864",
+          "nome": "Geno Smith",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        },
+        {
+          "id": "4569618",
+          "nome": "Garrett Wilson",
+          "abrev": "NYJ",
+          "posicao": "WR"
+        },
+        {
+          "id": "4685247",
+          "nome": "Braelon Allen",
+          "abrev": "NYJ",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "5770695eda7b",
+      "titulo": "Jets QB Geno Smith suffers MCL injury in win over Patriots, will undergo further testing",
+      "descricao": "The Jets only other quarterback, rookie Cade Klubnik, finished the game",
+      "link": "https://www.cbssports.com/nfl/news/jets-qb-geno-smith-heads-locker-room-questionable-return-knee-injury/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-27T21:42Z",
+      "autor": "Shanna McCarriston-Zukswert",
+      "times": [
+        "NE",
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "15864",
+          "nome": "Geno Smith",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        },
+        {
+          "id": "4685413",
+          "nome": "Cade Klubnik",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9940ee768b4a",
+      "titulo": "Titans CB Alontae Taylor sustains concussion in pregame collision",
+      "descricao": "Titans CB Alontae Taylor was ruled out of Sunday's game against the Raiders after he suffered a concussion from colliding with another Titans player pregame.",
+      "link": "https://www.espn.com/nfl/story/_/id/50894271/titans-cb-alontae-taylor-sustains-concussion-pregame-collision",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T21:35Z",
+      "autor": "Turron Davenport",
+      "times": [
+        "TEN",
+        "LV"
+      ],
+      "atletas": [
+        {
+          "id": "4369835",
+          "nome": "Alontae Taylor",
+          "abrev": "TEN",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d73984193bc1",
+      "titulo": "Jets QB Geno Smith suffers knee injury on low hit by Patriots' Milton Williams",
+      "descricao": "Jets quarterback Geno Smith injured his left knee on a low hit late in the first quarter against the Patriots and was ruled out for the second half.",
+      "link": "https://www.espn.com/nfl/story/_/id/50893338/jets-qb-geno-smith-suffers-knee-injury-ruled-out",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T21:34Z",
+      "autor": "Rich Cimini",
+      "times": [
+        "NYJ",
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "15864",
+          "nome": "Geno Smith",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        },
+        {
+          "id": "4239699",
+          "nome": "Milton Williams",
+          "abrev": "NE",
+          "posicao": "DT"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a405b9cf5470",
+      "titulo": "Jets believe Geno Smith suffered an MCL injury",
+      "descricao": "Jets head coach Aaron Glenn offered an update on quarterback Geno Smith's knee injury after Sunday's 34-0 win over the Patriots.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-believe-geno-smith-suffered-an-mcl-injury",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T21:31Z",
+      "autor": "Josh Alper",
+      "times": [
+        "NE",
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "15864",
+          "nome": "Geno Smith",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d9bdd17b35cf",
+      "titulo": "Panthers beat Steelers 16-6 in ugly offensive affair",
+      "descricao": "The Panthers moved to 9-6, assuring their first winning season since 2017.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-beat-steelers-16-6-in-ugly-offensive-affair",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T21:30Z",
+      "autor": "Charean Williams",
+      "times": [
+        "CAR",
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0002c90be072",
+      "titulo": "Saints win big over the Cardinals at home",
+      "descricao": "Saints win big over the Cardinals at home",
+      "link": "https://www.espn.com/video/clip/_/id/50894395/saints-win-big-cardinals-home",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T21:27Z",
+      "autor": "",
+      "times": [
+        "NO",
+        "ARI"
+      ],
+      "atletas": [
+        {
+          "id": "3054850",
+          "nome": "Alvin Kamara",
+          "abrev": "NO",
+          "posicao": "RB"
+        },
+        {
+          "id": "4361370",
+          "nome": "Chris Olave",
+          "abrev": "NO",
+          "posicao": "WR"
+        },
+        {
+          "id": "4373626",
+          "nome": "Tyler Allgeier",
+          "abrev": "ARI",
+          "posicao": "RB"
+        },
+        {
+          "id": "3929645",
+          "nome": "Juwan Johnson",
+          "abrev": "NO",
+          "posicao": "TE"
+        },
+        {
+          "id": "4569682",
+          "nome": "Audric Estime",
+          "abrev": "NO",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "894ffce217e9",
+      "titulo": "Spencer Rattler plays his best game as Saints blow out Cardinals",
+      "descricao": "Saints quarterback Spencer Rattler played the best game of his NFL career today against the Cardinals.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/spencer-rattler-plays-his-best-game-as-saints-blow-out-cardinals",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T21:16Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "ARI",
+        "NO"
+      ],
+      "atletas": [
+        {
+          "id": "4426339",
+          "nome": "Spencer Rattler",
+          "abrev": "NO",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "fcf079cc114c",
+      "titulo": "The Broncos have clinched a playoff spot",
+      "descricao": "The Broncos suffered a painful loss to the Bills on Friday night, but they have still secured a spot in the playoffs.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-broncos-have-clinched-a-playoff-spot",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T21:15Z",
+      "autor": "Josh Alper",
+      "times": [
+        "BUF",
+        "DEN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ad2c403eaeb2",
+      "titulo": "Chargers pull out 22-20 victory over Dolphins",
+      "descricao": "The Chargers won the game, but the Dolphins likely won the draft pick.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-pull-out-22-20-victory-over-dolphins",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T21:15Z",
+      "autor": "Charean Williams",
+      "times": [
+        "LAC",
+        "MIA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "23473ef8326a",
+      "titulo": "Sean Tucker turns in another big game as Buccaneers beat Falcons 26-9",
+      "descricao": "With Tampa Bay out of playoff contention, the biggest story surrounding the Buccaneers has been the departure of running back Bucky Irving, who has walked away from football.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-tucker-turns-in-another-big-game-as-buccaneers-beat-falcons-26-9",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T21:12Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "ATL",
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "4430871",
+          "nome": "Sean Tucker",
+          "abrev": "TB",
+          "posicao": "RB"
+        },
+        {
+          "id": "4596448",
+          "nome": "Bucky Irving",
+          "abrev": "TB",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f3c4dfd52125",
+      "titulo": "Jets crush Patriots 34-0",
+      "descricao": "The Jets pitched their first shutout since 2010 against their AFC East rivals.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-crush-patriots-34-0",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T21:05Z",
+      "autor": "Josh Alper",
+      "times": [
+        "NE",
+        "NYJ"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "331c4176ceb6",
+      "titulo": "Drew Allar replaces ineffective Will Howard and leads Steelers to TD",
+      "descricao": "Howard went 10-of-26 for 116 yards and four interceptions.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/drew-allar-replaces-ineffective-will-howard-and-leads-steelers-to-td",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T20:55Z",
+      "autor": "Charean Williams",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4714771",
+          "nome": "Drew Allar",
+          "abrev": "PIT",
+          "posicao": "QB"
+        },
+        {
+          "id": "4429955",
+          "nome": "Will Howard",
+          "abrev": "PIT",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "eece624a74a9",
+      "titulo": "Alontae Taylor out with concussion after colliding with teammate pregame",
+      "descricao": "After a pregame incident, the Titans will not have one of their key defenders.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/alontae-taylor-out-with-concussion-after-colliding-with-teammate-pregame",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T20:40Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "TEN"
+      ],
+      "atletas": [
+        {
+          "id": "4369835",
+          "nome": "Alontae Taylor",
+          "abrev": "TEN",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1fd6470e4968",
+      "titulo": "Patriots wave the white flag down 31-0 to Jets",
+      "descricao": "Tommy DeVito's return to MetLife Stadium came to an end early in the fourth quarter.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-wave-the-white-flag-down-31-0-to-jets",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T20:38Z",
+      "autor": "Josh Alper",
+      "times": [
+        "NE",
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "4240391",
+          "nome": "Tommy DeVito",
+          "abrev": "NE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "575448b1aa4c",
+      "titulo": "Kyle Hamilton questionable to return with groin injury",
+      "descricao": "If the Ravens are going to finish off their first victory since October, they may have to do it without one of their best players.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-hamilton-questionable-to-return-with-groin-injury",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T20:17Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "4575517",
+          "nome": "Kyle Hamilton",
+          "abrev": "BAL",
+          "posicao": "S"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a0d830444bab",
+      "titulo": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
+      "descricao": "Here's a look at what each NFL team is wearing in Week 16, led by the Chicago Bears debuting their Rivalries look.",
+      "link": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T20:10Z",
+      "autor": "Anthony Gharib",
+      "times": [
+        "ARI",
+        "ATL",
+        "BAL",
+        "BUF",
+        "CAR",
+        "CHI",
+        "CIN",
+        "CLE",
+        "DAL",
+        "DEN",
+        "DET",
+        "GB",
+        "HOU",
+        "IND",
+        "JAX",
+        "KC",
+        "LV",
+        "LAC",
+        "LAR",
+        "MIA",
+        "MIN",
+        "NE",
+        "NO",
+        "NYG",
+        "NYJ",
+        "PHI",
+        "PIT",
+        "SF",
+        "SEA",
+        "TB",
+        "TEN",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e464fc47c8b3",
+      "titulo": "Dre Greenlaw is active for the 49ers",
+      "descricao": "The 49ers will have linebacker Dre Greenlaw in the lineup for Sunday's game against the Chiefs.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dre-greenlaw-is-active-for-the-49ers",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T20:07Z",
+      "autor": "Josh Alper",
+      "times": [
+        "KC",
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "3916903",
+          "nome": "Dre Greenlaw",
+          "abrev": "SF",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "61ac05e8b661",
+      "titulo": "Ravens rolling, lead Browns 20-6 in third quarter",
+      "descricao": "The Ravens haven't won since Oct. 11, when the club beat the Falcons in overtime.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-rolling-lead-browns-20-6-in-third-quarter",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T20:03Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "ATL",
+        "BAL",
+        "CLE"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "77829ce70fe5",
+      "titulo": "Panthers lose LG Damien Lewis to knee injury vs. Steelers",
+      "descricao": "Panthers starting left guard Damien Lewis was bent backward awkwardly in the second quarter and immediately grabbed his right leg on the ground before being ruled out with a knee injury.",
+      "link": "https://www.espn.com/nfl/story/_/id/50893247/panthers-g-damien-lewis-injures-knee-vs-steelers-ruled-out",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T20:02Z",
+      "autor": "Mike Kaye",
+      "times": [
+        "CAR",
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4362647",
+          "nome": "Damien Lewis",
+          "abrev": "CAR",
+          "posicao": "G"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6e3c165748c1",
+      "titulo": "Saturday's non-call of intentional grounding was correct",
+      "descricao": "In the third quarter of Saturday's game in Minnesota, with the score tied at 10, Commanders quarterback Jayden Daniels avoided a sack in the end zone before firing the ball out of bounds.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saturdays-non-call-of-intentional-grounding-was-correct",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T19:54Z",
+      "autor": "Mike Florio",
+      "times": [
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "4426348",
+          "nome": "Jayden Daniels",
+          "abrev": "WSH",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1dff104865df",
+      "titulo": "Geno Smith ruled out with knee injury",
+      "descricao": "The Jets lead the Patriots 24-0 despite losing their starting quarterback.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/geno-smith-ruled-out-with-knee-injury",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T19:51Z",
+      "autor": "Josh Alper",
+      "times": [
+        "NE",
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "15864",
+          "nome": "Geno Smith",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8ca4448d4f84",
+      "titulo": "Maxx Crosby is inactive for Raiders-Titans in Week 16",
+      "descricao": "The Raiders will not have their star defensive player for Sunday's game against the Titans.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/maxx-crosby-is-inactive-for-raiders-titans-in-week-16",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T19:46Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "LV",
+        "TEN"
+      ],
+      "atletas": [
+        {
+          "id": "3916655",
+          "nome": "Maxx Crosby",
+          "abrev": "LV",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "fd630cb8d175",
+      "titulo": "Jake Moody makes 64-yard field goal, Chad Ryland makes 62-yard field goal minutes apart",
+      "descricao": "There were as many field goals longer than 60 yards in a 10-minute stretch as there were in the entire NFL in the entire 20th Century.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jake-moody-makes-64-yard-field-goal-chad-ryland-makes-62-yard-field-goal-minutes-apart",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T19:44Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "ATL",
+        "ARI"
+      ],
+      "atletas": [
+        {
+          "id": "4372066",
+          "nome": "Jake Moody",
+          "abrev": "ATL",
+          "posicao": "PK"
+        },
+        {
+          "id": "4363538",
+          "nome": "Chad Ryland",
+          "abrev": "ARI",
+          "posicao": "PK"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6aab28ea22c1",
+      "titulo": "Chargers lead Dolphins 12-7 at halftime",
+      "descricao": "The Chargers and Dolphins are playing for draft seeding.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-lead-dolphins-12-7-at-halftime",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T19:38Z",
+      "autor": "Charean Williams",
+      "times": [
+        "LAC",
+        "MIA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "21fc479ffaaa",
+      "titulo": "Panthers lead Steelers 7-0 at halftime",
+      "descricao": "The Steelers and Panthers are having a defensive battle in Pittsburgh.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-lead-steelers-7-0-at-halftime",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T19:32Z",
+      "autor": "Charean Williams",
+      "times": [
+        "CAR",
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ffa81c50b0ca",
+      "titulo": "Jets lead Patriots 17-0 at halftime",
+      "descricao": "The Jets lost Geno Smith to a knee injury in the first quarter on Sunday, but it hasn't stopped them from building a big lead over the Patriots.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-lead-patriots-17-0-at-halftime",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T19:31Z",
+      "autor": "Josh Alper",
+      "times": [
+        "NE",
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "15864",
+          "nome": "Geno Smith",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b84fd0b46005",
+      "titulo": "Ravens lead Browns 13-6 at halftime",
+      "descricao": "Coming off last week’s loss to the Giants, the Browns need a win to keep themselves firmly in the postseason hunt.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-lead-browns-13-6-at-halftime",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T19:31Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "BAL",
+        "CLE",
+        "NYG"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ab74dd6858c1",
+      "titulo": "Superdome acknowledges hash-mark painting snafu",
+      "descricao": "Before Sunday's game between the Cardinals and the Saints, the stadium crew had to scramble to fix the painted hash marks.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/superdome-acknowledges-hash-mark-painting-snafu",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T19:28Z",
+      "autor": "Mike Florio",
+      "times": [
+        "ARI",
+        "NO"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "073f7c9a3ec6",
+      "titulo": "Why Adam Rank expects Caleb Williams to bounce back in Week 17",
+      "descricao": "Why Adam Rank expects Caleb Williams to bounce back in Week 17",
+      "link": "https://www.espn.com/video/clip/_/id/50893089/why-adam-rank-expects-caleb-williams-bounce-back-week-17",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T19:23Z",
+      "autor": "",
+      "times": [
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "27575ac21a88",
+      "titulo": "Why Tyler Warren should be in fantasy championship lineups",
+      "descricao": "Why Tyler Warren should be in fantasy championship lineups",
+      "link": "https://www.espn.com/video/clip/_/id/50893018/why-tyler-warren-fantasy-championship-lineups",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T19:20Z",
+      "autor": "",
+      "times": [
+        "IND"
+      ],
+      "atletas": [
+        {
+          "id": "4431459",
+          "nome": "Tyler Warren",
+          "abrev": "IND",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "48835fee4168",
+      "titulo": "Giants encouraged by J.J. McCarthy's growth on and off the field",
+      "descricao": "Jordan Raanan reports on how McCarthy has impressed the Giants with his maturity and efforts to build relationships in the locker room.",
+      "link": "https://www.espn.com/video/clip/_/id/50893016/giants-encouraged-jj-mccarthy-growth-the-field",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T19:15Z",
+      "autor": "",
+      "times": [
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4433970",
+          "nome": "J.J. McCarthy",
+          "abrev": "NYG",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1200b0650525",
+      "titulo": "Source: Bengals DE Shemar Stewart week-to-week with knee injury",
+      "descricao": "Bengals defensive end Shemar Stewart is considered week-to-week with a knee injury, a source told NFL Network's Ian Rapoport.",
+      "link": "https://www.espn.com/nfl/story/_/id/50892704/bengals-de-shemar-stewart-week-week-knee-injury",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T19:10Z",
+      "autor": "Ben Baby",
+      "times": [
+        "CIN"
+      ],
+      "atletas": [
+        {
+          "id": "4685562",
+          "nome": "Shemar Stewart",
+          "abrev": "CIN",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1b21066f9efe",
+      "titulo": "OG Damien Lewis leaves on cart with knee injury as Panthers take 7-0 lead",
+      "descricao": "Lewis was injured in the second quarter when Rasheed Walker blocked Nate Herbig into the back of Lewis' right leg.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/og-damien-lewis-leaves-on-cart-with-knee-injury-as-panthers-take-7-0-lead",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T19:08Z",
+      "autor": "Charean Williams",
+      "times": [
+        "CAR"
+      ],
+      "atletas": [
+        {
+          "id": "4362647",
+          "nome": "Damien Lewis",
+          "abrev": "CAR",
+          "posicao": "G"
+        },
+        {
+          "id": "4361429",
+          "nome": "Rasheed Walker",
+          "abrev": "CAR",
+          "posicao": "OT"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ced032394c22",
+      "titulo": "49ers haven't won in Kansas City since 1982",
+      "descricao": "The Chiefs haven't won in Cincinnati since 1984.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-havent-won-in-kansas-city-since-1982",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T18:57Z",
+      "autor": "Mike Florio",
+      "times": [
+        "KC",
+        "SF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "85dcce737a82",
+      "titulo": "Jets call Geno Smith questionable to return from knee injury",
+      "descricao": "Smith was injured on a low hit by Patriots DT Milton Williams",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-call-geno-smith-questionable-to-return-from-knee-injury",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T18:47Z",
+      "autor": "Josh Alper",
+      "times": [
+        "NE",
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "15864",
+          "nome": "Geno Smith",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        },
+        {
+          "id": "4239699",
+          "nome": "Milton Williams",
+          "abrev": "NE",
+          "posicao": "DT"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cb86782b0bea",
+      "titulo": "Geno Smith to medical tent after illegal hit by Milton Williams",
+      "descricao": "Jets quarterback Geno Smith had to take a trip to the medical tent late in the first quarter of Sunday's home game against the Patriots.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/geno-smith-to-medical-tent-after-illegal-hit-by-milton-williams",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T18:35Z",
+      "autor": "Josh Alper",
+      "times": [
+        "NE",
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "15864",
+          "nome": "Geno Smith",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        },
+        {
+          "id": "4239699",
+          "nome": "Milton Williams",
+          "abrev": "NE",
+          "posicao": "DT"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "1c310ad0eaaf",
       "titulo": "NFL fined Christian Gonzalez for illegal use of helmet",
       "descricao": "The last play from Monday night's game between the Patriots and Chiefs included a personal foul that was never fully explained by referee Shawn Smith or by the ESPN broadcast.",
@@ -52,6 +1371,24 @@
       "times": [
         "NE",
         "NYJ"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6bfd38ee4235",
+      "titulo": "How the Commanders borrowed from the Lions to beat the Vikings",
+      "descricao": "John Keim breaks down the game-winning touchdown in the Commanders' Week 16 win over the Vikings.",
+      "link": "https://www.espn.com/video/clip/_/id/50891491/how-commanders-borrowed-lions-beat-vikings",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T17:18Z",
+      "autor": "",
+      "times": [
+        "WSH",
+        "DET",
+        "MIN"
       ],
       "atletas": [],
       "tipo_provavel": "noticia_geral",
@@ -343,6 +1680,12 @@
           "nome": "Geno Smith",
           "abrev": "NYJ",
           "posicao": "QB"
+        },
+        {
+          "id": "4242208",
+          "nome": "Grant Delpit",
+          "abrev": "CLE",
+          "posicao": "S"
         }
       ],
       "tipo_provavel": "noticia_geral",
@@ -595,7 +1938,21 @@
         "CHI",
         "GB",
         "SEA",
-        "LAR"
+        "LAR",
+        "NE",
+        "NYJ",
+        "MIA",
+        "LAC",
+        "CLE",
+        "BAL",
+        "PIT",
+        "CAR",
+        "ARI",
+        "NO",
+        "TEN",
+        "LV",
+        "SF",
+        "KC"
       ],
       "atletas": [],
       "tipo_provavel": "noticia_geral",
@@ -1322,7 +2679,10 @@
       "autor": "Michael David Smith",
       "times": [
         "MIN",
-        "WSH"
+        "WSH",
+        "CLE",
+        "NE",
+        "PIT"
       ],
       "atletas": [],
       "tipo_provavel": "noticia_geral",
@@ -1445,7 +2805,19 @@
         "IND",
         "CIN",
         "WSH",
-        "MIN"
+        "MIN",
+        "NYJ",
+        "NE",
+        "TB",
+        "ATL",
+        "LAC",
+        "MIA",
+        "BAL",
+        "CLE",
+        "ARI",
+        "NO",
+        "CAR",
+        "PIT"
       ],
       "atletas": [],
       "tipo_provavel": "noticia_geral",
