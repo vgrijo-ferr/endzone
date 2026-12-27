@@ -1533,6 +1533,12 @@
           "nome": "Josh Allen",
           "abrev": "BUF",
           "posicao": "QB"
+        },
+        {
+          "id": "3917792",
+          "nome": "Daniel Jones",
+          "abrev": "ATL",
+          "posicao": "QB"
         }
       ],
       "tipo_provavel": "noticia_geral",

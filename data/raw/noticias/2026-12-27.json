@@ -1,0 +1,436 @@
+{
+  "dia": "2026-12-27",
+  "itens": [
+    {
+      "id": "c53c89032b03",
+      "titulo": "Kirk Cousins on interception: T.J. Hockenson was wide open, I tried to drive it into him",
+      "descricao": "Cousins said he didn't think a touch pass over the Commanders' defenders would have reached Hockenson in time.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-on-interception-t-j-hockenson-was-wide-open-i-tried-to-drive-it-into-him",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T09:17Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "WSH",
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "14880",
+          "nome": "Kirk Cousins",
+          "abrev": "MIN",
+          "posicao": "QB"
+        },
+        {
+          "id": "4036133",
+          "nome": "T.J. Hockenson",
+          "abrev": "MIN",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "fef902d97f25",
+      "titulo": "Kirk Cousins hears boos after late INT costs Vikings shot to clinch playoff spot",
+      "descricao": "Vikings fans booed Kirk Cousins and the offense after his late interception cost Minnesota a second straight chance to clinch a playoff berth in the 17-10 loss.",
+      "link": "https://www.espn.com/nfl/story/_/id/50889752/kirk-cousins-late-int-costs-vikings-shot-clinch-playoff-berth",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T07:22Z",
+      "autor": "Kevin Seifert",
+      "times": [
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "14880",
+          "nome": "Kirk Cousins",
+          "abrev": "MIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9137fc60464e",
+      "titulo": "Sonny Styles sparks another victory, as Commanders stay alive in NFC East",
+      "descricao": "For the second time in three weeks, Washington linebacker Sonny Styles made significant plays that impacted a win -- this time resulting in a 17-10 victory over the Minnesota Vikings that kept the 7-7-1 Commanders' playoff hopes alive.",
+      "link": "https://www.espn.com/nfl/story/_/id/50889784/commanders-laud-sonny-styles-fueling-upset-vikings",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T07:12Z",
+      "autor": "John Keim",
+      "times": [
+        "WSH",
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "5081807",
+          "nome": "Sonny Styles",
+          "abrev": "WSH",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f04d7f84f2a8",
+      "titulo": "Kevin O'Connell on getting booed at home: \"Totally understand it\"",
+      "descricao": "The offense is broken, and the Vikings do not feel like true contenders.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kevin-oconnell-on-getting-booed-at-home-totally-understand-it",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T06:13Z",
+      "autor": "Mike Florio",
+      "times": [
+        "MIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0df51aacc07d",
+      "titulo": "Commanders get late stop in 17-10 win to keep Vikings from clinching",
+      "descricao": "— The Washington Commanders added two more takeaways to their NFL -leading total, and this time their defense got the late stop they needed.",
+      "link": "http://www.espn.com/nfl/recap?gameId=401873147",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T05:55Z",
+      "autor": "",
+      "times": [
+        "MIN",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d1558a7bb998",
+      "titulo": "Richardson falters, commits 5 turnovers in loss to Bengals",
+      "descricao": "Stephen Holder discusses how it's tough to spin Anthony Richardson's 5-turnover performance against the Bengals.",
+      "link": "https://www.espn.com/video/clip/_/id/50889536/richardson-falters-commits-5-turnovers-loss-bengals",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T05:54Z",
+      "autor": "",
+      "times": [
+        "IND",
+        "CIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b1d9814f258c",
+      "titulo": "Can the Bengals stay consistent after win vs. Colts?",
+      "descricao": "Ben Baby reports on whether the Bengals can stay consistent for the rest of the season after their blowout win against the Colts.",
+      "link": "https://www.espn.com/video/clip/_/id/50889498/can-bengals-stay-consistent-win-vs-colts",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T05:50Z",
+      "autor": "",
+      "times": [
+        "CIN",
+        "IND"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "858c281d2ff1",
+      "titulo": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+      "descricao": "The Commanders are still alive in the NFC East race, and the Vikings are out of the NFC North race after Washington's win in Minnesota on Saturday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T05:50Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "MIN",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "794b0a406f77",
+      "titulo": "Cincinnati Bengals vs. Indianapolis Colts: Game Highlights",
+      "descricao": "Cincinnati Bengals vs. Indianapolis Colts: Game Highlights",
+      "link": "https://www.espn.com/video/clip/_/id/50887739/game-highlights",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T05:36Z",
+      "autor": "",
+      "times": [
+        "CIN",
+        "IND"
+      ],
+      "atletas": [
+        {
+          "id": "4239993",
+          "nome": "Tee Higgins",
+          "abrev": "CIN",
+          "posicao": "WR"
+        },
+        {
+          "id": "3116164",
+          "nome": "Mike Gesicki",
+          "abrev": "CIN",
+          "posicao": "TE"
+        },
+        {
+          "id": "3116389",
+          "nome": "Samaje Perine",
+          "abrev": "CIN",
+          "posicao": "RB"
+        },
+        {
+          "id": "4362628",
+          "nome": "Ja'Marr Chase",
+          "abrev": "CIN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2ce100bda0fb",
+      "titulo": "Commanders score 17 unanswered points to stun Vikings 17-10",
+      "descricao": "Commanders score 17 unanswered points to stun Vikings 17-10",
+      "link": "https://www.espn.com/video/clip/_/id/50888941/commanders-score-17-unanswered-points-stun-vikings17-10",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T05:36Z",
+      "autor": "",
+      "times": [
+        "MIN",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "4575131",
+          "nome": "Jacory Croskey-Merritt",
+          "abrev": "WSH",
+          "posicao": "RB"
+        },
+        {
+          "id": "4430656",
+          "nome": "Myles Price",
+          "abrev": "MIN",
+          "posicao": "WR"
+        },
+        {
+          "id": "4426348",
+          "nome": "Jayden Daniels",
+          "abrev": "WSH",
+          "posicao": "QB"
+        },
+        {
+          "id": "14880",
+          "nome": "Kirk Cousins",
+          "abrev": "MIN",
+          "posicao": "QB"
+        },
+        {
+          "id": "5081807",
+          "nome": "Sonny Styles",
+          "abrev": "WSH",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "61f2bf43e135",
+      "titulo": "Bill Belichick deflects question about possible NFL return",
+      "descricao": "North Carolina coach Bill Belichick finished his second college season with a loss, dropping his 2026 record to 6-7 and running his streak of losing seasons to four.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bill-belichick-deflects-question-about-possible-nfl-return",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T05:22Z",
+      "autor": "Mike Florio",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "be2917922d1a",
+      "titulo": "NFL Week 16: Big takeaways, questions and fantasy spin from Saturday games",
+      "descricao": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of both games Saturday.",
+      "link": "https://www.espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T05:05Z",
+      "autor": "NFL Nation",
+      "times": [
+        "IND",
+        "CIN",
+        "WSH",
+        "MIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6e81b05602e5",
+      "titulo": "Prisco's Week 16 NFL picks: Chargers edge Dolphins, Browns over Ravens",
+      "descricao": "Pete Prisco reveals all of his Week 16 picks, including the Patriots to top the Jets on the road",
+      "link": "https://www.cbssports.com/nfl/news/priscos-week-16-nfl-picks-odds-predictions/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-27T04:35Z",
+      "autor": "Pete Prisco",
+      "times": [
+        "BAL",
+        "CLE",
+        "LAC",
+        "MIA",
+        "NE",
+        "NYJ"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6365f7814893",
+      "titulo": "Anthony Richardson's progress stalls in Colts' turnover-filled loss to Bengals",
+      "descricao": "Indianapolis quarterback Anthony Richardson Sr., making his fourth start of the season, authored a five-turnover game in a 41-23 loss to the Cincinnati Bengals on Saturday, but he told reporters afterward he does not plan to back down and change his game.",
+      "link": "https://www.espn.com/nfl/story/_/id/50888793/colts-qb-richardson-keep-trying-turnover-laced-loss",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T04:31Z",
+      "autor": "Stephen Holder",
+      "times": [
+        "IND",
+        "CIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2958b01d5dbf",
+      "titulo": "Rams slim postseason hopes still alive with Vikings loss to Commanders",
+      "descricao": "After Friday night’s loss to the Seahawks, it looked like the Rams season was effectively over.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-slim-postseason-hopes-still-alive-with-vikings-loss-to-commanders",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T04:30Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "LAR",
+        "MIN",
+        "SEA",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f9e2f6980f5e",
+      "titulo": "Kirk Cousins throws back-breaking interception, Commanders beat Vikings 17-10",
+      "descricao": "Minnesota had a chance to at least tie the game late in the fourth quarter, but Cousins' poor pass allowed Washington to come away with a victory.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-throws-back-breaking-interception-commanders-beat-vikings-17-10",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T04:21Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "MIN",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "14880",
+          "nome": "Kirk Cousins",
+          "abrev": "MIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a9c5de888ce1",
+      "titulo": "NFL playoff picture, standings: Commanders keep NFC East title hopes alive, Bears and Lions punch tickets",
+      "descricao": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+      "link": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-27T04:11Z",
+      "autor": "Carter Bahns",
+      "times": [
+        "CHI",
+        "DET",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d56e4b9a935d",
+      "titulo": "Samaje Perine sparks Bengals' win with career performance",
+      "descricao": "Samaje Perine rushed for a career-high 137 yards and had two total touchdowns to help key the Bengals' 41-23 win over the Colts on Saturday.",
+      "link": "https://www.espn.com/nfl/story/_/id/50888491/samaje-perine-sparks-bengals-win-career-performance",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T03:46Z",
+      "autor": "Ben Baby",
+      "times": [
+        "CIN",
+        "IND"
+      ],
+      "atletas": [
+        {
+          "id": "3116389",
+          "nome": "Samaje Perine",
+          "abrev": "CIN",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9668a0c0ed73",
+      "titulo": "Justin Jefferson sets NFL record for receiving yards in first seven seasons",
+      "descricao": "Jefferson passed Torry Holt on the list in the third quarter of Saturday's game against the Commanders.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-sets-nfl-record-for-receiving-yards-in-first-seven-seasons",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T03:16Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "WSH",
+        "CLE"
+      ],
+      "atletas": [
+        {
+          "id": "5150249",
+          "nome": "Justin Jefferson",
+          "abrev": "CLE",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    }
+  ]
+}

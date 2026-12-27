@@ -1307,13 +1307,27 @@
       "autor": "",
       "times": [
         "MIN",
-        "WSH"
+        "WSH",
+        "LV",
+        "TEN"
       ],
       "atletas": [
         {
           "id": "14880",
           "nome": "Kirk Cousins",
           "abrev": "MIN",
+          "posicao": "QB"
+        },
+        {
+          "id": "4688380",
+          "nome": "Cam Ward",
+          "abrev": "TEN",
+          "posicao": "QB"
+        },
+        {
+          "id": "4837248",
+          "nome": "Fernando Mendoza",
+          "abrev": "LV",
           "posicao": "QB"
         }
       ],

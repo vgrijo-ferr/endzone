@@ -2,6 +2,118 @@
   "dia": "2026-12-26",
   "itens": [
     {
+      "id": "4bf0b6095e01",
+      "titulo": "Jacory Croskey-Merritt scores 1-yard TD, ties Commanders-Vikings at 10-10",
+      "descricao": "Croskey-Merritt led the charge on Washington's opening possession of the third quarter.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jacory-croskey-merritt-scores-1-yard-td-ties-commanders-vikings-at-10-10",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T02:56Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "MIN",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "4575131",
+          "nome": "Jacory Croskey-Merritt",
+          "abrev": "WSH",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9ea67254d861",
+      "titulo": "Vikings lead Commanders 10-3 at halftime",
+      "descricao": "While Minnesota's offense started off hot, the unit cooled off as the first half continued on Saturday night.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-lead-commanders-10-3-at-halftime",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T02:34Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "MIN",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c4ac4bdce4ae",
+      "titulo": "Justin Jefferson becomes second player ever to have 1,000 yards in each of his first seven seasons",
+      "descricao": "Vikings wideout Justin Jefferson has reached another career milestone.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-becomes-second-player-ever-to-have-1-000-yards-in-each-of-his-first-seven-seasons",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T01:58Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "MIN",
+        "CLE"
+      ],
+      "atletas": [
+        {
+          "id": "5150249",
+          "nome": "Justin Jefferson",
+          "abrev": "CLE",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "948a9c81b826",
+      "titulo": "NFL claims there was no \"clear and obvious\" evidence seen to overturn Pat Bryant II fumble",
+      "descricao": "When it comes to officiating, the NFL's current approach to transparency is, in most cases, to state the obvious.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-claims-there-was-no-clear-and-obvious-evidence-seen-to-overturn-pat-bryant-ii-fumble",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T01:53Z",
+      "autor": "Mike Florio",
+      "times": [
+        "DEN"
+      ],
+      "atletas": [
+        {
+          "id": "4600981",
+          "nome": "Pat Bryant",
+          "abrev": "DEN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8784c5defa61",
+      "titulo": "Kirk Cousins puts in QB sneak for 1-yard touchdown, Vikings up 7-0",
+      "descricao": "The Vikings can clinch a playoff berth with a victory over the Commanders.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-puts-in-qb-sneak-for-1-yard-touchdown-vikings-up-7-0",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T01:24Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "MIN",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "14880",
+          "nome": "Kirk Cousins",
+          "abrev": "MIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "794b0a406f77",
       "titulo": "Cincinnati Bengals vs. Indianapolis Colts: Game Highlights",
       "descricao": "Cincinnati Bengals vs. Indianapolis Colts: Game Highlights",
@@ -235,7 +347,14 @@
       "times": [
         "ATL"
       ],
-      "atletas": [],
+      "atletas": [
+        {
+          "id": "3917792",
+          "nome": "Daniel Jones",
+          "abrev": "ATL",
+          "posicao": "QB"
+        }
+      ],
       "tipo_provavel": "noticia_geral",
       "sinal_status": "REPORTADO",
       "idioma": "en"
@@ -376,7 +495,14 @@
         "ATL",
         "TB"
       ],
-      "atletas": [],
+      "atletas": [
+        {
+          "id": "3917792",
+          "nome": "Daniel Jones",
+          "abrev": "ATL",
+          "posicao": "QB"
+        }
+      ],
       "tipo_provavel": "transacao",
       "sinal_status": "REPORTADO",
       "idioma": "en"
@@ -1542,7 +1668,9 @@
       "autor": "",
       "times": [
         "DEN",
-        "BUF"
+        "BUF",
+        "IND",
+        "CIN"
       ],
       "atletas": [
         {
@@ -1556,6 +1684,12 @@
           "nome": "Bo Nix",
           "abrev": "DEN",
           "posicao": "QB"
+        },
+        {
+          "id": "3116389",
+          "nome": "Samaje Perine",
+          "abrev": "CIN",
+          "posicao": "RB"
         }
       ],
       "tipo_provavel": "noticia_geral",
