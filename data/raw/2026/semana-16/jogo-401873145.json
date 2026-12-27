@@ -1,0 +1,662 @@
+{
+  "id": "401873145",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 16,
+  "data_utc": "2026-12-26T21:30Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Lucas Oil Stadium",
+    "cidade": "Indianapolis",
+    "estado": "IN",
+    "publico": 66380
+  },
+  "casa": {
+    "id": "11",
+    "abrev": "IND",
+    "nome": "Indianapolis Colts",
+    "nome_curto": "Colts",
+    "cor": "#003b75",
+    "cor_alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
+    "placar": 23,
+    "vencedor": false,
+    "parciais": [
+      6,
+      10,
+      0,
+      7
+    ],
+    "recorde": "4-11"
+  },
+  "visitante": {
+    "id": "4",
+    "abrev": "CIN",
+    "nome": "Cincinnati Bengals",
+    "nome_curto": "Bengals",
+    "cor": "#fb4f14",
+    "cor_alt": "#000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+    "placar": 41,
+    "vencedor": true,
+    "parciais": [
+      7,
+      13,
+      14,
+      7
+    ],
+    "recorde": "10-5"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "11:40",
+      "time": "CIN",
+      "tipo": "TD",
+      "texto": "Mike Gesicki 11 Yd pass from Joe Burrow (Evan McPherson Kick)",
+      "placar_casa": 0,
+      "placar_visitante": 7
+    },
+    {
+      "quarto": 1,
+      "relogio": "4:09",
+      "time": "IND",
+      "tipo": "TD",
+      "texto": "Jonathan Taylor 8 Yd Run (Spencer Shrader PAT failed)",
+      "placar_casa": 6,
+      "placar_visitante": 7
+    },
+    {
+      "quarto": 2,
+      "relogio": "10:51",
+      "time": "CIN",
+      "tipo": "FG",
+      "texto": "Evan McPherson 35 Yd Field Goal",
+      "placar_casa": 6,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 2,
+      "relogio": "5:44",
+      "time": "IND",
+      "tipo": "TD",
+      "texto": "Anthony Richardson Sr. 1 Yd Rush (Spencer Shrader Kick)",
+      "placar_casa": 13,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 2,
+      "relogio": "2:34",
+      "time": "CIN",
+      "tipo": "TD",
+      "texto": "Samaje Perine 1 Yd Rush (Evan McPherson Kick)",
+      "placar_casa": 13,
+      "placar_visitante": 17
+    },
+    {
+      "quarto": 2,
+      "relogio": "0:52",
+      "time": "CIN",
+      "tipo": "FG",
+      "texto": "Evan McPherson 56 Yd Field Goal",
+      "placar_casa": 13,
+      "placar_visitante": 20
+    },
+    {
+      "quarto": 2,
+      "relogio": "0:00",
+      "time": "IND",
+      "tipo": "FG",
+      "texto": "Spencer Shrader 31 Yd Field Goal ",
+      "placar_casa": 16,
+      "placar_visitante": 20
+    },
+    {
+      "quarto": 3,
+      "relogio": "10:58",
+      "time": "CIN",
+      "tipo": "TD",
+      "texto": "Ja'Marr Chase 6 Yd pass from Joe Burrow (Evan McPherson Kick)",
+      "placar_casa": 16,
+      "placar_visitante": 27
+    },
+    {
+      "quarto": 3,
+      "relogio": "1:35",
+      "time": "CIN",
+      "tipo": "TD",
+      "texto": "Tee Higgins 3 Yd pass from Joe Burrow (Evan McPherson Kick)",
+      "placar_casa": 16,
+      "placar_visitante": 34
+    },
+    {
+      "quarto": 4,
+      "relogio": "7:51",
+      "time": "CIN",
+      "tipo": "TD",
+      "texto": "Samaje Perine 3 Yd pass from Joe Burrow (Evan McPherson Kick)",
+      "placar_casa": 16,
+      "placar_visitante": 41
+    },
+    {
+      "quarto": 4,
+      "relogio": "3:37",
+      "time": "IND",
+      "tipo": "TD",
+      "texto": "Tyler Warren 12 Yd pass from Anthony Richardson Sr. (Spencer Shrader Kick)",
+      "placar_casa": 23,
+      "placar_visitante": 41
+    }
+  ],
+  "jogadores": {
+    "CIN": {
+      "passe": [
+        {
+          "id": "3915511",
+          "nome": "Joe Burrow",
+          "camisa": "9",
+          "stats": {
+            "C/ATT": "17/23",
+            "YDS": "117",
+            "AVG": "5.1",
+            "TD": "4",
+            "INT": "0",
+            "SACKS": "1-14",
+            "QBR": "66.9",
+            "RTG": "124.5"
+          }
+        },
+        {
+          "id": "11252",
+          "nome": "Joe Flacco",
+          "camisa": "16",
+          "stats": {
+            "C/ATT": "1/1",
+            "YDS": "7",
+            "AVG": "7.0",
+            "TD": "0",
+            "INT": "0",
+            "SACKS": "0-0",
+            "QBR": "89.4",
+            "RTG": "95.8"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "id": "3116389",
+          "nome": "Samaje Perine",
+          "camisa": "34",
+          "stats": {
+            "CAR": "20",
+            "YDS": "137",
+            "AVG": "6.9",
+            "TD": "1",
+            "LONG": "58"
+          }
+        },
+        {
+          "id": "4429299",
+          "nome": "Tahj Brooks",
+          "camisa": "25",
+          "stats": {
+            "CAR": "4",
+            "YDS": "19",
+            "AVG": "4.8",
+            "TD": "0",
+            "LONG": "7"
+          }
+        },
+        {
+          "id": "4429012",
+          "nome": "Kendall Milton",
+          "camisa": "36",
+          "stats": {
+            "CAR": "4",
+            "YDS": "17",
+            "AVG": "4.3",
+            "TD": "0",
+            "LONG": "6"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "id": "4362628",
+          "nome": "Ja'Marr Chase",
+          "camisa": "1",
+          "stats": {
+            "REC": "5",
+            "YDS": "30",
+            "AVG": "6.0",
+            "TD": "1",
+            "LONG": "11",
+            "TGTS": "5"
+          }
+        },
+        {
+          "id": "3116389",
+          "nome": "Samaje Perine",
+          "camisa": "34",
+          "stats": {
+            "REC": "3",
+            "YDS": "29",
+            "AVG": "9.7",
+            "TD": "1",
+            "LONG": "25",
+            "TGTS": "4"
+          }
+        },
+        {
+          "id": "3127310",
+          "nome": "Drew Sample",
+          "camisa": "89",
+          "stats": {
+            "REC": "2",
+            "YDS": "20",
+            "AVG": "10.0",
+            "TD": "0",
+            "LONG": "12",
+            "TGTS": "2"
+          }
+        },
+        {
+          "id": "5085189",
+          "nome": "Jack Endries",
+          "camisa": "84",
+          "stats": {
+            "REC": "2",
+            "YDS": "12",
+            "AVG": "6.0",
+            "TD": "0",
+            "LONG": "9",
+            "TGTS": "2"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "id": "4247726",
+          "nome": "Bryan Cook",
+          "camisa": "6",
+          "stats": {
+            "TOT": "10",
+            "SOLO": "9",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4431519",
+          "nome": "Barrett Carter",
+          "camisa": "49",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4365319",
+          "nome": "Josh Newton",
+          "camisa": "28",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "5",
+            "SACKS": "1",
+            "TFL": "2",
+            "PD": "1",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4429946",
+          "nome": "PJ Jules",
+          "camisa": "37",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4035483",
+          "nome": "Dexter Lawrence II",
+          "camisa": "97",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "2",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "3917797",
+          "nome": "Joe Giles-Harris",
+          "camisa": "43",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "id": "4567098",
+          "nome": "Jordan Battle",
+          "camisa": "27",
+          "stats": {
+            "INT": "2",
+            "YDS": "4",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4247726",
+          "nome": "Bryan Cook",
+          "camisa": "6",
+          "stats": {
+            "INT": "1",
+            "YDS": "18",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4572036",
+          "nome": "DJ Turner II",
+          "camisa": "0",
+          "stats": {
+            "INT": "1",
+            "YDS": "15",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "id": "4360234",
+          "nome": "Evan McPherson",
+          "camisa": "2",
+          "stats": {
+            "FG": "2/2",
+            "PCT": "100.0",
+            "LONG": "56",
+            "XP": "5/5",
+            "PTS": "11"
+          }
+        }
+      ]
+    },
+    "IND": {
+      "passe": [
+        {
+          "id": "4429084",
+          "nome": "Anthony Richardson Sr.",
+          "camisa": "5",
+          "stats": {
+            "C/ATT": "18/33",
+            "YDS": "203",
+            "AVG": "6.2",
+            "TD": "1",
+            "INT": "4",
+            "SACKS": "1-5",
+            "QBR": "13.1",
+            "RTG": "43.7"
+          }
+        },
+        {
+          "id": "4683423",
+          "nome": "Riley Leonard",
+          "camisa": "15",
+          "stats": {
+            "C/ATT": "1/2",
+            "YDS": "12",
+            "AVG": "6.0",
+            "TD": "0",
+            "INT": "0",
+            "SACKS": "0-0",
+            "QBR": "85.8",
+            "RTG": "68.8"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "id": "4429084",
+          "nome": "Anthony Richardson Sr.",
+          "camisa": "5",
+          "stats": {
+            "CAR": "10",
+            "YDS": "83",
+            "AVG": "8.3",
+            "TD": "1",
+            "LONG": "20"
+          }
+        },
+        {
+          "id": "4242335",
+          "nome": "Jonathan Taylor",
+          "camisa": "28",
+          "stats": {
+            "CAR": "13",
+            "YDS": "62",
+            "AVG": "4.8",
+            "TD": "1",
+            "LONG": "13"
+          }
+        },
+        {
+          "id": "4686468",
+          "nome": "Seth McGowan",
+          "camisa": "20",
+          "stats": {
+            "CAR": "5",
+            "YDS": "21",
+            "AVG": "4.2",
+            "TD": "0",
+            "LONG": "10"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "id": "4431459",
+          "nome": "Tyler Warren",
+          "camisa": "84",
+          "stats": {
+            "REC": "7",
+            "YDS": "83",
+            "AVG": "11.9",
+            "TD": "1",
+            "LONG": "24",
+            "TGTS": "10"
+          }
+        },
+        {
+          "id": "4429684",
+          "nome": "Anthony Gould",
+          "camisa": "6",
+          "stats": {
+            "REC": "5",
+            "YDS": "53",
+            "AVG": "10.6",
+            "TD": "0",
+            "LONG": "25",
+            "TGTS": "7"
+          }
+        },
+        {
+          "id": "3051889",
+          "nome": "Laquon Treadwell",
+          "camisa": "13",
+          "stats": {
+            "REC": "2",
+            "YDS": "33",
+            "AVG": "16.5",
+            "TD": "0",
+            "LONG": "18",
+            "TGTS": "3"
+          }
+        },
+        {
+          "id": "4061956",
+          "nome": "Ashton Dulin",
+          "camisa": "16",
+          "stats": {
+            "REC": "2",
+            "YDS": "23",
+            "AVG": "11.5",
+            "TD": "0",
+            "LONG": "16",
+            "TGTS": "5"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "id": "4587724",
+          "nome": "West Weeks",
+          "camisa": "47",
+          "stats": {
+            "TOT": "11",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "5088571",
+          "nome": "Bryce Boettcher",
+          "camisa": "50",
+          "stats": {
+            "TOT": "10",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4905664",
+          "nome": "A.J. Haulcy",
+          "camisa": "25",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4361196",
+          "nome": "Cam Taylor-Britt",
+          "camisa": "29",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4692033",
+          "nome": "Tim Smith",
+          "camisa": "93",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "0",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4566154",
+          "nome": "Jaylahn Tuimoloau",
+          "camisa": "91",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "1",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [],
+      "chutes": [
+        {
+          "id": "4571557",
+          "nome": "Spencer Shrader",
+          "camisa": "3",
+          "stats": {
+            "FG": "1/1",
+            "PCT": "100.0",
+            "LONG": "31",
+            "XP": "2/3",
+            "PTS": "5"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "CIN": {
+      "firstDowns": "22",
+      "thirdDownEff": "5-10",
+      "totalYards": "299",
+      "netPassingYards": "110",
+      "rushingYards": "189",
+      "turnovers": "0",
+      "possessionTime": "32:40"
+    },
+    "IND": {
+      "firstDowns": "26",
+      "thirdDownEff": "2-6",
+      "totalYards": "383",
+      "netPassingYards": "210",
+      "rushingYards": "173",
+      "turnovers": "5",
+      "possessionTime": "27:20"
+    }
+  }
+}

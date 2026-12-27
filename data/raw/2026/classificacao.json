@@ -75,15 +75,15 @@
       {
         "abrev": "CIN",
         "nome": "Cincinnati Bengals",
-        "differential": "+61",
+        "differential": "+79",
         "losses": "5",
         "playoffSeed": "4",
-        "pointsAgainst": "316",
-        "pointsFor": "377",
-        "streak": "L1",
+        "pointsAgainst": "339",
+        "pointsFor": "418",
+        "streak": "W1",
         "ties": "0",
-        "winPercent": ".643",
-        "wins": "9"
+        "winPercent": ".667",
+        "wins": "10"
       },
       {
         "abrev": "PIT",
@@ -145,14 +145,14 @@
         "abrev": "IND",
         "nome": "Indianapolis Colts",
         "clincher": "e",
-        "differential": "-69",
-        "losses": "10",
+        "differential": "-87",
+        "losses": "11",
         "playoffSeed": "13",
-        "pointsAgainst": "351",
-        "pointsFor": "282",
-        "streak": "L1",
+        "pointsAgainst": "392",
+        "pointsFor": "305",
+        "streak": "L2",
         "ties": "0",
-        "winPercent": ".286",
+        "winPercent": ".267",
         "wins": "4"
       },
       {
