@@ -1309,7 +1309,9 @@
         "MIN",
         "WSH",
         "LV",
-        "TEN"
+        "TEN",
+        "NO",
+        "ARI"
       ],
       "atletas": [
         {
@@ -1328,6 +1330,18 @@
           "id": "4837248",
           "nome": "Fernando Mendoza",
           "abrev": "LV",
+          "posicao": "QB"
+        },
+        {
+          "id": "4880281",
+          "nome": "Jordyn Tyson",
+          "abrev": "NO",
+          "posicao": "WR"
+        },
+        {
+          "id": "4426339",
+          "nome": "Spencer Rattler",
+          "abrev": "NO",
           "posicao": "QB"
         }
       ],

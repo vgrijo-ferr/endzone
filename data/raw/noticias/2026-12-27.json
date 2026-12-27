@@ -2,6 +2,1173 @@
   "dia": "2026-12-27",
   "itens": [
     {
+      "id": "1c310ad0eaaf",
+      "titulo": "NFL fined Christian Gonzalez for illegal use of helmet",
+      "descricao": "The last play from Monday night's game between the Patriots and Chiefs included a personal foul that was never fully explained by referee Shawn Smith or by the ESPN broadcast.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-fined-christian-gonzalez-for-illegal-use-of-helmet",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T18:01Z",
+      "autor": "Mike Florio",
+      "times": [
+        "KC",
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4686772",
+          "nome": "Christian Gonzalez",
+          "abrev": "NE",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0baef3b836ce",
+      "titulo": "Saints scrambled to fix hash mark painting error before Sunday's kickoff",
+      "descricao": "On any given Sunday, an unusual development can emerge.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-scrambled-to-fix-hash-mark-painting-error-before-sundays-kickoff",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T17:36Z",
+      "autor": "Mike Florio",
+      "times": [
+        "NO"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ff2aed69ddba",
+      "titulo": "Jets remain favored against Patriots in Week 15 contest",
+      "descricao": "New England is 8-6 and currently seventh in the AFC playoff chase.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-remain-favored-against-patriots-in-week-15-contest",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T17:22Z",
+      "autor": "Mike Florio",
+      "times": [
+        "NE",
+        "NYJ"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b4899048d6c6",
+      "titulo": "Miami has played 12 games this year without leading, tying an all-time record",
+      "descricao": "As all-time records go, the Dolphins hold one of the best — the NFL's only perfect 17-0 season.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/miami-has-played-12-games-this-year-without-leading-tying-an-all-time-record",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T17:07Z",
+      "autor": "Mike Florio",
+      "times": [
+        "MIA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "5deb085554a0",
+      "titulo": "Aaron Glenn's status with Jets for 2027 likely decided, per report",
+      "descricao": "It's starting to click for Glenn in New York, and the players reportedly believe in his message",
+      "link": "https://www.cbssports.com/nfl/news/aaron-glenn-likely-remains-jets-coach-2027-nfl-coaching-hot-seats/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-27T17:04Z",
+      "autor": "Jordan Dajani",
+      "times": [
+        "NYJ"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cf2660ee0f03",
+      "titulo": "Fantasy football Week 16 inactives: Who is playing, who is out?",
+      "descricao": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T16:53Z",
+      "autor": "Michael F. Florio",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "3766df8e4d29",
+      "titulo": "Schefter: This could be a 'potentially historic quarterback offseason'",
+      "descricao": "Schefter: This could be a 'potentially historic quarterback offseason'",
+      "link": "https://www.espn.com/video/clip/_/id/50891978/a-potentially-historic-quarterback-offseason",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T16:52Z",
+      "autor": "",
+      "times": [
+        "BAL",
+        "PHI",
+        "MIN",
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "3916387",
+          "nome": "Lamar Jackson",
+          "abrev": "BAL",
+          "posicao": "QB"
+        },
+        {
+          "id": "4040715",
+          "nome": "Jalen Hurts",
+          "abrev": "PHI",
+          "posicao": "QB"
+        },
+        {
+          "id": "14880",
+          "nome": "Kirk Cousins",
+          "abrev": "MIN",
+          "posicao": "QB"
+        },
+        {
+          "id": "12483",
+          "nome": "Matthew Stafford",
+          "abrev": "LAR",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "893205f8c786",
+      "titulo": "Star QBs face looming questions as NFL braces for potentially historic offseason",
+      "descricao": "The upcoming offseason could be the busiest in NFL history in terms of quarterback movement.",
+      "link": "https://www.espn.com/nfl/story/_/id/50885832/nfl-braces-historically-busy-offseason-qbs",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T16:48Z",
+      "autor": "Adam Schefter",
+      "times": [
+        "ARI",
+        "ATL",
+        "BAL",
+        "CAR",
+        "CHI",
+        "CIN",
+        "CLE",
+        "DAL",
+        "DEN",
+        "HOU",
+        "IND",
+        "LAC",
+        "LAR",
+        "MIA",
+        "MIN",
+        "NE",
+        "NO",
+        "NYG",
+        "PHI",
+        "PIT",
+        "SEA",
+        "WSH",
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "3916387",
+          "nome": "Lamar Jackson",
+          "abrev": "BAL",
+          "posicao": "QB"
+        },
+        {
+          "id": "4040715",
+          "nome": "Jalen Hurts",
+          "abrev": "PHI",
+          "posicao": "QB"
+        },
+        {
+          "id": "12483",
+          "nome": "Matthew Stafford",
+          "abrev": "LAR",
+          "posicao": "QB"
+        },
+        {
+          "id": "14880",
+          "nome": "Kirk Cousins",
+          "abrev": "MIN",
+          "posicao": "QB"
+        },
+        {
+          "id": "3915511",
+          "nome": "Joe Burrow",
+          "abrev": "CIN",
+          "posicao": "QB"
+        },
+        {
+          "id": "4038941",
+          "nome": "Justin Herbert",
+          "abrev": "LAC",
+          "posicao": "QB"
+        },
+        {
+          "id": "2577417",
+          "nome": "Dak Prescott",
+          "abrev": "DAL",
+          "posicao": "QB"
+        },
+        {
+          "id": "15864",
+          "nome": "Geno Smith",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        },
+        {
+          "id": "4360689",
+          "nome": "Tyler Shough",
+          "abrev": "NO",
+          "posicao": "QB"
+        },
+        {
+          "id": "4432762",
+          "nome": "Shedeur Sanders",
+          "abrev": "CLE",
+          "posicao": "QB"
+        },
+        {
+          "id": "4689114",
+          "nome": "Jaxson Dart",
+          "abrev": "NYG",
+          "posicao": "QB"
+        },
+        {
+          "id": "4242512",
+          "nome": "Malik Willis",
+          "abrev": "MIA",
+          "posicao": "QB"
+        },
+        {
+          "id": "3912547",
+          "nome": "Sam Darnold",
+          "abrev": "SEA",
+          "posicao": "QB"
+        },
+        {
+          "id": "4685720",
+          "nome": "Bryce Young",
+          "abrev": "CAR",
+          "posicao": "QB"
+        },
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        },
+        {
+          "id": "4426348",
+          "nome": "Jayden Daniels",
+          "abrev": "WSH",
+          "posicao": "QB"
+        },
+        {
+          "id": "4431452",
+          "nome": "Drake Maye",
+          "abrev": "NE",
+          "posicao": "QB"
+        },
+        {
+          "id": "4426338",
+          "nome": "Bo Nix",
+          "abrev": "DEN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "67f5e32d7d66",
+      "titulo": "Cold weather, bold fashion: Geno Smith leads NFL Week 16 arrivals",
+      "descricao": "NFL players set the tone in Week 16 by arriving in style.",
+      "link": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T16:34Z",
+      "autor": "ESPN Staff",
+      "times": [
+        "SF",
+        "LAC",
+        "SEA",
+        "PHI",
+        "ARI",
+        "ATL",
+        "BAL",
+        "BUF",
+        "CAR",
+        "CHI",
+        "CIN",
+        "CLE",
+        "DAL",
+        "DEN",
+        "DET",
+        "GB",
+        "HOU",
+        "IND",
+        "JAX",
+        "KC",
+        "LV",
+        "LAR",
+        "MIA",
+        "MIN",
+        "NE",
+        "NO",
+        "NYG",
+        "NYJ",
+        "PIT",
+        "TB",
+        "TEN",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "15864",
+          "nome": "Geno Smith",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8545b6600bd0",
+      "titulo": "Tommy Devito is active for the Patriots",
+      "descricao": "Christian Gonzalez and Rhamondre Stevenson will also play against the Jets.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tommy-devito-is-active-for-the-patriots",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T16:33Z",
+      "autor": "Josh Alper",
+      "times": [
+        "NE",
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "4686772",
+          "nome": "Christian Gonzalez",
+          "abrev": "NE",
+          "posicao": "CB"
+        },
+        {
+          "id": "4569173",
+          "nome": "Rhamondre Stevenson",
+          "abrev": "NE",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8e7ac0511769",
+      "titulo": "Tedy Bruschi on Packers: 'This team's not tough and it's not smart'",
+      "descricao": "Tedy Bruschi on Packers: 'This team's not tough and it's not smart'",
+      "link": "https://www.espn.com/video/clip/_/id/50891661/team-not-tough-not-smart",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T16:14Z",
+      "autor": "",
+      "times": [
+        "GB"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "5222f1301906",
+      "titulo": "NFL Network's pregame show omits Walt Anderson appearance to explain Pat Bryant II fumble",
+      "descricao": "Last year, NFL Network's GameDay Morning included weekly appearances from NFL officiating & rules analyst Walt Anderson.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-networks-pregame-show-omits-walt-anderson-appearance-to-explain-pat-bryant-ii-fumble",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T16:14Z",
+      "autor": "Mike Florio",
+      "times": [
+        "DEN"
+      ],
+      "atletas": [
+        {
+          "id": "4600981",
+          "nome": "Pat Bryant",
+          "abrev": "DEN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ddd3425eaaaf",
+      "titulo": "Bucky Irving's status with the Buccaneers remains fluid",
+      "descricao": "The situation with the Buccaneers and running back Bucky Irving continues to be fluid, to say the least.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucky-irvings-status-with-the-buccaneers-remains-fluid",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T15:50Z",
+      "autor": "Mike Florio",
+      "times": [
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "4596448",
+          "nome": "Bucky Irving",
+          "abrev": "TB",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a707adeb1db5",
+      "titulo": "Rapoport: Bears cautiously optimistic Kyle Monangai will return for playoffs",
+      "descricao": "Rapoport: Bears cautiously optimistic Kyle Monangai will return for playoffs",
+      "link": "https://www.espn.com/video/clip/_/id/50891495/bears-cautiously-optimistic-kyle-monangai-return-playoffs",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T15:39Z",
+      "autor": "",
+      "times": [
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4608686",
+          "nome": "Kyle Monangai",
+          "abrev": "CHI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2ee5e6f39687",
+      "titulo": "Will Sean McVay and Matthew Stafford be back with Rams next season?",
+      "descricao": "Will Sean McVay and Matthew Stafford be back with Rams next season?",
+      "link": "https://www.espn.com/video/clip/_/id/50891375/will-sean-mcvay-matthew-stafford-back-rams-next-season",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T15:35Z",
+      "autor": "",
+      "times": [
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "12483",
+          "nome": "Matthew Stafford",
+          "abrev": "LAR",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "9b66cd16b0b8",
+      "titulo": "Sources: Bears' Kyle Monangai avoided major injury on Zaire Franklin leg grab",
+      "descricao": "Kyle Monangai's ACL is intact and there is no meniscus damage in the Bears RB's injured left knee, sources told NFL Network.",
+      "link": "https://www.espn.com/nfl/story/_/id/50891303/sources-bears-kyle-monangai-avoids-major-knee-injury",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T15:32Z",
+      "autor": "",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4608686",
+          "nome": "Kyle Monangai",
+          "abrev": "CHI",
+          "posicao": "RB"
+        },
+        {
+          "id": "3124005",
+          "nome": "Zaire Franklin",
+          "abrev": "GB",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "39cd85edc9da",
+      "titulo": "Sources: Lions LT Penei Sewell needs knee surgery, wants to return this season",
+      "descricao": "Penei Sewell's knee injury will require surgery, but the Lions star LT is insisting on returning to the field this season, sources told NFL Network.",
+      "link": "https://www.espn.com/nfl/story/_/id/50888676/sources-lions-star-lt-penei-sewell-needs-knee-surgery",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T15:29Z",
+      "autor": "Mike Garafolo and Ian Rapoport",
+      "times": [
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4373825",
+          "nome": "Penei Sewell",
+          "abrev": "DET",
+          "posicao": "OT"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2c59b7fa66b2",
+      "titulo": "How the Commanders borrowed from the Lions to beast the Vikings",
+      "descricao": "John Keim breaks down the game-winning touchdown in the Commanders' Week 16 win over the Vikings.",
+      "link": "https://www.espn.com/video/clip/_/id/50891491/how-commanders-borrowed-lions-beast-vikings",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T15:25Z",
+      "autor": "",
+      "times": [
+        "WSH",
+        "DET",
+        "MIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8ccde625d3f2",
+      "titulo": "Report: Drake Maye is likely to practice next week",
+      "descricao": "Drake Maye will miss his fifth straight game on Sunday, but he is reportedly moving closer to a return to action.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-drake-make-is-likely-to-practice-next-week",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T15:20Z",
+      "autor": "Josh Alper",
+      "times": [
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4431452",
+          "nome": "Drake Maye",
+          "abrev": "NE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d6909f7eb9de",
+      "titulo": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
+      "descricao": "Check here for top moments and TDs from Week 16.",
+      "link": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T15:16Z",
+      "autor": "NFL Nation",
+      "times": [
+        "PHI",
+        "HOU",
+        "CHI",
+        "GB",
+        "SEA",
+        "LAR"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a350735c74fd",
+      "titulo": "Are the Vikings a playoff team?",
+      "descricao": "Kevin Seifert reports on the latest loss from the Minnesota Vikings at the hands of the Commanders.",
+      "link": "https://www.espn.com/video/clip/_/id/50891439/are-vikings-playoff-team",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T15:16Z",
+      "autor": "",
+      "times": [
+        "MIN",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "f00148f300eb",
+      "titulo": "Report: Kyle Monangai has an MCL sprain, Bears hope for playoff return",
+      "descricao": "Monangai was injured in Friday's win over the Packers.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-kyle-monangai-has-an-mcl-sprain-bears-hope-for-playoff-return",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T15:06Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4608686",
+          "nome": "Kyle Monangai",
+          "abrev": "CHI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "526bd1c03c02",
+      "titulo": "The Steelers' effort to explain last week's overtime debacle is too little, too late",
+      "descricao": "It's obvious that the front office has no desire to make a coaching change.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-steelers-effort-to-explain-last-weeks-overtime-debacle-is-too-little-too-late",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T15:02Z",
+      "autor": "Mike Florio",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "948f7e29141b",
+      "titulo": "Samaje Perine is first Bengal to run for more yards than Joe Burrow threw for in same game",
+      "descricao": "The Bengals have been known for big passing numbers since Joe Burrow became their quarterback, but Saturday's game against the Colts played out differently.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/samaje-perine-is-first-bengal-with-more-rushing-yards-in-a-game-than-joe-burrow-passing-yards",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T14:45Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CIN",
+        "IND"
+      ],
+      "atletas": [
+        {
+          "id": "3116389",
+          "nome": "Samaje Perine",
+          "abrev": "CIN",
+          "posicao": "RB"
+        },
+        {
+          "id": "3915511",
+          "nome": "Joe Burrow",
+          "abrev": "CIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "bf406c384cf9",
+      "titulo": "Stephen A.: I never believed Vikings would advance deep in playoffs",
+      "descricao": "Stephen A.: I never believed Vikings would advance deep in playoffs",
+      "link": "https://www.espn.com/video/clip/_/id/50891090/never-believed-vikings-advance-deep-playoffs",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T14:22Z",
+      "autor": "",
+      "times": [
+        "MIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "47fa8a0e5486",
+      "titulo": "Sources: Drake Maye likely to practice next week, could play for Pats in Week 18",
+      "descricao": "Patriots QB Drake Maye is likely to begin practicing next week and could return to play in Week 18, sources told NFL Network.",
+      "link": "https://www.espn.com/nfl/story/_/id/50885553/sources-patriots-drake-maye-likely-practice-next-week",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T13:53Z",
+      "autor": "Ian Rapoport",
+      "times": [
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4431452",
+          "nome": "Drake Maye",
+          "abrev": "NE",
+          "posicao": "QB"
+        },
+        {
+          "id": "4240391",
+          "nome": "Tommy DeVito",
+          "abrev": "NE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "c4a364651d6f",
+      "titulo": "Photo appears to show Bryant's left knee down in critical play of Broncos' loss",
+      "descricao": "A photo published by The Denver Post appears to show Broncos veteran Pat Bryant's left knee was down as Bills safety Cole Bishop grabbed the wide receiver's left arm before a late fumble in Buffalo's 24-20 win.",
+      "link": "https://www.espn.com/nfl/story/_/id/50887067/photo-shows-bryant-knee-fumble-broncos-loss",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T13:49Z",
+      "autor": "Jeff Legwold",
+      "times": [
+        "DEN",
+        "BUF"
+      ],
+      "atletas": [
+        {
+          "id": "4600981",
+          "nome": "Pat Bryant",
+          "abrev": "DEN",
+          "posicao": "WR"
+        },
+        {
+          "id": "4676004",
+          "nome": "Cole Bishop",
+          "abrev": "BUF",
+          "posicao": "S"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1d4115227c98",
+      "titulo": "Bucky Irving says he will not play for Buccaneers again: 'Nobody in this world can change how I feel'",
+      "descricao": "Irving reportedly will not play again this season, but the running back said in a since-deleted post that he's done with Tampa for good",
+      "link": "https://www.cbssports.com/nfl/news/bucky-irving-says-he-will-not-play-for-buccaneers-again/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-27T13:34Z",
+      "autor": "Jordan Dajani",
+      "times": [
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "4596448",
+          "nome": "Bucky Irving",
+          "abrev": "TB",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b1c3b05b1257",
+      "titulo": "Sources shed light on embattled Mike McCarthy's clock management sequence",
+      "descricao": "Sources described to NFL Network the thought process behind Mike McCarthy's late-game clock management sequence that led to frustration among Steelers players.",
+      "link": "https://www.espn.com/nfl/story/_/id/50888493/sources-shed-light-mike-mccarthy-late-game-sequence",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T13:30Z",
+      "autor": "Ian Rapoport",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ae16ce11e481",
+      "titulo": "2026 NFL playoff picture: Chances to make it, risers and fallers in Week 16",
+      "descricao": "We're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
+      "link": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T13:21Z",
+      "autor": "ESPN staff",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "260355f8e554",
+      "titulo": "2027 NFL draft order projections for Round 1, chances for top pick in Week 16",
+      "descricao": "ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 16, and Chargers-Dolphins will impact the No. 1 pick race.",
+      "link": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T13:21Z",
+      "autor": "ESPN staff",
+      "times": [
+        "ARI",
+        "ATL",
+        "BAL",
+        "BUF",
+        "CAR",
+        "CIN",
+        "CLE",
+        "DAL",
+        "DEN",
+        "DET",
+        "HOU",
+        "KC",
+        "LV",
+        "LAC",
+        "MIA",
+        "MIN",
+        "NE",
+        "NO",
+        "NYG",
+        "NYJ",
+        "PHI",
+        "PIT",
+        "SF",
+        "SEA",
+        "TB",
+        "TEN",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4bb59a5bec32",
+      "titulo": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
+      "descricao": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
+      "link": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T13:20Z",
+      "autor": "",
+      "times": [
+        "BUF",
+        "CAR",
+        "CHI",
+        "CIN",
+        "CLE",
+        "DEN",
+        "DET",
+        "GB",
+        "JAX",
+        "KC",
+        "LAR",
+        "MIN",
+        "NE",
+        "NYG",
+        "PIT",
+        "SF",
+        "SEA",
+        "WSH",
+        "MIA",
+        "LAC",
+        "TEN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3cee713f351a",
+      "titulo": "Buccaneers RB Bucky Irving not expected to play again this season, sources say",
+      "descricao": "Buccaneers running back Bucky Irving is not expected to play again this season, league sources told ESPN.",
+      "link": "https://www.espn.com/nfl/story/_/id/50890541/sources-bucky-irving-not-expected-play-again-season",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T13:10Z",
+      "autor": "Adam Schefter",
+      "times": [
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "4596448",
+          "nome": "Bucky Irving",
+          "abrev": "TB",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "df7764db97e0",
+      "titulo": "Fantasy football rankings Week 16: PPR and superflex",
+      "descricao": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T12:54Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cdeefd8d7341",
+      "titulo": "Fantasy football rankings for Week 16: Quarterback",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850131/nfl-fantasy-football-rankings-2026-qb-quarterback",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T12:53Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "17abbb9b5032",
+      "titulo": "Fantasy football rankings for Week 16: Running back",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850321/nfl-fantasy-football-rankings-2026-rb-running-back",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T12:53Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "09e163c083c1",
+      "titulo": "Fantasy football rankings for Week 16: Wide receiver",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850471/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T12:53Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f835ae9f6b01",
+      "titulo": "Fantasy football rankings for Week 16: D/ST",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855167/nfl-fantasy-football-rankings-2026-dst-defense",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T12:52Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "79323c372263",
+      "titulo": "Fantasy football rankings for Week 16: Kicker",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855070/nfl-fantasy-football-rankings-2026-k-kicker",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T12:52Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6fea195e28f4",
+      "titulo": "Fantasy football rankings for Week 16: Tight end",
+      "descricao": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50854954/nfl-fantasy-football-rankings-2026-te-tight-end",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T12:52Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "09a1f45806dc",
+      "titulo": "Fantasy football rankings for Week 16: IDP",
+      "descricao": "Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855235/nfl-fantasy-football-rankings-2026-idp",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T12:51Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "31cbe56f40b1",
+      "titulo": "Fantasy football flex and superflex rankings for Week 16",
+      "descricao": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/50850544/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T12:33Z",
+      "autor": "Eric Karabell",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f47ef16f5f8e",
+      "titulo": "Jevon Kearse rooting for Jets' David Bailey to break his rookie sack record",
+      "descricao": "Jevon Kearse is amazed that his single-season sack record for rookies has stood for 26 seasons, and now he's ready to hand it off. His message to Jets edge rusher David Bailey: Come get it, kid.",
+      "link": "https://www.espn.com/nfl/story/_/id/50885422/kearse-rooting-jets-bailey-break-rookie-sack-record",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T11:58Z",
+      "autor": "Rich Cimini",
+      "times": [
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "4685248",
+          "nome": "David Bailey",
+          "abrev": "NYJ",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "fe1a13c8ab5f",
+      "titulo": "Anthony Richardson: Some days you have bad plays, unfortunately mine were really bad",
+      "descricao": "Colts quarterback Anthony Richardson acknowledged after Saturday's loss to the Bengals that he couldn't have played much worse.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/anthony-richardson-some-days-you-have-bad-plays-unfortunately-mine-were-really-bad",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T11:17Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "CIN",
+        "IND"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7f5b3e9e2a42",
+      "titulo": "Top 10 iconic Super Bowl photos: John Elway, Joe Namath, David Tyree, more",
+      "descricao": "The greatest moments captured in photos, including a pair each from the Patriots and Steelers. Who's No. 1?",
+      "link": "https://www.espn.com/nfl/story/_/id/50874631/top-10-iconic-photos-super-bowl-history-helmet-catch",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T11:00Z",
+      "autor": "NFL Nation",
+      "times": [
+        "NYG",
+        "PIT",
+        "LAR",
+        "NE",
+        "DAL",
+        "GB",
+        "TEN",
+        "NYJ",
+        "DEN",
+        "BUF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7a77d9598be8",
+      "titulo": "Opponents praise Jets' Bailey as he inches closer to Kearse's rookie sack record",
+      "descricao": "The No. 2 pick needs two sacks in three games to equal Kearse's 14.5 sacks set in 1999.",
+      "link": "https://www.espn.com/nfl/story/_/id/50876133/david-bailey-pursues-jevon-kearse-rookie-sack-record",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T11:00Z",
+      "autor": "Rich Cimini",
+      "times": [
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "4685248",
+          "nome": "David Bailey",
+          "abrev": "NYJ",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6385aec91777",
+      "titulo": "Patriots-Jets features two breakout rookie LBs: Gabe Jacas and David Bailey",
+      "descricao": "Bailey is up for Defensive Rookie of the Year, but Jacas has been a key part of the Patriots' defense with 5.5 sacks.",
+      "link": "https://www.espn.com/nfl/story/_/id/50885376/patriots-jets-week-16-gabe-jacas-david-bailey",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T11:00Z",
+      "autor": "Mike Reiss",
+      "times": [
+        "NE",
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "4240391",
+          "nome": "Tommy DeVito",
+          "abrev": "NE",
+          "posicao": "QB"
+        },
+        {
+          "id": "4837244",
+          "nome": "Gabe Jacas",
+          "abrev": "NE",
+          "posicao": "LB"
+        },
+        {
+          "id": "4685248",
+          "nome": "David Bailey",
+          "abrev": "NYJ",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "c53c89032b03",
       "titulo": "Kirk Cousins on interception: T.J. Hockenson was wide open, I tried to drive it into him",
       "descricao": "Cousins said he didn't think a touch pass over the Commanders' defenders would have reached Hockenson in time.",
