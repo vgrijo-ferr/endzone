@@ -99,6 +99,16 @@
         "lesao": null
       },
       {
+        "id": "3917792",
+        "nome": "Daniel Jones",
+        "camisa": "6",
+        "posicao": "QB",
+        "idade": 29,
+        "universidade": "Duke",
+        "experiencia": 8,
+        "lesao": null
+      },
+      {
         "id": "2973637",
         "nome": "Corey Levin",
         "camisa": "62",
@@ -226,6 +236,16 @@
         "idade": 27,
         "universidade": "USC",
         "experiencia": 3,
+        "lesao": null
+      },
+      {
+        "id": "4696062",
+        "nome": "Antwane Wells Jr.",
+        "camisa": "82",
+        "posicao": "WR",
+        "idade": 25,
+        "universidade": "Ole Miss",
+        "experiencia": 1,
         "lesao": null
       },
       {

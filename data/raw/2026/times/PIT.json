@@ -96,7 +96,7 @@
         "idade": 28,
         "universidade": "Penn State",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "5081508",
@@ -217,6 +217,16 @@
         "universidade": "Oklahoma State",
         "experiencia": 9,
         "lesao": "Out"
+      },
+      {
+        "id": "2972515",
+        "nome": "Cooper Rush",
+        "camisa": null,
+        "posicao": "QB",
+        "idade": 33,
+        "universidade": "Central Michigan",
+        "experiencia": 9,
+        "lesao": null
       },
       {
         "id": "2975674",
@@ -341,6 +351,16 @@
         "lesao": null
       },
       {
+        "id": "4360308",
+        "nome": "KJ Henry",
+        "camisa": "57",
+        "posicao": "LB",
+        "idade": 27,
+        "universidade": "Clemson",
+        "experiencia": 3,
+        "lesao": null
+      },
+      {
         "id": "4429164",
         "nome": "Nick Herbig",
         "camisa": "51",
@@ -348,7 +368,7 @@
         "idade": 25,
         "universidade": "Wisconsin",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "13977",
@@ -399,16 +419,6 @@
         "universidade": "Northwestern",
         "experiencia": 11,
         "lesao": null
-      },
-      {
-        "id": "3932886",
-        "nome": "Sean Murphy-Bunting",
-        "camisa": "27",
-        "posicao": "CB",
-        "idade": 29,
-        "universidade": "Central Michigan",
-        "experiencia": 7,
-        "lesao": "Out"
       },
       {
         "id": "4240759",
@@ -530,7 +540,7 @@
         "idade": 35,
         "universidade": "Rice",
         "experiencia": 12,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3051397",
@@ -662,6 +672,16 @@
         "idade": 26,
         "universidade": "South Dakota State",
         "experiencia": 3,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "3932886",
+        "nome": "Sean Murphy-Bunting",
+        "camisa": "27",
+        "posicao": "CB",
+        "idade": 29,
+        "universidade": "Central Michigan",
+        "experiencia": 7,
         "lesao": "Injured Reserve"
       },
       {

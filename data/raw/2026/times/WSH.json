@@ -146,7 +146,7 @@
         "idade": 24,
         "universidade": "UTSA",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3930066",
@@ -166,7 +166,7 @@
         "idade": 23,
         "universidade": "Rutgers",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4602667",
@@ -226,7 +226,7 @@
         "idade": 25,
         "universidade": "Washington State",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4690923",
@@ -246,7 +246,7 @@
         "idade": 25,
         "universidade": "Utah",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4697815",
@@ -318,7 +318,7 @@
         "idade": 26,
         "universidade": "Louisiana",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4242205",
@@ -348,6 +348,16 @@
         "idade": 31,
         "universidade": "West Virginia",
         "experiencia": 9,
+        "lesao": null
+      },
+      {
+        "id": "3052059",
+        "nome": "Daniel Ekuale",
+        "camisa": "93",
+        "posicao": "DT",
+        "idade": 32,
+        "universidade": "Washington State",
+        "experiencia": 7,
         "lesao": null
       },
       {
@@ -388,7 +398,7 @@
         "idade": 30,
         "universidade": "Washington State",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4568617",
@@ -538,7 +548,7 @@
         "idade": 32,
         "universidade": "Arkansas",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "especiais": [
@@ -555,7 +565,7 @@
       {
         "id": "4243371",
         "nome": "Riley Patterson",
-        "camisa": null,
+        "camisa": "47",
         "posicao": "PK",
         "idade": 27,
         "universidade": "Memphis",
@@ -639,7 +649,7 @@
         "nome": "Jeremy McNichols",
         "camisa": "26",
         "posicao": "RB",
-        "idade": 30,
+        "idade": 31,
         "universidade": "Boise State",
         "experiencia": 6,
         "lesao": "Injured Reserve"
@@ -852,10 +862,10 @@
       "data_utc": "2026-12-27T01:00Z",
       "em_casa": false,
       "adversario": "MIN",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 17,
+      "placar_adv": 10,
+      "resultado": "V"
     },
     {
       "id": "401873160",
@@ -888,35 +898,35 @@
       "nome": "Jayden Daniels",
       "camisa": "5",
       "posicao": "QB",
-      "valor": "209/321, 2219 jardas, 13 TD, 5 INT"
+      "valor": "222/340, 2437 jardas, 14 TD, 5 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Jacory Croskey-Merritt",
       "camisa": "22",
       "posicao": "RB",
-      "valor": "135 corridas, 516 jardas, 6 TD"
+      "valor": "158 corridas, 644 jardas, 7 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Stefon Diggs",
       "camisa": "3",
       "posicao": "WR",
-      "valor": "59 recepções, 649 jardas, 6 TD"
+      "valor": "60 recepções, 656 jardas, 6 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Sonny Styles",
       "camisa": "52",
       "posicao": "LB",
-      "valor": "130"
+      "valor": "139"
     },
     {
       "categoria": "Sacks",
       "nome": "Odafe Oweh",
       "camisa": "98",
       "posicao": "LB",
-      "valor": "6"
+      "valor": "7"
     },
     {
       "categoria": "Interceptações",

@@ -46,7 +46,7 @@
         "idade": 28,
         "universidade": "SMU",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4683151",
@@ -116,7 +116,7 @@
         "idade": 24,
         "universidade": "Kansas State",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4683423",
@@ -127,6 +127,16 @@
         "universidade": "Notre Dame",
         "experiencia": 2,
         "lesao": null
+      },
+      {
+        "id": "4362523",
+        "nome": "Will Mallory",
+        "camisa": "86",
+        "posicao": "TE",
+        "idade": 27,
+        "universidade": "Miami",
+        "experiencia": 4,
+        "lesao": "Injured Reserve"
       },
       {
         "id": "4686468",
@@ -146,7 +156,7 @@
         "idade": 26,
         "universidade": "Oklahoma",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4722908",
@@ -166,7 +176,7 @@
         "idade": 29,
         "universidade": "Central Michigan",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4429084",
@@ -428,7 +438,7 @@
         "idade": 26,
         "universidade": "Missouri Western",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4692033",
@@ -592,16 +602,6 @@
         "idade": 25,
         "universidade": "Cincinnati",
         "experiencia": 5,
-        "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4362523",
-        "nome": "Will Mallory",
-        "camisa": "86",
-        "posicao": "TE",
-        "idade": 27,
-        "universidade": "Miami",
-        "experiencia": 4,
         "lesao": "Injured Reserve"
       },
       {
@@ -822,10 +822,10 @@
       "data_utc": "2026-12-26T21:30Z",
       "em_casa": true,
       "adversario": "CIN",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 23,
+      "placar_adv": 41,
+      "resultado": "D"
     },
     {
       "id": "401873162",
@@ -858,28 +858,28 @@
       "nome": "Jonathan Taylor",
       "camisa": "28",
       "posicao": "RB",
-      "valor": "251 corridas, 1016 jardas, 10 TD"
+      "valor": "264 corridas, 1078 jardas, 11 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Tyler Warren",
       "camisa": "84",
       "posicao": "TE",
-      "valor": "58 recepções, 460 jardas, 2 TD"
+      "valor": "65 recepções, 543 jardas, 3 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Bryce Boettcher",
       "camisa": "50",
       "posicao": "LB",
-      "valor": "78"
+      "valor": "88"
     },
     {
       "categoria": "Sacks",
       "nome": "Adetomiwa Adebawore",
       "camisa": "95",
       "posicao": "DT",
-      "valor": "7"
+      "valor": "8"
     },
     {
       "categoria": "Interceptações",

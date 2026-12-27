@@ -59,6 +59,16 @@
         "lesao": null
       },
       {
+        "id": "2579604",
+        "nome": "Phillip Dorsett II",
+        "camisa": "23",
+        "posicao": "WR",
+        "idade": 33,
+        "universidade": "Miami",
+        "experiencia": 9,
+        "lesao": null
+      },
+      {
         "id": "4567410",
         "nome": "Kingsley Eguakun",
         "camisa": "64",
@@ -499,6 +509,16 @@
         "universidade": "Alabama",
         "experiencia": 8,
         "lesao": null
+      },
+      {
+        "id": "3918331",
+        "nome": "Andrew Wingard",
+        "camisa": "28",
+        "posicao": "S",
+        "idade": 30,
+        "universidade": "Wyoming",
+        "experiencia": 8,
+        "lesao": "Questionable"
       }
     ],
     "especiais": [
@@ -732,16 +752,6 @@
         "idade": 26,
         "universidade": "Stanford",
         "experiencia": 4,
-        "lesao": "Injured Reserve"
-      },
-      {
-        "id": "3918331",
-        "nome": "Andrew Wingard",
-        "camisa": "28",
-        "posicao": "S",
-        "idade": 30,
-        "universidade": "Wyoming",
-        "experiencia": 8,
         "lesao": "Injured Reserve"
       }
     ]

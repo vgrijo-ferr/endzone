@@ -301,6 +301,16 @@
         "lesao": "Out"
       },
       {
+        "id": "4685305",
+        "nome": "Brandon Cleveland",
+        "camisa": "90",
+        "posicao": "DT",
+        "idade": 22,
+        "universidade": "NC State",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
         "id": "3916655",
         "nome": "Maxx Crosby",
         "camisa": "98",
@@ -448,6 +458,16 @@
         "idade": 21,
         "universidade": "Tennessee",
         "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "4379409",
+        "nome": "Azeez Ojulari",
+        "camisa": null,
+        "posicao": "LB",
+        "idade": 26,
+        "universidade": "Georgia",
+        "experiencia": 6,
         "lesao": null
       },
       {

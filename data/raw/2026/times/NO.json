@@ -129,6 +129,16 @@
         "lesao": null
       },
       {
+        "id": "4426990",
+        "nome": "Jalen Moreno-Cropper",
+        "camisa": "85",
+        "posicao": "WR",
+        "idade": 25,
+        "universidade": "Fresno State",
+        "experiencia": 1,
+        "lesao": null
+      },
+      {
         "id": "4682479",
         "nome": "Mason Murphy",
         "camisa": "74",
@@ -239,6 +249,16 @@
         "lesao": null
       },
       {
+        "id": "4361777",
+        "nome": "Zamir White",
+        "camisa": "26",
+        "posicao": "RB",
+        "idade": 27,
+        "universidade": "Georgia",
+        "experiencia": 5,
+        "lesao": null
+      },
+      {
         "id": "4361259",
         "nome": "Zach Wilson",
         "camisa": "11",
@@ -309,16 +329,6 @@
         "universidade": "Idaho",
         "experiencia": 8,
         "lesao": null
-      },
-      {
-        "id": "4429568",
-        "nome": "Martin Emerson Jr.",
-        "camisa": "22",
-        "posicao": "CB",
-        "idade": 26,
-        "universidade": "Mississippi State",
-        "experiencia": 5,
-        "lesao": "Out"
       },
       {
         "id": "4566088",
@@ -592,6 +602,16 @@
         "idade": 22,
         "universidade": "Ohio State",
         "experiencia": 0,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4429568",
+        "nome": "Martin Emerson Jr.",
+        "camisa": "22",
+        "posicao": "CB",
+        "idade": 26,
+        "universidade": "Mississippi State",
+        "experiencia": 5,
         "lesao": "Injured Reserve"
       },
       {

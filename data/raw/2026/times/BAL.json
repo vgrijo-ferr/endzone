@@ -179,6 +179,16 @@
         "lesao": null
       },
       {
+        "id": "4877203",
+        "nome": "Gage Larvadain",
+        "camisa": "82",
+        "posicao": "WR",
+        "idade": 23,
+        "universidade": "South Carolina",
+        "experiencia": 2,
+        "lesao": null
+      },
+      {
         "id": "4686768",
         "nome": "Gerad Lichtenhan",
         "camisa": "78",
@@ -331,16 +341,6 @@
         "lesao": null
       },
       {
-        "id": "4683188",
-        "nome": "Mike Green",
-        "camisa": "15",
-        "posicao": "LB",
-        "idade": 23,
-        "universidade": "Marshall",
-        "experiencia": 2,
-        "lesao": "Out"
-      },
-      {
         "id": "4575517",
         "nome": "Kyle Hamilton",
         "camisa": "14",
@@ -358,7 +358,7 @@
         "idade": 29,
         "universidade": "California",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4565350",
@@ -461,6 +461,16 @@
         "lesao": null
       },
       {
+        "id": "3116175",
+        "nome": "Amani Oruwariye",
+        "camisa": "25",
+        "posicao": "CB",
+        "idade": 30,
+        "universidade": "Penn State",
+        "experiencia": 6,
+        "lesao": null
+      },
+      {
         "id": "4565311",
         "nome": "Aeneas Peebles",
         "camisa": "90",
@@ -531,6 +541,16 @@
         "lesao": null
       },
       {
+        "id": "4035463",
+        "nome": "K'Von Wallace",
+        "camisa": "25",
+        "posicao": "CB",
+        "idade": 29,
+        "universidade": "Clemson",
+        "experiencia": 7,
+        "lesao": null
+      },
+      {
         "id": "3915837",
         "nome": "Broderick Washington Jr.",
         "camisa": "96",
@@ -548,7 +568,7 @@
         "idade": 23,
         "universidade": "Clemson",
         "experiencia": 3,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "4839501",
@@ -594,6 +614,16 @@
       }
     ],
     "lesionados": [
+      {
+        "id": "4683188",
+        "nome": "Mike Green",
+        "camisa": "15",
+        "posicao": "LB",
+        "idade": 23,
+        "universidade": "Marshall",
+        "experiencia": 2,
+        "lesao": "Injured Reserve"
+      },
       {
         "id": "3052743",
         "nome": "Trey Hendrickson",

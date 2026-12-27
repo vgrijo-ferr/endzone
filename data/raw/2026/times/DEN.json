@@ -431,16 +431,6 @@
         "lesao": "Questionable"
       },
       {
-        "id": "4912190",
-        "nome": "Red Murdock",
-        "camisa": "50",
-        "posicao": "LB",
-        "idade": 23,
-        "universidade": "Buffalo",
-        "experiencia": 0,
-        "lesao": null
-      },
-      {
         "id": "4683535",
         "nome": "Tyler Onyedim",
         "camisa": "98",
@@ -558,16 +548,6 @@
         "idade": 28,
         "universidade": "Iowa State",
         "experiencia": 4,
-        "lesao": null
-      },
-      {
-        "id": "4430973",
-        "nome": "Johnny Walker",
-        "camisa": "59",
-        "posicao": "LB",
-        "idade": 25,
-        "universidade": "Missouri",
-        "experiencia": 2,
         "lesao": null
       }
     ],

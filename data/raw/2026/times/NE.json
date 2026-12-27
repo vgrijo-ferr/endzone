@@ -89,16 +89,6 @@
         "lesao": null
       },
       {
-        "id": "4039505",
-        "nome": "Reggie Gilliam",
-        "camisa": "44",
-        "posicao": "FB",
-        "idade": 29,
-        "universidade": "Toledo",
-        "experiencia": 7,
-        "lesao": "Out"
-      },
-      {
         "id": "3046439",
         "nome": "Hunter Henry",
         "camisa": "85",
@@ -348,7 +338,7 @@
         "idade": 24,
         "universidade": "Oregon",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4567171",
@@ -408,6 +398,16 @@
         "idade": 28,
         "universidade": "Houston",
         "experiencia": 5,
+        "lesao": null
+      },
+      {
+        "id": "4242996",
+        "nome": "Arron Mosby",
+        "camisa": null,
+        "posicao": "DE",
+        "idade": 27,
+        "universidade": "Fresno State",
+        "experiencia": null,
         "lesao": null
       },
       {
@@ -572,6 +572,16 @@
         "idade": 29,
         "universidade": "Ole Miss",
         "experiencia": 8,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4039505",
+        "nome": "Reggie Gilliam",
+        "camisa": "44",
+        "posicao": "FB",
+        "idade": 29,
+        "universidade": "Toledo",
+        "experiencia": 7,
         "lesao": "Injured Reserve"
       },
       {

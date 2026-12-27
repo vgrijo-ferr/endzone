@@ -159,16 +159,6 @@
         "lesao": null
       },
       {
-        "id": "3116385",
-        "nome": "Joe Mixon",
-        "camisa": "25",
-        "posicao": "RB",
-        "idade": 30,
-        "universidade": "Oklahoma",
-        "experiencia": 10,
-        "lesao": null
-      },
-      {
         "id": "3059989",
         "nome": "Nick Mullens",
         "camisa": "17",
@@ -289,16 +279,6 @@
         "universidade": "Alabama",
         "experiencia": 4,
         "lesao": "Out"
-      },
-      {
-        "id": "2094390",
-        "nome": "Michael Dansby",
-        "camisa": "37",
-        "posicao": "CB",
-        "idade": 22,
-        "universidade": "Arizona",
-        "experiencia": 0,
-        "lesao": null
       },
       {
         "id": "4040966",

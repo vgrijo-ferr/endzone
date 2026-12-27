@@ -39,6 +39,16 @@
         "lesao": "Questionable"
       },
       {
+        "id": "4427132",
+        "nome": "Ikem Ekwonu",
+        "camisa": "79",
+        "posicao": "OT",
+        "idade": 26,
+        "universidade": "NC State",
+        "experiencia": 5,
+        "lesao": "Questionable"
+      },
+      {
         "id": "4685350",
         "nome": "Trevor Etienne",
         "camisa": "23",
@@ -156,6 +166,16 @@
         "idade": 26,
         "universidade": "Alabama",
         "experiencia": 4,
+        "lesao": null
+      },
+      {
+        "id": "4212909",
+        "nome": "David Moore",
+        "camisa": "83",
+        "posicao": "WR",
+        "idade": 31,
+        "universidade": "East Central",
+        "experiencia": 8,
         "lesao": null
       },
       {
@@ -573,16 +593,6 @@
         "universidade": "BYU",
         "experiencia": 6,
         "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4427132",
-        "nome": "Ikem Ekwonu",
-        "camisa": "79",
-        "posicao": "OT",
-        "idade": 26,
-        "universidade": "NC State",
-        "experiencia": 5,
-        "lesao": "Out"
       },
       {
         "id": "4244607",

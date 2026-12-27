@@ -99,6 +99,16 @@
         "lesao": null
       },
       {
+        "id": "4429053",
+        "nome": "AJ Henning",
+        "camisa": "82",
+        "posicao": "WR",
+        "idade": 25,
+        "universidade": "Northwestern",
+        "experiencia": 1,
+        "lesao": null
+      },
+      {
         "id": "4685116",
         "nome": "DJ Herman",
         "camisa": "34",
@@ -243,7 +253,7 @@
         "nome": "Carlos Washington Jr.",
         "camisa": "26",
         "posicao": "RB",
-        "idade": 27,
+        "idade": 28,
         "universidade": "SE Louisiana",
         "experiencia": 0,
         "lesao": null
@@ -308,6 +318,16 @@
         "idade": 29,
         "universidade": "Texas Tech",
         "experiencia": 7,
+        "lesao": null
+      },
+      {
+        "id": "4429036",
+        "nome": "Major Burns",
+        "camisa": "43",
+        "posicao": "S",
+        "idade": 24,
+        "universidade": "LSU",
+        "experiencia": 1,
         "lesao": null
       },
       {
@@ -401,6 +421,16 @@
         "lesao": null
       },
       {
+        "id": "4879212",
+        "nome": "Trey Moore",
+        "camisa": "17",
+        "posicao": "LB",
+        "idade": 23,
+        "universidade": "Texas",
+        "experiencia": 0,
+        "lesao": "Questionable"
+      },
+      {
         "id": "4431586",
         "nome": "Chop Robinson",
         "camisa": "44",
@@ -438,6 +468,16 @@
         "idade": 23,
         "universidade": "Texas",
         "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "4695607",
+        "nome": "Junior Tafuna",
+        "camisa": null,
+        "posicao": "DT",
+        "idade": 25,
+        "universidade": "Utah",
+        "experiencia": 1,
         "lesao": null
       },
       {
@@ -591,16 +631,6 @@
         "posicao": "DE",
         "idade": 24,
         "universidade": "Western Michigan",
-        "experiencia": 0,
-        "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4879212",
-        "nome": "Trey Moore",
-        "camisa": "17",
-        "posicao": "LB",
-        "idade": 23,
-        "universidade": "Texas",
         "experiencia": 0,
         "lesao": "Injured Reserve"
       },

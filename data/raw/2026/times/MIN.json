@@ -46,7 +46,7 @@
         "idade": 25,
         "universidade": "Minnesota",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4367995",
@@ -71,7 +71,7 @@
       {
         "id": "4361112",
         "nome": "Devin Culp",
-        "camisa": "48",
+        "camisa": "83",
         "posicao": "TE",
         "idade": 26,
         "universidade": "Washington",
@@ -156,7 +156,7 @@
         "idade": 27,
         "universidade": "Maryland",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3042519",
@@ -246,7 +246,7 @@
         "idade": 33,
         "universidade": "North Dakota State",
         "experiencia": 11,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4241983",
@@ -318,7 +318,7 @@
         "idade": 25,
         "universidade": "Bryant",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4877652",
@@ -398,7 +398,7 @@
         "idade": 30,
         "universidade": "Florida Atlantic",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4360277",
@@ -438,7 +438,7 @@
         "idade": 27,
         "universidade": "Michigan",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "14945",
@@ -463,7 +463,7 @@
       {
         "id": "4710865",
         "nome": "Jakobe Thomas",
-        "camisa": "8",
+        "camisa": "6",
         "posicao": "S",
         "idade": 23,
         "universidade": "Miami",
@@ -852,10 +852,10 @@
       "data_utc": "2026-12-27T01:00Z",
       "em_casa": true,
       "adversario": "WSH",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 10,
+      "placar_adv": 17,
+      "resultado": "D"
     },
     {
       "id": "401873163",
@@ -888,28 +888,28 @@
       "nome": "Kirk Cousins",
       "camisa": "8",
       "posicao": "QB",
-      "valor": "153/222, 1538 jardas, 8 TD, 8 INT"
+      "valor": "180/258, 1769 jardas, 8 TD, 9 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Aaron Jones Sr.",
       "camisa": "33",
       "posicao": "RB",
-      "valor": "172 corridas, 713 jardas, 5 TD"
+      "valor": "185 corridas, 784 jardas, 5 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Justin Jefferson",
       "camisa": "18",
       "posicao": "WR",
-      "valor": "83 recepções, 983 jardas, 6 TD"
+      "valor": "89 recepções, 1042 jardas, 6 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Blake Cashman",
       "camisa": "51",
       "posicao": "LB",
-      "valor": "103"
+      "valor": "116"
     },
     {
       "categoria": "Sacks",

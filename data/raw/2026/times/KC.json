@@ -431,6 +431,26 @@
         "lesao": null
       },
       {
+        "id": "2977740",
+        "nome": "Emmanuel Ogbah",
+        "camisa": "50",
+        "posicao": "DE",
+        "idade": 33,
+        "universidade": "Oklahoma State",
+        "experiencia": 11,
+        "lesao": null
+      },
+      {
+        "id": "4880312",
+        "nome": "D'Arco Perkins-McAllister",
+        "camisa": "19",
+        "posicao": "CB",
+        "idade": 24,
+        "universidade": "UL Monroe",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
         "id": "4428383",
         "nome": "Chris Roland-Wallace",
         "camisa": "30",
@@ -599,7 +619,7 @@
         "nome": "Josh Simmons",
         "camisa": "71",
         "posicao": "OT",
-        "idade": 23,
+        "idade": 24,
         "universidade": "Ohio State",
         "experiencia": 2,
         "lesao": "Injured Reserve"

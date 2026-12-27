@@ -441,16 +441,6 @@
         "lesao": "Out"
       },
       {
-        "id": "4241468",
-        "nome": "Phidarian Mathis",
-        "camisa": "72",
-        "posicao": "DT",
-        "idade": 28,
-        "universidade": "Alabama",
-        "experiencia": 5,
-        "lesao": null
-      },
-      {
         "id": "4039303",
         "nome": "Ed Oliver",
         "camisa": "91",
@@ -518,16 +508,6 @@
         "idade": 22,
         "universidade": "Kentucky",
         "experiencia": 2,
-        "lesao": null
-      },
-      {
-        "id": "3042717",
-        "nome": "Tre'Davious White",
-        "camisa": "27",
-        "posicao": "CB",
-        "idade": 31,
-        "universidade": "LSU",
-        "experiencia": 9,
         "lesao": null
       },
       {

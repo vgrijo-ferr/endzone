@@ -29,16 +29,6 @@
         "lesao": null
       },
       {
-        "id": "4808759",
-        "nome": "Camden Brown",
-        "camisa": "80",
-        "posicao": "WR",
-        "idade": 22,
-        "universidade": "Georgia Southern",
-        "experiencia": 0,
-        "lesao": "Out"
-      },
-      {
         "id": "5083754",
         "nome": "Ryan Flournoy",
         "camisa": "19",
@@ -47,6 +37,16 @@
         "universidade": "Southeast Missouri State",
         "experiencia": 3,
         "lesao": null
+      },
+      {
+        "id": "4429676",
+        "nome": "Tyler Goodson",
+        "camisa": "32",
+        "posicao": "RB",
+        "idade": 26,
+        "universidade": "Iowa",
+        "experiencia": 4,
+        "lesao": "Questionable"
       },
       {
         "id": "4609048",
@@ -183,7 +183,7 @@
         "nome": "Drew Shelton",
         "camisa": "67",
         "posicao": "OT",
-        "idade": 22,
+        "idade": 23,
         "universidade": "Penn State",
         "experiencia": 0,
         "lesao": null
@@ -307,6 +307,16 @@
         "posicao": "S",
         "idade": 22,
         "universidade": "Ohio State",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "4689364",
+        "nome": "Tommy Dunn Jr.",
+        "camisa": "95",
+        "posicao": "DT",
+        "idade": 24,
+        "universidade": "Kansas",
         "experiencia": 0,
         "lesao": null
       },
@@ -565,6 +575,16 @@
         "lesao": "Injured Reserve"
       },
       {
+        "id": "4808759",
+        "nome": "Camden Brown",
+        "camisa": "80",
+        "posicao": "WR",
+        "idade": 22,
+        "universidade": "Georgia Southern",
+        "experiencia": 0,
+        "lesao": "Injured Reserve"
+      },
+      {
         "id": "4240603",
         "nome": "Malik Davis",
         "camisa": "20",
@@ -602,16 +622,6 @@
         "idade": 23,
         "universidade": "Virginia Tech",
         "experiencia": 0,
-        "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4429676",
-        "nome": "Tyler Goodson",
-        "camisa": "32",
-        "posicao": "RB",
-        "idade": 26,
-        "universidade": "Iowa",
-        "experiencia": 4,
         "lesao": "Injured Reserve"
       },
       {

@@ -16,7 +16,7 @@
         "idade": 24,
         "universidade": "Arkansas State",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4429299",
@@ -36,7 +36,7 @@
         "idade": 26,
         "universidade": "Illinois",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "3116370",
@@ -216,7 +216,7 @@
         "idade": 22,
         "universidade": "Duke",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3116389",
@@ -276,7 +276,7 @@
         "idade": 24,
         "universidade": "Georgia",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Out"
       }
     ],
     "defesa": [
@@ -288,7 +288,7 @@
         "idade": 31,
         "universidade": "Alabama",
         "experiencia": 10,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4567098",
@@ -318,7 +318,7 @@
         "idade": 31,
         "universidade": "Vanderbilt",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4431519",
@@ -398,7 +398,7 @@
         "idade": 26,
         "universidade": "Michigan",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4362502",
@@ -518,7 +518,7 @@
         "idade": 23,
         "universidade": "Navy",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4240612",
@@ -538,7 +538,7 @@
         "idade": 23,
         "universidade": "Texas A&M",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4572036",
@@ -822,10 +822,10 @@
       "data_utc": "2026-12-26T21:30Z",
       "em_casa": false,
       "adversario": "IND",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 41,
+      "placar_adv": 23,
+      "resultado": "V"
     },
     {
       "id": "401873156",
@@ -858,7 +858,7 @@
       "nome": "Joe Burrow",
       "camisa": "9",
       "posicao": "QB",
-      "valor": "359/513, 4016 jardas, 32 TD, 8 INT"
+      "valor": "376/536, 4133 jardas, 36 TD, 8 INT"
     },
     {
       "categoria": "Corrida",
@@ -872,14 +872,14 @@
       "nome": "Ja'Marr Chase",
       "camisa": "1",
       "posicao": "WR",
-      "valor": "98 recepções, 1297 jardas, 8 TD"
+      "valor": "103 recepções, 1327 jardas, 9 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Barrett Carter",
       "camisa": "49",
       "posicao": "LB",
-      "valor": "110"
+      "valor": "117"
     },
     {
       "categoria": "Sacks",
@@ -893,7 +893,7 @@
       "nome": "Jordan Battle",
       "camisa": "27",
       "posicao": "S",
-      "valor": "4"
+      "valor": "6"
     }
   ],
   "fonte": "ESPN"
