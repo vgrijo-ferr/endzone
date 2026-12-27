@@ -1,0 +1,558 @@
+{
+  "id": "401873147",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 16,
+  "data_utc": "2026-12-27T01:00Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "U.S. Bank Stadium",
+    "cidade": "Minneapolis",
+    "estado": "MN",
+    "publico": 66896
+  },
+  "casa": {
+    "id": "16",
+    "abrev": "MIN",
+    "nome": "Minnesota Vikings",
+    "nome_curto": "Vikings",
+    "cor": "#4f2683",
+    "cor_alt": "#ffc62f",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
+    "placar": 10,
+    "vencedor": false,
+    "parciais": [
+      7,
+      3,
+      0,
+      0
+    ],
+    "recorde": "10-5"
+  },
+  "visitante": {
+    "id": "28",
+    "abrev": "WSH",
+    "nome": "Washington Commanders",
+    "nome_curto": "Commanders",
+    "cor": "#5a1414",
+    "cor_alt": "#ffb612",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
+    "placar": 17,
+    "vencedor": true,
+    "parciais": [
+      0,
+      3,
+      7,
+      7
+    ],
+    "recorde": "7-7-1"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "7:33",
+      "time": "MIN",
+      "tipo": "TD",
+      "texto": "Kirk Cousins 1 Yd Rush (Will Reichard Kick)",
+      "placar_casa": 7,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 2,
+      "relogio": "8:10",
+      "time": "MIN",
+      "tipo": "FG",
+      "texto": "Will Reichard 55 Yd Field Goal",
+      "placar_casa": 10,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 2,
+      "relogio": "1:43",
+      "time": "WSH",
+      "tipo": "FG",
+      "texto": "Riley Patterson 33 Yd Field Goal",
+      "placar_casa": 10,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 3,
+      "relogio": "10:46",
+      "time": "WSH",
+      "tipo": "TD",
+      "texto": "Jacory Croskey-Merritt 1 Yd Rush (Riley Patterson Kick)",
+      "placar_casa": 10,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 4,
+      "relogio": "6:25",
+      "time": "WSH",
+      "tipo": "TD",
+      "texto": "Antonio Williams 22 Yd pass from Jayden Daniels (Riley Patterson Kick)",
+      "placar_casa": 10,
+      "placar_visitante": 17
+    }
+  ],
+  "jogadores": {
+    "WSH": {
+      "passe": [
+        {
+          "id": "4426348",
+          "nome": "Jayden Daniels",
+          "camisa": "5",
+          "stats": {
+            "C/ATT": "13/19",
+            "YDS": "218",
+            "AVG": "11.5",
+            "TD": "1",
+            "INT": "0",
+            "SACKS": "4-26",
+            "QBR": "64.1",
+            "RTG": "124.5"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "id": "4575131",
+          "nome": "Jacory Croskey-Merritt",
+          "camisa": "22",
+          "stats": {
+            "CAR": "23",
+            "YDS": "128",
+            "AVG": "5.6",
+            "TD": "1",
+            "LONG": "23"
+          }
+        },
+        {
+          "id": "3068267",
+          "nome": "Austin Ekeler",
+          "camisa": "30",
+          "stats": {
+            "CAR": "6",
+            "YDS": "9",
+            "AVG": "1.5",
+            "TD": "0",
+            "LONG": "8"
+          }
+        },
+        {
+          "id": "4426348",
+          "nome": "Jayden Daniels",
+          "camisa": "5",
+          "stats": {
+            "CAR": "4",
+            "YDS": "7",
+            "AVG": "1.8",
+            "TD": "0",
+            "LONG": "6"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "id": "5081432",
+          "nome": "Antonio Williams",
+          "camisa": "14",
+          "stats": {
+            "REC": "5",
+            "YDS": "103",
+            "AVG": "20.6",
+            "TD": "1",
+            "LONG": "47",
+            "TGTS": "6"
+          }
+        },
+        {
+          "id": "4690923",
+          "nome": "Ben Sinnott",
+          "camisa": "82",
+          "stats": {
+            "REC": "2",
+            "YDS": "30",
+            "AVG": "15.0",
+            "TD": "0",
+            "LONG": "19",
+            "TGTS": "3"
+          }
+        },
+        {
+          "id": "4360635",
+          "nome": "Chig Okonkwo",
+          "camisa": "85",
+          "stats": {
+            "REC": "2",
+            "YDS": "26",
+            "AVG": "13.0",
+            "TD": "0",
+            "LONG": "13",
+            "TGTS": "2"
+          }
+        },
+        {
+          "id": "4697815",
+          "nome": "Rachaad White",
+          "camisa": "1",
+          "stats": {
+            "REC": "1",
+            "YDS": "22",
+            "AVG": "22.0",
+            "TD": "0",
+            "LONG": "22",
+            "TGTS": "2"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "id": "4426403",
+          "nome": "Nick Cross",
+          "camisa": "25",
+          "stats": {
+            "TOT": "10",
+            "SOLO": "8",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "5081807",
+          "nome": "Sonny Styles",
+          "camisa": "52",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "3125248",
+          "nome": "Jeremy Reaves",
+          "camisa": "39",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "6",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4239694",
+          "nome": "Amik Robertson",
+          "camisa": "2",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "7",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "3127273",
+          "nome": "Frankie Luvu",
+          "camisa": "4",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "3",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "2",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "3943270",
+          "nome": "Rasul Douglas",
+          "camisa": "29",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "id": "4242205",
+          "nome": "K'Lavon Chaisson",
+          "camisa": "45",
+          "stats": {
+            "INT": "1",
+            "YDS": "2",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "id": "4243371",
+          "nome": "Riley Patterson",
+          "camisa": "47",
+          "stats": {
+            "FG": "1/2",
+            "PCT": "50.0",
+            "LONG": "33",
+            "XP": "2/2",
+            "PTS": "5"
+          }
+        }
+      ]
+    },
+    "MIN": {
+      "passe": [
+        {
+          "id": "14880",
+          "nome": "Kirk Cousins",
+          "camisa": "8",
+          "stats": {
+            "C/ATT": "27/36",
+            "YDS": "231",
+            "AVG": "6.4",
+            "TD": "0",
+            "INT": "1",
+            "SACKS": "2-20",
+            "QBR": "47.6",
+            "RTG": "79.7"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "id": "3042519",
+          "nome": "Aaron Jones Sr.",
+          "camisa": "33",
+          "stats": {
+            "CAR": "13",
+            "YDS": "71",
+            "AVG": "5.5",
+            "TD": "0",
+            "LONG": "16"
+          }
+        },
+        {
+          "id": "4360569",
+          "nome": "Jordan Mason",
+          "camisa": "27",
+          "stats": {
+            "CAR": "10",
+            "YDS": "52",
+            "AVG": "5.2",
+            "TD": "0",
+            "LONG": "16"
+          }
+        },
+        {
+          "id": "4430656",
+          "nome": "Myles Price",
+          "camisa": "4",
+          "stats": {
+            "CAR": "1",
+            "YDS": "2",
+            "AVG": "2.0",
+            "TD": "0",
+            "LONG": "2"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "id": "4262921",
+          "nome": "Justin Jefferson",
+          "camisa": "18",
+          "stats": {
+            "REC": "6",
+            "YDS": "59",
+            "AVG": "9.8",
+            "TD": "0",
+            "LONG": "15",
+            "TGTS": "10"
+          }
+        },
+        {
+          "id": "4036133",
+          "nome": "T.J. Hockenson",
+          "camisa": "87",
+          "stats": {
+            "REC": "6",
+            "YDS": "54",
+            "AVG": "9.0",
+            "TD": "0",
+            "LONG": "23",
+            "TGTS": "9"
+          }
+        },
+        {
+          "id": "3042519",
+          "nome": "Aaron Jones Sr.",
+          "camisa": "33",
+          "stats": {
+            "REC": "3",
+            "YDS": "24",
+            "AVG": "8.0",
+            "TD": "0",
+            "LONG": "11",
+            "TGTS": "3"
+          }
+        },
+        {
+          "id": "4429205",
+          "nome": "Jordan Addison",
+          "camisa": "3",
+          "stats": {
+            "REC": "5",
+            "YDS": "24",
+            "AVG": "4.8",
+            "TD": "0",
+            "LONG": "12",
+            "TGTS": "7"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "id": "3728281",
+          "nome": "Blake Cashman",
+          "camisa": "51",
+          "stats": {
+            "TOT": "13",
+            "SOLO": "9",
+            "SACKS": "0",
+            "TFL": "2",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "3056916",
+          "nome": "Eric Wilson",
+          "camisa": "55",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "14945",
+          "nome": "Harrison Smith",
+          "camisa": "22",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4044540",
+          "nome": "Isaiah Rodgers",
+          "camisa": "2",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4430280",
+          "nome": "Ivan Pace Jr.",
+          "camisa": "0",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "3",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4038999",
+          "nome": "Byron Murphy Jr.",
+          "camisa": "7",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [],
+      "chutes": [
+        {
+          "id": "4567104",
+          "nome": "Will Reichard",
+          "camisa": "16",
+          "stats": {
+            "FG": "1/1",
+            "PCT": "100.0",
+            "LONG": "55",
+            "XP": "1/1",
+            "PTS": "4"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "WSH": {
+      "firstDowns": "19",
+      "thirdDownEff": "4-12",
+      "totalYards": "336",
+      "netPassingYards": "192",
+      "rushingYards": "144",
+      "turnovers": "0",
+      "possessionTime": "27:56"
+    },
+    "MIN": {
+      "firstDowns": "21",
+      "thirdDownEff": "3-11",
+      "totalYards": "335",
+      "netPassingYards": "211",
+      "rushingYards": "124",
+      "turnovers": "2",
+      "possessionTime": "32:04"
+    }
+  }
+}

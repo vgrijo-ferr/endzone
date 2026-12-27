@@ -273,15 +273,15 @@
       {
         "abrev": "WSH",
         "nome": "Washington Commanders",
-        "differential": "-20",
+        "differential": "-13",
         "losses": "7",
         "playoffSeed": "10",
-        "pointsAgainst": "328",
-        "pointsFor": "308",
-        "streak": "L1",
+        "pointsAgainst": "338",
+        "pointsFor": "325",
+        "streak": "W1",
         "ties": "1",
-        "winPercent": ".464",
-        "wins": "6"
+        "winPercent": ".500",
+        "wins": "7"
       }
     ],
     "NFC North": [
@@ -316,14 +316,14 @@
       {
         "abrev": "MIN",
         "nome": "Minnesota Vikings",
-        "differential": "+50",
-        "losses": "4",
+        "differential": "+43",
+        "losses": "5",
         "playoffSeed": "6",
-        "pointsAgainst": "228",
-        "pointsFor": "278",
-        "streak": "L1",
+        "pointsAgainst": "245",
+        "pointsFor": "288",
+        "streak": "L2",
         "ties": "0",
-        "winPercent": ".714",
+        "winPercent": ".667",
         "wins": "10"
       },
       {
