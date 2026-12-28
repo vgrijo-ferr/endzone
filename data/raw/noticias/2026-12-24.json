@@ -1313,7 +1313,9 @@
         "NO",
         "ARI",
         "KC",
-        "SF"
+        "SF",
+        "DAL",
+        "JAX"
       ],
       "atletas": [
         {
@@ -1344,6 +1346,12 @@
           "id": "4426339",
           "nome": "Spencer Rattler",
           "abrev": "NO",
+          "posicao": "QB"
+        },
+        {
+          "id": "4360310",
+          "nome": "Trevor Lawrence",
+          "abrev": "JAX",
           "posicao": "QB"
         }
       ],

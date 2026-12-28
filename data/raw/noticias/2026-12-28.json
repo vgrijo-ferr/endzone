@@ -1,0 +1,989 @@
+{
+  "dia": "2026-12-28",
+  "itens": [
+    {
+      "id": "159c26405e8c",
+      "titulo": "Cowboys' Jerry Jones says changes to come in 2027, but mum on names, details",
+      "descricao": "Cowboys owner and general manager Jerry Jones acknowledged there will be changes in 2027 -- but the who, how and when he would not get into after his team's 30-24 loss to the Jaguars on Sunday night.",
+      "link": "https://www.espn.com/nfl/story/_/id/50898509/cowboys-jerry-jones-says-changes-come-2027-mum-names-details",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T07:00Z",
+      "autor": "Todd Archer",
+      "times": [
+        "DAL",
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "2577417",
+          "nome": "Dak Prescott",
+          "abrev": "DAL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "14acfa4c1757",
+      "titulo": "Why Sean Tucker is a must start in fantasy championship week",
+      "descricao": "Why Sean Tucker is a must start in fantasy championship week",
+      "link": "https://www.espn.com/video/clip/_/id/50895287/why-sean-tucker-start-fantasy-championship-week",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T06:39Z",
+      "autor": "",
+      "times": [
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "4430871",
+          "nome": "Sean Tucker",
+          "abrev": "TB",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "eec8de8d7e53",
+      "titulo": "Panthers players face tough fantasy matchup with Seahawks in Week 17",
+      "descricao": "Panthers players face tough fantasy matchup with Seahawks in Week 17",
+      "link": "https://www.espn.com/video/clip/_/id/50895347/panthers-players-face-tough-fantasy-matchup-seahawks-week-17",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T06:37Z",
+      "autor": "",
+      "times": [
+        "CAR",
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "4685720",
+          "nome": "Bryce Young",
+          "abrev": "CAR",
+          "posicao": "QB"
+        },
+        {
+          "id": "4241416",
+          "nome": "Chuba Hubbard",
+          "abrev": "CAR",
+          "posicao": "RB"
+        },
+        {
+          "id": "4685472",
+          "nome": "Tetairoa McMillan",
+          "abrev": "CAR",
+          "posicao": "WR"
+        },
+        {
+          "id": "4695883",
+          "nome": "Jalen Coker",
+          "abrev": "CAR",
+          "posicao": "WR"
+        },
+        {
+          "id": "4372780",
+          "nome": "Tommy Tremble",
+          "abrev": "CAR",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d816dc1eb81b",
+      "titulo": "Why Eric Moody calls Ashton Jeanty a 'must start' ahead of fantasy championship week",
+      "descricao": "Why Eric Moody calls Ashton Jeanty a 'must start' ahead of fantasy championship week",
+      "link": "https://www.espn.com/video/clip/_/id/50896957/why-eric-moody-calls-ashton-jeanty-start-ahead-fantasy-championship-week",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T06:37Z",
+      "autor": "",
+      "times": [
+        "LV"
+      ],
+      "atletas": [
+        {
+          "id": "4890973",
+          "nome": "Ashton Jeanty",
+          "abrev": "LV",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "597ceb0a1835",
+      "titulo": "Why fantasy managers should consider starting Rashee Rice in championship week",
+      "descricao": "Why fantasy managers should consider starting Rashee Rice in championship week",
+      "link": "https://www.espn.com/video/clip/_/id/50897093/why-fantasy-managers-consider-starting-rashee-rice-championship-week",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T06:37Z",
+      "autor": "",
+      "times": [
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "4428331",
+          "nome": "Rashee Rice",
+          "abrev": "KC",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "4635761c8139",
+      "titulo": "Why Caleb Douglas is a viable starter in the fantasy championship",
+      "descricao": "Why Caleb Douglas is a viable starter in the fantasy championship",
+      "link": "https://www.espn.com/video/clip/_/id/50895206/why-caleb-douglas-viable-starter-fantasy-championship",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T06:37Z",
+      "autor": "",
+      "times": [
+        "MIA"
+      ],
+      "atletas": [
+        {
+          "id": "4869645",
+          "nome": "Caleb Douglas",
+          "abrev": "MIA",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "105d7678b04e",
+      "titulo": "Trevor Lawrence looks for more consistency from offense",
+      "descricao": "Jaguars quarterback Trevor Lawrence missed last week's game against the Texans with a concussion.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-looks-for-more-consistency-from-offense",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T05:57Z",
+      "autor": "Charean Williams",
+      "times": [
+        "HOU",
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4360310",
+          "nome": "Trevor Lawrence",
+          "abrev": "JAX",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "be2917922d1a",
+      "titulo": "NFL Week 16: Big takeaways, questions and fantasy spin from every weekend game",
+      "descricao": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out this weekend's games.",
+      "link": "https://www.espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T05:49Z",
+      "autor": "NFL Nation",
+      "times": [
+        "IND",
+        "CIN",
+        "WSH",
+        "MIN",
+        "NYJ",
+        "NE",
+        "TB",
+        "ATL",
+        "LAC",
+        "MIA",
+        "BAL",
+        "CLE",
+        "ARI",
+        "NO",
+        "CAR",
+        "PIT",
+        "TEN",
+        "LV",
+        "SF",
+        "KC",
+        "JAX",
+        "DAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b5aeb8e0748c",
+      "titulo": "Jaguars hold off Cowboys, stay in hunt for No. 2 seed in AFC playoffs",
+      "descricao": "The Jaguars started and ended fast, overcoming the Cowboys to stay in the hunt for the No. 2 seed in the playoffs.",
+      "link": "https://www.espn.com/nfl/story/_/id/50860999/jaguars-beat-cowboys-sunday-night-trevor-lawrence-george-pickens",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T05:41Z",
+      "autor": "Michael DiRocco and Todd Archer",
+      "times": [
+        "JAX",
+        "DAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8b777ed0d9c6",
+      "titulo": "Cowboys' Shavon Revel Jr. (ankle) carted off, ruled out of SNF vs. Jaguars",
+      "descricao": "Cowboys cornerback Shavon Revel Jr. was carted off the field after injuring his left ankle while covering a first-quarter kickoff against the Jaguars on Sunday night.",
+      "link": "https://www.espn.com/nfl/story/_/id/50897235/cowboys-shavon-revel-jr-injures-ankle-ruled-vs-jaguars",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T05:31Z",
+      "autor": "Todd Archer",
+      "times": [
+        "DAL",
+        "JAX"
+      ],
+      "atletas": [],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f23e3f87d3bf",
+      "titulo": "Fantasy winners and losers: Perine, Pickens, JSN lead the way; CMC, Purdy flop",
+      "descricao": "Jaxon Smith-Njigba and Samaje Perine propelled fantasy teams in Week 16, while Christian McCaffrey and Brock Purdy were among the biggest disappointments.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50893066/nfl-week-16-fantasy-football-winners-losers-injuries-rankings-more",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T05:13Z",
+      "autor": "Matt Bowen and Tristan H. Cockcroft",
+      "times": [
+        "CIN",
+        "CHI",
+        "DEN",
+        "GB",
+        "CLE",
+        "SEA",
+        "WSH",
+        "MIA",
+        "TB",
+        "NO",
+        "BUF",
+        "NYJ",
+        "PIT",
+        "BAL",
+        "ARI",
+        "NE",
+        "SF",
+        "TEN",
+        "LV",
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "3116389",
+          "nome": "Samaje Perine",
+          "abrev": "CIN",
+          "posicao": "RB"
+        },
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        },
+        {
+          "id": "4600981",
+          "nome": "Pat Bryant",
+          "abrev": "DEN",
+          "posicao": "WR"
+        },
+        {
+          "id": "4047365",
+          "nome": "Josh Jacobs",
+          "abrev": "GB",
+          "posicao": "RB"
+        },
+        {
+          "id": "5150249",
+          "nome": "Justin Jefferson",
+          "abrev": "CLE",
+          "posicao": "LB"
+        },
+        {
+          "id": "4430878",
+          "nome": "Jaxon Smith-Njigba",
+          "abrev": "SEA",
+          "posicao": "WR"
+        },
+        {
+          "id": "4575131",
+          "nome": "Jacory Croskey-Merritt",
+          "abrev": "WSH",
+          "posicao": "RB"
+        },
+        {
+          "id": "4869645",
+          "nome": "Caleb Douglas",
+          "abrev": "MIA",
+          "posicao": "WR"
+        },
+        {
+          "id": "4430871",
+          "nome": "Sean Tucker",
+          "abrev": "TB",
+          "posicao": "RB"
+        },
+        {
+          "id": "4569682",
+          "nome": "Audric Estime",
+          "abrev": "NO",
+          "posicao": "RB"
+        },
+        {
+          "id": "4373678",
+          "nome": "Khalil Shakir",
+          "abrev": "BUF",
+          "posicao": "WR"
+        },
+        {
+          "id": "4569618",
+          "nome": "Garrett Wilson",
+          "abrev": "NYJ",
+          "posicao": "WR"
+        },
+        {
+          "id": "4259545",
+          "nome": "D'Andre Swift",
+          "abrev": "CHI",
+          "posicao": "RB"
+        },
+        {
+          "id": "4608686",
+          "nome": "Kyle Monangai",
+          "abrev": "CHI",
+          "posicao": "RB"
+        },
+        {
+          "id": "4569987",
+          "nome": "Jaylen Warren",
+          "abrev": "PIT",
+          "posicao": "RB"
+        },
+        {
+          "id": "3043078",
+          "nome": "Derrick Henry",
+          "abrev": "BAL",
+          "posicao": "RB"
+        },
+        {
+          "id": "4361307",
+          "nome": "Trey McBride",
+          "abrev": "ARI",
+          "posicao": "TE"
+        },
+        {
+          "id": "4569173",
+          "nome": "Rhamondre Stevenson",
+          "abrev": "NE",
+          "posicao": "RB"
+        },
+        {
+          "id": "3117251",
+          "nome": "Christian McCaffrey",
+          "abrev": "SF",
+          "posicao": "RB"
+        },
+        {
+          "id": "4361741",
+          "nome": "Brock Purdy",
+          "abrev": "SF",
+          "posicao": "QB"
+        },
+        {
+          "id": "4688380",
+          "nome": "Cam Ward",
+          "abrev": "TEN",
+          "posicao": "QB"
+        },
+        {
+          "id": "4837248",
+          "nome": "Fernando Mendoza",
+          "abrev": "LV",
+          "posicao": "QB"
+        },
+        {
+          "id": "4426354",
+          "nome": "George Pickens",
+          "abrev": "DAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "10b7ed72e543",
+      "titulo": "NFL Week 16 grades for every game: Patriots fail embarrassingly, Seahawks score 'A-' on Christmas",
+      "descricao": "The Patriots suffered a stunning 34-0 loss to the Jets, but they weren't the only AFC playoff hopefuls to squander a golden opportunity in Week 16",
+      "link": "https://www.cbssports.com/nfl/news/nfl-week-16-grades-2026-patriots-fail-seahawks-christmas/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-28T05:09Z",
+      "autor": "John Breech",
+      "times": [
+        "NE",
+        "NYJ",
+        "SEA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f84c3a1ad1a0",
+      "titulo": "What are the longest field goals in NFL history?",
+      "descricao": "Timely field goals can change game trajectories in a dramatic fashion. Check out the longest field goals in NFL history now.",
+      "link": "https://www.espn.com/nfl/story/_/id/40994229/what-longest-field-goals-nfl-history",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T05:05Z",
+      "autor": "ESPN",
+      "times": [
+        "BAL",
+        "DAL",
+        "NE",
+        "CAR",
+        "SF",
+        "NO",
+        "ARI",
+        "KC",
+        "TB",
+        "BUF",
+        "PHI",
+        "WSH",
+        "MIN",
+        "HOU",
+        "SEA",
+        "LAR",
+        "MIA",
+        "TEN",
+        "CLE",
+        "CIN",
+        "DEN",
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "15683",
+          "nome": "Justin Tucker",
+          "abrev": "KC",
+          "posicao": "PK"
+        },
+        {
+          "id": "3124084",
+          "nome": "Joey Slye",
+          "abrev": "TEN",
+          "posicao": "PK"
+        },
+        {
+          "id": "3050478",
+          "nome": "Jake Elliott",
+          "abrev": "PHI",
+          "posicao": "PK"
+        },
+        {
+          "id": "2985659",
+          "nome": "Wil Lutz",
+          "abrev": "DEN",
+          "posicao": "PK"
+        },
+        {
+          "id": "17372",
+          "nome": "Chris Boswell",
+          "abrev": "PIT",
+          "posicao": "PK"
+        },
+        {
+          "id": "4360234",
+          "nome": "Evan McPherson",
+          "abrev": "CIN",
+          "posicao": "PK"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "61ff94faa892",
+      "titulo": "Chiefs' defense rebounds with 'lights-out' performance vs. 49ers",
+      "descricao": "The Chiefs' defense held the 49ers to a season-low nine points while keeping them out of the end zone on Sunday.",
+      "link": "https://www.espn.com/nfl/story/_/id/50897682/chiefs-defense-rebounds-lights-performance-vs-49ers",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T05:03Z",
+      "autor": "Nate Taylor",
+      "times": [
+        "KC",
+        "SF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a44f39d853ab",
+      "titulo": "Who are the winningest NFL coaches of all time?",
+      "descricao": "From Belichick to Reid, there are many iconic coaches in NFL history. Who has the best career record? Check out the stat breakdown now.",
+      "link": "https://www.espn.com/nfl/story/_/id/39286200/best-nfl-coaches-all-ranked-wins",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T05:02Z",
+      "autor": "Alex Kennedy and Keith Jenkins",
+      "times": [
+        "NE",
+        "KC",
+        "NYG",
+        "MIA",
+        "CHI",
+        "PHI",
+        "DAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "a64479a3b1c5",
+      "titulo": "NFL playoff picture 2026: Updated AFC, NFC standings as Bears, Broncos, Lions clinch postseason berths",
+      "descricao": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+      "link": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-2026-updated-afc-nfc-standings-bears-broncos-lions/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-28T04:58Z",
+      "autor": "Carter Bahns",
+      "times": [
+        "CHI",
+        "DEN",
+        "DET"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0df51aacc07d",
+      "titulo": "Trevor Lawrence throws for 2 TDs in return as Jaguars hang on to beat Cowboys 30-24",
+      "descricao": "— Trevor Lawrence threw for two touchdowns after missing a game in concussion protocol, and the Jacksonville Jaguars held on to beat the Dallas Cowboys 30-24 on Sunday night.",
+      "link": "http://www.espn.com/nfl/recap?gameId=401873154",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T04:55Z",
+      "autor": "",
+      "times": [
+        "DAL",
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4360310",
+          "nome": "Trevor Lawrence",
+          "abrev": "JAX",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d6909f7eb9de",
+      "titulo": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
+      "descricao": "Check here for top moments and TDs from Week 16.",
+      "link": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T04:54Z",
+      "autor": "NFL Nation",
+      "times": [
+        "PHI",
+        "HOU",
+        "CHI",
+        "GB",
+        "SEA",
+        "LAR",
+        "NE",
+        "NYJ",
+        "MIA",
+        "LAC",
+        "CLE",
+        "BAL",
+        "PIT",
+        "CAR",
+        "ARI",
+        "NO",
+        "TEN",
+        "LV",
+        "SF",
+        "KC"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "97e4a658839a",
+      "titulo": "Fantasy football buzz: Leading Week 16 scorers through SNF",
+      "descricao": "The leading scorers in fantasy football for Week 16.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T04:51Z",
+      "autor": "ESPN Fantasy",
+      "times": [
+        "CIN",
+        "SEA",
+        "DEN",
+        "NO",
+        "NYJ",
+        "LV",
+        "MIA",
+        "BUF",
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "3116389",
+          "nome": "Samaje Perine",
+          "abrev": "CIN",
+          "posicao": "RB"
+        },
+        {
+          "id": "4430878",
+          "nome": "Jaxon Smith-Njigba",
+          "abrev": "SEA",
+          "posicao": "WR"
+        },
+        {
+          "id": "4600981",
+          "nome": "Pat Bryant",
+          "abrev": "DEN",
+          "posicao": "WR"
+        },
+        {
+          "id": "4569682",
+          "nome": "Audric Estime",
+          "abrev": "NO",
+          "posicao": "RB"
+        },
+        {
+          "id": "4426339",
+          "nome": "Spencer Rattler",
+          "abrev": "NO",
+          "posicao": "QB"
+        },
+        {
+          "id": "4569618",
+          "nome": "Garrett Wilson",
+          "abrev": "NYJ",
+          "posicao": "WR"
+        },
+        {
+          "id": "4890973",
+          "nome": "Ashton Jeanty",
+          "abrev": "LV",
+          "posicao": "RB"
+        },
+        {
+          "id": "4869645",
+          "nome": "Caleb Douglas",
+          "abrev": "MIA",
+          "posicao": "WR"
+        },
+        {
+          "id": "3918298",
+          "nome": "Josh Allen",
+          "abrev": "BUF",
+          "posicao": "QB"
+        },
+        {
+          "id": "4426354",
+          "nome": "George Pickens",
+          "abrev": "DAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c9e7f44a5ed7",
+      "titulo": "Jaguars take down Cowboys for third straight win",
+      "descricao": "Jaguars take down Cowboys for third straight win",
+      "link": "https://www.espn.com/video/clip/_/id/50897991/jaguars-take-cowboys-third-straight-win",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T04:49Z",
+      "autor": "",
+      "times": [
+        "DAL",
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4429168",
+          "nome": "Antonio Johnson",
+          "abrev": "JAX",
+          "posicao": "S"
+        },
+        {
+          "id": "4360310",
+          "nome": "Trevor Lawrence",
+          "abrev": "JAX",
+          "posicao": "QB"
+        },
+        {
+          "id": "2577417",
+          "nome": "Dak Prescott",
+          "abrev": "DAL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "593f705cf425",
+      "titulo": "Sunday Night Football: Jaguars hold off Cowboys 30-24 to move to 11-4",
+      "descricao": "Antonio Johnson broke up Dak Prescott's throw into the end zone with 55 seconds left.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-jaguars-hold-off-cowboys-30-24-to-move-to-11-4",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T04:44Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DAL",
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4429168",
+          "nome": "Antonio Johnson",
+          "abrev": "JAX",
+          "posicao": "S"
+        },
+        {
+          "id": "2577417",
+          "nome": "Dak Prescott",
+          "abrev": "DAL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "fa092693b614",
+      "titulo": "49ers' woes continue with 6th straight loss to Chiefs under Shanahan",
+      "descricao": "The 49ers now have lost all six meetings against the Chiefs since coach Kyle Shanahan took over in 2017.",
+      "link": "https://www.espn.com/nfl/story/_/id/50897502/49ers-woes-continue-6th-straight-loss-chiefs-shanahan",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T04:04Z",
+      "autor": "Nick Wagoner",
+      "times": [
+        "SF",
+        "KC"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "aada994813b7",
+      "titulo": "Jaguars rule out S Jessie Bates, LB Dennis Gardeck, but take 27-24 lead",
+      "descricao": "The Jaguars have ruled out two defensive starters, and their kick returner is questionable.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-rule-out-s-jessie-bates-lb-dennis-gardeck-but-take-27-24-lead",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T04:02Z",
+      "autor": "Charean Williams",
+      "times": [
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4334300",
+          "nome": "Dennis Gardeck",
+          "abrev": "JAX",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "294d14321492",
+      "titulo": "Patriots' Williams defends rep after hit on Smith: 'I don't play this game dirty'",
+      "descricao": "Patriots defensive tackle Milton Williams passionately defended his reputation after his roughing-the-passer penalty for a play on Jets quarterback Geno Smith.",
+      "link": "https://www.espn.com/nfl/story/_/id/50895285/patriots-dt-williams-defends-reputation-hit-qb-smith",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T03:35Z",
+      "autor": "Mike Reiss",
+      "times": [
+        "NE",
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "4239699",
+          "nome": "Milton Williams",
+          "abrev": "NE",
+          "posicao": "DT"
+        },
+        {
+          "id": "15864",
+          "nome": "Geno Smith",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8def0d66cd54",
+      "titulo": "New England Patriots vs New York Jets: Game Highlights",
+      "descricao": "New England Patriots vs New York Jets: Game Highlights",
+      "link": "https://www.espn.com/video/clip/_/id/50897604/game-highlights",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T03:32Z",
+      "autor": "",
+      "times": [
+        "NE",
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "4685413",
+          "nome": "Cade Klubnik",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        },
+        {
+          "id": "15864",
+          "nome": "Geno Smith",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        },
+        {
+          "id": "4685247",
+          "nome": "Braelon Allen",
+          "abrev": "NYJ",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "885c3b6f7e32",
+      "titulo": "Cowboys take first lead at 24-20",
+      "descricao": "The Cowboys have their first lead of the night.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-take-first-lead-at-24-20",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T03:27Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b3db11baefed",
+      "titulo": "Sunday Night Football: Jaguars lead Cowboys 20-17 at halftime",
+      "descricao": "The Jaguars led 14-0 before the Cowboys made it a game.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-jaguars-lead-cowboys-20-17-at-halftime",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T03:02Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DAL",
+        "JAX"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2e777d9a5ed1",
+      "titulo": "Monken defends QB Sanders, says offensive struggles are on 'all of us'",
+      "descricao": "Browns coach Todd Monken called QB Shedeur Sander's recent struggles a collective issue that spans the entire offense and coaching staff.",
+      "link": "https://www.espn.com/nfl/story/_/id/50896211/monken-defends-sanders-says-struggles-all-us",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T03:01Z",
+      "autor": "Daniel Oyefusi",
+      "times": [
+        "CLE"
+      ],
+      "atletas": [
+        {
+          "id": "4432762",
+          "nome": "Shedeur Sanders",
+          "abrev": "CLE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b7ef3778ca4e",
+      "titulo": "Steelers to start QB Drew Allar in Week 17 after rookie replaces Will Howard",
+      "descricao": "The Steelers will prepare rookie Drew Allar to start at quarterback in next Sunday's game against the Titans, coach Mike McCarthy said.",
+      "link": "https://www.espn.com/nfl/story/_/id/50896428/steelers-stick-drew-allar-qb1-week-17",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T03:00Z",
+      "autor": "Brooke Pryor",
+      "times": [
+        "PIT",
+        "TEN"
+      ],
+      "atletas": [
+        {
+          "id": "4714771",
+          "nome": "Drew Allar",
+          "abrev": "PIT",
+          "posicao": "QB"
+        },
+        {
+          "id": "4429955",
+          "nome": "Will Howard",
+          "abrev": "PIT",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    }
+  ]
+}

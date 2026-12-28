@@ -2,6 +2,1008 @@
   "dia": "2026-12-27",
   "itens": [
     {
+      "id": "e786141f9c84",
+      "titulo": "Steelers sticking with Allar for Week 17",
+      "descricao": "Brooke Pryor discusses the Steelers' QB situation after a disastrous loss to the Panthers.",
+      "link": "https://www.espn.com/video/clip/_/id/50897381/steelers-sticking-allar-week-17",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T02:53Z",
+      "autor": "",
+      "times": [
+        "PIT",
+        "CAR"
+      ],
+      "atletas": [
+        {
+          "id": "4714771",
+          "nome": "Drew Allar",
+          "abrev": "PIT",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9d69b489a299",
+      "titulo": "Patriots must reset in the AFC playoff hunt after their brutal 34-0 loss to Jets",
+      "descricao": "Amid a tight chase in the AFC playoff hunt, the Patriots were pummeled 34-0 by the Jets on Sunday. Can New England reset and get right for its final two games?",
+      "link": "https://www.espn.com/nfl/story/_/id/50895971/week-16-new-england-patriots-bad-loss-jets-shutout-playoff-hunt",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T02:48Z",
+      "autor": "Mike Reiss",
+      "times": [
+        "NE",
+        "NYJ"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3358e84044f9",
+      "titulo": "George Pickens' TD pulls Cowboys within 14-10 of Jaguars",
+      "descricao": "The Cowboys fell behind the Jaguars 14-0.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/george-pickens-td-pulls-cowboys-within-14-10-of-jaguars",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T02:34Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DAL",
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4426354",
+          "nome": "George Pickens",
+          "abrev": "DAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0e61ac9f0054",
+      "titulo": "Todd Monken: We have to play better around Shedeur Sanders, and he has to play better",
+      "descricao": "After beginning Week 16 as the AFC's No. 8 seed, the Browns had an opportunity to move up to No. 6 with a victory over the Ravens.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/todd-monken-we-have-to-play-better-around-shedeur-sanders-and-he-has-to-play-better",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T02:28Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "BAL",
+        "CLE"
+      ],
+      "atletas": [
+        {
+          "id": "4432762",
+          "nome": "Shedeur Sanders",
+          "abrev": "CLE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d46977873fc5",
+      "titulo": "Travis Kelce will be getting a fine for flashing a middle finger at Nick Bosa",
+      "descricao": "Chiefs tight end Travis Kelce and 49ers defensive end Nick Bosa were all smiles after Kansas City's win over San Francisco.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-kelce-will-be-getting-a-fine-for-flashing-a-middle-finger-at-nick-bosa",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T02:21Z",
+      "autor": "Mike Florio",
+      "times": [
+        "KC",
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "15847",
+          "nome": "Travis Kelce",
+          "abrev": "KC",
+          "posicao": "TE"
+        },
+        {
+          "id": "4040605",
+          "nome": "Nick Bosa",
+          "abrev": "SF",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a2849b44218a",
+      "titulo": "Cowboys CB Shavon Revel carted with left ankle injury",
+      "descricao": "Cowboys cornerback Shavon Revel was carted off in the second quarter with a serious lower leg injury.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-cb-shavon-revel-carted-with-left-ankle-injury",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T02:16Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e22a1c6682b4",
+      "titulo": "Judging overreactions to NFL Week 16: More on Aaron Glenn, Matt LaFleur in 2027",
+      "descricao": "Aaron Glenn staying put? Matt LaFleur on the hot seat? Chiefs winning the AFC West? Browns fumbled their playoff shot? Let's overreact to Week 16.",
+      "link": "https://www.espn.com/nfl/story/_/id/50892627/week-16-overreactions-2026-graziano-glenn-jets-lafleur",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T02:12Z",
+      "autor": "Dan Graziano",
+      "times": [
+        "NYJ",
+        "GB",
+        "CLE",
+        "SEA",
+        "KC"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "47c6c3b1692c",
+      "titulo": "Dolphins 'in driver's seat' for No. 1 pick",
+      "descricao": "Marcel Louis-Jacques reports on what the Dolphins' loss to the Chargers means for the franchise.",
+      "link": "https://www.espn.com/video/clip/_/id/50897121/dolphins-driver-seat-no-1-pick",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T02:12Z",
+      "autor": "",
+      "times": [
+        "MIA",
+        "LAC"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3d0f9ddc4d84",
+      "titulo": "NFL Week 16 overreactions: Are the Chiefs back? Vikings will be one-and-done in playoffs?",
+      "descricao": "Kansas City made a statement against San Francisco, but is it enough to make the Chiefs AFC favorites? Plus, Brock Purdy's MVP case, Pittsburgh's coaching future",
+      "link": "https://www.cbssports.com/nfl/news/nfl-week-16-overreactions-2026-chiefs-afc-standings-vikings/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-28T02:06Z",
+      "autor": "Zachary Pereles",
+      "times": [
+        "KC",
+        "MIN",
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "4361741",
+          "nome": "Brock Purdy",
+          "abrev": "SF",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "82bac7bec1dd",
+      "titulo": "Tyler Loop's FG in OT ends Ravens' 9-game winless streak",
+      "descricao": "Tyler Loop kicked a 44-yard field goal in overtime to give the Ravens a 23-20 win over the Browns. It was Baltimore's first win since Oct. 11.",
+      "link": "https://www.espn.com/nfl/story/_/id/50896302/tyler-loop-fg-ot-ends-ravens-9-game-winless-streak",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T02:00Z",
+      "autor": "Jamison Hensley",
+      "times": [
+        "BAL",
+        "CLE"
+      ],
+      "atletas": [
+        {
+          "id": "4697745",
+          "nome": "Tyler Loop",
+          "abrev": "BAL",
+          "posicao": "PK"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4e5a188185a9",
+      "titulo": "Jaguars convert Dak Prescott's INT into TD, lead 14-0",
+      "descricao": "Trevor Lawrence is just fine.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-convert-dak-prescotts-int-into-td-lead-14-0",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T01:57Z",
+      "autor": "Charean Williams",
+      "times": [
+        "JAX",
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "2577417",
+          "nome": "Dak Prescott",
+          "abrev": "DAL",
+          "posicao": "QB"
+        },
+        {
+          "id": "4360310",
+          "nome": "Trevor Lawrence",
+          "abrev": "JAX",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "061d8b7520fb",
+      "titulo": "Tyler Loop's perseverance ended Ravens' 9-game winless streak",
+      "descricao": "Jamison Hensley reports on how Tyler Loop's perseverance helped the Ravens beat the Brown",
+      "link": "https://www.espn.com/video/clip/_/id/50896915/tyler-loop-perseverance-ended-ravens-9-game-winless-streak",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T01:47Z",
+      "autor": "",
+      "times": [
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "4697745",
+          "nome": "Tyler Loop",
+          "abrev": "BAL",
+          "posicao": "PK"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "957fca668062",
+      "titulo": "Jaguars take opening kickoff and drive 60 yards for TD",
+      "descricao": "Mike Tomlin, a studio analyst on NBC's Football Night in America, called the Cowboys' defense \"ice cream in the summertime, soft and melting.\"",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-take-opening-kickoff-and-drive-60-yards-for-td",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T01:46Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DAL",
+        "JAX"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9331a5f63051",
+      "titulo": "Jets get some payback in rout of Patriots",
+      "descricao": "Rich Cimini explains why the Jets' 34-0 win over the Patriots meant so much to the franchise.",
+      "link": "https://www.espn.com/video/clip/_/id/50896760/jets-get-some-payback-rout-patriots",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T01:34Z",
+      "autor": "",
+      "times": [
+        "NYJ",
+        "NE"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "44277fff3f2d",
+      "titulo": "Andy Reid has 20 seasons with double-digit wins, ties Don Shula and Bill Belichick",
+      "descricao": "The Chiefs improved to 10-5 today with a win over the 49ers, and that gives head coach Andy Reid a special accomplishment in NFL history.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/andy-reid-has-20-seasons-with-double-digit-wins-ties-don-shula-and-bill-belichick",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T01:30Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "KC",
+        "SF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "de95a484fbea",
+      "titulo": "Panthers troll Steelers multiple times after win to headline NFL Week 16 trolls",
+      "descricao": "The pettiness was on full display by NFL teams in Week 16, led by the Carolina Panthers.",
+      "link": "https://www.espn.com/nfl/story/_/id/50896096/nfl-week-16-trolls",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T01:11Z",
+      "autor": "Anthony Gharib",
+      "times": [
+        "CAR",
+        "PIT",
+        "NYJ",
+        "NE",
+        "CIN",
+        "IND",
+        "WSH",
+        "MIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "da7d84244e49",
+      "titulo": "DK Metcalf echoes Jaylen Warren's concerns about \"culture\" of Pittsburgh offense",
+      "descricao": "Some players on the Steelers have been careful not to say things publicly that could make things worse.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dk-metcalf-echoes-jaylen-warrens-concerns-about-culture-of-pittsburgh-offense",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T01:02Z",
+      "autor": "Mike Florio",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4047650",
+          "nome": "DK Metcalf",
+          "abrev": "PIT",
+          "posicao": "WR"
+        },
+        {
+          "id": "4569987",
+          "nome": "Jaylen Warren",
+          "abrev": "PIT",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "614f244794e8",
+      "titulo": "Panthers OG Damien Lewis to undergo MRI on his injured knee",
+      "descricao": "Panthers left guard Damien Lewis will undergo further testing on his injured right knee Monday to determine the severity.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-og-damien-lewis-to-undergo-mri-on-his-injured-knee",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T01:01Z",
+      "autor": "Charean Williams",
+      "times": [
+        "CAR"
+      ],
+      "atletas": [
+        {
+          "id": "4362647",
+          "nome": "Damien Lewis",
+          "abrev": "CAR",
+          "posicao": "G"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2465ec2c0cde",
+      "titulo": "Panthers' defenders putting 'puzzle' together ahead of playoffs",
+      "descricao": "While the offense is thriving, Carolina's defense sealed a win against Pittsburgh and is playing consistent ball at the right time.",
+      "link": "https://www.espn.com/nfl/story/_/id/50895488/carolina-panthers-defense-steelers-puzzle-playoffs-2026",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T01:00Z",
+      "autor": "Mike Kaye",
+      "times": [
+        "CAR"
+      ],
+      "atletas": [
+        {
+          "id": "3117253",
+          "nome": "Bobby Okereke",
+          "abrev": "CAR",
+          "posicao": "LB"
+        },
+        {
+          "id": "3917853",
+          "nome": "Mike Jackson",
+          "abrev": "CAR",
+          "posicao": "CB"
+        },
+        {
+          "id": "4243256",
+          "nome": "Devin Lloyd",
+          "abrev": "CAR",
+          "posicao": "LB"
+        },
+        {
+          "id": "4362487",
+          "nome": "Tre'von Moehrig",
+          "abrev": "CAR",
+          "posicao": "S"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cb0cfdb14c6c",
+      "titulo": "Falcons QB Daniel Jones expected to start in Week 17 against Saints",
+      "descricao": "QB Daniel Jones got his first start for the Falcons on Sunday, and he is expected to start again in Week 17 against the Saints.",
+      "link": "https://www.espn.com/nfl/story/_/id/50895352/falcons-qb-daniel-jones-expected-start-week-17",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T00:58Z",
+      "autor": "Marc Raimondi",
+      "times": [
+        "ATL",
+        "NO"
+      ],
+      "atletas": [
+        {
+          "id": "3917792",
+          "nome": "Daniel Jones",
+          "abrev": "ATL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "8e6e867e0930",
+      "titulo": "No QB controversy, but Spencer Rattler is proving himself for 2027",
+      "descricao": "While Tyler Shough is the Saints' choice for the future, Spencer Rattler has a chance to put quality play on tape for next season.",
+      "link": "https://www.espn.com/nfl/story/_/id/50895609/no-controversy-qb-spencer-rattler-proving-2027",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T00:57Z",
+      "autor": "Katherine Terrell",
+      "times": [
+        "NO"
+      ],
+      "atletas": [
+        {
+          "id": "4426339",
+          "nome": "Spencer Rattler",
+          "abrev": "NO",
+          "posicao": "QB"
+        },
+        {
+          "id": "4360689",
+          "nome": "Tyler Shough",
+          "abrev": "NO",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "294d14321492",
+      "titulo": "Patriots' Williams defends rep after hit on Smith: 'I don't play this game dirty'",
+      "descricao": "Patriots defensive tackle Milton Williams passionately defended his reputation after his roughing-the-passer penalty for a play on Jets quarterback Geno Smith.",
+      "link": "https://www.espn.com/nfl/story/_/id/50895285/patriots-dt-williams-defends-reputation-hit-qb-smith",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T00:55Z",
+      "autor": "Mike Reiss",
+      "times": [
+        "NE",
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "4239699",
+          "nome": "Milton Williams",
+          "abrev": "NE",
+          "posicao": "DT"
+        },
+        {
+          "id": "15864",
+          "nome": "Geno Smith",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "45b56c42fb75",
+      "titulo": "Daniel Jones is expected to start again next week",
+      "descricao": "Daniel Jones made his Falcons debut on Sunday, the sixth quarterback to play for the team this season.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/daniel-jones-expected-to-start-again-next-week",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T00:45Z",
+      "autor": "Charean Williams",
+      "times": [
+        "ATL"
+      ],
+      "atletas": [
+        {
+          "id": "3917792",
+          "nome": "Daniel Jones",
+          "abrev": "ATL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "f7db883c116c",
+      "titulo": "Maliek Collins has an Achilles injury, set to undergo more tests on Monday",
+      "descricao": "The Browns did not play well in Sunday’s overtime loss to the Ravens and may lose another key defensive player for some time.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/maliek-collins-has-an-achilles-injury-set-to-undergo-more-tests-on-monday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T00:36Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "BAL",
+        "CLE"
+      ],
+      "atletas": [
+        {
+          "id": "3040471",
+          "nome": "Maliek Collins",
+          "abrev": "CLE",
+          "posicao": "DT"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4631dfe87987",
+      "titulo": "Chiefs bounce back, take down 49ers",
+      "descricao": "Chiefs bounce back, take down 49ers",
+      "link": "https://www.espn.com/video/clip/_/id/50896236/chiefs-bounce-back-take-49ers",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T00:28Z",
+      "autor": "",
+      "times": [
+        "KC",
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        },
+        {
+          "id": "4567048",
+          "nome": "Kenneth Walker III",
+          "abrev": "KC",
+          "posicao": "RB"
+        },
+        {
+          "id": "3129310",
+          "nome": "Drue Tranquill",
+          "abrev": "KC",
+          "posicao": "LB"
+        },
+        {
+          "id": "4684432",
+          "nome": "Ashton Gillotte",
+          "abrev": "KC",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2e777d9a5ed1",
+      "titulo": "Monken defends QB Sanders, says offensive struggles are on 'all of us'",
+      "descricao": "Browns coach Todd Monken called QB Shedeur Sander's recent struggles a collective issue that spans the entire offense and coaching staff.",
+      "link": "https://www.espn.com/nfl/story/_/id/50896211/monken-defends-sanders-says-struggles-all-us",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T00:28Z",
+      "autor": "Daniel Oyefusi",
+      "times": [
+        "CLE"
+      ],
+      "atletas": [
+        {
+          "id": "4432762",
+          "nome": "Shedeur Sanders",
+          "abrev": "CLE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e56c86675a8b",
+      "titulo": "NFL Week 16 winners and losers: Bills near AFC's No. 1 seed, Rams' all-in season a bust",
+      "descricao": "Postseason hopefuls delivered the best and worst of the holiday-week slate",
+      "link": "https://www.cbssports.com/nfl/news/nfl-week-16-winners-losers-bills-no-1-seed-rams/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-28T00:26Z",
+      "autor": "Carter Bahns",
+      "times": [
+        "BUF",
+        "LAR"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "768d43b3179a",
+      "titulo": "Chiefs stifle 49ers offense in 20-9 home win",
+      "descricao": "The 49ers' seven-game winning streak came to an end at Arrowhead Stadium.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-stifle-49ers-offense-in-20-9-home-win",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T00:23Z",
+      "autor": "Josh Alper",
+      "times": [
+        "KC",
+        "SF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "759b587eda50",
+      "titulo": "Patriots get blown out in Week 16",
+      "descricao": "Mike Reiss recaps the Patriots' reactions to their crushing loss at the hands of the Jets.",
+      "link": "https://www.espn.com/video/clip/_/id/50896075/patriots-get-blown-week-16",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T00:16Z",
+      "autor": "",
+      "times": [
+        "NE",
+        "NYJ"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "139ecf97f1c1",
+      "titulo": "Steelers' frustration boils over: D.K. Metcalf calls out play calling, T.J. Watt says 'Clearly nothing worked'",
+      "descricao": "The Steelers were booed early and often in a 16-6 loss to the Panthers",
+      "link": "https://www.cbssports.com/nfl/news/steelers-frustration-d-k-metcalf-play-calling-t-j-watt-mccarthy/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-28T00:14Z",
+      "autor": "Zachary Pereles",
+      "times": [
+        "CAR",
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "3045282",
+          "nome": "T.J. Watt",
+          "abrev": "PIT",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cc1481cb165e",
+      "titulo": "Tennessee Titans vs. Las Vegas Raiders: Game Highlights",
+      "descricao": "Tennessee Titans vs. Las Vegas Raiders: Game Highlights",
+      "link": "https://www.espn.com/video/clip/_/id/50896030/game-highlights",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T00:11Z",
+      "autor": "",
+      "times": [
+        "TEN",
+        "LV"
+      ],
+      "atletas": [
+        {
+          "id": "4426340",
+          "nome": "Nakobe Dean",
+          "abrev": "LV",
+          "posicao": "LB"
+        },
+        {
+          "id": "3916148",
+          "nome": "Tony Pollard",
+          "abrev": "TEN",
+          "posicao": "RB"
+        },
+        {
+          "id": "4890973",
+          "nome": "Ashton Jeanty",
+          "abrev": "LV",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d7b89593e0e7",
+      "titulo": "Sunday Night Football: Jaguars CB Travis Hunter, Cowboys S Malik Hooker are inactive",
+      "descricao": "Jaguars cornerback/wide receiver Travis Hunter will not play in Sunday Night Football.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-jaguars-cb-travis-hunter-cowboys-s-malik-hooker-are-inactive",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T00:10Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DAL",
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4685415",
+          "nome": "Travis Hunter",
+          "abrev": "JAX",
+          "posicao": "WR"
+        },
+        {
+          "id": "3121415",
+          "nome": "Malik Hooker",
+          "abrev": "DAL",
+          "posicao": "S"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b79d9978f2ba",
+      "titulo": "Fernando Mendoza gets first home win, Raiders beat Titans 16-10",
+      "descricao": "Mendoza threw for 241 yards in Sunday's victory over Tennessee.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/fernando-mendoza-gets-first-home-win-raiders-beat-titans-16-10",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T00:09Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "LV",
+        "TEN"
+      ],
+      "atletas": [
+        {
+          "id": "4837248",
+          "nome": "Fernando Mendoza",
+          "abrev": "LV",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1bc4e83b92c7",
+      "titulo": "What the Panthers have at stake in the final weeks of the season",
+      "descricao": "Mike Kaye examines what's ahead for the Panthers in their final regular-season games.",
+      "link": "https://www.espn.com/video/clip/_/id/50896027/what-panthers-stake-final-weeks-season",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T00:09Z",
+      "autor": "",
+      "times": [
+        "CAR"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9e5153f400c0",
+      "titulo": "Patriots DT Milton Williams: I don't play dirty, refs were trying to help the Jets",
+      "descricao": "Patriots defensive tackle Milton Williams picked up three personal fouls during the first quarter of Sunday's game against the Jets, but he took issue with two of them in a press conference after his team's 34-0 road loss.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-dt-milton-williams-i-dont-play-dirty-refs-were-trying-to-help-the-jets",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T23:52Z",
+      "autor": "Josh Alper",
+      "times": [
+        "NE",
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "4239699",
+          "nome": "Milton Williams",
+          "abrev": "NE",
+          "posicao": "DT"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a1b78f6e9e96",
+      "titulo": "Mike McCarthy on \"fire Mike!\" chant: \"I've got to keep my eye on the target\"",
+      "descricao": "Steelers fans have had enough.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-on-fire-mike-chant-ive-got-to-keep-my-eye-on-the-target",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T23:48Z",
+      "autor": "Mike Florio",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "537151402db9",
+      "titulo": "Patrick Mahomes, Rashee Rice put Chiefs up 13-6",
+      "descricao": "There's finally been a touchdown in Kansas City.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patrick-mahomes-rashee-rice-put-chiefs-up-13-6",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T23:05Z",
+      "autor": "Josh Alper",
+      "times": [
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        },
+        {
+          "id": "4428331",
+          "nome": "Rashee Rice",
+          "abrev": "KC",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "5c5d37c56474",
+      "titulo": "Can Omarion Hampton be trusted in fantasy lineups in Week 17?",
+      "descricao": "Can Omarion Hampton be trusted in fantasy lineups in Week 17?",
+      "link": "https://www.espn.com/video/clip/_/id/50895293/can-omarion-hampton-trusted-fantasy-lineups-week-17",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T22:59Z",
+      "autor": "",
+      "times": [
+        "LAC"
+      ],
+      "atletas": [
+        {
+          "id": "4685382",
+          "nome": "Omarion Hampton",
+          "abrev": "LAC",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "9c9bf32f96bf",
+      "titulo": "Falcons making the wrong kind of history this season",
+      "descricao": "Marc Raimondi details the Falcons struggling at QB again as they accomplish stuff that hasn't happened since 1962.",
+      "link": "https://www.espn.com/video/clip/_/id/50895339/falcons-making-wrong-kind-history-season",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T22:57Z",
+      "autor": "",
+      "times": [
+        "ATL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9220fee5bd5b",
+      "titulo": "Why Khalil Shakir has been feasting in the fantasy playoffs",
+      "descricao": "Why Khalil Shakir has been feasting in the fantasy playoffs",
+      "link": "https://www.espn.com/video/clip/_/id/50895216/why-khalil-shakir-feasting-fantasy-playoffs",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-27T22:49Z",
+      "autor": "",
+      "times": [
+        "BUF"
+      ],
+      "atletas": [
+        {
+          "id": "4373678",
+          "nome": "Khalil Shakir",
+          "abrev": "BUF",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d32a5920842d",
+      "titulo": "49ers, Chiefs head to halftime tied 6-6",
+      "descricao": "The first 30 minutes of play between the 49ers and Chiefs in Kansas City featured no touchdowns. 49ers kicker Eddy Pineiro and Chiefs kicker Justin Tucker accounted for all the scoring in the first half and the two teams have headed into halftime tied 6-6 as a result.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-chiefs-head-to-halftime-tied-6-6",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T22:44Z",
+      "autor": "Josh Alper",
+      "times": [
+        "KC",
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "4034949",
+          "nome": "Eddy Pineiro",
+          "abrev": "SF",
+          "posicao": "PK"
+        },
+        {
+          "id": "15683",
+          "nome": "Justin Tucker",
+          "abrev": "KC",
+          "posicao": "PK"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2c468028df05",
+      "titulo": "Mike McCarthy changing Steelers' starting QBs again following Sunday's disaster vs. Panthers",
+      "descricao": "The move comes after Will Howard threw four interceptions in a loss to Carolina",
+      "link": "https://www.cbssports.com/nfl/news/mike-mccarthy-names-drew-allar-starting-qb-after-disaster-vs-panthers/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-27T22:33Z",
+      "autor": "Jordan Dajani",
+      "times": [
+        "CAR",
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4429955",
+          "nome": "Will Howard",
+          "abrev": "PIT",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "7c4add468f1d",
       "titulo": "Fernando Mendoza dealing, Raiders lead Titans 13-0 at halftime",
       "descricao": "Raiders quarterback Fernando Mendoza has been sharp and the Raiders have a 13-0 lead over the Titans at halftime.",
@@ -335,7 +1337,8 @@
       "autor": "Kevin Steimle",
       "times": [
         "MIA",
-        "NYJ"
+        "NYJ",
+        "TEN"
       ],
       "atletas": [],
       "tipo_provavel": "noticia_geral",
@@ -2682,7 +3685,9 @@
         "WSH",
         "CLE",
         "NE",
-        "PIT"
+        "PIT",
+        "KC",
+        "SF"
       ],
       "atletas": [],
       "tipo_provavel": "noticia_geral",
@@ -2817,7 +3822,11 @@
         "ARI",
         "NO",
         "CAR",
-        "PIT"
+        "PIT",
+        "TEN",
+        "LV",
+        "SF",
+        "KC"
       ],
       "atletas": [],
       "tipo_provavel": "noticia_geral",
