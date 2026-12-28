@@ -56,7 +56,7 @@
         "idade": 25,
         "universidade": "Missouri",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4869645",
@@ -126,7 +126,7 @@
         "idade": 23,
         "universidade": "Maryland",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4271632",
@@ -166,7 +166,7 @@
         "idade": 27,
         "universidade": "USC",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4433971",
@@ -256,7 +256,7 @@
         "idade": 28,
         "universidade": "SE Louisiana",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4242512",
@@ -266,7 +266,7 @@
         "idade": 27,
         "universidade": "Liberty",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4682745",
@@ -308,7 +308,7 @@
         "idade": 26,
         "universidade": "Kansas State",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4043130",
@@ -328,7 +328,7 @@
         "idade": 24,
         "universidade": "LSU",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4712462",
@@ -428,7 +428,7 @@
         "idade": 23,
         "universidade": "Texas",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4431586",
@@ -448,7 +448,7 @@
         "idade": 24,
         "universidade": "Texas Tech",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4567225",
@@ -458,7 +458,7 @@
         "idade": 26,
         "universidade": "Auburn",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4880346",
@@ -473,7 +473,7 @@
       {
         "id": "4695607",
         "nome": "Junior Tafuna",
-        "camisa": null,
+        "camisa": "96",
         "posicao": "DT",
         "idade": 25,
         "universidade": "Utah",
@@ -872,10 +872,10 @@
       "data_utc": "2026-12-27T18:00Z",
       "em_casa": true,
       "adversario": "LAC",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 20,
+      "placar_adv": 22,
+      "resultado": "D"
     },
     {
       "id": "401873161",
@@ -908,33 +908,33 @@
       "nome": "Malik Willis",
       "camisa": "2",
       "posicao": "QB",
-      "valor": "130/223, 1506 jardas, 7 TD, 6 INT"
+      "valor": "147/253, 1739 jardas, 7 TD, 8 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Ollie Gordon II",
       "camisa": "0",
       "posicao": "RB",
-      "valor": "161 corridas, 705 jardas, 4 TD"
+      "valor": "177 corridas, 767 jardas, 5 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Caleb Douglas",
       "camisa": "7",
       "posicao": "WR",
-      "valor": "35 recepções, 576 jardas, 3 TD"
+      "valor": "43 recepções, 756 jardas, 3 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Jacob Rodriguez",
       "camisa": "10",
       "posicao": "LB",
-      "valor": "136"
+      "valor": "143"
     },
     {
       "categoria": "Sacks",
-      "nome": "Chop Robinson",
-      "camisa": "44",
+      "nome": "Josh Uche",
+      "camisa": "9",
       "posicao": "LB",
       "valor": "7"
     },

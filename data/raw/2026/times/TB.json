@@ -136,7 +136,7 @@
         "idade": 26,
         "universidade": "Michigan",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4034779",
@@ -226,7 +226,7 @@
         "idade": 30,
         "universidade": "Vanderbilt",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3120590",
@@ -236,7 +236,7 @@
         "idade": 31,
         "universidade": "North Dakota State",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4430871",
@@ -268,7 +268,7 @@
         "idade": 32,
         "universidade": "Florida",
         "experiencia": 10,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4870617",
@@ -408,7 +408,7 @@
         "idade": 22,
         "universidade": "Kansas State",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4837252",
@@ -418,7 +418,7 @@
         "idade": 23,
         "universidade": "LSU",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4690795",
@@ -498,7 +498,7 @@
         "idade": 21,
         "universidade": "Missouri",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "5085355",
@@ -508,7 +508,7 @@
         "idade": 26,
         "universidade": "Central Arkansas",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4034790",
@@ -782,10 +782,10 @@
       "data_utc": "2026-12-27T18:00Z",
       "em_casa": false,
       "adversario": "ATL",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 26,
+      "placar_adv": 9,
+      "resultado": "V"
     },
     {
       "id": "401873159",
@@ -818,7 +818,7 @@
       "nome": "Baker Mayfield",
       "camisa": "6",
       "posicao": "QB",
-      "valor": "208/329, 2139 jardas, 11 TD, 9 INT"
+      "valor": "231/359, 2351 jardas, 12 TD, 9 INT"
     },
     {
       "categoria": "Corrida",
@@ -832,21 +832,21 @@
       "nome": "Emeka Egbuka",
       "camisa": "2",
       "posicao": "WR",
-      "valor": "52 recepções, 487 jardas, 3 TD"
+      "valor": "60 recepções, 576 jardas, 4 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Josiah Trotter",
       "camisa": "45",
       "posicao": "LB",
-      "valor": "130"
+      "valor": "133"
     },
     {
       "categoria": "Sacks",
       "nome": "Yaya Diaby",
       "camisa": "0",
       "posicao": "LB",
-      "valor": "6.5"
+      "valor": "7"
     },
     {
       "categoria": "Interceptações",

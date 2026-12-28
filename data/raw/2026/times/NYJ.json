@@ -196,7 +196,7 @@
         "idade": 27,
         "universidade": "Memphis",
         "experiencia": 5,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "3134353",
@@ -206,7 +206,7 @@
         "idade": 33,
         "universidade": "Utah",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4361372",
@@ -216,7 +216,7 @@
         "idade": 26,
         "universidade": "Ohio State",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "5083315",
@@ -246,7 +246,7 @@
         "idade": 36,
         "universidade": "West Virginia",
         "experiencia": 14,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4808766",
@@ -296,7 +296,7 @@
         "idade": 28,
         "universidade": "Virginia",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Out"
       }
     ],
     "defesa": [
@@ -308,7 +308,7 @@
         "idade": 23,
         "universidade": "Texas Tech",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4426686",
@@ -368,7 +368,7 @@
         "idade": 28,
         "universidade": "Iowa",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4612836",
@@ -388,7 +388,7 @@
         "idade": 23,
         "universidade": "Virginia Tech",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4700136",
@@ -548,7 +548,7 @@
         "idade": 23,
         "universidade": "Kentucky",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4570470",
@@ -852,10 +852,10 @@
       "data_utc": "2026-12-27T18:00Z",
       "em_casa": true,
       "adversario": "NE",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 34,
+      "placar_adv": 0,
+      "resultado": "V"
     },
     {
       "id": "401873163",
@@ -888,28 +888,28 @@
       "nome": "Geno Smith",
       "camisa": "7",
       "posicao": "QB",
-      "valor": "265/397, 3077 jardas, 19 TD, 4 INT"
+      "valor": "268/400, 3112 jardas, 20 TD, 4 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Braelon Allen",
       "camisa": "0",
       "posicao": "RB",
-      "valor": "197 corridas, 915 jardas, 4 TD"
+      "valor": "217 corridas, 1020 jardas, 5 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Garrett Wilson",
       "camisa": "5",
       "posicao": "WR",
-      "valor": "66 recepções, 889 jardas, 4 TD"
+      "valor": "73 recepções, 1015 jardas, 5 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Jamien Sherwood",
       "camisa": "44",
       "posicao": "LB",
-      "valor": "118"
+      "valor": "124"
     },
     {
       "categoria": "Sacks",

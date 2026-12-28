@@ -76,7 +76,7 @@
         "idade": 25,
         "universidade": "Florida",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4431268",
@@ -286,7 +286,7 @@
         "idade": 27,
         "universidade": "NC State",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       }
     ],
     "defesa": [
@@ -338,7 +338,7 @@
         "idade": 24,
         "universidade": "Clemson",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4870707",
@@ -358,7 +358,7 @@
         "idade": 25,
         "universidade": "LSU",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3120464",
@@ -508,7 +508,7 @@
         "idade": 28,
         "universidade": "Tennessee",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3117258",
@@ -528,7 +528,7 @@
         "idade": 25,
         "universidade": "Louisville",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4917635",
@@ -842,10 +842,10 @@
       "data_utc": "2026-12-27T21:05Z",
       "em_casa": false,
       "adversario": "LV",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 10,
+      "placar_adv": 16,
+      "resultado": "D"
     },
     {
       "id": "401873166",
@@ -878,14 +878,14 @@
       "nome": "Cam Ward",
       "camisa": "1",
       "posicao": "QB",
-      "valor": "304/455, 3005 jardas, 17 TD, 6 INT"
+      "valor": "324/490, 3230 jardas, 17 TD, 7 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Tony Pollard",
       "camisa": "20",
       "posicao": "RB",
-      "valor": "263 corridas, 1123 jardas, 7 TD"
+      "valor": "282 corridas, 1174 jardas, 8 TD"
     },
     {
       "categoria": "Recepção",
@@ -899,7 +899,7 @@
       "nome": "Anthony Hill Jr.",
       "camisa": "53",
       "posicao": "LB",
-      "valor": "132"
+      "valor": "146"
     },
     {
       "categoria": "Sacks",

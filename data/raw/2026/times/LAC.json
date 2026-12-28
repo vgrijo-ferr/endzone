@@ -41,12 +41,12 @@
       {
         "id": "3886812",
         "nome": "Jake Browning",
-        "camisa": "6",
+        "camisa": "13",
         "posicao": "QB",
         "idade": 30,
         "universidade": "Washington",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4876658",
@@ -76,7 +76,7 @@
         "idade": 25,
         "universidade": "Memphis",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4595342",
@@ -116,7 +116,7 @@
         "idade": 25,
         "universidade": "Oregon",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4686612",
@@ -199,6 +199,16 @@
         "lesao": null
       },
       {
+        "id": "4722893",
+        "nome": "Jaleel McLaughlin",
+        "camisa": "42",
+        "posicao": "RB",
+        "idade": 26,
+        "universidade": "Youngstown State",
+        "experiencia": null,
+        "lesao": null
+      },
+      {
         "id": "4596334",
         "nome": "Keaton Mitchell",
         "camisa": "34",
@@ -216,7 +226,7 @@
         "idade": 30,
         "universidade": "Miami",
         "experiencia": 12,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4411189",
@@ -286,7 +296,7 @@
         "idade": 25,
         "universidade": "Troy",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       }
     ],
     "defesa": [
@@ -428,7 +438,7 @@
         "idade": 25,
         "universidade": "Stanford",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "16710",
@@ -458,7 +468,7 @@
         "idade": 25,
         "universidade": "Clemson",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4243328",
@@ -538,7 +548,7 @@
         "idade": 29,
         "universidade": "Florida International",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "2979860",
@@ -892,10 +902,10 @@
       "data_utc": "2026-12-27T18:00Z",
       "em_casa": false,
       "adversario": "MIA",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 22,
+      "placar_adv": 20,
+      "resultado": "V"
     },
     {
       "id": "401873158",
@@ -928,28 +938,28 @@
       "nome": "Justin Herbert",
       "camisa": "10",
       "posicao": "QB",
-      "valor": "235/373, 2603 jardas, 13 TD, 14 INT"
+      "valor": "256/404, 2816 jardas, 14 TD, 14 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Omarion Hampton",
       "camisa": "8",
       "posicao": "RB",
-      "valor": "204 corridas, 808 jardas, 6 TD"
+      "valor": "227 corridas, 881 jardas, 6 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Ladd McConkey",
       "camisa": "15",
       "posicao": "WR",
-      "valor": "39 recepções, 566 jardas, 4 TD"
+      "valor": "44 recepções, 618 jardas, 4 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Del'Shawn Phillips",
       "camisa": "53",
       "posicao": "LB",
-      "valor": "86"
+      "valor": "94"
     },
     {
       "categoria": "Sacks",

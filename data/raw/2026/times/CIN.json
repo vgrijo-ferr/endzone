@@ -16,7 +16,7 @@
         "idade": 24,
         "universidade": "Arkansas State",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4429299",
@@ -216,7 +216,7 @@
         "idade": 22,
         "universidade": "Duke",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3116389",
@@ -518,7 +518,7 @@
         "idade": 23,
         "universidade": "Navy",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4240612",
@@ -538,7 +538,7 @@
         "idade": 23,
         "universidade": "Texas A&M",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Doubtful"
       },
       {
         "id": "4572036",

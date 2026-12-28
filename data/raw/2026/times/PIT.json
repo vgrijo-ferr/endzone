@@ -106,7 +106,7 @@
         "idade": 23,
         "universidade": "Navy",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4241087",
@@ -221,12 +221,12 @@
       {
         "id": "2972515",
         "nome": "Cooper Rush",
-        "camisa": null,
+        "camisa": "0",
         "posicao": "QB",
         "idade": 33,
         "universidade": "Central Michigan",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "2975674",
@@ -266,7 +266,7 @@
         "idade": 24,
         "universidade": "Iowa",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4431492",
@@ -328,7 +328,7 @@
         "idade": 30,
         "universidade": "Auburn",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4567979",
@@ -418,7 +418,7 @@
         "idade": 32,
         "universidade": "Northwestern",
         "experiencia": 11,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4240759",
@@ -872,10 +872,10 @@
       "data_utc": "2026-12-27T18:00Z",
       "em_casa": true,
       "adversario": "CAR",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 6,
+      "placar_adv": 16,
+      "resultado": "D"
     },
     {
       "id": "401873166",
@@ -908,28 +908,28 @@
       "nome": "Jaylen Warren",
       "camisa": "30",
       "posicao": "RB",
-      "valor": "199 corridas, 917 jardas, 2 TD"
+      "valor": "212 corridas, 940 jardas, 2 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "DK Metcalf",
       "camisa": "4",
       "posicao": "WR",
-      "valor": "52 recepções, 687 jardas, 3 TD"
+      "valor": "56 recepções, 734 jardas, 3 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Payton Wilson",
       "camisa": "41",
       "posicao": "LB",
-      "valor": "129"
+      "valor": "140"
     },
     {
       "categoria": "Sacks",
       "nome": "T.J. Watt",
       "camisa": "90",
       "posicao": "LB",
-      "valor": "11.5"
+      "valor": "13.5"
     },
     {
       "categoria": "Interceptações",

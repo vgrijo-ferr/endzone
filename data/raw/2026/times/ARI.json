@@ -116,7 +116,7 @@
         "idade": 27,
         "universidade": "UCLA",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4426844",
@@ -246,7 +246,7 @@
         "idade": 24,
         "universidade": "Indiana",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4241482",
@@ -348,7 +348,7 @@
         "idade": 26,
         "universidade": "SMU",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4431433",
@@ -448,7 +448,7 @@
         "idade": 29,
         "universidade": "Florida State",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4428633",
@@ -488,7 +488,7 @@
         "idade": 23,
         "universidade": "Ole Miss",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4613029",
@@ -518,7 +518,7 @@
         "idade": 30,
         "universidade": "Wyoming",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       }
     ],
     "especiais": [
@@ -932,10 +932,10 @@
       "data_utc": "2026-12-27T18:00Z",
       "em_casa": false,
       "adversario": "NO",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 16,
+      "placar_adv": 41,
+      "resultado": "D"
     },
     {
       "id": "401873168",
@@ -968,28 +968,28 @@
       "nome": "Tyler Allgeier",
       "camisa": "22",
       "posicao": "RB",
-      "valor": "165 corridas, 678 jardas, 3 TD"
+      "valor": "175 corridas, 749 jardas, 4 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Trey McBride",
       "camisa": "85",
       "posicao": "TE",
-      "valor": "102 recepções, 891 jardas, 7 TD"
+      "valor": "104 recepções, 913 jardas, 7 TD"
     },
     {
       "categoria": "Tackles",
-      "nome": "Mack Wilson Sr.",
-      "camisa": "1",
-      "posicao": "LB",
-      "valor": "100"
+      "nome": "Budda Baker",
+      "camisa": "3",
+      "posicao": "S",
+      "valor": "107"
     },
     {
       "categoria": "Sacks",
       "nome": "Josh Sweat",
       "camisa": "10",
       "posicao": "LB",
-      "valor": "4"
+      "valor": "5"
     },
     {
       "categoria": "Interceptações",

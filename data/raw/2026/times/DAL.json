@@ -46,7 +46,7 @@
         "idade": 26,
         "universidade": "Iowa",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4609048",
@@ -86,7 +86,7 @@
         "idade": 26,
         "universidade": "UTEP",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4241389",
@@ -96,7 +96,7 @@
         "idade": 27,
         "universidade": "Oklahoma",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3920591",
@@ -176,7 +176,7 @@
         "idade": 28,
         "universidade": "Michigan",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4685554",
@@ -203,7 +203,7 @@
         "nome": "Brevyn Spann-Ford",
         "camisa": "89",
         "posicao": "TE",
-        "idade": 26,
+        "idade": 27,
         "universidade": "Minnesota",
         "experiencia": 3,
         "lesao": null
@@ -258,7 +258,7 @@
         "idade": 25,
         "universidade": "Syracuse",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4241921",
@@ -368,7 +368,7 @@
         "idade": 30,
         "universidade": "Ohio State",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4240608",
@@ -438,7 +438,7 @@
         "idade": 26,
         "universidade": "UCLA",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4362088",
@@ -458,7 +458,7 @@
         "idade": 26,
         "universidade": "South Carolina",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4426506",
@@ -478,7 +478,7 @@
         "idade": 25,
         "universidade": "East Carolina",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4259546",
@@ -822,10 +822,10 @@
       "data_utc": "2026-12-28T01:20Z",
       "em_casa": true,
       "adversario": "JAX",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 24,
+      "placar_adv": 30,
+      "resultado": "D"
     },
     {
       "id": "401873165",
@@ -858,42 +858,42 @@
       "nome": "Dak Prescott",
       "camisa": "4",
       "posicao": "QB",
-      "valor": "326/497, 3714 jardas, 28 TD, 9 INT"
+      "valor": "352/538, 4001 jardas, 31 TD, 11 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Javonte Williams",
       "camisa": "33",
       "posicao": "RB",
-      "valor": "246 corridas, 957 jardas, 12 TD"
+      "valor": "257 corridas, 999 jardas, 12 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "CeeDee Lamb",
       "camisa": "88",
       "posicao": "WR",
-      "valor": "102 recepções, 1362 jardas, 10 TD"
+      "valor": "106 recepções, 1434 jardas, 10 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Caleb Downs",
       "camisa": "13",
       "posicao": "S",
-      "valor": "96"
+      "valor": "101"
     },
     {
       "categoria": "Sacks",
       "nome": "Quinnen Williams",
       "camisa": "92",
       "posicao": "DT",
-      "valor": "9"
+      "valor": "10"
     },
     {
       "categoria": "Interceptações",
-      "nome": "DeMarvion Overshown",
-      "camisa": "0",
-      "posicao": "LB",
-      "valor": "1"
+      "nome": "Caleb Downs",
+      "camisa": "13",
+      "posicao": "S",
+      "valor": "2"
     }
   ],
   "fonte": "ESPN"

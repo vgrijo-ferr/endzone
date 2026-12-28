@@ -408,7 +408,7 @@
         "idade": 28,
         "universidade": "Florida",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4427479",
@@ -488,7 +488,7 @@
         "idade": 25,
         "universidade": "Florida State",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4431567",
@@ -882,10 +882,10 @@
       "data_utc": "2026-12-27T18:00Z",
       "em_casa": true,
       "adversario": "TB",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 9,
+      "placar_adv": 26,
+      "resultado": "D"
     },
     {
       "id": "401873164",
@@ -939,7 +939,7 @@
       "nome": "Kendal Daniels",
       "camisa": "53",
       "posicao": "LB",
-      "valor": "95"
+      "valor": "106"
     },
     {
       "categoria": "Sacks",

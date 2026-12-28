@@ -203,7 +203,7 @@
         "nome": "Brock Purdy",
         "camisa": "13",
         "posicao": "QB",
-        "idade": 26,
+        "idade": 27,
         "universidade": "Iowa State",
         "experiencia": 5,
         "lesao": null
@@ -226,7 +226,7 @@
         "idade": 26,
         "universidade": "Indiana",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3126486",
@@ -368,7 +368,7 @@
         "idade": 29,
         "universidade": "Arkansas",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4432244",
@@ -395,7 +395,7 @@
         "nome": "McKinnley Jackson",
         "camisa": "65",
         "posicao": "DT",
-        "idade": 24,
+        "idade": 25,
         "universidade": "Texas A&M",
         "experiencia": 3,
         "lesao": null
@@ -408,7 +408,7 @@
         "idade": 28,
         "universidade": "Notre Dame",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4242488",
@@ -932,10 +932,10 @@
       "data_utc": "2026-12-27T21:25Z",
       "em_casa": false,
       "adversario": "KC",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 9,
+      "placar_adv": 20,
+      "resultado": "D"
     },
     {
       "id": "401873170",
@@ -968,28 +968,28 @@
       "nome": "Brock Purdy",
       "camisa": "13",
       "posicao": "QB",
-      "valor": "275/385, 3476 jardas, 32 TD, 6 INT"
+      "valor": "295/418, 3682 jardas, 32 TD, 8 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Christian McCaffrey",
       "camisa": "23",
       "posicao": "RB",
-      "valor": "186 corridas, 826 jardas, 11 TD"
+      "valor": "196 corridas, 846 jardas, 11 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "George Kittle",
       "camisa": "85",
       "posicao": "TE",
-      "valor": "59 recepções, 762 jardas, 11 TD"
+      "valor": "61 recepções, 789 jardas, 11 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Fred Warner",
       "camisa": "54",
       "posicao": "LB",
-      "valor": "121"
+      "valor": "131"
     },
     {
       "categoria": "Sacks",

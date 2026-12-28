@@ -56,7 +56,7 @@
         "idade": 25,
         "universidade": "Texas A&M",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4240391",
@@ -66,7 +66,7 @@
         "idade": 28,
         "universidade": "Illinois",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4361432",
@@ -216,7 +216,7 @@
         "idade": 28,
         "universidade": "Oklahoma",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4259646",
@@ -288,7 +288,7 @@
         "idade": 24,
         "universidade": "TCU",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3916923",
@@ -308,7 +308,7 @@
         "idade": 27,
         "universidade": "NC State",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4245273",
@@ -318,7 +318,7 @@
         "idade": 27,
         "universidade": "Idaho",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4611993",
@@ -338,7 +338,7 @@
         "idade": 24,
         "universidade": "Oregon",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4567171",
@@ -348,7 +348,7 @@
         "idade": 26,
         "universidade": "Arkansas",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4890074",
@@ -375,7 +375,7 @@
         "nome": "DaQuan Jones",
         "camisa": "99",
         "posicao": "DT",
-        "idade": 34,
+        "idade": 35,
         "universidade": "Penn State",
         "experiencia": 12,
         "lesao": null
@@ -418,7 +418,7 @@
         "idade": 25,
         "universidade": "UCLA",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "5085407",
@@ -448,7 +448,7 @@
         "idade": 25,
         "universidade": "Wake Forest",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4432758",
@@ -842,10 +842,10 @@
       "data_utc": "2026-12-27T18:00Z",
       "em_casa": false,
       "adversario": "NYJ",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 0,
+      "placar_adv": 34,
+      "resultado": "D"
     },
     {
       "id": "401873157",
@@ -885,21 +885,21 @@
       "nome": "Rhamondre Stevenson",
       "camisa": "38",
       "posicao": "RB",
-      "valor": "179 corridas, 719 jardas, 5 TD"
+      "valor": "185 corridas, 744 jardas, 5 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "DeMario Douglas",
       "camisa": "3",
       "posicao": "WR",
-      "valor": "44 recepções, 608 jardas, 4 TD"
+      "valor": "45 recepções, 611 jardas, 4 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Christian Elliss",
       "camisa": "53",
       "posicao": "LB",
-      "valor": "112"
+      "valor": "122"
     },
     {
       "categoria": "Sacks",

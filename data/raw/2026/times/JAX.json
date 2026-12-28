@@ -46,7 +46,7 @@
         "idade": 23,
         "universidade": "Baylor",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3916414",
@@ -106,7 +106,7 @@
         "idade": 27,
         "universidade": "Minnesota",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4242391",
@@ -126,7 +126,7 @@
         "idade": 23,
         "universidade": "Colorado",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4917427",
@@ -226,7 +226,7 @@
         "idade": 24,
         "universidade": "LSU",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4882093",
@@ -278,7 +278,7 @@
         "idade": 29,
         "universidade": "Wake Forest",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4242149",
@@ -318,7 +318,7 @@
         "idade": 32,
         "universidade": "Sioux Falls",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3115383",
@@ -348,7 +348,7 @@
         "idade": 23,
         "universidade": "Maryland",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4429168",
@@ -408,7 +408,7 @@
         "idade": 27,
         "universidade": "Iowa",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4240610",
@@ -468,7 +468,7 @@
         "idade": 23,
         "universidade": "Texas A&M",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4877475",
@@ -518,7 +518,7 @@
         "idade": 22,
         "universidade": "South Carolina",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4426349",
@@ -902,10 +902,10 @@
       "data_utc": "2026-12-28T01:20Z",
       "em_casa": false,
       "adversario": "DAL",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 30,
+      "placar_adv": 24,
+      "resultado": "V"
     },
     {
       "id": "401873160",
@@ -938,35 +938,35 @@
       "nome": "Trevor Lawrence",
       "camisa": "16",
       "posicao": "QB",
-      "valor": "256/403, 3167 jardas, 23 TD, 11 INT"
+      "valor": "268/427, 3308 jardas, 25 TD, 12 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Bhayshul Tuten",
       "camisa": "33",
       "posicao": "RB",
-      "valor": "199 corridas, 791 jardas, 7 TD"
+      "valor": "214 corridas, 846 jardas, 8 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Parker Washington",
       "camisa": "11",
       "posicao": "WR",
-      "valor": "49 recepções, 781 jardas, 6 TD"
+      "valor": "50 recepções, 785 jardas, 6 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Foyesade Oluokun",
       "camisa": "23",
       "posicao": "LB",
-      "valor": "106"
+      "valor": "109"
     },
     {
       "categoria": "Sacks",
       "nome": "Josh Hines-Allen",
       "camisa": "41",
       "posicao": "DE",
-      "valor": "6.5"
+      "valor": "8.5"
     },
     {
       "categoria": "Interceptações",

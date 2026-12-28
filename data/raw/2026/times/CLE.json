@@ -46,7 +46,7 @@
         "idade": 22,
         "universidade": "Texas",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4832800",
@@ -126,7 +126,7 @@
         "idade": 24,
         "universidade": "Arkansas",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4708486",
@@ -146,7 +146,7 @@
         "idade": 30,
         "universidade": "Alabama State",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3115485",
@@ -308,7 +308,7 @@
         "idade": 30,
         "universidade": "Tennessee",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4360677",
@@ -338,7 +338,7 @@
         "idade": 31,
         "universidade": "Nebraska",
         "experiencia": 11,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4242208",
@@ -418,7 +418,7 @@
         "idade": 23,
         "universidade": "Alabama",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4033855",
@@ -862,10 +862,10 @@
       "data_utc": "2026-12-27T18:00Z",
       "em_casa": false,
       "adversario": "BAL",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 20,
+      "placar_adv": 23,
+      "resultado": "D"
     },
     {
       "id": "401873162",
@@ -905,14 +905,14 @@
       "nome": "Quinshon Judkins",
       "camisa": "10",
       "posicao": "RB",
-      "valor": "150 corridas, 522 jardas, 4 TD"
+      "valor": "159 corridas, 558 jardas, 4 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Harold Fannin Jr.",
       "camisa": "44",
       "posicao": "TE",
-      "valor": "68 recepções, 816 jardas, 5 TD"
+      "valor": "73 recepções, 875 jardas, 5 TD"
     },
     {
       "categoria": "Tackles",
@@ -923,10 +923,10 @@
     },
     {
       "categoria": "Sacks",
-      "nome": "Maliek Collins",
-      "camisa": "96",
+      "nome": "Mason Graham",
+      "camisa": "94",
       "posicao": "DT",
-      "valor": "5.5"
+      "valor": "7.5"
     },
     {
       "categoria": "Interceptações",

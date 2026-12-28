@@ -126,7 +126,7 @@
         "idade": 26,
         "universidade": "Iowa",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4429086",
@@ -216,7 +216,7 @@
         "idade": 30,
         "universidade": "Indiana",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4432775",
@@ -226,7 +226,7 @@
         "idade": 24,
         "universidade": "Tennessee",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4428718",
@@ -246,7 +246,7 @@
         "idade": 23,
         "universidade": "Arkansas",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4401805",
@@ -278,7 +278,7 @@
         "idade": 27,
         "universidade": "Stanford",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "2972342",
@@ -318,7 +318,7 @@
         "idade": 29,
         "universidade": "Eastern Michigan",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4426340",
@@ -398,7 +398,7 @@
         "idade": 30,
         "universidade": "Weber State",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4239719",
@@ -428,7 +428,7 @@
         "idade": 26,
         "universidade": "South Alabama",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4917354",
@@ -498,7 +498,7 @@
         "idade": 25,
         "universidade": "Ole Miss",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4259632",
@@ -832,10 +832,10 @@
       "data_utc": "2026-12-27T21:05Z",
       "em_casa": true,
       "adversario": "TEN",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 16,
+      "placar_adv": 10,
+      "resultado": "V"
     },
     {
       "id": "401873168",
@@ -868,28 +868,28 @@
       "nome": "Ashton Jeanty",
       "camisa": "2",
       "posicao": "RB",
-      "valor": "179 corridas, 594 jardas, 1 TD"
+      "valor": "198 corridas, 695 jardas, 2 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Brock Bowers",
       "camisa": "89",
       "posicao": "TE",
-      "valor": "62 recepções, 841 jardas, 6 TD"
+      "valor": "71 recepções, 940 jardas, 6 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Nakobe Dean",
       "camisa": "17",
       "posicao": "LB",
-      "valor": "148"
+      "valor": "161"
     },
     {
       "categoria": "Sacks",
-      "nome": "Maxx Crosby",
-      "camisa": "98",
+      "nome": "Kwity Paye",
+      "camisa": "95",
       "posicao": "DE",
-      "valor": "5.5"
+      "valor": "6"
     },
     {
       "categoria": "Interceptações",

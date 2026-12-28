@@ -36,7 +36,7 @@
         "idade": 25,
         "universidade": "Holy Cross",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4427132",
@@ -46,7 +46,7 @@
         "idade": 26,
         "universidade": "NC State",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4685350",
@@ -146,7 +146,7 @@
         "idade": 29,
         "universidade": "LSU",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4685472",
@@ -266,7 +266,7 @@
         "idade": 34,
         "universidade": "Georgia Tech",
         "experiencia": 9,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "4685720",
@@ -852,10 +852,10 @@
       "data_utc": "2026-12-27T18:00Z",
       "em_casa": false,
       "adversario": "PIT",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 16,
+      "placar_adv": 6,
+      "resultado": "V"
     },
     {
       "id": "401873167",
@@ -888,28 +888,28 @@
       "nome": "Bryce Young",
       "camisa": "9",
       "posicao": "QB",
-      "valor": "316/496, 3862 jardas, 30 TD, 7 INT"
+      "valor": "334/530, 4034 jardas, 31 TD, 7 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Chuba Hubbard",
       "camisa": "30",
       "posicao": "RB",
-      "valor": "274 corridas, 1354 jardas, 17 TD"
+      "valor": "301 corridas, 1478 jardas, 18 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Tetairoa McMillan",
       "camisa": "4",
       "posicao": "WR",
-      "valor": "76 recepções, 1144 jardas, 8 TD"
+      "valor": "86 recepções, 1261 jardas, 8 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Devin Lloyd",
       "camisa": "55",
       "posicao": "LB",
-      "valor": "84"
+      "valor": "94"
     },
     {
       "categoria": "Sacks",
@@ -923,7 +923,7 @@
       "nome": "Devin Lloyd",
       "camisa": "55",
       "posicao": "LB",
-      "valor": "3"
+      "valor": "4"
     }
   ],
   "fonte": "ESPN"
