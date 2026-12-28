@@ -859,6 +859,30 @@
       "idioma": "en"
     },
     {
+      "id": "0347aa03c9c2",
+      "titulo": "Dolphins DE Josh Uche: Every game is urgent, \"don't give a F—\" about No. 1 pick",
+      "descricao": "The Dolphins scored 10 straight points to take a fourth quarter lead over the Chargers on Sunday afternoon, but they weren't able to close out the day with their second win of the season.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-de-josh-uche-every-game-is-urgent-dont-give-a-f-about-no-1-pick",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-27T23:38Z",
+      "autor": "Josh Alper",
+      "times": [
+        "LAC",
+        "MIA"
+      ],
+      "atletas": [
+        {
+          "id": "4046528",
+          "nome": "Josh Uche",
+          "abrev": "MIA",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "537151402db9",
       "titulo": "Patrick Mahomes, Rashee Rice put Chiefs up 13-6",
       "descricao": "There's finally been a touchdown in Kansas City.",
@@ -3631,9 +3655,18 @@
       "autor": "",
       "times": [
         "MIN",
-        "WSH"
+        "WSH",
+        "LV",
+        "TEN"
       ],
-      "atletas": [],
+      "atletas": [
+        {
+          "id": "4837248",
+          "nome": "Fernando Mendoza",
+          "abrev": "LV",
+          "posicao": "QB"
+        }
+      ],
       "tipo_provavel": "noticia_geral",
       "sinal_status": "REPORTADO",
       "idioma": "en"
