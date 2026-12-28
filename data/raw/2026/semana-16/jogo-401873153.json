@@ -1,0 +1,597 @@
+{
+  "id": "401873153",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 16,
+  "data_utc": "2026-12-27T21:25Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Arrowhead Stadium",
+    "cidade": "Kansas City",
+    "estado": "MO",
+    "publico": 73698
+  },
+  "casa": {
+    "id": "12",
+    "abrev": "KC",
+    "nome": "Kansas City Chiefs",
+    "nome_curto": "Chiefs",
+    "cor": "#e31837",
+    "cor_alt": "#ffb612",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+    "placar": 20,
+    "vencedor": true,
+    "parciais": [
+      0,
+      6,
+      7,
+      7
+    ],
+    "recorde": "10-5"
+  },
+  "visitante": {
+    "id": "25",
+    "abrev": "SF",
+    "nome": "San Francisco 49ers",
+    "nome_curto": "49ers",
+    "cor": "#aa0000",
+    "cor_alt": "#b3995d",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+    "placar": 9,
+    "vencedor": false,
+    "parciais": [
+      3,
+      3,
+      0,
+      3
+    ],
+    "recorde": "13-2"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "8:13",
+      "time": "SF",
+      "tipo": "FG",
+      "texto": "Eddy Pineiro 21 Yd Field Goal",
+      "placar_casa": 0,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 2,
+      "relogio": "11:13",
+      "time": "KC",
+      "tipo": "FG",
+      "texto": "Justin Tucker 43 Yd Field Goal",
+      "placar_casa": 3,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 2,
+      "relogio": "8:12",
+      "time": "SF",
+      "tipo": "FG",
+      "texto": "Eddy Pineiro 53 Yd Field Goal",
+      "placar_casa": 3,
+      "placar_visitante": 6
+    },
+    {
+      "quarto": 2,
+      "relogio": "3:44",
+      "time": "KC",
+      "tipo": "FG",
+      "texto": "Justin Tucker 33 Yd Field Goal",
+      "placar_casa": 6,
+      "placar_visitante": 6
+    },
+    {
+      "quarto": 3,
+      "relogio": "9:15",
+      "time": "KC",
+      "tipo": "TD",
+      "texto": "Rashee Rice 4 Yd pass from Patrick Mahomes (Justin Tucker Kick)",
+      "placar_casa": 13,
+      "placar_visitante": 6
+    },
+    {
+      "quarto": 4,
+      "relogio": "10:41",
+      "time": "SF",
+      "tipo": "FG",
+      "texto": "Eddy Pineiro 41 Yd Field Goal",
+      "placar_casa": 13,
+      "placar_visitante": 9
+    },
+    {
+      "quarto": 4,
+      "relogio": "4:07",
+      "time": "KC",
+      "tipo": "TD",
+      "texto": "Kenneth Walker III 3 Yd pass from Patrick Mahomes (Justin Tucker Kick)",
+      "placar_casa": 20,
+      "placar_visitante": 9
+    }
+  ],
+  "jogadores": {
+    "SF": {
+      "passe": [
+        {
+          "id": "4361741",
+          "nome": "Brock Purdy",
+          "camisa": "13",
+          "stats": {
+            "C/ATT": "20/33",
+            "YDS": "206",
+            "AVG": "6.2",
+            "TD": "0",
+            "INT": "2",
+            "SACKS": "3-22",
+            "QBR": "25.0",
+            "RTG": "53.3"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "id": "3117251",
+          "nome": "Christian McCaffrey",
+          "camisa": "23",
+          "stats": {
+            "CAR": "10",
+            "YDS": "20",
+            "AVG": "2.0",
+            "TD": "0",
+            "LONG": "5"
+          }
+        },
+        {
+          "id": "4696044",
+          "nome": "Kaelon Black",
+          "camisa": "26",
+          "stats": {
+            "CAR": "3",
+            "YDS": "10",
+            "AVG": "3.3",
+            "TD": "0",
+            "LONG": "7"
+          }
+        },
+        {
+          "id": "4361741",
+          "nome": "Brock Purdy",
+          "camisa": "13",
+          "stats": {
+            "CAR": "2",
+            "YDS": "4",
+            "AVG": "2.0",
+            "TD": "0",
+            "LONG": "6"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "id": "15818",
+          "nome": "Keenan Allen",
+          "camisa": "3",
+          "stats": {
+            "REC": "7",
+            "YDS": "79",
+            "AVG": "11.3",
+            "TD": "0",
+            "LONG": "23",
+            "TGTS": "8"
+          }
+        },
+        {
+          "id": "3043116",
+          "nome": "Demarcus Robinson",
+          "camisa": "11",
+          "stats": {
+            "REC": "5",
+            "YDS": "74",
+            "AVG": "14.8",
+            "TD": "0",
+            "LONG": "23",
+            "TGTS": "9"
+          }
+        },
+        {
+          "id": "3040151",
+          "nome": "George Kittle",
+          "camisa": "85",
+          "stats": {
+            "REC": "2",
+            "YDS": "27",
+            "AVG": "13.5",
+            "TD": "0",
+            "LONG": "22",
+            "TGTS": "4"
+          }
+        },
+        {
+          "id": "3117251",
+          "nome": "Christian McCaffrey",
+          "camisa": "23",
+          "stats": {
+            "REC": "5",
+            "YDS": "27",
+            "AVG": "5.4",
+            "TD": "0",
+            "LONG": "10",
+            "TGTS": "7"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "id": "3138826",
+          "nome": "Fred Warner",
+          "camisa": "54",
+          "stats": {
+            "TOT": "10",
+            "SOLO": "6",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "3916903",
+          "nome": "Dre Greenlaw",
+          "camisa": "57",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "6",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4243493",
+          "nome": "Keion White",
+          "camisa": "56",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4427325",
+          "nome": "Renardo Green",
+          "camisa": "0",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4693644",
+          "nome": "Ji'Ayir Brown",
+          "camisa": "27",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4693337",
+          "nome": "Marques Sigle",
+          "camisa": "36",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "1",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "id": "3138826",
+          "nome": "Fred Warner",
+          "camisa": "54",
+          "stats": {
+            "INT": "1",
+            "YDS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "id": "4034949",
+          "nome": "Eddy Pineiro",
+          "camisa": "18",
+          "stats": {
+            "FG": "3/3",
+            "PCT": "100.0",
+            "LONG": "53",
+            "XP": "0/0",
+            "PTS": "9"
+          }
+        }
+      ]
+    },
+    "KC": {
+      "passe": [
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "camisa": "15",
+          "stats": {
+            "C/ATT": "23/35",
+            "YDS": "196",
+            "AVG": "5.6",
+            "TD": "2",
+            "INT": "1",
+            "SACKS": "1-1",
+            "QBR": "49.2",
+            "RTG": "87.3"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "id": "4567048",
+          "nome": "Kenneth Walker III",
+          "camisa": "9",
+          "stats": {
+            "CAR": "20",
+            "YDS": "65",
+            "AVG": "3.3",
+            "TD": "0",
+            "LONG": "12"
+          }
+        },
+        {
+          "id": "4832955",
+          "nome": "Emmett Johnson",
+          "camisa": "10",
+          "stats": {
+            "CAR": "4",
+            "YDS": "24",
+            "AVG": "6.0",
+            "TD": "0",
+            "LONG": "10"
+          }
+        },
+        {
+          "id": "4912218",
+          "nome": "Cyrus Allen",
+          "camisa": "13",
+          "stats": {
+            "CAR": "1",
+            "YDS": "13",
+            "AVG": "13.0",
+            "TD": "0",
+            "LONG": "13"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "id": "15847",
+          "nome": "Travis Kelce",
+          "camisa": "87",
+          "stats": {
+            "REC": "6",
+            "YDS": "60",
+            "AVG": "10.0",
+            "TD": "0",
+            "LONG": "19",
+            "TGTS": "10"
+          }
+        },
+        {
+          "id": "4428331",
+          "nome": "Rashee Rice",
+          "camisa": "4",
+          "stats": {
+            "REC": "8",
+            "YDS": "56",
+            "AVG": "7.0",
+            "TD": "1",
+            "LONG": "17",
+            "TGTS": "9"
+          }
+        },
+        {
+          "id": "4688813",
+          "nome": "Josh Downs",
+          "camisa": "12",
+          "stats": {
+            "REC": "2",
+            "YDS": "42",
+            "AVG": "21.0",
+            "TD": "0",
+            "LONG": "30",
+            "TGTS": "3"
+          }
+        },
+        {
+          "id": "4567048",
+          "nome": "Kenneth Walker III",
+          "camisa": "9",
+          "stats": {
+            "REC": "3",
+            "YDS": "16",
+            "AVG": "5.3",
+            "TD": "1",
+            "LONG": "9",
+            "TGTS": "4"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "id": "4362759",
+          "nome": "Nick Bolton",
+          "camisa": "32",
+          "stats": {
+            "TOT": "12",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "2",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "3129310",
+          "nome": "Drue Tranquill",
+          "camisa": "23",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "1",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4256074",
+          "nome": "Khyiris Tonga",
+          "camisa": "92",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4361964",
+          "nome": "Chamarri Conner",
+          "camisa": "27",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4428383",
+          "nome": "Chris Roland-Wallace",
+          "camisa": "30",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4880124",
+          "nome": "Mansoor Delane",
+          "camisa": "5",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "2",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "id": "3129310",
+          "nome": "Drue Tranquill",
+          "camisa": "23",
+          "stats": {
+            "INT": "1",
+            "YDS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4610705",
+          "nome": "Nohl Williams",
+          "camisa": "20",
+          "stats": {
+            "INT": "1",
+            "YDS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "id": "15683",
+          "nome": "Justin Tucker",
+          "camisa": "25",
+          "stats": {
+            "FG": "2/3",
+            "PCT": "66.7",
+            "LONG": "43",
+            "XP": "2/2",
+            "PTS": "8"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "SF": {
+      "firstDowns": "11",
+      "thirdDownEff": "4-13",
+      "totalYards": "221",
+      "netPassingYards": "184",
+      "rushingYards": "37",
+      "turnovers": "3",
+      "possessionTime": "27:38"
+    },
+    "KC": {
+      "firstDowns": "21",
+      "thirdDownEff": "5-13",
+      "totalYards": "299",
+      "netPassingYards": "195",
+      "rushingYards": "104",
+      "turnovers": "1",
+      "possessionTime": "32:22"
+    }
+  }
+}

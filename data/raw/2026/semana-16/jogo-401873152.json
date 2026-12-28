@@ -1,0 +1,555 @@
+{
+  "id": "401873152",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 16,
+  "data_utc": "2026-12-27T21:05Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Allegiant Stadium",
+    "cidade": "Las Vegas",
+    "estado": "NV",
+    "publico": 62235
+  },
+  "casa": {
+    "id": "13",
+    "abrev": "LV",
+    "nome": "Las Vegas Raiders",
+    "nome_curto": "Raiders",
+    "cor": "#000000",
+    "cor_alt": "#a5acaf",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
+    "placar": 16,
+    "vencedor": true,
+    "parciais": [
+      3,
+      10,
+      3,
+      0
+    ],
+    "recorde": "6-9"
+  },
+  "visitante": {
+    "id": "10",
+    "abrev": "TEN",
+    "nome": "Tennessee Titans",
+    "nome_curto": "Titans",
+    "cor": "#4495d2",
+    "cor_alt": "#001532",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
+    "placar": 10,
+    "vencedor": false,
+    "parciais": [
+      0,
+      0,
+      3,
+      7
+    ],
+    "recorde": "3-12"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "2:01",
+      "time": "LV",
+      "tipo": "FG",
+      "texto": "Matt Gay 22 Yd Field Goal",
+      "placar_casa": 3,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 2,
+      "relogio": "11:36",
+      "time": "LV",
+      "tipo": "TD",
+      "texto": "Ashton Jeanty 7 Yd Rush (Matt Gay Kick)",
+      "placar_casa": 10,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 2,
+      "relogio": "0:00",
+      "time": "LV",
+      "tipo": "FG",
+      "texto": "Matt Gay 48 Yd Field Goal",
+      "placar_casa": 13,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 3,
+      "relogio": "9:13",
+      "time": "LV",
+      "tipo": "FG",
+      "texto": "Matt Gay 27 Yd Field Goal",
+      "placar_casa": 16,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 3,
+      "relogio": "0:54",
+      "time": "TEN",
+      "tipo": "FG",
+      "texto": "Joey Slye 53 Yd Field Goal",
+      "placar_casa": 16,
+      "placar_visitante": 3
+    },
+    {
+      "quarto": 4,
+      "relogio": "4:38",
+      "time": "TEN",
+      "tipo": "TD",
+      "texto": "Tony Pollard 1 Yd Rush (Joey Slye Kick)",
+      "placar_casa": 16,
+      "placar_visitante": 10
+    }
+  ],
+  "jogadores": {
+    "TEN": {
+      "passe": [
+        {
+          "id": "4688380",
+          "nome": "Cam Ward",
+          "camisa": "1",
+          "stats": {
+            "C/ATT": "20/35",
+            "YDS": "225",
+            "AVG": "6.4",
+            "TD": "0",
+            "INT": "1",
+            "SACKS": "4-22",
+            "QBR": "39.7",
+            "RTG": "64.6"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "id": "3916148",
+          "nome": "Tony Pollard",
+          "camisa": "20",
+          "stats": {
+            "CAR": "19",
+            "YDS": "51",
+            "AVG": "2.7",
+            "TD": "1",
+            "LONG": "6"
+          }
+        },
+        {
+          "id": "4688380",
+          "nome": "Cam Ward",
+          "camisa": "1",
+          "stats": {
+            "CAR": "3",
+            "YDS": "15",
+            "AVG": "5.0",
+            "TD": "0",
+            "LONG": "7"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "id": "3925357",
+          "nome": "Calvin Ridley",
+          "camisa": "0",
+          "stats": {
+            "REC": "6",
+            "YDS": "101",
+            "AVG": "16.8",
+            "TD": "0",
+            "LONG": "25",
+            "TGTS": "9"
+          }
+        },
+        {
+          "id": "3916148",
+          "nome": "Tony Pollard",
+          "camisa": "20",
+          "stats": {
+            "REC": "5",
+            "YDS": "44",
+            "AVG": "8.8",
+            "TD": "0",
+            "LONG": "16",
+            "TGTS": "5"
+          }
+        },
+        {
+          "id": "4883647",
+          "nome": "Elic Ayomanor",
+          "camisa": "5",
+          "stats": {
+            "REC": "3",
+            "YDS": "42",
+            "AVG": "14.0",
+            "TD": "0",
+            "LONG": "25",
+            "TGTS": "6"
+          }
+        },
+        {
+          "id": "4431353",
+          "nome": "Xavier Restrepo",
+          "camisa": "87",
+          "stats": {
+            "REC": "4",
+            "YDS": "30",
+            "AVG": "7.5",
+            "TD": "0",
+            "LONG": "13",
+            "TGTS": "9"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "id": "4870805",
+          "nome": "Anthony Hill Jr.",
+          "camisa": "53",
+          "stats": {
+            "TOT": "14",
+            "SOLO": "7",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4429834",
+          "nome": "Cedric Gray",
+          "camisa": "33",
+          "stats": {
+            "TOT": "12",
+            "SOLO": "9",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4917635",
+          "nome": "Joshua Williams",
+          "camisa": "25",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4240532",
+          "nome": "Tony Adams",
+          "camisa": "29",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4570469",
+          "nome": "Marcus Harris",
+          "camisa": "26",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4567962",
+          "nome": "Jermaine Johnson II",
+          "camisa": "11",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "3",
+            "SACKS": "2",
+            "TFL": "2",
+            "PD": "0",
+            "QB HTS": "3",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [],
+      "chutes": [
+        {
+          "id": "3124084",
+          "nome": "Joey Slye",
+          "camisa": "6",
+          "stats": {
+            "FG": "1/1",
+            "PCT": "100.0",
+            "LONG": "53",
+            "XP": "1/1",
+            "PTS": "4"
+          }
+        }
+      ]
+    },
+    "LV": {
+      "passe": [
+        {
+          "id": "4837248",
+          "nome": "Fernando Mendoza",
+          "camisa": "15",
+          "stats": {
+            "C/ATT": "29/35",
+            "YDS": "241",
+            "AVG": "6.9",
+            "TD": "0",
+            "INT": "0",
+            "SACKS": "2-11",
+            "QBR": "40.8",
+            "RTG": "95.4"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "id": "4890973",
+          "nome": "Ashton Jeanty",
+          "camisa": "2",
+          "stats": {
+            "CAR": "19",
+            "YDS": "101",
+            "AVG": "5.3",
+            "TD": "1",
+            "LONG": "17"
+          }
+        },
+        {
+          "id": "4686658",
+          "nome": "Mike Washington Jr.",
+          "camisa": "4",
+          "stats": {
+            "CAR": "7",
+            "YDS": "28",
+            "AVG": "4.0",
+            "TD": "0",
+            "LONG": "16"
+          }
+        },
+        {
+          "id": "4837248",
+          "nome": "Fernando Mendoza",
+          "camisa": "15",
+          "stats": {
+            "CAR": "6",
+            "YDS": "16",
+            "AVG": "2.7",
+            "TD": "0",
+            "LONG": "12"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "id": "4432665",
+          "nome": "Brock Bowers",
+          "camisa": "89",
+          "stats": {
+            "REC": "9",
+            "YDS": "99",
+            "AVG": "11.0",
+            "TD": "0",
+            "LONG": "37",
+            "TGTS": "9"
+          }
+        },
+        {
+          "id": "4045305",
+          "nome": "Ian Thomas",
+          "camisa": "80",
+          "stats": {
+            "REC": "8",
+            "YDS": "65",
+            "AVG": "8.1",
+            "TD": "0",
+            "LONG": "19",
+            "TGTS": "8"
+          }
+        },
+        {
+          "id": "4890973",
+          "nome": "Ashton Jeanty",
+          "camisa": "2",
+          "stats": {
+            "REC": "6",
+            "YDS": "56",
+            "AVG": "9.3",
+            "TD": "0",
+            "LONG": "17",
+            "TGTS": "7"
+          }
+        },
+        {
+          "id": "4366963",
+          "nome": "Dylan Laube",
+          "camisa": "23",
+          "stats": {
+            "REC": "1",
+            "YDS": "9",
+            "AVG": "9.0",
+            "TD": "0",
+            "LONG": "9",
+            "TGTS": "1"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "id": "4426340",
+          "nome": "Nakobe Dean",
+          "camisa": "17",
+          "stats": {
+            "TOT": "13",
+            "SOLO": "9",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4682488",
+          "nome": "Dalton Johnson",
+          "camisa": "43",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "6",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4379416",
+          "nome": "Quay Walker",
+          "camisa": "7",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "6",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4697757",
+          "nome": "Treydan Stukes",
+          "camisa": "31",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "5",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "2972342",
+          "nome": "Adam Butler",
+          "camisa": "69",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "4",
+            "SACKS": "2",
+            "TFL": "3",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "5157289",
+          "nome": "Jermod McCoy",
+          "camisa": "28",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "2",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [
+        {
+          "id": "4682488",
+          "nome": "Dalton Johnson",
+          "camisa": "43",
+          "stats": {
+            "INT": "1",
+            "YDS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "id": "4249087",
+          "nome": "Matt Gay",
+          "camisa": "14",
+          "stats": {
+            "FG": "3/4",
+            "PCT": "75.0",
+            "LONG": "48",
+            "XP": "1/1",
+            "PTS": "10"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "TEN": {
+      "firstDowns": "16",
+      "thirdDownEff": "6-14",
+      "totalYards": "269",
+      "netPassingYards": "203",
+      "rushingYards": "66",
+      "turnovers": "2",
+      "possessionTime": "24:20"
+    },
+    "LV": {
+      "firstDowns": "21",
+      "thirdDownEff": "4-14",
+      "totalYards": "376",
+      "netPassingYards": "230",
+      "rushingYards": "146",
+      "turnovers": "1",
+      "possessionTime": "35:40"
+    }
+  }
+}
