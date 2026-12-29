@@ -46,7 +46,7 @@
         "idade": 26,
         "universidade": "Arkansas",
         "experiencia": 5,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4685030",
@@ -99,16 +99,6 @@
         "lesao": null
       },
       {
-        "id": "4692796",
-        "nome": "Nick DeGennaro",
-        "camisa": "88",
-        "posicao": "WR",
-        "idade": 25,
-        "universidade": "James Madison",
-        "experiencia": 0,
-        "lesao": null
-      },
-      {
         "id": "2976212",
         "nome": "Stefon Diggs",
         "camisa": "3",
@@ -146,7 +136,7 @@
         "idade": 24,
         "universidade": "UTSA",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3930066",
@@ -166,7 +156,7 @@
         "idade": 23,
         "universidade": "Rutgers",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4602667",
@@ -226,7 +216,7 @@
         "idade": 25,
         "universidade": "Washington State",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4690923",
@@ -246,7 +236,7 @@
         "idade": 25,
         "universidade": "Utah",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4697815",
@@ -351,16 +341,6 @@
         "lesao": null
       },
       {
-        "id": "3052059",
-        "nome": "Daniel Ekuale",
-        "camisa": "93",
-        "posicao": "DT",
-        "idade": 32,
-        "universidade": "Washington State",
-        "experiencia": 7,
-        "lesao": null
-      },
-      {
         "id": "4361357",
         "nome": "Javontae Jean-Baptiste",
         "camisa": "41",
@@ -418,7 +398,7 @@
         "idade": 26,
         "universidade": "Illinois",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": "Doubtful"
       },
       {
         "id": "4427984",
@@ -458,7 +438,7 @@
         "idade": 29,
         "universidade": "Texas",
         "experiencia": 8,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4361422",

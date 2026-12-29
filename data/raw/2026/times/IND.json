@@ -46,7 +46,7 @@
         "idade": 28,
         "universidade": "SMU",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4683151",
@@ -116,7 +116,7 @@
         "idade": 24,
         "universidade": "Kansas State",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4683423",
@@ -156,7 +156,7 @@
         "idade": 26,
         "universidade": "Oklahoma",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4722908",
@@ -438,7 +438,7 @@
         "idade": 26,
         "universidade": "Missouri Western",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4692033",
@@ -478,7 +478,7 @@
         "idade": 24,
         "universidade": "Minnesota",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4037361",

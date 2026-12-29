@@ -46,7 +46,7 @@
         "idade": 26,
         "universidade": "NC State",
         "experiencia": 5,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4685350",
@@ -146,7 +146,7 @@
         "idade": 29,
         "universidade": "LSU",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": "Doubtful"
       },
       {
         "id": "4685472",
@@ -166,16 +166,6 @@
         "idade": 26,
         "universidade": "Alabama",
         "experiencia": 4,
-        "lesao": null
-      },
-      {
-        "id": "4212909",
-        "nome": "David Moore",
-        "camisa": "83",
-        "posicao": "WR",
-        "idade": 31,
-        "universidade": "East Central",
-        "experiencia": 8,
         "lesao": null
       },
       {
@@ -266,7 +256,7 @@
         "idade": 34,
         "universidade": "Georgia Tech",
         "experiencia": 9,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4685720",
@@ -398,7 +388,7 @@
         "idade": 28,
         "universidade": "Pittsburgh",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4875592",

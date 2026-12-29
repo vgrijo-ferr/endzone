@@ -318,7 +318,7 @@
         "idade": 27,
         "universidade": "Washington",
         "experiencia": 5,
-        "lesao": "Out"
+        "lesao": "Doubtful"
       },
       {
         "id": "4365629",
@@ -358,7 +358,7 @@
         "idade": 27,
         "universidade": "Texas A&M",
         "experiencia": 5,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4243253",
@@ -438,7 +438,7 @@
         "idade": 25,
         "universidade": "Utah",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4372576",
@@ -528,7 +528,7 @@
         "idade": 24,
         "universidade": "Georgia Tech",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3122797",

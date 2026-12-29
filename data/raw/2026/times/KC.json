@@ -126,7 +126,7 @@
         "idade": 29,
         "universidade": "Florida",
         "experiencia": 8,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "15847",
@@ -176,7 +176,7 @@
         "idade": 24,
         "universidade": "LSU",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4685489",
@@ -196,7 +196,7 @@
         "idade": 24,
         "universidade": "Ole Miss",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4428331",
@@ -258,7 +258,7 @@
         "idade": 24,
         "universidade": "Kansas State",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": "Doubtful"
       },
       {
         "id": "4602389",
@@ -368,7 +368,7 @@
         "idade": 26,
         "universidade": "Auburn",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4685232",
@@ -418,7 +418,7 @@
         "idade": 24,
         "universidade": "Tennessee",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4685491",
@@ -427,26 +427,6 @@
         "posicao": "S",
         "idade": 23,
         "universidade": "Iowa",
-        "experiencia": 0,
-        "lesao": null
-      },
-      {
-        "id": "2977740",
-        "nome": "Emmanuel Ogbah",
-        "camisa": "50",
-        "posicao": "DE",
-        "idade": 33,
-        "universidade": "Oklahoma State",
-        "experiencia": 11,
-        "lesao": null
-      },
-      {
-        "id": "4880312",
-        "nome": "D'Arco Perkins-McAllister",
-        "camisa": "19",
-        "posicao": "CB",
-        "idade": 24,
-        "universidade": "UL Monroe",
         "experiencia": 0,
         "lesao": null
       },
@@ -540,7 +520,7 @@
         "idade": 31,
         "universidade": "Georgia Tech",
         "experiencia": 10,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "15683",

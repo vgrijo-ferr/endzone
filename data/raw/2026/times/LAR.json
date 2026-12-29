@@ -136,7 +136,7 @@
         "idade": 27,
         "universidade": "Stanford",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4431342",
@@ -146,7 +146,7 @@
         "idade": 24,
         "universidade": "Oklahoma State",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "15946",
@@ -156,7 +156,7 @@
         "idade": 36,
         "universidade": "San José State",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4243003",
@@ -186,7 +186,7 @@
         "idade": 24,
         "universidade": "Alabama",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4386544",
@@ -338,7 +338,7 @@
         "idade": 27,
         "universidade": "Toledo",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4596363",
@@ -408,7 +408,7 @@
         "idade": 29,
         "universidade": "NC State",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4598574",
@@ -428,7 +428,7 @@
         "idade": 24,
         "universidade": "Wofford",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4428550",
@@ -438,7 +438,7 @@
         "idade": 25,
         "universidade": "LSU",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": "Doubtful"
       },
       {
         "id": "4682983",

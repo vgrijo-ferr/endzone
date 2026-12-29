@@ -36,7 +36,7 @@
         "idade": 25,
         "universidade": "Utah",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4035662",
@@ -66,7 +66,7 @@
         "idade": 23,
         "universidade": "Boise State",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4702555",
@@ -86,7 +86,7 @@
         "idade": 28,
         "universidade": "Texas",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3051876",
@@ -348,7 +348,7 @@
         "idade": 28,
         "universidade": "Ohio State",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4565769",
@@ -438,7 +438,7 @@
         "idade": 23,
         "universidade": "Texas A&M",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4039007",
@@ -448,7 +448,7 @@
         "idade": 29,
         "universidade": "Washington",
         "experiencia": 8,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4875336",

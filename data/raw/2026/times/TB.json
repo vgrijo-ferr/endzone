@@ -136,7 +136,7 @@
         "idade": 26,
         "universidade": "Michigan",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4034779",
@@ -236,7 +236,7 @@
         "idade": 31,
         "universidade": "North Dakota State",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4430871",
@@ -418,7 +418,7 @@
         "idade": 23,
         "universidade": "LSU",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4690795",
@@ -498,7 +498,7 @@
         "idade": 21,
         "universidade": "Missouri",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "5085355",
@@ -518,7 +518,7 @@
         "idade": 28,
         "universidade": "Minnesota",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": "Questionable"
       }
     ],
     "especiais": [

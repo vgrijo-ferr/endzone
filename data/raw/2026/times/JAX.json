@@ -26,7 +26,7 @@
         "idade": 22,
         "universidade": "Syracuse",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4686248",
@@ -69,16 +69,6 @@
         "lesao": null
       },
       {
-        "id": "4426981",
-        "nome": "Eli Cox",
-        "camisa": "66",
-        "posicao": "C",
-        "idade": 26,
-        "universidade": "Kentucky",
-        "experiencia": 1,
-        "lesao": null
-      },
-      {
         "id": "4241985",
         "nome": "J.K. Dobbins",
         "camisa": "27",
@@ -106,7 +96,7 @@
         "idade": 27,
         "universidade": "Minnesota",
         "experiencia": 5,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4242391",
@@ -126,7 +116,7 @@
         "idade": 23,
         "universidade": "Colorado",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4917427",
@@ -163,7 +153,7 @@
         "nome": "Wyatt Milum",
         "camisa": "64",
         "posicao": "G",
-        "idade": 24,
+        "idade": 25,
         "universidade": "West Virginia",
         "experiencia": 2,
         "lesao": null
@@ -213,7 +203,7 @@
         "nome": "Brenton Strange",
         "camisa": "85",
         "posicao": "TE",
-        "idade": 25,
+        "idade": 26,
         "universidade": "Penn State",
         "experiencia": 4,
         "lesao": null
@@ -348,7 +338,7 @@
         "idade": 23,
         "universidade": "Maryland",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4429168",
@@ -408,7 +398,7 @@
         "idade": 27,
         "universidade": "Iowa",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4240610",
@@ -468,7 +458,7 @@
         "idade": 23,
         "universidade": "Texas A&M",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4877475",
@@ -501,16 +491,6 @@
         "lesao": null
       },
       {
-        "id": "4243332",
-        "nome": "Keith Taylor",
-        "camisa": "32",
-        "posicao": "CB",
-        "idade": 27,
-        "universidade": "Washington",
-        "experiencia": 4,
-        "lesao": null
-      },
-      {
         "id": "4836472",
         "nome": "Bryan Thomas Jr.",
         "camisa": "57",
@@ -518,7 +498,7 @@
         "idade": 22,
         "universidade": "South Carolina",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4426349",

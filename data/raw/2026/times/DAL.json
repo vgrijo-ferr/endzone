@@ -86,7 +86,7 @@
         "idade": 26,
         "universidade": "UTEP",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4241389",
@@ -176,7 +176,7 @@
         "idade": 28,
         "universidade": "Michigan",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4685554",
@@ -258,7 +258,7 @@
         "idade": 25,
         "universidade": "Syracuse",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4241921",
@@ -311,16 +311,6 @@
         "lesao": null
       },
       {
-        "id": "4689364",
-        "nome": "Tommy Dunn Jr.",
-        "camisa": "95",
-        "posicao": "DT",
-        "idade": 24,
-        "universidade": "Kansas",
-        "experiencia": 0,
-        "lesao": null
-      },
-      {
         "id": "4384549",
         "nome": "Cobie Durant",
         "camisa": "2",
@@ -368,7 +358,7 @@
         "idade": 30,
         "universidade": "Ohio State",
         "experiencia": 10,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4240608",
@@ -438,7 +428,7 @@
         "idade": 26,
         "universidade": "UCLA",
         "experiencia": 5,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4362088",
@@ -458,7 +448,7 @@
         "idade": 26,
         "universidade": "South Carolina",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4426506",

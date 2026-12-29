@@ -46,7 +46,7 @@
         "idade": 30,
         "universidade": "Washington",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4876658",
@@ -76,7 +76,7 @@
         "idade": 25,
         "universidade": "Memphis",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4595342",
@@ -86,16 +86,6 @@
         "idade": 23,
         "universidade": "Syracuse",
         "experiencia": 2,
-        "lesao": null
-      },
-      {
-        "id": "4433830",
-        "nome": "Luke Grimm",
-        "camisa": "87",
-        "posicao": "WR",
-        "idade": 25,
-        "universidade": "Kansas",
-        "experiencia": 1,
         "lesao": null
       },
       {
@@ -116,7 +106,7 @@
         "idade": 25,
         "universidade": "Oregon",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4686612",
@@ -126,7 +116,7 @@
         "idade": 24,
         "universidade": "Ole Miss",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4038941",
@@ -331,16 +321,6 @@
         "lesao": null
       },
       {
-        "id": "4685272",
-        "nome": "Lander Barton",
-        "camisa": "57",
-        "posicao": "LB",
-        "idade": 22,
-        "universidade": "Utah",
-        "experiencia": 0,
-        "lesao": null
-      },
-      {
         "id": "5089178",
         "nome": "Jamaree Caldwell",
         "camisa": "99",
@@ -398,7 +378,7 @@
         "idade": 27,
         "universidade": "Washington State",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "3843769",
@@ -438,7 +418,7 @@
         "idade": 25,
         "universidade": "Stanford",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "16710",
@@ -468,7 +448,7 @@
         "idade": 25,
         "universidade": "Clemson",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4243328",

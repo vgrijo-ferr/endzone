@@ -59,16 +59,6 @@
         "lesao": null
       },
       {
-        "id": "2579604",
-        "nome": "Phillip Dorsett II",
-        "camisa": "23",
-        "posicao": "WR",
-        "idade": 33,
-        "universidade": "Miami",
-        "experiencia": 9,
-        "lesao": null
-      },
-      {
         "id": "4567410",
         "nome": "Kingsley Eguakun",
         "camisa": "64",
@@ -116,7 +106,7 @@
         "idade": 27,
         "universidade": "UCLA",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4426844",
@@ -206,7 +196,7 @@
         "idade": 25,
         "universidade": "BYU",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4869132",
@@ -243,7 +233,7 @@
         "nome": "Ke'Shawn Williams",
         "camisa": "81",
         "posicao": "WR",
-        "idade": 24,
+        "idade": 25,
         "universidade": "Indiana",
         "experiencia": 2,
         "lesao": null
@@ -418,7 +408,7 @@
         "idade": 23,
         "universidade": "Iowa",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4429071",
@@ -488,7 +478,7 @@
         "idade": 23,
         "universidade": "Ole Miss",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4613029",

@@ -56,7 +56,7 @@
         "idade": 25,
         "universidade": "Texas A&M",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4240391",
@@ -288,7 +288,7 @@
         "idade": 24,
         "universidade": "TCU",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3916923",
@@ -348,7 +348,7 @@
         "idade": 26,
         "universidade": "Arkansas",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4890074",
@@ -401,16 +401,6 @@
         "lesao": null
       },
       {
-        "id": "4242996",
-        "nome": "Arron Mosby",
-        "camisa": null,
-        "posicao": "DE",
-        "idade": 27,
-        "universidade": "Fresno State",
-        "experiencia": null,
-        "lesao": null
-      },
-      {
         "id": "4428072",
         "nome": "Darius Muasau",
         "camisa": "54",
@@ -448,7 +438,7 @@
         "idade": 25,
         "universidade": "Wake Forest",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4432758",

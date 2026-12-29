@@ -109,6 +109,16 @@
         "lesao": null
       },
       {
+        "id": "4746079",
+        "nome": "Zach Davidson",
+        "camisa": "84",
+        "posicao": "TE",
+        "idade": 28,
+        "universidade": "Central Missouri",
+        "experiencia": 2,
+        "lesao": null
+      },
+      {
         "id": "4429501",
         "nome": "Ray Davis",
         "camisa": "7",
@@ -196,7 +206,7 @@
         "idade": 24,
         "universidade": "Washington",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4033748",
@@ -428,7 +438,7 @@
         "idade": 23,
         "universidade": "Arkansas",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "5076951",

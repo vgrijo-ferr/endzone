@@ -46,7 +46,7 @@
         "idade": 22,
         "universidade": "Texas",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4832800",
@@ -126,7 +126,7 @@
         "idade": 24,
         "universidade": "Arkansas",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4708486",
@@ -291,16 +291,6 @@
     ],
     "defesa": [
       {
-        "id": "4035817",
-        "nome": "Krys Barnes",
-        "camisa": "43",
-        "posicao": "LB",
-        "idade": 28,
-        "universidade": "UCLA",
-        "experiencia": 7,
-        "lesao": null
-      },
-      {
         "id": "3115336",
         "nome": "Derek Barnett",
         "camisa": "97",
@@ -308,7 +298,7 @@
         "idade": 30,
         "universidade": "Tennessee",
         "experiencia": 10,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4360677",
@@ -328,7 +318,7 @@
         "idade": 26,
         "universidade": "Georgia",
         "experiencia": 6,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "3040471",
@@ -368,7 +358,7 @@
         "idade": 23,
         "universidade": "Ohio State",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4695783",
@@ -418,7 +408,7 @@
         "idade": 23,
         "universidade": "Alabama",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4033855",
@@ -488,16 +478,6 @@
         "idade": 27,
         "universidade": "Weber State",
         "experiencia": 3,
-        "lesao": null
-      },
-      {
-        "id": "4683129",
-        "nome": "Khordae Sydnor",
-        "camisa": "90",
-        "posicao": "DE",
-        "idade": 23,
-        "universidade": "Vanderbilt",
-        "experiencia": 0,
         "lesao": null
       },
       {

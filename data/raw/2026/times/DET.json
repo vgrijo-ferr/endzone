@@ -76,7 +76,7 @@
         "idade": 24,
         "universidade": "Alabama",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3046779",
@@ -96,7 +96,7 @@
         "idade": 35,
         "universidade": "UAB",
         "experiencia": 12,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3116136",
@@ -106,6 +106,16 @@
         "idade": 30,
         "universidade": "Northwestern",
         "experiencia": 6,
+        "lesao": null
+      },
+      {
+        "id": "3915802",
+        "nome": "Lucky Jackson",
+        "camisa": "11",
+        "posicao": "WR",
+        "idade": 29,
+        "universidade": "Western Kentucky",
+        "experiencia": 1,
         "lesao": null
       },
       {
@@ -206,7 +216,7 @@
         "idade": 27,
         "universidade": "USC",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "5123663",
@@ -236,6 +246,16 @@
         "idade": 25,
         "universidade": "Alabama",
         "experiencia": 5,
+        "lesao": null
+      },
+      {
+        "id": "4036335",
+        "nome": "Cedrick Wilson Jr.",
+        "camisa": "86",
+        "posicao": "WR",
+        "idade": 31,
+        "universidade": "Boise State",
+        "experiencia": 9,
         "lesao": null
       },
       {
@@ -278,7 +298,7 @@
         "idade": 25,
         "universidade": "Alabama",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4242521",
@@ -348,7 +368,7 @@
         "idade": 26,
         "universidade": "Rutgers",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4360383",
@@ -408,7 +428,7 @@
         "idade": 28,
         "universidade": "Saginaw Valley State",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4892218",
@@ -713,16 +733,6 @@
         "universidade": "Oregon",
         "experiencia": 6,
         "lesao": "Injured Reserve"
-      },
-      {
-        "id": "4240269",
-        "nome": "Payton Turner",
-        "camisa": "92",
-        "posicao": "DE",
-        "idade": 27,
-        "universidade": "Houston",
-        "experiencia": 6,
-        "lesao": "Injured Reserve"
       }
     ]
   },
@@ -902,10 +912,10 @@
       "data_utc": "2026-12-29T01:15Z",
       "em_casa": true,
       "adversario": "NYG",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 17,
+      "placar_adv": 10,
+      "resultado": "V"
     },
     {
       "id": "401873169",
@@ -938,35 +948,35 @@
       "nome": "Jared Goff",
       "camisa": "16",
       "posicao": "QB",
-      "valor": "312/456, 3740 jardas, 24 TD, 5 INT"
+      "valor": "336/488, 4015 jardas, 25 TD, 5 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Jahmyr Gibbs",
       "camisa": "0",
       "posicao": "RB",
-      "valor": "286 corridas, 1470 jardas, 19 TD"
+      "valor": "311 corridas, 1564 jardas, 20 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Amon-Ra St. Brown",
       "camisa": "14",
       "posicao": "WR",
-      "valor": "96 recepções, 1125 jardas, 9 TD"
+      "valor": "101 recepções, 1229 jardas, 9 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Roger McCreary",
       "camisa": "21",
       "posicao": "CB",
-      "valor": "70"
+      "valor": "74"
     },
     {
       "categoria": "Sacks",
-      "nome": "DJ Wonnum",
-      "camisa": "98",
-      "posicao": "LB",
-      "valor": "9"
+      "nome": "Alim McNeill",
+      "camisa": "54",
+      "posicao": "DT",
+      "valor": "9.5"
     },
     {
       "categoria": "Interceptações",

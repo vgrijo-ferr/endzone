@@ -56,7 +56,7 @@
         "idade": 25,
         "universidade": "Missouri",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4869645",
@@ -99,16 +99,6 @@
         "lesao": null
       },
       {
-        "id": "4429053",
-        "nome": "AJ Henning",
-        "camisa": "82",
-        "posicao": "WR",
-        "idade": 25,
-        "universidade": "Northwestern",
-        "experiencia": 1,
-        "lesao": null
-      },
-      {
         "id": "4685116",
         "nome": "DJ Herman",
         "camisa": "34",
@@ -126,7 +116,7 @@
         "idade": 23,
         "universidade": "Maryland",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4271632",
@@ -136,16 +126,6 @@
         "idade": 27,
         "universidade": "USC",
         "experiencia": 7,
-        "lesao": null
-      },
-      {
-        "id": "4912052",
-        "nome": "Justin Joly",
-        "camisa": "80",
-        "posicao": "TE",
-        "idade": 22,
-        "universidade": "NC State",
-        "experiencia": 0,
         "lesao": null
       },
       {
@@ -216,7 +196,7 @@
         "idade": 27,
         "universidade": "TCU",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4819257",
@@ -226,7 +206,7 @@
         "idade": 22,
         "universidade": "Arizona",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4249417",
@@ -249,14 +229,14 @@
         "lesao": null
       },
       {
-        "id": "4248425",
-        "nome": "Carlos Washington Jr.",
-        "camisa": "26",
-        "posicao": "RB",
-        "idade": 28,
-        "universidade": "SE Louisiana",
-        "experiencia": 0,
-        "lesao": "Out"
+        "id": "4685784",
+        "nome": "Tre Watson",
+        "camisa": null,
+        "posicao": "TE",
+        "idade": 24,
+        "universidade": "Texas A&M",
+        "experiencia": 1,
+        "lesao": null
       },
       {
         "id": "4242512",
@@ -266,7 +246,7 @@
         "idade": 27,
         "universidade": "Liberty",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4682745",
@@ -288,7 +268,7 @@
         "idade": 29,
         "universidade": "BYU",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4036660",
@@ -308,7 +288,7 @@
         "idade": 26,
         "universidade": "Kansas State",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4043130",
@@ -319,16 +299,6 @@
         "universidade": "Texas Tech",
         "experiencia": 7,
         "lesao": null
-      },
-      {
-        "id": "4429036",
-        "nome": "Major Burns",
-        "camisa": "43",
-        "posicao": "S",
-        "idade": 24,
-        "universidade": "LSU",
-        "experiencia": 1,
-        "lesao": "Questionable"
       },
       {
         "id": "4712462",

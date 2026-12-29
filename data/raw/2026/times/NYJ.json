@@ -89,16 +89,6 @@
         "lesao": null
       },
       {
-        "id": "4373951",
-        "nome": "Kohl Levao",
-        "camisa": "60",
-        "posicao": "G",
-        "idade": 28,
-        "universidade": "Hawai'i",
-        "experiencia": 1,
-        "lesao": null
-      },
-      {
         "id": "4361418",
         "nome": "Will Levis",
         "camisa": "4",
@@ -126,16 +116,6 @@
         "idade": 22,
         "universidade": "Missouri",
         "experiencia": 2,
-        "lesao": null
-      },
-      {
-        "id": "4076803",
-        "nome": "Jordan Meredith",
-        "camisa": "67",
-        "posicao": "C",
-        "idade": 28,
-        "universidade": "Western Kentucky",
-        "experiencia": 4,
         "lesao": null
       },
       {
@@ -196,7 +176,7 @@
         "idade": 27,
         "universidade": "Memphis",
         "experiencia": 5,
-        "lesao": "Out"
+        "lesao": "Doubtful"
       },
       {
         "id": "3134353",
@@ -206,7 +186,7 @@
         "idade": 33,
         "universidade": "Utah",
         "experiencia": 9,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4361372",
@@ -296,7 +276,7 @@
         "idade": 28,
         "universidade": "Virginia",
         "experiencia": 5,
-        "lesao": "Out"
+        "lesao": null
       }
     ],
     "defesa": [
@@ -368,7 +348,7 @@
         "idade": 28,
         "universidade": "Iowa",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4612836",
@@ -388,7 +368,7 @@
         "idade": 23,
         "universidade": "Virginia Tech",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4700136",
@@ -548,7 +528,7 @@
         "idade": 23,
         "universidade": "Kentucky",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4570470",
@@ -612,7 +592,7 @@
         "idade": 22,
         "universidade": "Miami",
         "experiencia": 0,
-        "lesao": "Injured Reserve"
+        "lesao": "Questionable"
       },
       {
         "id": "4429636",
@@ -652,6 +632,16 @@
         "idade": 25,
         "universidade": "Michigan",
         "experiencia": 3,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4076803",
+        "nome": "Jordan Meredith",
+        "camisa": "67",
+        "posicao": "C",
+        "idade": 28,
+        "universidade": "Western Kentucky",
+        "experiencia": 4,
         "lesao": "Injured Reserve"
       },
       {

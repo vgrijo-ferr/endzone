@@ -46,7 +46,7 @@
         "idade": 25,
         "universidade": "Minnesota",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4367995",
@@ -156,7 +156,7 @@
         "idade": 27,
         "universidade": "Maryland",
         "experiencia": 1,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3042519",
@@ -246,7 +246,7 @@
         "idade": 33,
         "universidade": "North Dakota State",
         "experiencia": 11,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4241983",
@@ -309,16 +309,6 @@
         "universidade": "Stephen F. Austin",
         "experiencia": 0,
         "lesao": null
-      },
-      {
-        "id": "4574008",
-        "nome": "Kenny Dyson Jr.",
-        "camisa": "54",
-        "posicao": "LB",
-        "idade": 25,
-        "universidade": "Bryant",
-        "experiencia": 1,
-        "lesao": "Out"
       },
       {
         "id": "4877652",
@@ -398,7 +388,7 @@
         "idade": 30,
         "universidade": "Florida Atlantic",
         "experiencia": 7,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4360277",
@@ -438,7 +428,7 @@
         "idade": 27,
         "universidade": "Michigan",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "14945",
@@ -488,7 +478,7 @@
         "idade": 35,
         "universidade": "BYU",
         "experiencia": 13,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4695609",
@@ -508,16 +498,6 @@
         "idade": 26,
         "universidade": "LSU",
         "experiencia": 4,
-        "lesao": null
-      },
-      {
-        "id": "3115914",
-        "nome": "Jihad Ward",
-        "camisa": "53",
-        "posicao": "LB",
-        "idade": 32,
-        "universidade": "Illinois",
-        "experiencia": 10,
         "lesao": null
       },
       {

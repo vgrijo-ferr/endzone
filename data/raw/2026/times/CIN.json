@@ -36,7 +36,7 @@
         "idade": 26,
         "universidade": "Illinois",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "3116370",
@@ -189,16 +189,6 @@
         "lesao": null
       },
       {
-        "id": "4429012",
-        "nome": "Kendall Milton",
-        "camisa": "36",
-        "posicao": "RB",
-        "idade": 24,
-        "universidade": "Georgia",
-        "experiencia": 1,
-        "lesao": null
-      },
-      {
         "id": "4431571",
         "nome": "Amarius Mims",
         "camisa": "71",
@@ -226,7 +216,7 @@
         "idade": 31,
         "universidade": "Oklahoma",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3125082",
@@ -236,7 +226,7 @@
         "idade": 31,
         "universidade": "Kansas State",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4429010",
@@ -276,7 +266,7 @@
         "idade": 24,
         "universidade": "Georgia",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       }
     ],
     "defesa": [
@@ -308,7 +298,7 @@
         "idade": 28,
         "universidade": "Southern Miss",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "3051746",
@@ -341,16 +331,6 @@
         "lesao": null
       },
       {
-        "id": "3125356",
-        "nome": "Jalen Davis",
-        "camisa": "35",
-        "posicao": "CB",
-        "idade": 30,
-        "universidade": "Utah State",
-        "experiencia": 6,
-        "lesao": null
-      },
-      {
         "id": "4726127",
         "nome": "Tacario Davis",
         "camisa": "20",
@@ -361,16 +341,6 @@
         "lesao": null
       },
       {
-        "id": "4426457",
-        "nome": "Isaiah Foskey",
-        "camisa": "51",
-        "posicao": "DE",
-        "idade": 26,
-        "universidade": "Notre Dame",
-        "experiencia": 4,
-        "lesao": null
-      },
-      {
         "id": "3917797",
         "nome": "Joe Giles-Harris",
         "camisa": "43",
@@ -378,7 +348,7 @@
         "idade": 29,
         "universidade": "Duke",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3116748",
@@ -428,7 +398,7 @@
         "idade": 24,
         "universidade": "Ole Miss",
         "experiencia": 3,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4429946",

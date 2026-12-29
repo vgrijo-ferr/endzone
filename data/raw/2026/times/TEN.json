@@ -76,7 +76,7 @@
         "idade": 25,
         "universidade": "Florida",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4431268",
@@ -149,16 +149,6 @@
         "lesao": null
       },
       {
-        "id": "5103197",
-        "nome": "Tyren Montgomery",
-        "camisa": "19",
-        "posicao": "WR",
-        "idade": 25,
-        "universidade": "John Carroll",
-        "experiencia": 0,
-        "lesao": null
-      },
-      {
         "id": "4240920",
         "nome": "Dan Moore Jr.",
         "camisa": "75",
@@ -166,16 +156,6 @@
         "idade": 28,
         "universidade": "Texas A&M",
         "experiencia": 6,
-        "lesao": null
-      },
-      {
-        "id": "4429121",
-        "nome": "Kalel Mullings",
-        "camisa": "31",
-        "posicao": "RB",
-        "idade": 24,
-        "universidade": "Michigan",
-        "experiencia": 2,
         "lesao": null
       },
       {
@@ -256,7 +236,7 @@
         "idade": 21,
         "universidade": "Ohio State",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "3039707",
@@ -286,7 +266,7 @@
         "idade": 27,
         "universidade": "NC State",
         "experiencia": 4,
-        "lesao": "Out"
+        "lesao": null
       }
     ],
     "defesa": [
@@ -338,7 +318,7 @@
         "idade": 24,
         "universidade": "Clemson",
         "experiencia": 0,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4870707",
@@ -368,7 +348,7 @@
         "idade": 30,
         "universidade": "Stephen F. Austin",
         "experiencia": 9,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4429834",
@@ -418,7 +398,7 @@
         "idade": 26,
         "universidade": "Harvard",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Questionable"
       },
       {
         "id": "4373956",
@@ -528,7 +508,7 @@
         "idade": 25,
         "universidade": "Louisville",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": null
       },
       {
         "id": "4917635",
