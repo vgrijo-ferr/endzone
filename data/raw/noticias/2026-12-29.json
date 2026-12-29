@@ -2,6 +2,1403 @@
   "dia": "2026-12-29",
   "itens": [
     {
+      "id": "9b396a91e08e",
+      "titulo": "John Harbaugh on possible kicker change: Tell me who those guys would be",
+      "descricao": "The Giants made a kicking change earlier this month, but the move to replace Dominic Zvada with Ben Sauls has not led to better success in that area.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/john-harbaugh-on-possible-kicker-change-tell-me-who-those-guys-would-be",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T15:07Z",
+      "autor": "Josh Alper",
+      "times": [
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "5082424",
+          "nome": "Dominic Zvada",
+          "abrev": "NYG",
+          "posicao": "PK"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "7477f2b98bb6",
+      "titulo": "Derrick Henry: I just haven’t been good enough this year",
+      "descricao": "In what’s been a rough year for the Ravens, running back Derrick Henry has also had a rough stretch over the last few weeks.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/derrick-henry-i-just-havent-been-good-enough-this-year",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T14:54Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "3043078",
+          "nome": "Derrick Henry",
+          "abrev": "BAL",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0d9198fce4dc",
+      "titulo": "Lions' Isaac TeSlaa inactive for MNF due to rules violation",
+      "descricao": "Isaac TeSlaa was inactive for the Lions' \"Monday Night Football\" win over the Giants because of a violation of team rules, coach Dan Campbell said.",
+      "link": "https://www.espn.com/nfl/story/_/id/50909920/lions-isaac-teslaa-inactive-mnf-due-rules-violation",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T14:52Z",
+      "autor": "",
+      "times": [
+        "DET",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "5123663",
+          "nome": "Isaac TeSlaa",
+          "abrev": "DET",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f81a68b88153",
+      "titulo": "Jeff Saturday: These Steelers are 'not a professionally run organization'",
+      "descricao": "Jeff Saturday: These Steelers are 'not a professionally run organization'",
+      "link": "https://www.espn.com/video/clip/_/id/50909762/steelers-not-professionally-run-organization",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T14:39Z",
+      "autor": "",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0e6d97a7a4e8",
+      "titulo": "Giants' Cam Skattebo downplays MNF sideline exchange with John Harbaugh",
+      "descricao": "Giants RB Cam Skattebo dismissed his sideline interaction with John Harbaugh as \"nothing too crazy,\" saying the moment was a \"player-coach\" exchange.",
+      "link": "https://www.espn.com/nfl/story/_/id/50909579/cam-skattebo-downplays-john-harbaugh-sideline-exchange",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T14:34Z",
+      "autor": "",
+      "times": [
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4696981",
+          "nome": "Cam Skattebo",
+          "abrev": "NYG",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f8658472ca9d",
+      "titulo": "Lions mascot 'Roary' gifts Scott Van Pelt a matching wig",
+      "descricao": "Lions mascot 'Roary' gifts Scott Van Pelt a matching wig",
+      "link": "https://www.espn.com/video/clip/_/id/50906420/lions-mascot-roary-gifts-scott-van-pelt-matching-wig",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T14:26Z",
+      "autor": "",
+      "times": [
+        "DET",
+        "NYG"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "73197d72551a",
+      "titulo": "Vikings have a Kevin O'Connell problem, and Kirk Cousins' struggles are only making it worse",
+      "descricao": "Kirk Cousins' struggles are only part of the problem in Minnesota, where Kevin O'Connell's stubborn offensive approach is wasting an elite defense",
+      "link": "https://www.cbssports.com/nfl/news/vikings-kevin-oconnell-problem-kirk-cousins-trade-nfl-playoffs-2026/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-29T14:17Z",
+      "autor": "Garrett Podell",
+      "times": [
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "14880",
+          "nome": "Kirk Cousins",
+          "abrev": "MIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "73f062396ab5",
+      "titulo": "Lions' Jahmyr Gibbs suffers hip contusion late in MNF win",
+      "descricao": "Lions running back Jahmyr Gibbs suffered a hip contusion late in Monday night's win over the Giants.",
+      "link": "https://www.espn.com/nfl/story/_/id/50909618/lions-jahmyr-gibbs-suffer-hip-contusion-late-mnf-win",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T14:15Z",
+      "autor": "",
+      "times": [
+        "DET",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4b9fab016163",
+      "titulo": "PFT's Week 17 2026 NFL power rankings",
+      "descricao": "There's a new sheriff in town.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T14:13Z",
+      "autor": "Mike Florio",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "bcc843c6956b",
+      "titulo": "Lions' Amon-Ra St. Brown has 104 receiving yards despite playing with broken rib",
+      "descricao": "Playing through a broken rib, Amon-Ra St. Brown registered five receptions for 104 receiving yards, including one catch for 30 yards, in Detroit's 17-10 win over the Giants on Monday night.",
+      "link": "https://www.espn.com/nfl/story/_/id/50907528/amon-ra-st-brown-plays-broken-rib-104-receiving-yards-lions-win-vs-giants",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T14:10Z",
+      "autor": "Eric Woodyard",
+      "times": [
+        "DET",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4374302",
+          "nome": "Amon-Ra St. Brown",
+          "abrev": "DET",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9e9be841f08c",
+      "titulo": "Lions WR Isaac TeSlaa benched for 'Monday Night Football' for violating team rules, per Dan Campbell",
+      "descricao": "TeSlaa was a healthy scratch against New York despite not appearing on the injury report, and Campbell explained the decision after Detroit's win",
+      "link": "https://www.cbssports.com/nfl/news/lions-wr-isaac-teslaa-benched-violating-team-rules-dan-campbell/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-29T14:10Z",
+      "autor": "Tyler Sullivan",
+      "times": [
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "5123663",
+          "nome": "Isaac TeSlaa",
+          "abrev": "DET",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3a76dcd4d184",
+      "titulo": "Jahmyr Gibbs ties Barry Sanders' Lions record of 91 rushing first downs in a season",
+      "descricao": "Lions running back Jahmyr Gibbs is, like Lions running back Barry Sanders before him, best known for highlight-reel runs.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-ties-barry-sanders-lions-record-of-91-rushing-first-downs-in-a-season",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T14:10Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2f4838507a60",
+      "titulo": "Amon-Ra St. Brown talks about playing through a broken rib in Lions' win",
+      "descricao": "Amon-Ra St. Brown talks about playing through a broken rib in Lions' win",
+      "link": "https://www.espn.com/video/clip/_/id/50909557/amon-ra-st-brown-talks-playing-broken-rib-lions-win",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T14:10Z",
+      "autor": "",
+      "times": [
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4374302",
+          "nome": "Amon-Ra St. Brown",
+          "abrev": "DET",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "834f92e20ca8",
+      "titulo": "Lions fend off Giants for wild win on MNF",
+      "descricao": "Lions fend off Giants for wild win on MNF",
+      "link": "https://www.espn.com/video/clip/_/id/50906673/lions-fend-giants-wild-win-mnf",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T14:09Z",
+      "autor": "",
+      "times": [
+        "NYG",
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        },
+        {
+          "id": "3045463",
+          "nome": "Chuck Clark",
+          "abrev": "DET",
+          "posicao": "S"
+        },
+        {
+          "id": "3046779",
+          "nome": "Jared Goff",
+          "abrev": "DET",
+          "posicao": "QB"
+        },
+        {
+          "id": "4361050",
+          "nome": "Isaiah Likely",
+          "abrev": "NYG",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f4e641c1e500",
+      "titulo": "Seven things Solak thinks for NFL Week 17: Takes on Bowers, Chiefs, Simmons, more",
+      "descricao": "Let's kick off Week 17 with takes on impressive seasons from Brock Bowers and Jeffery Simmons, the Chiefs' Super Bowl defense and Drake Maye's eventual return.",
+      "link": "https://www.espn.com/nfl/story/_/id/50902966/week-17-seven-things-solak-thinks-bowers-chiefs-bears",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T13:59Z",
+      "autor": "Ben Solak",
+      "times": [
+        "PIT",
+        "KC",
+        "CHI",
+        "LV",
+        "NE",
+        "BUF",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4035369",
+          "nome": "Jeffery Simmons",
+          "abrev": "CHI",
+          "posicao": "DT"
+        },
+        {
+          "id": "4432665",
+          "nome": "Brock Bowers",
+          "abrev": "LV",
+          "posicao": "TE"
+        },
+        {
+          "id": "4431452",
+          "nome": "Drake Maye",
+          "abrev": "NE",
+          "posicao": "QB"
+        },
+        {
+          "id": "4950400",
+          "nome": "Arvell Reese",
+          "abrev": "NYG",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1787f49c0a2e",
+      "titulo": "Lions, Bears set for NFC North title clash; grading 24 college football coaching hires; NFL mock draft",
+      "descricao": "Plus, USC five-star freshman Luke Wafle is expected to enter the transfer portal",
+      "link": "https://www.cbssports.com/nfl/news/lions-bears-nfc-north-title-college-football-coaching-hires-nfl-mock-draft/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-29T13:50Z",
+      "autor": "Austin Nivison",
+      "times": [
+        "CHI",
+        "DET"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8a21be529ba5",
+      "titulo": "Amon-Ra St. Brown is second player in NFL history with five straight 100-catch seasons",
+      "descricao": "Lions wide receiver Amon-Ra St.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/amon-ra-st-brown-is-second-player-in-nfl-history-with-five-straight-100-catch-seasons",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T13:44Z",
+      "autor": "Josh Alper",
+      "times": [
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4374302",
+          "nome": "Amon-Ra St. Brown",
+          "abrev": "DET",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6d887ecf7c4f",
+      "titulo": "Malik Nabers: \"Clear as day\" D.J. Reed pulled my jersey, don't understand why there was no PI call",
+      "descricao": "As the Giants were trying to come back in the final minute of Monday night's 17-10 loss to the Lions, quarterback J.J.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-nabers-clear-as-day-d-j-reed-pulled-my-jersey-dont-understand-why-there-was-no-pi-call",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T13:30Z",
+      "autor": "Josh Alper",
+      "times": [
+        "DET",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4595348",
+          "nome": "Malik Nabers",
+          "abrev": "NYG",
+          "posicao": "WR"
+        },
+        {
+          "id": "3139387",
+          "nome": "D.J. Reed",
+          "abrev": "DET",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b74dfad7e0fd",
+      "titulo": "How concerning is J.J. McCarthy's thumb injury?",
+      "descricao": "How concerning is J.J. McCarthy's thumb injury?",
+      "link": "https://www.espn.com/video/clip/_/id/50909475/how-concerning-jj-mccarthy-thumb-injury",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T13:29Z",
+      "autor": "",
+      "times": [
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4433970",
+          "nome": "J.J. McCarthy",
+          "abrev": "NYG",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "70d2374adc4d",
+      "titulo": "Giants' J.J. McCarthy injures right thumb in loss to Lions, will know more Tue.",
+      "descricao": "Giants quarterback J.J. McCarthy injured his right throwing thumb late in Monday night's 17-10 loss to the Lions and said the team would know more Tuesday.",
+      "link": "https://www.espn.com/nfl/story/_/id/50907648/giants-qb-jj-mccarthy-injures-right-thumb-loss-lions",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T13:29Z",
+      "autor": "Jordan Raanan",
+      "times": [
+        "NYG",
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4433970",
+          "nome": "J.J. McCarthy",
+          "abrev": "NYG",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "db677ae6f415",
+      "titulo": "Saints contract incentives: Who could cash in, who could miss out?",
+      "descricao": "Chris Olave is just one of many New Orleans players with a shot at adding holiday bonuses in the final two weeks of the season.",
+      "link": "https://www.espn.com/nfl/story/_/id/50906168/new-orleans-saints-contract-incentives-cash-miss-out",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T13:25Z",
+      "autor": "Katherine Terrell",
+      "times": [
+        "NO"
+      ],
+      "atletas": [
+        {
+          "id": "4361370",
+          "nome": "Chris Olave",
+          "abrev": "NO",
+          "posicao": "WR"
+        },
+        {
+          "id": "4035661",
+          "nome": "Julian Blackmon",
+          "abrev": "NO",
+          "posicao": "S"
+        },
+        {
+          "id": "3124890",
+          "nome": "Kaden Elliss",
+          "abrev": "NO",
+          "posicao": "LB"
+        },
+        {
+          "id": "13971",
+          "nome": "Cameron Jordan",
+          "abrev": "NO",
+          "posicao": "DE"
+        },
+        {
+          "id": "4241986",
+          "nome": "Chase Young",
+          "abrev": "NO",
+          "posicao": "DE"
+        },
+        {
+          "id": "3918310",
+          "nome": "Carl Granderson",
+          "abrev": "NO",
+          "posicao": "DE"
+        },
+        {
+          "id": "4036131",
+          "nome": "Noah Fant",
+          "abrev": "NO",
+          "posicao": "TE"
+        },
+        {
+          "id": "3929645",
+          "nome": "Juwan Johnson",
+          "abrev": "NO",
+          "posicao": "TE"
+        },
+        {
+          "id": "3054850",
+          "nome": "Alvin Kamara",
+          "abrev": "NO",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "b68371779f55",
+      "titulo": "NFL coaches on the hot seat, ranked: Mike McCarthy, Steelers face critical final stretch",
+      "descricao": "Aaron Glenn bought himself breathing room in New York, but several high-profile coaches face uncertain futures as playoff expectations clash with disappointing seasons",
+      "link": "https://www.cbssports.com/nfl/news/nfl-coach-hot-seat-rankings-mike-mccarthy-steelers-2026/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-29T13:20Z",
+      "autor": "Bryan DeArdo",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8f3e39463c51",
+      "titulo": "Brian Branch had torso, back evaluated at hospital and is in concussion protocol",
+      "descricao": "Lions safety Brian Branch was taken to the hospital after being injured on the final play of the first half of Monday night's 17-10 win over the Giants.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brian-branch-had-torso-back-evaluated-at-hospital-and-is-in-concussion-protocol",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T13:16Z",
+      "autor": "Josh Alper",
+      "times": [
+        "DET",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4692025",
+          "nome": "Brian Branch",
+          "abrev": "DET",
+          "posicao": "S"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4de15eeca745",
+      "titulo": "NFL nightmare fuel: Video shows Joe Burrow getting stuck under gigantic American flag before facing Colts",
+      "descricao": "The Bengals quarterback spent more than 90 seconds trapped beneath a massive American flag before escaping and throwing four touchdowns",
+      "link": "https://www.cbssports.com/nfl/news/nfl-joe-burrow-video-american-flag-bengals-colts-2026/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-29T13:04Z",
+      "autor": "John Breech",
+      "times": [
+        "CIN",
+        "IND"
+      ],
+      "atletas": [
+        {
+          "id": "3915511",
+          "nome": "Joe Burrow",
+          "abrev": "CIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "5547c8c5d563",
+      "titulo": "Making the case for and against Packers keeping coach Matt LaFleur",
+      "descricao": "There's no denying his success -- including developing Jordan Love -- but he hasn't gotten the Packers over the hump in the postseason.",
+      "link": "https://www.espn.com/nfl/story/_/id/50896778/packers-matt-lafleur-contract-fire-playoff-record",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T13:02Z",
+      "autor": "Rob Demovsky",
+      "times": [
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4036378",
+          "nome": "Jordan Love",
+          "abrev": "GB",
+          "posicao": "QB"
+        },
+        {
+          "id": "4361423",
+          "nome": "Micah Parsons",
+          "abrev": "GB",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "25bf88e29212",
+      "titulo": "Buccaneers LB Josiah Trotter tore his ACL days after his brother suffered same injury",
+      "descricao": "Week 17 was a rough one for the Trotter family.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/buccaneers-lb-josiah-trotter-tore-his-acl-days-after-his-brother-suffered-same-injury",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T12:59Z",
+      "autor": "Josh Alper",
+      "times": [
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "4870998",
+          "nome": "Josiah Trotter",
+          "abrev": "TB",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "dd1b5547a9e5",
+      "titulo": "Lions WR Isaac TeSlaa was inactive for violating team rules",
+      "descricao": "The Lions made wide receiver Isaac TeSlaa a healthy scratch for Monday night's game against the Giants and head coach Dan Campbell explained why that was the case after the 17-10 win.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-wr-isaac-teslaa-was-inactive-for-violating-team-rules",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T12:52Z",
+      "autor": "Josh Alper",
+      "times": [
+        "DET",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "5123663",
+          "nome": "Isaac TeSlaa",
+          "abrev": "DET",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "226d10adb2ce",
+      "titulo": "AFC playoff picture, wild-card race: Chiefs surge as Steelers, Patriots and Browns fight for final spots",
+      "descricao": "Kansas City has taken control of its postseason destiny, but Pittsburgh, New England and Cleveland remain locked in a tightly contested AFC wild-card race",
+      "link": "https://www.cbssports.com/nfl/news/afc-playoff-picture-2026-wild-card-race-chiefs-steelers-patriots-browns-fight-for-final-spots/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-29T12:41Z",
+      "autor": "Carter Bahns",
+      "times": [
+        "CLE",
+        "KC",
+        "NE",
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "baa62e1ead1d",
+      "titulo": "Six lessons learned in Week 16: 49ers' familiar injury worries reemerge, under-the-radar AFC race heats up",
+      "descricao": "San Francisco needs Mike Evans back to keep this offense humming ahead of the playoffs",
+      "link": "https://www.cbssports.com/nfl/news/six-lessons-learned-week-16-49ers-injury-worry-afc-race-heats-up/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-29T12:37Z",
+      "autor": "Zachary Pereles",
+      "times": [
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "16737",
+          "nome": "Mike Evans",
+          "abrev": "SF",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d3b5852bf207",
+      "titulo": "Prisco's NFL Week 17 Power Rankings: Seahawks surge back, but can they challenge the 49ers?",
+      "descricao": "From first to worst, Pete Prisco ranks every NFL team after a busy Week 16 of action and major changes in the playoff picture for both the NFC and AFC",
+      "link": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-29T12:35Z",
+      "autor": "Pete Prisco",
+      "times": [
+        "SEA",
+        "SF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "97e4a658839a",
+      "titulo": "Fantasy football buzz: Gibbs continues MVP-level season and other MNF takeaways",
+      "descricao": "Fantasy takeaways from Week 16, concluding with a tough MNF battle between Detroit and the Giants.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T12:33Z",
+      "autor": "ESPN Fantasy",
+      "times": [
+        "NYG",
+        "DET",
+        "CIN",
+        "SEA",
+        "DEN",
+        "NO",
+        "NYJ",
+        "LV",
+        "MIA",
+        "BUF",
+        "DAL",
+        "PHI",
+        "HOU",
+        "CHI",
+        "WSH",
+        "TB",
+        "BAL",
+        "ARI",
+        "PIT",
+        "KC",
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "3116389",
+          "nome": "Samaje Perine",
+          "abrev": "CIN",
+          "posicao": "RB"
+        },
+        {
+          "id": "4430878",
+          "nome": "Jaxon Smith-Njigba",
+          "abrev": "SEA",
+          "posicao": "WR"
+        },
+        {
+          "id": "4600981",
+          "nome": "Pat Bryant",
+          "abrev": "DEN",
+          "posicao": "WR"
+        },
+        {
+          "id": "4569682",
+          "nome": "Audric Estime",
+          "abrev": "NO",
+          "posicao": "RB"
+        },
+        {
+          "id": "4426339",
+          "nome": "Spencer Rattler",
+          "abrev": "NO",
+          "posicao": "QB"
+        },
+        {
+          "id": "4569618",
+          "nome": "Garrett Wilson",
+          "abrev": "NYJ",
+          "posicao": "WR"
+        },
+        {
+          "id": "4890973",
+          "nome": "Ashton Jeanty",
+          "abrev": "LV",
+          "posicao": "RB"
+        },
+        {
+          "id": "4869645",
+          "nome": "Caleb Douglas",
+          "abrev": "MIA",
+          "posicao": "WR"
+        },
+        {
+          "id": "3918298",
+          "nome": "Josh Allen",
+          "abrev": "BUF",
+          "posicao": "QB"
+        },
+        {
+          "id": "4426354",
+          "nome": "George Pickens",
+          "abrev": "DAL",
+          "posicao": "WR"
+        },
+        {
+          "id": "4429013",
+          "nome": "Tank Bigsby",
+          "abrev": "PHI",
+          "posicao": "RB"
+        },
+        {
+          "id": "4429059",
+          "nome": "Woody Marks",
+          "abrev": "HOU",
+          "posicao": "RB"
+        },
+        {
+          "id": "4608686",
+          "nome": "Kyle Monangai",
+          "abrev": "CHI",
+          "posicao": "RB"
+        },
+        {
+          "id": "4568490",
+          "nome": "RJ Harvey",
+          "abrev": "DEN",
+          "posicao": "RB"
+        },
+        {
+          "id": "4575131",
+          "nome": "Jacory Croskey-Merritt",
+          "abrev": "WSH",
+          "posicao": "RB"
+        },
+        {
+          "id": "4430871",
+          "nome": "Sean Tucker",
+          "abrev": "TB",
+          "posicao": "RB"
+        },
+        {
+          "id": "4685247",
+          "nome": "Braelon Allen",
+          "abrev": "NYJ",
+          "posicao": "RB"
+        },
+        {
+          "id": "4038441",
+          "nome": "Justice Hill",
+          "abrev": "BAL",
+          "posicao": "RB"
+        },
+        {
+          "id": "4711533",
+          "nome": "Ollie Gordon II",
+          "abrev": "MIA",
+          "posicao": "RB"
+        },
+        {
+          "id": "4870808",
+          "nome": "Jeremiyah Love",
+          "abrev": "ARI",
+          "posicao": "RB"
+        },
+        {
+          "id": "4569987",
+          "nome": "Jaylen Warren",
+          "abrev": "PIT",
+          "posicao": "RB"
+        },
+        {
+          "id": "4428331",
+          "nome": "Rashee Rice",
+          "abrev": "KC",
+          "posicao": "WR"
+        },
+        {
+          "id": "4882093",
+          "nome": "Bhayshul Tuten",
+          "abrev": "JAX",
+          "posicao": "RB"
+        },
+        {
+          "id": "4880281",
+          "nome": "Jordyn Tyson",
+          "abrev": "NO",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e699527adf34",
+      "titulo": "Fantasy football: Live Knockout, free agency, lineup advice with ESPN expert",
+      "descricao": "ESPN fantasy football expert Eric Moody is here to answer your pressing questions live from noon to 1 p.m. ET.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/50901869/fantasy-football-waiver-wire-knockout-chat-week-17",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T12:32Z",
+      "autor": "ESPN Fantasy",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2c0a5b66dcc0",
+      "titulo": "NFL Power Rankings: Stacking all 32 teams for Week 17, plus the best rookies",
+      "descricao": "How does every NFL team stack up with two weeks left? We made our 1-32 ranking and picked each roster's best rookie this season.",
+      "link": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T11:59Z",
+      "autor": "NFL Nation",
+      "times": [
+        "KC",
+        "LAC",
+        "LV",
+        "DEN",
+        "NE",
+        "NYJ",
+        "MIA",
+        "BUF",
+        "BAL",
+        "PIT",
+        "CLE",
+        "CIN",
+        "HOU",
+        "IND",
+        "TEN",
+        "JAX",
+        "SEA",
+        "SF",
+        "LAR",
+        "ARI",
+        "PHI",
+        "WSH",
+        "NYG",
+        "DAL",
+        "DET",
+        "CHI",
+        "GB",
+        "MIN",
+        "TB",
+        "ATL",
+        "CAR",
+        "NO"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ae16ce11e481",
+      "titulo": "2026 NFL playoff picture: Chances to make it, risers and fallers after Week 16",
+      "descricao": "We're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
+      "link": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T11:43Z",
+      "autor": "ESPN staff",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "260355f8e554",
+      "titulo": "2027 NFL draft order projections for Round 1, chances for top pick after Week 16",
+      "descricao": "ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 16, with the Dolphins taking a big step toward the No. 1 pick.",
+      "link": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T11:43Z",
+      "autor": "ESPN staff",
+      "times": [
+        "ARI",
+        "ATL",
+        "BAL",
+        "BUF",
+        "CAR",
+        "CIN",
+        "CLE",
+        "DAL",
+        "DEN",
+        "DET",
+        "HOU",
+        "KC",
+        "LV",
+        "LAC",
+        "MIA",
+        "MIN",
+        "NE",
+        "NO",
+        "NYG",
+        "NYJ",
+        "PHI",
+        "PIT",
+        "SF",
+        "SEA",
+        "TB",
+        "TEN",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4bb59a5bec32",
+      "titulo": "Live tracking 2026 NFL playoff picture after Week 16: Bracket, seeds, draft order",
+      "descricao": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
+      "link": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T11:42Z",
+      "autor": "",
+      "times": [
+        "BUF",
+        "CAR",
+        "CHI",
+        "CIN",
+        "CLE",
+        "DEN",
+        "DET",
+        "GB",
+        "JAX",
+        "KC",
+        "LAR",
+        "MIN",
+        "NE",
+        "NYG",
+        "PIT",
+        "SF",
+        "SEA",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a28f347ea09a",
+      "titulo": "J.J. McCarthy says he doesn't know yet how serious his hand injury is",
+      "descricao": "The Giants' starting quarterback said after losing to the Lions that he'll have more testing on Tuesday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-j-mccarthy-says-he-doesnt-know-yet-how-serious-his-hand-injury-is",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T11:33Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "DET",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4433970",
+          "nome": "J.J. McCarthy",
+          "abrev": "NYG",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "351dea0ea3bf",
+      "titulo": "49ers can't clinch the No. 1 seed this week unless Lions and Bears tie",
+      "descricao": "The 49ers won't be able to rest their starters in Week 18 unless something highly unlikely happens: A Lions-Bears tie.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-cant-clinch-the-no-1-seed-this-week-unless-lions-and-bears-tie",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T10:34Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "CHI",
+        "DET",
+        "SF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4aac8f00ef36",
+      "titulo": "Jahmyr Gibbs says he has \"a little bone bruise\" on his hip, will play Sunday vs. Bears",
+      "descricao": "The Lions' star running back will be good to go this week after getting banged up on Monday night.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-says-he-has-a-little-bone-bruise-on-his-hip-will-play-sunday-vs-bears",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T08:41Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "CHI",
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d7a3d7b6562f",
+      "titulo": "Lions safety Brian Branch exits with concussion, back injury",
+      "descricao": "Brian Branch was taken to a nearby hospital for further evaluation of his back, ESPN's Lisa Salters reported.",
+      "link": "https://www.espn.com/nfl/story/_/id/50906457/lions-safety-brian-branch-exits-concussion-back-injury",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T07:58Z",
+      "autor": "Eric Woodyard",
+      "times": [
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4692025",
+          "nome": "Brian Branch",
+          "abrev": "DET",
+          "posicao": "S"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "858c281d2ff1",
+      "titulo": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+      "descricao": "The Lions beat the Giants on Monday night, setting up a Lions-Bears NFC North championship game next week, and leaving the Giants only a game ahead in the NFC East.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T05:40Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "CHI",
+        "DET",
+        "NYG"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c646eb9342de",
+      "titulo": "Lions hold off Giants as defense fuels fourth straight win",
+      "descricao": "The Lions' win sets up a huge showdown with the Bears for the NFC North title next week, while the Giants suffered their third loss in their past four games.",
+      "link": "https://www.espn.com/nfl/story/_/id/50905519/2026-nfl-week-16-detroit-lions-new-york-giants",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T05:36Z",
+      "autor": "Eric Woodyard and Jordan Raanan",
+      "times": [
+        "NYG",
+        "DET",
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "3046779",
+          "nome": "Jared Goff",
+          "abrev": "DET",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ed53d6ebee2b",
+      "titulo": "After second-quarter sideline exchange with John Harbaugh, Cam Skattebo got one carry",
+      "descricao": "In the first quarter of Monday night's loss to the Lions, Giants running back Cam Skattebo had three carries.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/after-second-quarter-sideline-exchange-with-john-harbaugh-cam-skattebo-got-one-carry",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T05:25Z",
+      "autor": "Mike Florio",
+      "times": [
+        "DET",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4696981",
+          "nome": "Cam Skattebo",
+          "abrev": "NYG",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0df51aacc07d",
+      "titulo": "Gibbs scores 2 TDs, helps Lions hold on for 17-10 win over Giants to set up matchup with Bears",
+      "descricao": "— The Detroit Lions keep winning, and losing key players.",
+      "link": "http://www.espn.com/nfl/recap?gameId=401873155",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T05:25Z",
+      "autor": "",
+      "times": [
+        "DET",
+        "NYG",
+        "CHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "10b7ed72e543",
+      "titulo": "NFL Week 16 grades for every game: Giants earn 'C+' on Monday loss to Lions, Patriots fail embarrassingly",
+      "descricao": "The Patriots suffered a stunning 34-0 loss to the Jets, but they weren't the only AFC playoff hopefuls to squander a golden opportunity in Week 16",
+      "link": "https://www.cbssports.com/nfl/news/nfl-week-16-grades-2026-patriots-fail-seahawks-christmas/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-29T04:50Z",
+      "autor": "John Breech",
+      "times": [
+        "DET",
+        "NE",
+        "NYG",
+        "NYJ"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b9498928a84f",
+      "titulo": "Before Saturday's game at Indy, Joe Burrow was trapped under the flag",
+      "descricao": "The organization known for hanging banners has a new move — trapping opposing quarterbacks under the flag before the national anthem.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/before-saturdays-game-at-indy-joe-burrow-was-trapped-under-the-flag",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T04:48Z",
+      "autor": "Mike Florio",
+      "times": [
+        "CIN"
+      ],
+      "atletas": [
+        {
+          "id": "3915511",
+          "nome": "Joe Burrow",
+          "abrev": "CIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "38d38240378e",
+      "titulo": "Ravens shut down Lamar Jackson for the season",
+      "descricao": "Jamison Hensley breaks down the situation regarding Lamar Jackson's return to football and contract negotiations.",
+      "link": "https://www.espn.com/video/clip/_/id/50906765/ravens-shut-lamar-jackson-season",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T04:43Z",
+      "autor": "",
+      "times": [
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "3916387",
+          "nome": "Lamar Jackson",
+          "abrev": "BAL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a64479a3b1c5",
+      "titulo": "NFL playoff picture 2026: Updated AFC, NFC standings as Bears, Broncos, Lions clinch postseason berths",
+      "descricao": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+      "link": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-2026-updated-afc-nfc-standings-bears-broncos-lions/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-29T04:38Z",
+      "autor": "Carter Bahns",
+      "times": [
+        "CHI",
+        "DEN",
+        "DET"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a9b79e2eba05",
+      "titulo": "Monday Night Football: Lions hold on to defeat Giants 17-10",
+      "descricao": "Giants quarterback J.J. McCarthy injured his throwing hand on the final drive.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-lions-hold-on-to-defeat-giants-17-10",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T04:34Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DET",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4433970",
+          "nome": "J.J. McCarthy",
+          "abrev": "NYG",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2d2a27a07fdd",
+      "titulo": "Landon Dickerson: Nick Sirianni apologized to Zach Ertz and the team on Monday",
+      "descricao": "An inconsequential Christmas Eve game in Philly had an unexpected consequence for Eagles coach Nick Sirianni.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/landon-dickerson-nick-sirianni-apologized-to-zach-ertz-and-the-team-on-monday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T04:15Z",
+      "autor": "Mike Florio",
+      "times": [
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "4035624",
+          "nome": "Landon Dickerson",
+          "abrev": "PHI",
+          "posicao": "G"
+        },
+        {
+          "id": "15835",
+          "nome": "Zach Ertz",
+          "abrev": "PHI",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "4c53b3d1d88f",
       "titulo": "Sources: Trotter bros -- Bucs' Josiah, Eagles' Jeremiah -- both have torn ACLs",
       "descricao": "In a cruel twist of fate, Jeremiah Trotter Jr. and Josiah Trotter, brothers who were having outstanding 2026 NFL seasons, both sustained torn ACLs in Week 16.",
@@ -49,6 +1446,29 @@
           "nome": "Isaiah Likely",
           "abrev": "NYG",
           "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d79357b91996",
+      "titulo": "Commanders to lean on Jacory Croskey-Merritt",
+      "descricao": "John Keim discusses Jacory Croskey-Merritt's emergence as a key piece of Washington's offense.",
+      "link": "https://www.espn.com/video/clip/_/id/50906266/commanders-lean-jacory-croskey-merritt",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T03:37Z",
+      "autor": "",
+      "times": [
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "4575131",
+          "nome": "Jacory Croskey-Merritt",
+          "abrev": "WSH",
+          "posicao": "RB"
         }
       ],
       "tipo_provavel": "noticia_geral",
