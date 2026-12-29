@@ -2,6 +2,1123 @@
   "dia": "2026-12-28",
   "itens": [
     {
+      "id": "e84c2330e21e",
+      "titulo": "Monday Night Football: Jahmyr Gibbs, Lions lead Giants 14-0 at halftime",
+      "descricao": "Gibbs has 57 yards and two touchdowns on 14 touches.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jahmyr-gibbs-lions-lead-giants-14-0-at-halftime",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T02:51Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DET",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c3cba45272db",
+      "titulo": "Joe Burrow details pregame run-in with giant American flag before Bengals-Colts",
+      "descricao": "Before throwing four touchdowns against the Colts, the Bengals' quarterback had to navigate an unexpected pregame obstacle.",
+      "link": "https://www.espn.com/nfl/story/_/id/50905136/joe-burrow-bengals-american-flag-pregame-colts",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T02:33Z",
+      "autor": "Ben Baby",
+      "times": [
+        "CIN",
+        "IND"
+      ],
+      "atletas": [
+        {
+          "id": "3915511",
+          "nome": "Joe Burrow",
+          "abrev": "CIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ef20ae113f0a",
+      "titulo": "Jesse Minter confirms Lamar Jackson will not return this season",
+      "descricao": "Lamar Jackson has played only five games this season.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jesse-minter-confirms-lamar-jackson-will-not-return-this-season",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T02:29Z",
+      "autor": "Charean Williams",
+      "times": [
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "3916387",
+          "nome": "Lamar Jackson",
+          "abrev": "BAL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4c53b3d1d88f",
+      "titulo": "Sources: Trotter bros -- Bucs' Josiah, Eagles' Jeremiah -- both have torn ACLs",
+      "descricao": "In a cruel twist of fate, Jeremiah Trotter Jr. and Josiah Trotter, brothers who were having outstanding 2026 NFL seasons, both sustained torn ACLs in Week 16.",
+      "link": "https://www.espn.com/nfl/story/_/id/50905521/trotter-brothers-suffer-torn-acls",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T02:17Z",
+      "autor": "",
+      "times": [
+        "TB",
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "4870998",
+          "nome": "Josiah Trotter",
+          "abrev": "TB",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "58664c74a847",
+      "titulo": "Jahmyr Gibbs gives Lions an early 7-0 lead",
+      "descricao": "The Lions have a touchdown and a 7-0 lead over the Giants thanks to guess who.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-gives-lions-an-early-7-0-lead",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T02:12Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DET",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "48dace33b45d",
+      "titulo": "Ravens' Henry, 32, 'not tripping' over age amid worst season in 9 years",
+      "descricao": "Baltimore Ravens running back Derrick Henry confidently pushed back against questions that he's declining at the age of 32.",
+      "link": "https://www.espn.com/soccer/story/_/id/50905118/baltimore-ravens-derrick-henry-worst-season-9-years",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T02:08Z",
+      "autor": "Jamison Hensley",
+      "times": [
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "3043078",
+          "nome": "Derrick Henry",
+          "abrev": "BAL",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "84917b9db434",
+      "titulo": "CBs Nate Wiggins, Keyon Martin are full participants on Ravens' estimated injury report",
+      "descricao": "The Ravens will play the Bengals on Thursday, and they thus were required to release an estimated injury report.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cbs-nate-wiggins-keyon-martin-are-full-participants-on-ravens-estimated-injury-report",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T02:01Z",
+      "autor": "Charean Williams",
+      "times": [
+        "BAL",
+        "CIN"
+      ],
+      "atletas": [
+        {
+          "id": "4601278",
+          "nome": "Nate Wiggins",
+          "abrev": "BAL",
+          "posicao": "CB"
+        },
+        {
+          "id": "4694334",
+          "nome": "Keyon Martin",
+          "abrev": "BAL",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a5f239bcc900",
+      "titulo": "Report: Geno Smith has a low-grade MCL sprain, not ruled out for Sunday",
+      "descricao": "Jets quarterback Geno Smith underwent an MRI on his injured left knee Monday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-geno-smith-has-a-low-grade-mcl-sprain-not-ruled-out-for-sunday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T01:41Z",
+      "autor": "Charean Williams",
+      "times": [
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "15864",
+          "nome": "Geno Smith",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3470686239a5",
+      "titulo": "Joe Burrow, Chase Brown listed as full participants",
+      "descricao": "The Bengals did not practice Monday, but they were required to issue an estimated injury report ahead of Thursday's game against the Ravens.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-chase-brown-listed-as-full-participants",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T01:31Z",
+      "autor": "Charean Williams",
+      "times": [
+        "BAL",
+        "CIN"
+      ],
+      "atletas": [
+        {
+          "id": "3915511",
+          "nome": "Joe Burrow",
+          "abrev": "CIN",
+          "posicao": "QB"
+        },
+        {
+          "id": "4362238",
+          "nome": "Chase Brown",
+          "abrev": "CIN",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3caeb4f94b52",
+      "titulo": "Jason McCourty makes 'Super Catch' to send Lions fan to Super Bowl",
+      "descricao": "Jason McCourty makes 'Super Catch' to send Lions fan to Super Bowl",
+      "link": "https://www.espn.com/video/clip/_/id/50905187/jason-mccourty-makes-super-catch-send-lions-fan-super-bowl",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T01:02Z",
+      "autor": "",
+      "times": [
+        "DET",
+        "NYG"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "67f5e32d7d66",
+      "titulo": "Cold weather, bold fashion: Jahmyr Gibbs, Detroit Lions lead NFL Week 16 arrivals",
+      "descricao": "NFL players set the tone in Week 16 by arriving in style.",
+      "link": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T00:22Z",
+      "autor": "Cameron Wolfe",
+      "times": [
+        "SF",
+        "LAC",
+        "SEA",
+        "PHI",
+        "ARI",
+        "ATL",
+        "BAL",
+        "BUF",
+        "CAR",
+        "CHI",
+        "CIN",
+        "CLE",
+        "DAL",
+        "DEN",
+        "DET",
+        "GB",
+        "HOU",
+        "IND",
+        "JAX",
+        "KC",
+        "LV",
+        "LAR",
+        "MIA",
+        "MIN",
+        "NE",
+        "NO",
+        "NYG",
+        "NYJ",
+        "PIT",
+        "TB",
+        "TEN",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "5770695eda7b",
+      "titulo": "Jets QB Geno Smith suffers MCL sprain in win over Patriots, Week 17 status uncertain, per report",
+      "descricao": "The Jets' only other quarterback, rookie Cade Klubnik, finished the game",
+      "link": "https://www.cbssports.com/nfl/news/jets-qb-geno-smith-heads-locker-room-questionable-return-knee-injury/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-29T00:17Z",
+      "autor": "Shanna McCarriston-Zukswert",
+      "times": [
+        "NE",
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "15864",
+          "nome": "Geno Smith",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        },
+        {
+          "id": "4685413",
+          "nome": "Cade Klubnik",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "18a5a91b585a",
+      "titulo": "Mike McCarthy not giving up playcalling: In 'best interest' of Steelers",
+      "descricao": "Mike McCarthy says he plans to continue calling the Steelers' offensive plays because he \"feel[s] it's in the best interest of the team.\"",
+      "link": "https://www.espn.com/nfl/story/_/id/50904028/mike-mccarthy-says-continue-steelers-playcaller",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T00:17Z",
+      "autor": "Brooke Pryor",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "bc3fa634abf6",
+      "titulo": "Ravens shut down Lamar Jackson for season as QB faces uncertain future in Baltimore",
+      "descricao": "With Jackson sidelined for the remainder of the season, the Ravens must navigate a pivotal offseason complicated by his massive salary cap hit and growing trade speculation",
+      "link": "https://www.cbssports.com/nfl/news/ravens-shut-down-lamar-jackson-for-season-qb-2026/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-29T00:16Z",
+      "autor": "Carter Bahns",
+      "times": [
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "3916387",
+          "nome": "Lamar Jackson",
+          "abrev": "BAL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9be60e30a1bd",
+      "titulo": "Jared Goff shares what impresses him most about Jahmyr Gibbs",
+      "descricao": "Jared Goff shares what impresses him most about Jahmyr Gibbs",
+      "link": "https://www.espn.com/video/clip/_/id/50901878/jared-goff-shares-impresses-most-jahmyr-gibbs",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T00:08Z",
+      "autor": "",
+      "times": [
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "3046779",
+          "nome": "Jared Goff",
+          "abrev": "DET",
+          "posicao": "QB"
+        },
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c0c0ca31f3f3",
+      "titulo": "Monday Night Football: Lions WR Amon-Ra St. Brown, Giants OLB Von Miller are active",
+      "descricao": "The Lions will have wide receiver Amon-Ra St.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-lions-wr-amon-ra-st-brown-giants-olb-von-miller-are-active",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T00:07Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DET",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4374302",
+          "nome": "Amon-Ra St. Brown",
+          "abrev": "DET",
+          "posicao": "WR"
+        },
+        {
+          "id": "13976",
+          "nome": "Von Miller",
+          "abrev": "NYG",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a957a6f4faf5",
+      "titulo": "Lions WR Amon-Ra St. Brown active for MNF despite broken rib",
+      "descricao": "Lions wide receiver Amon-Ra St. Brown will play through a broken rib in Monday night's game against the Giants.",
+      "link": "https://www.espn.com/nfl/story/_/id/50904576/lions-wr-amon-ra-st-brown-active-mnf-broken-rib",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T23:59Z",
+      "autor": "",
+      "times": [
+        "DET",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4374302",
+          "nome": "Amon-Ra St. Brown",
+          "abrev": "DET",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "432244a33f28",
+      "titulo": "Sources: Packers LB Franklin expected to be fined, not suspended for Monangai play",
+      "descricao": "Packers LB Zaire Franklin is expected to be fined, not suspended for his post-tackle actions that resulted in a knee injury for Bears RB Kyle Monangai, sources tell ESPN.",
+      "link": "https://www.espn.com/nfl/story/_/id/50904019/packers-not-expecting-franklin-suspension-monangai-injury",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T23:57Z",
+      "autor": "Rob Demovsky",
+      "times": [
+        "GB",
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "3124005",
+          "nome": "Zaire Franklin",
+          "abrev": "GB",
+          "posicao": "LB"
+        },
+        {
+          "id": "4608686",
+          "nome": "Kyle Monangai",
+          "abrev": "CHI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "804fed56b499",
+      "titulo": "As Cowboys, Jones mull offseason changes, Schottenheimer keeps focus on field",
+      "descricao": "With a 12-19-1 mark in two seasons, Brian Schottenheimer understands the speculation about his status as coach of the Cowboys, telling reporters Monday it's \"all part of the business. My focus is on getting ready to beat the Giants\" in Dallas' next game.",
+      "link": "https://www.espn.com/nfl/story/_/id/50904377/amid-talk-change-schottenheimer-focused-next-game",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T23:50Z",
+      "autor": "",
+      "times": [
+        "DAL",
+        "NYG"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "361016486617",
+      "titulo": "Brian Schottenheimer on speculation about his future: It's real; it is what it is",
+      "descricao": "Cowboys owner Jerry Jones alluded to big offseason changes following Sunday's 3024 loss to the Jaguars.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brian-schottenheimer-on-speculation-about-his-future-its-real-it-is-what-it-is",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T23:42Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DAL",
+        "JAX"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "7c0a8dfb56fe",
+      "titulo": "Zaire Franklin unlikely to be suspended for injuring Kyle Monangai's knee",
+      "descricao": "Packers linebacker Zaire Franklin is unlikely to be suspended for injuring the knee of Bears running back Kyle Monangai.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zaire-franklin-unlikely-to-be-suspended-for-injuring-kyle-monangais-knee",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T23:20Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "3124005",
+          "nome": "Zaire Franklin",
+          "abrev": "GB",
+          "posicao": "LB"
+        },
+        {
+          "id": "4608686",
+          "nome": "Kyle Monangai",
+          "abrev": "CHI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d63e3910ad38",
+      "titulo": "Dolphins' Malik Willis will reportedly undergo core muscle surgery as Miami closes in on No. 1 draft pick",
+      "descricao": "Willis struggled in 2026 while battling his core muscle injury and a lack of talent around him in Miami",
+      "link": "https://www.cbssports.com/nfl/news/dolphins-malik-willis-core-muscle-surgery-miami-closes-in-on-no-1-draft-pick/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-28T22:59Z",
+      "autor": "Garrett Podell",
+      "times": [
+        "MIA"
+      ],
+      "atletas": [
+        {
+          "id": "4242512",
+          "nome": "Malik Willis",
+          "abrev": "MIA",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4692ba084cf2",
+      "titulo": "Mike Vrabel on Patriots' effort at Jets: \"We played like dog sh-t\"",
+      "descricao": "Lost in the conversation regarding whether and when Patriots quarterback Drake Maye will return to the lineup is the question of what in the hell happened to the Patriots against the Jets.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-vrabel-on-patriots-effort-at-jets-we-played-like-dog-sh-t",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T22:51Z",
+      "autor": "Mike Florio",
+      "times": [
+        "NE",
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "4431452",
+          "nome": "Drake Maye",
+          "abrev": "NE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "558f36c42b7b",
+      "titulo": "Cowboys TE Luke Schoonmaker has high-ankle sprain",
+      "descricao": "Cowboys tight end Luke Schoonmaker's season, and likely his career in Dallas, is finished.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-te-luke-schoonmaker-has-high-ankle-sprain",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T22:42Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "4372096",
+          "nome": "Luke Schoonmaker",
+          "abrev": "DAL",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6a8b6ef5302e",
+      "titulo": "Cardinals sticking with QB Carson Beck despite 3 INTs vs. Saints",
+      "descricao": "The Cardinals will stick with rookie quarterback Carson Beck this week against the Raiders, coach Mike LaFleur said Monday.",
+      "link": "https://www.espn.com/nfl/story/_/id/50904035/cardinals-qb-carson-beck-start-week-vs-raiders",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T22:32Z",
+      "autor": "Josh Weinfuss",
+      "times": [
+        "ARI",
+        "LV",
+        "NO"
+      ],
+      "atletas": [
+        {
+          "id": "4430841",
+          "nome": "Carson Beck",
+          "abrev": "ARI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "14bd10dc7f9e",
+      "titulo": "Broncos' Payton: Officials had 'all the angles' on critical replay",
+      "descricao": "Broncos coach Sean Payton said Monday that he believes \"all the angles'' were available to the officiating crew reviewing the play when receiver Pat Bryant fumbled in the closing seconds of the Christmas Day loss to the Bills.",
+      "link": "https://www.espn.com/nfl/story/_/id/50903461/broncos-payton-says-officials-had-all-angles-critical-replay",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T22:29Z",
+      "autor": "Jeff Legwold",
+      "times": [
+        "DEN",
+        "BUF"
+      ],
+      "atletas": [
+        {
+          "id": "4600981",
+          "nome": "Pat Bryant",
+          "abrev": "DEN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1447857cb3d6",
+      "titulo": "Browns file appeal with Ohio Supreme Court of order that blocks $600 million in stadium funding",
+      "descricao": "The Browns' lawyers spent a large chunk of the holiday weekend churning out billable hours.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-file-appeal-with-ohio-supreme-court-of-order-that-blocks-600-million-in-stadium-funding",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T22:20Z",
+      "autor": "Mike Florio",
+      "times": [
+        "CLE"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "87c69a464ac8",
+      "titulo": "Malik Willis to have core muscle surgery, will miss the rest of the season",
+      "descricao": "Dolphins quarterback Malik Willis has played his final snap of the 2026 season.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-willis-to-have-core-muscle-surgery-will-miss-the-rest-of-the-season",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T22:08Z",
+      "autor": "Josh Alper",
+      "times": [
+        "MIA"
+      ],
+      "atletas": [
+        {
+          "id": "4242512",
+          "nome": "Malik Willis",
+          "abrev": "MIA",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "467b53774348",
+      "titulo": "Sirianni regrets not giving Ertz chance to set Eagles' receptions mark Thursday",
+      "descricao": "Eagles coach Nick Sirianni expressed regret about not giving tight end Zach Ertz an opportunity to break the franchise mark for receptions in the home finale.",
+      "link": "https://www.espn.com/nfl/story/_/id/50903446/sirianni-regrets-not-giving-ertz-chance-set-receptions-mark",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T21:59Z",
+      "autor": "Tim McManus",
+      "times": [
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "15835",
+          "nome": "Zach Ertz",
+          "abrev": "PHI",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cf5352d60bfd",
+      "titulo": "Matt LaFleur: Would be \"kind of shocking to me\" if Zaire Franklin were suspended",
+      "descricao": "Packers head coach Matt LaFleur told reporters on Monday that he’s not expecting linebacker Zaire Franklin to be suspended after last Friday’s incident with Bears running back Kyle Monangai.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-lafleur-would-be-kind-of-shocking-to-me-if-zaire-franklin-were-suspended",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T21:56Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "3124005",
+          "nome": "Zaire Franklin",
+          "abrev": "GB",
+          "posicao": "LB"
+        },
+        {
+          "id": "4608686",
+          "nome": "Kyle Monangai",
+          "abrev": "CHI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "7faa44e3d3e3",
+      "titulo": "Carson Beck will start at QB for Cardinals in Week 17",
+      "descricao": "Carson Beck will remain the Cardinals' quarterback in Week 17.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-will-start-at-qb-for-cardinals-in-week-17",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T21:54Z",
+      "autor": "Josh Alper",
+      "times": [
+        "ARI"
+      ],
+      "atletas": [
+        {
+          "id": "4430841",
+          "nome": "Carson Beck",
+          "abrev": "ARI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a0d830444bab",
+      "titulo": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
+      "descricao": "Here's a look at what each NFL team is wearing in Week 16, led by the Chicago Bears debuting their Rivalries look.",
+      "link": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T21:47Z",
+      "autor": "Anthony Gharib",
+      "times": [
+        "ARI",
+        "ATL",
+        "BAL",
+        "BUF",
+        "CAR",
+        "CHI",
+        "CIN",
+        "CLE",
+        "DAL",
+        "DEN",
+        "DET",
+        "GB",
+        "HOU",
+        "IND",
+        "JAX",
+        "KC",
+        "LV",
+        "LAC",
+        "LAR",
+        "MIA",
+        "MIN",
+        "NE",
+        "NO",
+        "NYG",
+        "NYJ",
+        "PHI",
+        "PIT",
+        "SF",
+        "SEA",
+        "TB",
+        "TEN",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "849e9725563e",
+      "titulo": "Sean Payton on Pat Bryant II replay blunder: NFL has \"all those angles\"",
+      "descricao": "Friday's mistake will likely delay the league's embrace of transparency in the replay process.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-payton-on-pat-bryant-ii-replay-blunder-nfl-has-all-those-angles",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T21:46Z",
+      "autor": "Mike Florio",
+      "times": [
+        "DEN"
+      ],
+      "atletas": [
+        {
+          "id": "4600981",
+          "nome": "Pat Bryant",
+          "abrev": "DEN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "33d73ea90313",
+      "titulo": "Bills sign TE Zach Davidson to active roster",
+      "descricao": "The Bills are signing tight end Zach Davidson to the active roster, the team announced Monday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-sign-te-zach-davidson-to-active-roster",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T21:42Z",
+      "autor": "Charean Williams",
+      "times": [
+        "BUF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a5e8001dbfc0",
+      "titulo": "Ravens activate CB Bilhal Kone from injured reserve",
+      "descricao": "The Ravens announced a few roster moves on Monday afternoon.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-activate-cb-bilhal-kone-from-injured-reserve",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T21:37Z",
+      "autor": "Josh Alper",
+      "times": [
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "5083656",
+          "nome": "Bilhal Kone",
+          "abrev": "BAL",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "fc2aa6842483",
+      "titulo": "Mike McCarthy says it's in the Steelers' best interest for him to continue to call plays",
+      "descricao": "The Steelers' head coach is under fire for the team's pathetic offensive performance since cutting Aaron Rodgers.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-says-its-in-the-steelers-best-interest-for-him-to-continue-to-call-plays",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T21:29Z",
+      "autor": "Charean Williams",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "063a96fbb50f",
+      "titulo": "Jets put OL Jordan Meredith on injured reserve",
+      "descricao": "The Jets will not have offensive lineman Jordan Meredith available for the final two games of their season.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-put-ol-jordan-meredith-on-injured-reserve",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T21:23Z",
+      "autor": "Josh Alper",
+      "times": [
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "4076803",
+          "nome": "Jordan Meredith",
+          "abrev": "NYJ",
+          "posicao": "C"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d0afffb07f69",
+      "titulo": "Raiders starting center Tyler Linderbaum needs season-ending bicep surgery",
+      "descricao": "Raiders starting center Tyler Linderbaum will undergo season-ending bicep surgery and be placed on injured reserve.",
+      "link": "https://www.espn.com/nfl/story/_/id/50903148/raiders-tyler-linderbaum-needs-season-ending-bicep-surgery",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T21:19Z",
+      "autor": "Ryan McFadden",
+      "times": [
+        "LV"
+      ],
+      "atletas": [
+        {
+          "id": "4360499",
+          "nome": "Tyler Linderbaum",
+          "abrev": "LV",
+          "posicao": "C"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e8a2cc53d9e8",
+      "titulo": "Lions elevate two wideouts with Amon-Ra St. Brown questionable for Monday night's game",
+      "descricao": "The Lions have added some depth at wide receiver with Amon-Ra St.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-elevate-two-wideouts-with-amon-ra-st-brown-questionable-for-monday-nights-game",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T21:16Z",
+      "autor": "Josh Alper",
+      "times": [
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4374302",
+          "nome": "Amon-Ra St. Brown",
+          "abrev": "DET",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7cfbb74e4d7d",
+      "titulo": "Colts' Charvarius Ward plans to play in '27 a year after considering retirement",
+      "descricao": "Colts cornerback Charvarius Ward said he's all-in on playing in 2027 one year after seriously contemplating retirement.",
+      "link": "https://www.espn.com/nfl/story/_/id/50903120/colts-charvarius-ward-sure-plans-play-2027",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T21:12Z",
+      "autor": "Stephen Holder",
+      "times": [
+        "IND"
+      ],
+      "atletas": [
+        {
+          "id": "4037361",
+          "nome": "Charvarius Ward",
+          "abrev": "IND",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "5909a53815ab",
+      "titulo": "Todd Monken not considering QB switch to \"spark\" Browns offense",
+      "descricao": "The Browns are still in the hunt for an AFC wild card spot with two weeks left in the season.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/todd-monken-not-considering-qb-switch-to-spark-browns-offense",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T21:10Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "CLE"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "9fad5378e705",
+      "titulo": "Nick Sirianni: I have no doubt Zach Ertz will get franchise reception record this week",
+      "descricao": "Sirianni expressed regret that Ertz did not set the record at home last Thursday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nick-sirianni-i-have-no-doubt-zach-ertz-will-get-franchise-reception-record-this-week",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T21:08Z",
+      "autor": "Josh Alper",
+      "times": [
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "15835",
+          "nome": "Zach Ertz",
+          "abrev": "PHI",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a8896e8adb1d",
+      "titulo": "Commanders turn to another ex-49er to aid hurting WR corps, sign Jauan Jennings",
+      "descricao": "With a banged-up receiving corps, the Commanders signed veteran Jauan Jennings to the practice squad Monday.",
+      "link": "https://www.espn.com/nfl/story/_/id/50902991/commanders-sign-wr-jauan-jennings-practice-squad",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T20:52Z",
+      "autor": "John Keim",
+      "times": [
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "393c3130873b",
+      "titulo": "New York Jets head coach Aaron Glenn makes waves with replay flag toss technique",
+      "descricao": "Glenn and the Jets are having fun on the sidelines after winning four of their past five games.",
+      "link": "https://www.espn.com/nfl/story/_/id/50902933/aaron-glenn-new-york-jets-challenge-flag-toss-viral",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-28T20:43Z",
+      "autor": "Rich Cimini",
+      "times": [
+        "NYJ"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4db9c3971fea",
+      "titulo": "How Cowboys can afford a George Pickens contract extension as Jerry Jones, Dak Prescott want to retain star WR",
+      "descricao": "The Cowboys might have to pull off some salary cap gymnastics to bring Pickens back on a multi-year deal",
+      "link": "https://www.cbssports.com/nfl/news/how-cowboys-can-afford-george-pickens-contract-extension/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-28T20:33Z",
+      "autor": "Carter Bahns",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "4426354",
+          "nome": "George Pickens",
+          "abrev": "DAL",
+          "posicao": "WR"
+        },
+        {
+          "id": "2577417",
+          "nome": "Dak Prescott",
+          "abrev": "DAL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b991635a52ba",
+      "titulo": "Raiders lose center Tyler Linderbaum for season with bicep injury",
+      "descricao": "Raiders center Tyler Linderbaum will miss the rest of the season after injuring his bicep on Sunday against the Titans.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/raiders-lose-center-tyler-linderbaum-for-season-with-bicep-injury",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-28T20:12Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "LV",
+        "TEN"
+      ],
+      "atletas": [
+        {
+          "id": "4360499",
+          "nome": "Tyler Linderbaum",
+          "abrev": "LV",
+          "posicao": "C"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "0d663b4d6afe",
       "titulo": "Tyler Shough will not return in Week 17, not ruled out for season finale",
       "descricao": "If Saints quarterback Tyler Shough is going to return this season, it will have to be in Week 18.",
@@ -22,6 +1139,30 @@
       ],
       "tipo_provavel": "lesao",
       "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9b7ba2424ce5",
+      "titulo": "Davante Adams injury update: Sean McVay gives Week 17 update on star WR vs. Buccaneers",
+      "descricao": "Adams (hamstring) has not played since Week 6",
+      "link": "https://www.cbssports.com/nfl/news/davante-adams-injury-update-sean-mcvay-week-17-vs-buccaneers/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-28T20:02Z",
+      "autor": "Zachary Pereles",
+      "times": [
+        "TB",
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "16800",
+          "nome": "Davante Adams",
+          "abrev": "LAR",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
       "idioma": "en"
     },
     {

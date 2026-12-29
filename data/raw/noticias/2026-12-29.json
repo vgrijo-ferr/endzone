@@ -1,0 +1,119 @@
+{
+  "dia": "2026-12-29",
+  "itens": [
+    {
+      "id": "4c53b3d1d88f",
+      "titulo": "Sources: Trotter bros -- Bucs' Josiah, Eagles' Jeremiah -- both have torn ACLs",
+      "descricao": "In a cruel twist of fate, Jeremiah Trotter Jr. and Josiah Trotter, brothers who were having outstanding 2026 NFL seasons, both sustained torn ACLs in Week 16.",
+      "link": "https://www.espn.com/nfl/story/_/id/50905521/trotter-brothers-suffer-torn-acls",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T03:45Z",
+      "autor": "",
+      "times": [
+        "TB",
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "4870998",
+          "nome": "Josiah Trotter",
+          "abrev": "TB",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "aea6fc5a0a38",
+      "titulo": "Giants convert Jahmyr Gibbs' fumble into an Isaiah Likely TD",
+      "descricao": "The Giants had only 25 yards in the third quarter.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-convert-jahmyr-gibbs-fumble-into-isaiah-likely-td",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T03:43Z",
+      "autor": "Charean Williams",
+      "times": [
+        "NYG",
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        },
+        {
+          "id": "4361050",
+          "nome": "Isaiah Likely",
+          "abrev": "NYG",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "583f3a4fd873",
+      "titulo": "Lions DB Brian Branch transported to hospital for evaluation of back injury",
+      "descricao": "Branch was injured on the final play of the first half on a hit on Giants quarterback J.J. McCarthy.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-db-brian-branch-transported-to-hospital-for-evaluation-of-back-injury",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T03:35Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DET",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4692025",
+          "nome": "Brian Branch",
+          "abrev": "DET",
+          "posicao": "S"
+        },
+        {
+          "id": "4433970",
+          "nome": "J.J. McCarthy",
+          "abrev": "NYG",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "85400099522b",
+      "titulo": "Lions DB Brian Branch questionable to return; J.J. McCarthy cleared",
+      "descricao": "Lions defensive back Brian Branch is questionable to return to the second half.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-db-brian-branch-questionable-to-return-j-j-mccarthy-cleared",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T03:12Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DET",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4692025",
+          "nome": "Brian Branch",
+          "abrev": "DET",
+          "posicao": "S"
+        },
+        {
+          "id": "4433970",
+          "nome": "J.J. McCarthy",
+          "abrev": "NYG",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    }
+  ]
+}
