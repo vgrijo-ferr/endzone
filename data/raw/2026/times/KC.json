@@ -246,7 +246,7 @@
         "idade": 23,
         "universidade": "Texas",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "defesa": [
@@ -258,7 +258,7 @@
         "idade": 24,
         "universidade": "Kansas State",
         "experiencia": 4,
-        "lesao": "Doubtful"
+        "lesao": "Questionable"
       },
       {
         "id": "4602389",
@@ -448,7 +448,7 @@
         "idade": 29,
         "universidade": "Louisiana Tech",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "5081927",

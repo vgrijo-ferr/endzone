@@ -79,16 +79,6 @@
         "lesao": null
       },
       {
-        "id": "4372019",
-        "nome": "Jerome Ford",
-        "camisa": "34",
-        "posicao": "RB",
-        "idade": 27,
-        "universidade": "Cincinnati",
-        "experiencia": 5,
-        "lesao": null
-      },
-      {
         "id": "4429782",
         "nome": "Josh Fryar",
         "camisa": "78",
@@ -331,16 +321,6 @@
         "lesao": null
       },
       {
-        "id": "4427401",
-        "nome": "Jared Harrison-Hunte",
-        "camisa": "98",
-        "posicao": "DE",
-        "idade": 26,
-        "universidade": "SMU",
-        "experiencia": 2,
-        "lesao": "Questionable"
-      },
-      {
         "id": "4431433",
         "nome": "Kalen King",
         "camisa": "35",
@@ -388,6 +368,16 @@
         "idade": 23,
         "universidade": "Ole Miss",
         "experiencia": 2,
+        "lesao": null
+      },
+      {
+        "id": "4900789",
+        "nome": "Cameron Robertson",
+        "camisa": "49",
+        "posicao": "LB",
+        "idade": 22,
+        "universidade": "SMU",
+        "experiencia": 0,
         "lesao": null
       },
       {
@@ -632,6 +622,16 @@
         "idade": 30,
         "universidade": "Arkansas",
         "experiencia": 8,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4427401",
+        "nome": "Jared Harrison-Hunte",
+        "camisa": "98",
+        "posicao": "DE",
+        "idade": 26,
+        "universidade": "SMU",
+        "experiencia": 2,
         "lesao": "Injured Reserve"
       },
       {

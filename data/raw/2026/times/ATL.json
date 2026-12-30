@@ -281,16 +281,6 @@
         "lesao": null
       },
       {
-        "id": "4431194",
-        "nome": "Billy Bowman Jr.",
-        "camisa": "33",
-        "posicao": "CB",
-        "idade": 23,
-        "universidade": "Oklahoma",
-        "experiencia": 2,
-        "lesao": "Questionable"
-      },
-      {
         "id": "4360386",
         "nome": "Sydney Brown",
         "camisa": "29",
@@ -592,6 +582,16 @@
         "idade": 26,
         "universidade": "Notre Dame",
         "experiencia": 3,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4431194",
+        "nome": "Billy Bowman Jr.",
+        "camisa": "33",
+        "posicao": "CB",
+        "idade": 23,
+        "universidade": "Oklahoma",
+        "experiencia": 2,
         "lesao": "Injured Reserve"
       },
       {

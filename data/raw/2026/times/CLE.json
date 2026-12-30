@@ -113,7 +113,7 @@
         "nome": "Dillon Gabriel",
         "camisa": "6",
         "posicao": "QB",
-        "idade": 25,
+        "idade": 26,
         "universidade": "Oregon",
         "experiencia": 2,
         "lesao": null
@@ -291,6 +291,16 @@
     ],
     "defesa": [
       {
+        "id": "4035817",
+        "nome": "Krys Barnes",
+        "camisa": "43",
+        "posicao": "LB",
+        "idade": 28,
+        "universidade": "UCLA",
+        "experiencia": 7,
+        "lesao": null
+      },
+      {
         "id": "3115336",
         "nome": "Derek Barnett",
         "camisa": "97",
@@ -319,16 +329,6 @@
         "universidade": "Georgia",
         "experiencia": 6,
         "lesao": "Questionable"
-      },
-      {
-        "id": "3040471",
-        "nome": "Maliek Collins",
-        "camisa": "96",
-        "posicao": "DT",
-        "idade": 31,
-        "universidade": "Nebraska",
-        "experiencia": 11,
-        "lesao": "Out"
       },
       {
         "id": "4242208",
@@ -571,6 +571,16 @@
         "posicao": "FB",
         "idade": 34,
         "universidade": "Rutgers",
+        "experiencia": 11,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "3040471",
+        "nome": "Maliek Collins",
+        "camisa": "96",
+        "posicao": "DT",
+        "idade": 31,
+        "universidade": "Nebraska",
         "experiencia": 11,
         "lesao": "Injured Reserve"
       },

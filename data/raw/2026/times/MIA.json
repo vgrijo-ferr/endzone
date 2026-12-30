@@ -239,16 +239,6 @@
         "lesao": null
       },
       {
-        "id": "4242512",
-        "nome": "Malik Willis",
-        "camisa": "2",
-        "posicao": "QB",
-        "idade": 27,
-        "universidade": "Liberty",
-        "experiencia": 5,
-        "lesao": "Out"
-      },
-      {
         "id": "4682745",
         "nome": "Jaylen Wright",
         "camisa": "5",
@@ -401,6 +391,16 @@
         "lesao": null
       },
       {
+        "id": "4383391",
+        "nome": "Jayden Price",
+        "camisa": null,
+        "posicao": "CB",
+        "idade": 26,
+        "universidade": "North Dakota State",
+        "experiencia": 1,
+        "lesao": null
+      },
+      {
         "id": "4431586",
         "nome": "Chop Robinson",
         "camisa": "44",
@@ -418,16 +418,6 @@
         "idade": 24,
         "universidade": "Texas Tech",
         "experiencia": 0,
-        "lesao": "Questionable"
-      },
-      {
-        "id": "4567225",
-        "nome": "Jaylin Simpson",
-        "camisa": "32",
-        "posicao": "S",
-        "idade": 26,
-        "universidade": "Auburn",
-        "experiencia": 1,
         "lesao": "Questionable"
       },
       {
@@ -635,6 +625,16 @@
         "lesao": "Injured Reserve"
       },
       {
+        "id": "4567225",
+        "nome": "Jaylin Simpson",
+        "camisa": "32",
+        "posicao": "S",
+        "idade": 26,
+        "universidade": "Auburn",
+        "experiencia": 1,
+        "lesao": "Injured Reserve"
+      },
+      {
         "id": "4714379",
         "nome": "Seydou Traore",
         "camisa": "83",
@@ -662,6 +662,16 @@
         "idade": 25,
         "universidade": "Virginia",
         "experiencia": 3,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4242512",
+        "nome": "Malik Willis",
+        "camisa": "2",
+        "posicao": "QB",
+        "idade": 27,
+        "universidade": "Liberty",
+        "experiencia": 5,
         "lesao": "Injured Reserve"
       }
     ]

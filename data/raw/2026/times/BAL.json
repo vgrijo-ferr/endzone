@@ -301,6 +301,16 @@
         "lesao": "Questionable"
       },
       {
+        "id": "4432661",
+        "nome": "Rayshaun Benny",
+        "camisa": "99",
+        "posicao": "DT",
+        "idade": 24,
+        "universidade": "Michigan",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
         "id": "4698244",
         "nome": "Teddye Buchanan",
         "camisa": "40",
@@ -341,16 +351,6 @@
         "lesao": "Questionable"
       },
       {
-        "id": "3858276",
-        "nome": "Jaylinn Hawkins",
-        "camisa": "21",
-        "posicao": "S",
-        "idade": 29,
-        "universidade": "California",
-        "experiencia": 7,
-        "lesao": "Questionable"
-      },
-      {
         "id": "4565350",
         "nome": "Jay Higgins IV",
         "camisa": "49",
@@ -388,7 +388,7 @@
         "idade": 23,
         "universidade": "Illinois State",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "2969961",
@@ -478,7 +478,7 @@
         "idade": 24,
         "universidade": "North Carolina",
         "experiencia": 1,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4430831",
@@ -602,6 +602,16 @@
         "idade": 23,
         "universidade": "Marshall",
         "experiencia": 2,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "3858276",
+        "nome": "Jaylinn Hawkins",
+        "camisa": "21",
+        "posicao": "S",
+        "idade": 29,
+        "universidade": "California",
+        "experiencia": 7,
         "lesao": "Injured Reserve"
       },
       {

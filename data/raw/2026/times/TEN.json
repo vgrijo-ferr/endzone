@@ -119,6 +119,16 @@
         "lesao": null
       },
       {
+        "id": "4912052",
+        "nome": "Justin Joly",
+        "camisa": null,
+        "posicao": "TE",
+        "idade": 22,
+        "universidade": "NC State",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
         "id": "4431437",
         "nome": "JC Latham",
         "camisa": "55",
@@ -136,16 +146,6 @@
         "idade": 26,
         "universidade": "UCLA",
         "experiencia": 2,
-        "lesao": null
-      },
-      {
-        "id": "4360978",
-        "nome": "David Martin-Robinson",
-        "camisa": "88",
-        "posicao": "TE",
-        "idade": 27,
-        "universidade": "Temple",
-        "experiencia": 3,
         "lesao": null
       },
       {
@@ -361,6 +361,16 @@
         "lesao": null
       },
       {
+        "id": "4373320",
+        "nome": "Erick Hallett II",
+        "camisa": "41",
+        "posicao": "S",
+        "idade": 26,
+        "universidade": "Pittsburgh",
+        "experiencia": 2,
+        "lesao": null
+      },
+      {
         "id": "4570469",
         "nome": "Marcus Harris",
         "camisa": "26",
@@ -481,16 +491,6 @@
         "lesao": null
       },
       {
-        "id": "4369835",
-        "nome": "Alontae Taylor",
-        "camisa": "24",
-        "posicao": "CB",
-        "idade": 28,
-        "universidade": "Tennessee",
-        "experiencia": 5,
-        "lesao": "Questionable"
-      },
-      {
         "id": "3117258",
         "nome": "Solomon Thomas",
         "camisa": "90",
@@ -595,6 +595,16 @@
         "lesao": "Injured Reserve"
       },
       {
+        "id": "4360978",
+        "nome": "David Martin-Robinson",
+        "camisa": "88",
+        "posicao": "TE",
+        "idade": 27,
+        "universidade": "Temple",
+        "experiencia": 3,
+        "lesao": "Injured Reserve"
+      },
+      {
         "id": "4569587",
         "nome": "Wan'Dale Robinson",
         "camisa": "4",
@@ -622,6 +632,16 @@
         "idade": 25,
         "universidade": "Tulane",
         "experiencia": 4,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4369835",
+        "nome": "Alontae Taylor",
+        "camisa": "24",
+        "posicao": "CB",
+        "idade": 28,
+        "universidade": "Tennessee",
+        "experiencia": 5,
         "lesao": "Injured Reserve"
       },
       {

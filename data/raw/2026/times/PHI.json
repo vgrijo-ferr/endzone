@@ -321,6 +321,16 @@
         "lesao": null
       },
       {
+        "id": "4431212",
+        "nome": "Junior Colson",
+        "camisa": null,
+        "posicao": "LB",
+        "idade": 24,
+        "universidade": "Michigan",
+        "experiencia": 3,
+        "lesao": null
+      },
+      {
         "id": "4682618",
         "nome": "Cooper DeJean",
         "camisa": "33",
@@ -491,16 +501,6 @@
         "lesao": null
       },
       {
-        "id": "4432777",
-        "nome": "Jeremiah Trotter Jr.",
-        "camisa": "54",
-        "posicao": "LB",
-        "idade": 24,
-        "universidade": "Clemson",
-        "experiencia": 3,
-        "lesao": "Doubtful"
-      },
-      {
         "id": "4872850",
         "nome": "Zion Wilson",
         "camisa": "79",
@@ -642,6 +642,16 @@
         "idade": 27,
         "universidade": "LSU",
         "experiencia": 1,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4432777",
+        "nome": "Jeremiah Trotter Jr.",
+        "camisa": "54",
+        "posicao": "LB",
+        "idade": 24,
+        "universidade": "Clemson",
+        "experiencia": 3,
         "lesao": "Injured Reserve"
       },
       {

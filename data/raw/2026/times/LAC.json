@@ -521,16 +521,6 @@
         "lesao": null
       },
       {
-        "id": "4374269",
-        "nome": "Teair Tart",
-        "camisa": "93",
-        "posicao": "DT",
-        "idade": 29,
-        "universidade": "Florida International",
-        "experiencia": 7,
-        "lesao": "Questionable"
-      },
-      {
         "id": "2979860",
         "nome": "Dalvin Tomlinson",
         "camisa": "94",
@@ -672,6 +662,16 @@
         "idade": 27,
         "universidade": "Northwestern",
         "experiencia": 6,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4374269",
+        "nome": "Teair Tart",
+        "camisa": "93",
+        "posicao": "DT",
+        "idade": 29,
+        "universidade": "Florida International",
+        "experiencia": 7,
         "lesao": "Injured Reserve"
       },
       {

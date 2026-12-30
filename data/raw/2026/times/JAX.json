@@ -119,6 +119,16 @@
         "lesao": "Questionable"
       },
       {
+        "id": "4040622",
+        "nome": "Michael Jordan",
+        "camisa": null,
+        "posicao": "G",
+        "idade": 28,
+        "universidade": "Ohio State",
+        "experiencia": null,
+        "lesao": null
+      },
+      {
         "id": "4917427",
         "nome": "Tanner Koziol",
         "camisa": "88",
@@ -156,7 +166,7 @@
         "idade": 25,
         "universidade": "West Virginia",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4430481",
@@ -196,7 +206,7 @@
         "idade": 27,
         "universidade": "Kentucky",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4430539",
@@ -301,16 +311,6 @@
         "lesao": null
       },
       {
-        "id": "4334300",
-        "nome": "Dennis Gardeck",
-        "camisa": "47",
-        "posicao": "LB",
-        "idade": 32,
-        "universidade": "Sioux Falls",
-        "experiencia": 9,
-        "lesao": "Questionable"
-      },
-      {
         "id": "3115383",
         "nome": "Davon Godchaux",
         "camisa": "94",
@@ -348,7 +348,7 @@
         "idade": 25,
         "universidade": "Texas A&M",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4047655",
@@ -408,14 +408,14 @@
         "idade": 27,
         "universidade": "Florida",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4432440",
         "nome": "Jabbar Muhammad",
         "camisa": "37",
         "posicao": "CB",
-        "idade": 24,
+        "idade": 25,
         "universidade": "Oregon",
         "experiencia": 1,
         "lesao": null
@@ -592,6 +592,16 @@
         "idade": 25,
         "universidade": "Washington",
         "experiencia": 0,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4334300",
+        "nome": "Dennis Gardeck",
+        "camisa": "47",
+        "posicao": "LB",
+        "idade": 32,
+        "universidade": "Sioux Falls",
+        "experiencia": 9,
         "lesao": "Injured Reserve"
       },
       {

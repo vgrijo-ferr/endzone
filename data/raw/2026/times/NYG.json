@@ -176,7 +176,7 @@
         "idade": 23,
         "universidade": "Michigan",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4040655",
@@ -348,16 +348,6 @@
         "idade": 24,
         "universidade": "Oklahoma State",
         "experiencia": 2,
-        "lesao": null
-      },
-      {
-        "id": "4426817",
-        "nome": "Jarvis Brownlee Jr.",
-        "camisa": "39",
-        "posicao": "CB",
-        "idade": 25,
-        "universidade": "Louisville",
-        "experiencia": 3,
         "lesao": null
       },
       {
@@ -590,16 +580,6 @@
         "idade": 24,
         "universidade": "Boston College",
         "experiencia": 0,
-        "lesao": null
-      },
-      {
-        "id": "4566158",
-        "nome": "Ben Sauls",
-        "camisa": "30",
-        "posicao": "PK",
-        "idade": 25,
-        "universidade": "Pittsburgh",
-        "experiencia": 1,
         "lesao": null
       },
       {
