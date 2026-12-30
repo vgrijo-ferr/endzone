@@ -2,6 +2,1252 @@
   "dia": "2026-12-30",
   "itens": [
     {
+      "id": "e77e713bb253",
+      "titulo": "Zach Ertz disappointed not to set Eagles record at home, frustrated with role",
+      "descricao": "TE Zach Ertz on Wednesday expressed disappointment about not getting the chance to break the Eagles receptions record at home last week.",
+      "link": "https://www.espn.com/nfl/story/_/id/50923870/zach-ertz-disappointed-not-set-eagles-record-home",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T23:51Z",
+      "autor": "Tim McManus",
+      "times": [
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "15835",
+          "nome": "Zach Ertz",
+          "abrev": "PHI",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4414be5ec5d7",
+      "titulo": "Mike Evans, Deebo Samuel did not practice Wednesday",
+      "descricao": "The 49ers played without wide receivers Mike Evans and Deebo Samuel in last Sunday's loss to the Chiefs and both players remained out of practice on Wednesday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-deebo-samuel-did-not-practice-wednesday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T23:18Z",
+      "autor": "Josh Alper",
+      "times": [
+        "KC",
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "16737",
+          "nome": "Mike Evans",
+          "abrev": "SF",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "47b99cf54bde",
+      "titulo": "Bengals sign CB Jalen Davis to active roster from the practice squad",
+      "descricao": "The Bengals signed cornerback Jalen Davis off the practice squad to the active roster, the team announced Wednesday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-sign-cb-jalen-davis-to-active-roster-from-the-practice-squad",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T23:15Z",
+      "autor": "Charean Williams",
+      "times": [
+        "CIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8b7c2b03df9e",
+      "titulo": "Lions WR Isaac TeSlaa says Monday's benching was because he overslept and missed a team meeting",
+      "descricao": "Lions wide receiver Isaac TeSlaa shed some more light on why he was inactive for Monday night's win over the Giants during a session with reporters on Wednesday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-wr-isaac-teslaa-says-mondays-benching-was-because-he-overslept-and-missed-a-team-meeting",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T23:09Z",
+      "autor": "Josh Alper",
+      "times": [
+        "DET",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "5123663",
+          "nome": "Isaac TeSlaa",
+          "abrev": "DET",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6f3386cb91f2",
+      "titulo": "Zach Ertz: I was disappointed last Thursday, but want to turn the page",
+      "descricao": "Eagles tight end Zach Ertz said on Wednesday he wants to \"turn the page\" from discussion about not breaking the Eagles' franchise reception record last Thursday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-ertz-i-was-disappointed-last-thursday-but-want-to-turn-the-page",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T23:02Z",
+      "autor": "Josh Alper",
+      "times": [
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "15835",
+          "nome": "Zach Ertz",
+          "abrev": "PHI",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3e226582c4fd",
+      "titulo": "Bucky Irving calls Tampa \"home\" in a social media post",
+      "descricao": "Bucky Irving may . . . or may not play again this season.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucky-irving-calls-tampa-home-in-a-social-media-post",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T23:00Z",
+      "autor": "Charean Williams",
+      "times": [
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "4596448",
+          "nome": "Bucky Irving",
+          "abrev": "TB",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9ae21c539e8c",
+      "titulo": "Saints QB Tyler Shough placed on IR, to remain starter in '27, says Kellen Moore",
+      "descricao": "The Saints placed QB Tyler Shough on injured reserve Wednesday, ending his season, but head coach Kellen Moore says Shough will remain the team's starter in 2027.",
+      "link": "https://www.espn.com/nfl/story/_/id/50923654/saints-qb-shough-placed-ir-remain-starter-2027",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T22:57Z",
+      "autor": "Katherine Terrell",
+      "times": [
+        "NO"
+      ],
+      "atletas": [
+        {
+          "id": "4360689",
+          "nome": "Tyler Shough",
+          "abrev": "NO",
+          "posicao": "QB"
+        },
+        {
+          "id": "4426339",
+          "nome": "Spencer Rattler",
+          "abrev": "NO",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "dfc5d16bf6f7",
+      "titulo": "Panthers' Ickey Ekwonu to make season debut at left guard",
+      "descricao": "Longtime Panthers left tackle Ickey Ekwonu will make his 2026 regular-season debut at a new position against the Seahawks on Sunday.",
+      "link": "https://www.espn.com/nfl/story/_/id/50923143/panthers-ickey-ekwonu-make-season-debut-left-guard",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T22:35Z",
+      "autor": "Mike Kaye",
+      "times": [
+        "CAR",
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "4427132",
+          "nome": "Ikem Ekwonu",
+          "abrev": "CAR",
+          "posicao": "OT"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "39f89cc86b37",
+      "titulo": "Caleb Williams calls Lions' fans' Pro Bowl votes for him \"smart\"",
+      "descricao": "The NFL will announce the Pro Bowl selections for this season at 10 p.m.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/caleb-williams-calls-lions-fans-pro-bowl-votes-for-him-smart",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T22:30Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DET",
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "fb7e17926f8d",
+      "titulo": "John Harbaugh says he has not talked to Aaron Rodgers",
+      "descricao": "The Giants are looking for another quarterback after J.J.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/john-harbaugh-says-he-has-not-talked-to-aaron-rodgers",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T22:25Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "NYG"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "919a2cbbf9b6",
+      "titulo": "Cowboys' George Pickens fined $100,000 for violating NFL's media policy, per report",
+      "descricao": "The wideout reportedly hasn't spoken to reporters in over a month",
+      "link": "https://www.cbssports.com/nfl/news/cowboys-george-pickens-fined-violating-media-policy-report/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-30T22:17Z",
+      "autor": "Jordan Dajani",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "4426354",
+          "nome": "George Pickens",
+          "abrev": "DAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "34d91654e36f",
+      "titulo": "John Harbaugh: Jaxson Dart is \"not close\" to returning",
+      "descricao": "Giants head coach John Harbaugh did not slam the door on the idea of quarterback Jaxson Dart's return to action earlier this week, but he didn't make it sound particularly likely on Wednesday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/john-harbaugh-jaxson-dart-is-not-close-to-returning",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T22:15Z",
+      "autor": "Josh Alper",
+      "times": [
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4689114",
+          "nome": "Jaxson Dart",
+          "abrev": "NYG",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ac907aca18ed",
+      "titulo": "NFL fines George Pickens $100,000 for violating the media access policy",
+      "descricao": "He is the first player fined for violating the media access policy since Marshawn Lynch in 2014.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-fines-george-pickens-100-000-for-violating-the-media-access-policy",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T22:06Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "4426354",
+          "nome": "George Pickens",
+          "abrev": "DAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c3f0a6f5c209",
+      "titulo": "Cowboys WR George Pickens fined $100K for violating NFL's media policy",
+      "descricao": "The NFL has fined Cowboys wide receiver George Pickens $100,000 for failing to adhere to the league's media policy.",
+      "link": "https://www.espn.com/nfl/story/_/id/50922942/cowboys-wr-pickens-fined-100k-violating-nfl-media-policy",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T22:01Z",
+      "autor": "Todd Archer",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "4426354",
+          "nome": "George Pickens",
+          "abrev": "DAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ea69a62bd043",
+      "titulo": "Mike LaFleur backs Monti Ossenfort, but not surprised by Cardinals firing GM",
+      "descricao": "Mike LaFleur said he wasn't surprised when Cardinals GM Monti Ossenfort was fired.",
+      "link": "https://www.espn.com/nfl/story/_/id/50923172/mike-lafleur-unsurprised-cards-firing-gm-monti-ossenfort",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T21:57Z",
+      "autor": "Josh Weinfuss",
+      "times": [
+        "ARI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8bd29c8ba951",
+      "titulo": "Saints place Tyler Shough on IR, officially ending his 2026 season",
+      "descricao": "Tyler Shough has officially taken his last snap of the 2026 season.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-place-tyler-shough-on-ir-officially-ending-his-2026-season",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T21:57Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "NO"
+      ],
+      "atletas": [
+        {
+          "id": "4360689",
+          "nome": "Tyler Shough",
+          "abrev": "NO",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "da396f7bc91e",
+      "titulo": "Xavier Worthy remains out of Chiefs practice on Wednesday",
+      "descricao": "The Chiefs practiced without wide receiver Xavier Worthy again on Wednesday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/xavier-worthy-remains-out-of-chiefs-practice-on-wednesday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T21:50Z",
+      "autor": "Josh Alper",
+      "times": [
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "4683062",
+          "nome": "Xavier Worthy",
+          "abrev": "KC",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "905f0403a2c4",
+      "titulo": "Why Lions fans are voting for Bears QB Caleb Williams for the Pro Bowl",
+      "descricao": "Lions fans have a sneaky strategy to make the Bears signal-caller a first-ballot Pro Bowler.",
+      "link": "https://www.espn.com/nfl/story/_/id/50922344/detroit-lions-fans-vote-caleb-williams-pro-bowl",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T21:48Z",
+      "autor": "Eric Woodyard and Courtney Cronin",
+      "times": [
+        "CHI",
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f1cb25a409be",
+      "titulo": "2027 NFL Pro Bowl: Where to watch roster selection show",
+      "descricao": "The NFL is set to unveil the selections for this season's Pro Bowl team.",
+      "link": "https://www.espn.com/nfl/story/_/id/50921870/2027-nfl-pro-bowl-where-watch-roster-selection-show",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T21:43Z",
+      "autor": "Andrew Woodin",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "772b757da9b1",
+      "titulo": "49ers put Romello Height on IR, sign Ogbo Okoronkwo to 53-man roster",
+      "descricao": "49ers rookie defensive end Romello Height's first NFL season may be over.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-put-romello-height-on-ir-sign-ogbo-okoronkwo-to-53-man-roster",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T21:33Z",
+      "autor": "Josh Alper",
+      "times": [
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "4432244",
+          "nome": "Romello Height",
+          "abrev": "SF",
+          "posicao": "DE"
+        },
+        {
+          "id": "3052667",
+          "nome": "Ogbo Okoronkwo",
+          "abrev": "SF",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "aae504a560c9",
+      "titulo": "Davante Adams will not practice this week",
+      "descricao": "It sounds less and less likely that Rams receiver Davante Adams will be able to play again in 2026.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/davante-adams-will-not-practice-this-week",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T21:32Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "16800",
+          "nome": "Davante Adams",
+          "abrev": "LAR",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2a365c84a0a0",
+      "titulo": "Rams QB Stetson Bennett suspended for remainder of regular season, Ty Simpson to become backup",
+      "descricao": "With the former Georgia star sidelined for the final two weeks of the regular season, rookie Ty Simpson steps in as Matthew Stafford's primary backup",
+      "link": "https://www.cbssports.com/nfl/news/rams-qb-stetson-bennett-suspended-two-games-performance-enhacing-substance/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-30T21:27Z",
+      "autor": "Jordan Dajani",
+      "times": [
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "4685522",
+          "nome": "Ty Simpson",
+          "abrev": "LAR",
+          "posicao": "QB"
+        },
+        {
+          "id": "12483",
+          "nome": "Matthew Stafford",
+          "abrev": "LAR",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "bcdd05d6aaa6",
+      "titulo": "3 keys to Jaguars' playoff run: Lawrence/Washington bond, pass rush, Cam Little",
+      "descricao": "With two weeks until the playoffs, Jacksonville has time to focus on three areas that can make a difference in January.",
+      "link": "https://www.espn.com/nfl/story/_/id/50921516/jaguars-key-playoffs-lawrence-washington-hines-allen",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T21:24Z",
+      "autor": "Michael DiRocco",
+      "times": [
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4360310",
+          "nome": "Trevor Lawrence",
+          "abrev": "JAX",
+          "posicao": "QB"
+        },
+        {
+          "id": "4432620",
+          "nome": "Parker Washington",
+          "abrev": "JAX",
+          "posicao": "WR"
+        },
+        {
+          "id": "3915239",
+          "nome": "Josh Hines-Allen",
+          "abrev": "JAX",
+          "posicao": "DE"
+        },
+        {
+          "id": "4686361",
+          "nome": "Cam Little",
+          "abrev": "JAX",
+          "posicao": "PK"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2d132b7b19b8",
+      "titulo": "Rams' Stetson Bennett suspended by NFL for two games for PED policy violation",
+      "descricao": "Rams quarterback Stetson Bennett IV has been suspended for the final two games of the season for violating the NFL's performance-enhancing substances policy.",
+      "link": "https://www.espn.com/nfl/story/_/id/50922646/rams-qb-stetson-bennett-suspended-two-games-nfl",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T21:23Z",
+      "autor": "Sarah Barshop",
+      "times": [
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "4259553",
+          "nome": "Stetson Bennett IV",
+          "abrev": "LAR",
+          "posicao": "QB"
+        },
+        {
+          "id": "4685522",
+          "nome": "Ty Simpson",
+          "abrev": "LAR",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "007916d25f2d",
+      "titulo": "16.44 million dialed up Texans-Eagles on Christmas Eve",
+      "descricao": "There's no audience like a captive audience.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/16-44-million-dialed-up-texans-eagles-on-christmas-eve",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T21:05Z",
+      "autor": "Mike Florio",
+      "times": [
+        "HOU",
+        "PHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2417d22c428c",
+      "titulo": "NFL suspends Rams backup QB Stetson Bennett two games",
+      "descricao": "The NFL announced it has suspended Rams backup quarterback Stetson Bennett for two games, ending his regular season.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-suspends-rams-backup-qb-stetson-bennett-two-games",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T21:00Z",
+      "autor": "Charean Williams",
+      "times": [
+        "LAR"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "52e642fc585f",
+      "titulo": "Jets QB Geno Smith: 'No place' in NFL for hit by Patriots' Milton Williams",
+      "descricao": "Jets quarterback Geno Smith is still miffed by the low hit that caused his knee injury, delivered by Patriots defensive tackle Milton Williams.",
+      "link": "https://www.espn.com/nfl/story/_/id/50921863/jets-qb-smith-no-place-nfl-hit-patriots-dt-williams",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T20:56Z",
+      "autor": "Rich Cimini",
+      "times": [
+        "NYJ",
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "15864",
+          "nome": "Geno Smith",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        },
+        {
+          "id": "4239699",
+          "nome": "Milton Williams",
+          "abrev": "NE",
+          "posicao": "DT"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ed29ce6c6bff",
+      "titulo": "Will McCarthy continue to call plays?",
+      "descricao": "Brooke Pryor on Mike McCarthy's decision to remain the playcaller and Drew Allar as QB1.",
+      "link": "https://www.espn.com/video/clip/_/id/50922507/will-mccarthy-continue-call-plays",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T20:55Z",
+      "autor": "",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4714771",
+          "nome": "Drew Allar",
+          "abrev": "PIT",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "85a2fa4fadff",
+      "titulo": "Bengals RB Chase Brown set to return for potential AFC North clincher vs. Ravens",
+      "descricao": "Bengals running back Chase Brown doesn't have an injury status for Thursday night's game against the Ravens and is set to return.",
+      "link": "https://www.espn.com/nfl/story/_/id/50922126/bengals-rb-chase-brown-set-return-vs-ravens",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T20:48Z",
+      "autor": "",
+      "times": [
+        "CIN",
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "4362238",
+          "nome": "Chase Brown",
+          "abrev": "CIN",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "242e18bc8f63",
+      "titulo": "Mike McCarthy: I think everybody should be excited about Drew Allar playing",
+      "descricao": "Allar will become the fourth QB to start a game for the Steelers this season when Pittsburgh plays Tennessee on Sunday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-i-think-everybody-should-be-excited-about-drew-allar-playing",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T20:48Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "4714771",
+          "nome": "Drew Allar",
+          "abrev": "PIT",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a37553d29c17",
+      "titulo": "Should Jets start Cade Klubnik if Geno Smith is healthy?",
+      "descricao": "Should Jets start Cade Klubnik if Geno Smith is healthy?",
+      "link": "https://www.espn.com/video/clip/_/id/50922378/should-jets-start-cade-klubnik-geno-smith-healthy",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T20:45Z",
+      "autor": "",
+      "times": [
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "15864",
+          "nome": "Geno Smith",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        },
+        {
+          "id": "4685413",
+          "nome": "Cade Klubnik",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "320cdd13cffa",
+      "titulo": "Vikings open practice window for LB Bo Richter",
+      "descricao": "Vikings core special teams player Bo Richter is returning to practice today.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-open-practice-window-for-lb-bo-richter",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T20:43Z",
+      "autor": "Charean Williams",
+      "times": [
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "4875564",
+          "nome": "Bo Richter",
+          "abrev": "MIN",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f637f1e31534",
+      "titulo": "Packers' Zaire Franklin fined by NFL, not suspended for Kyle Monangai leg grab",
+      "descricao": "The NFL has fined Zaire Franklin but will not suspend the Packers LB for grabbing the leg of Bears RB Kyle Monangai on Christmas Day.",
+      "link": "https://www.espn.com/nfl/story/_/id/50922210/zaire-franklin-fined-not-suspended-kyle-monangai-grab",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T20:33Z",
+      "autor": "",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4608686",
+          "nome": "Kyle Monangai",
+          "abrev": "CHI",
+          "posicao": "RB"
+        },
+        {
+          "id": "3124005",
+          "nome": "Zaire Franklin",
+          "abrev": "GB",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "52d7e8ea1dc3",
+      "titulo": "Packers' Zaire Franklin issued fine for tackle that hurt Bears' Kyle Monangai",
+      "descricao": "Monangai suffered a sprained MCL on the play some are calling 'dirty'",
+      "link": "https://www.cbssports.com/nfl/news/packers-zaire-franklin-issued-fine-tackle-bears-kyle-monangai/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-30T20:33Z",
+      "autor": "Jordan Dajani",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "3124005",
+          "nome": "Zaire Franklin",
+          "abrev": "GB",
+          "posicao": "LB"
+        },
+        {
+          "id": "4608686",
+          "nome": "Kyle Monangai",
+          "abrev": "CHI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2b77d0faee84",
+      "titulo": "Cardinals place C Jon Gaines II on injured reserve",
+      "descricao": "The Cardinals placed offensive lineman Jon Gaines II on injured reserve Wednesday, the team announced.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-place-c-jon-gaines-ii-on-injured-reserve",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T20:30Z",
+      "autor": "Charean Williams",
+      "times": [
+        "ARI"
+      ],
+      "atletas": [
+        {
+          "id": "4367199",
+          "nome": "Jon Gaines II",
+          "abrev": "ARI",
+          "posicao": "G"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "042ca27ac66a",
+      "titulo": "Panthers to start Ikem Ekwonu at left guard against Seahawks, Jaycee Horn to return",
+      "descricao": "The Panthers expect to get a pair of players back in the lineup against the Seahawks this weekend and one of them will be moving to a new position.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-to-start-ikem-ekwonu-at-left-guard-against-seahawks-jaycee-horn-to-return",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T20:27Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CAR",
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "4427132",
+          "nome": "Ikem Ekwonu",
+          "abrev": "CAR",
+          "posicao": "OT"
+        },
+        {
+          "id": "4362847",
+          "nome": "Jaycee Horn",
+          "abrev": "CAR",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "93bf88c9bd4d",
+      "titulo": "Agent's Take: How 2026 performance bonuses can get Christian Watson, James Cook, others paid",
+      "descricao": "With the end of the 2026 season fast approaching, Joel Corry breaks down how some of the league's biggest names can earn themselves an extra payday over the next two weeks",
+      "link": "https://www.cbssports.com/nfl/news/agents-take-2026-performance-bonuses-christian-watson-james-cook-paid/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-30T20:16Z",
+      "autor": "Joel Corry",
+      "times": [
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4248528",
+          "nome": "Christian Watson",
+          "abrev": "GB",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "64f5ef85d9e6",
+      "titulo": "Zaire Franklin fined $17,911 for grabbing Kyle Monangai's leg after play",
+      "descricao": "Franklin plans to appeal the fine.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zaire-franklin-fined-17-911-for-grabbing-kyle-monangais-leg-after-play",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T20:15Z",
+      "autor": "Josh Alper",
+      "times": [
+        "GB",
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "3124005",
+          "nome": "Zaire Franklin",
+          "abrev": "GB",
+          "posicao": "LB"
+        },
+        {
+          "id": "4608686",
+          "nome": "Kyle Monangai",
+          "abrev": "CHI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "687e0a5d3607",
+      "titulo": "A New Year's Eve AFC North clincher on the line as the Bengals host the Ravens",
+      "descricao": "Everything is set up for the Bengals to make it one of the best New Year's Eve celebrations in the city of Cincinnati's history on Thursday night.",
+      "link": "http://www.espn.com/nfl/preview?gameId=401873156",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T20:14Z",
+      "autor": "",
+      "times": [
+        "CIN",
+        "BAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f774d5104854",
+      "titulo": "Titans' Tony Pollard offers sad response when asked about his favorite memory at Nissan Stadium",
+      "descricao": "Tennessee is set to play its final game in its first home this Sunday",
+      "link": "https://www.cbssports.com/nfl/news/titans-tony-pollard-sad-response-favorite-memory-nissan-stadium/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-30T20:09Z",
+      "autor": "Jordan Dajani",
+      "times": [
+        "TEN"
+      ],
+      "atletas": [
+        {
+          "id": "3916148",
+          "nome": "Tony Pollard",
+          "abrev": "TEN",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "09546379763f",
+      "titulo": "Ravens rule out Kyle Hamilton, Ronnie Stanley for Thursday night",
+      "descricao": "The Ravens will be missing key players on both sides of the ball as they try to close out 2026 with a win.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-rule-out-kyle-hamilton-ronnie-stanley-for-thursday-night",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T20:04Z",
+      "autor": "Josh Alper",
+      "times": [
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "4575517",
+          "nome": "Kyle Hamilton",
+          "abrev": "BAL",
+          "posicao": "S"
+        },
+        {
+          "id": "2980153",
+          "nome": "Ronnie Stanley",
+          "abrev": "BAL",
+          "posicao": "OT"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a02435c6aa0b",
+      "titulo": "Chase Brown good to go for Bengals vs. Ravens on Thursday night",
+      "descricao": "Bengals running back Chase Brown will be back on Thursday night.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chase-brown-good-to-go-for-bengals-vs-ravens-on-thursday-night",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T19:55Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "BAL",
+        "CIN"
+      ],
+      "atletas": [
+        {
+          "id": "4362238",
+          "nome": "Chase Brown",
+          "abrev": "CIN",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e3c126ca7ad4",
+      "titulo": "Mike LaFleur on Cardinals GM search: Hire the best person, I can mesh with anyone",
+      "descricao": "Cardinals head coach Mike LaFleur met the media on Wednesday for the first time since the team fired General Manager Monti Ossenfort and said it was not a development that he had on his \"bingo card\" for his first season in Arizona.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-lafleur-on-cardinals-gm-search-hire-the-best-person-i-can-mesh-with-anyone",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T19:54Z",
+      "autor": "Josh Alper",
+      "times": [
+        "ARI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6e845c67d279",
+      "titulo": "49ers open WR De’Zhaun Stribling's 21-day practice window",
+      "descricao": "San Francisco is getting a key young player back on the practice field.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-open-wr-dezhaun-striblings-21-day-practice-window",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T19:38Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "SF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1e892f3129df",
+      "titulo": "Bijan Robinson says he will play this weekend",
+      "descricao": "The Falcons aren't playing for anything the rest of the way, but that isn't going to keep running back Bijan Robinson from getting back on the field.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bijan-robinson-says-he-will-play-this-weekend",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T19:23Z",
+      "autor": "Josh Alper",
+      "times": [
+        "ATL"
+      ],
+      "atletas": [
+        {
+          "id": "4430807",
+          "nome": "Bijan Robinson",
+          "abrev": "ATL",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3ddbafff7377",
+      "titulo": "Todd Monken anticipates Tyson Campbell won't play in Week 17 vs. Colts",
+      "descricao": "The Browns are unlikely to have one of their starting cornerbacks for this weekend's key matchup with the Colts.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/todd-monken-anticipates-tyson-campbell-wont-play-in-week-17-vs-colts",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T19:19Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "CLE",
+        "IND"
+      ],
+      "atletas": [
+        {
+          "id": "4379397",
+          "nome": "Tyson Campbell",
+          "abrev": "CLE",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2d0a785c69ac",
+      "titulo": "Sirianni declines to say if he's received assurances from Eagles on job status",
+      "descricao": "Eagles coach Nick Sirianni on Wednesday declined to say whether he has received assurances about his job security from owner Jeffrey Lurie.",
+      "link": "https://www.espn.com/nfl/story/_/id/50921202/sirianni-declines-say-received-reassurances-eagles",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T19:16Z",
+      "autor": "Tim McManus",
+      "times": [
+        "PHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b6e35d26b336",
+      "titulo": "Colts LT Bernhard Raimann won't play again in 2026 due to lingering hip injury",
+      "descricao": "Colts left tackle Bernhard Raimann will miss the team's final two games with a hip injury that will require surgery.",
+      "link": "https://www.espn.com/nfl/story/_/id/50921528/colts-shut-bernhard-raimann-left-tackle-faces-hip-surgery",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T19:15Z",
+      "autor": "Stephen Holder",
+      "times": [
+        "IND"
+      ],
+      "atletas": [
+        {
+          "id": "4362580",
+          "nome": "Bernhard Raimann",
+          "abrev": "IND",
+          "posicao": "OT"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "00b3f5a78f69",
+      "titulo": "Titans claim TE Justin Joly off waivers",
+      "descricao": "The Titans have made several roster moves ahead of Week 17, including the addition of a tight end off of the waiver wire.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-claim-te-justin-joly-off-waivers",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T19:14Z",
+      "autor": "Josh Alper",
+      "times": [
+        "TEN"
+      ],
+      "atletas": [
+        {
+          "id": "4912052",
+          "nome": "Justin Joly",
+          "abrev": "TEN",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "24328f2abb91",
+      "titulo": "Nick Sirianni on future: Not thinking about anything other than next game",
+      "descricao": "Sirianni declined to say if he's spoken to ownership about his job security.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nick-sirianni-on-future-not-thinking-about-anything-other-than-next-game",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T19:03Z",
+      "autor": "Josh Alper",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "078bac6a9547",
+      "titulo": "Mike Vrabel: Drake Maye won't practice today, he's continuing to work hard to get back",
+      "descricao": "Patriots head coach Mike Vrabel is preaching focus.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-vrabel-drake-maye-wont-practice-today-hes-continuing-to-work-hard-to-get-back",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T18:41Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4431452",
+          "nome": "Drake Maye",
+          "abrev": "NE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7e7658b11604",
+      "titulo": "Falcons RB Bijan Robinson says he'll return from knee injury, play in Week 17",
+      "descricao": "Falcons RB Bijan Robinson said he will play in Week 17 after missing last week's game with a knee injury.",
+      "link": "https://www.espn.com/nfl/story/_/id/50921171/falcons-bijan-robinson-says-play-week-17-vs-saints",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T18:32Z",
+      "autor": "Marc Raimondi",
+      "times": [
+        "ATL"
+      ],
+      "atletas": [
+        {
+          "id": "4430807",
+          "nome": "Bijan Robinson",
+          "abrev": "ATL",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9c9bf32f96bf",
+      "titulo": "Falcons making the wrong kind of history this season",
+      "descricao": "Marc Raimondi details the Falcons struggling at QB again as they accomplish stuff that hasn't happened since 1962.",
+      "link": "https://www.espn.com/video/clip/_/id/50895339/falcons-making-wrong-kind-history-season",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T18:27Z",
+      "autor": "",
+      "times": [
+        "ATL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7ad1577113d7",
+      "titulo": "Report: Aaron Rodgers is \"in the conversation\" for the Giants",
+      "descricao": "It's unlikely but not impossible.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-aaron-rodgers-is-in-the-conversation-for-the-giants",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T18:27Z",
+      "autor": "Mike Florio",
+      "times": [
+        "NYG"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "9e967c308823",
       "titulo": "Jaxon Smith-Njigba wins first career NFC offensive player of the week award",
       "descricao": "Seahawks receiver Jaxon Smith-Njigba continued his terrific season in the Week 16 victory over the Rams.",
