@@ -1,0 +1,59 @@
+{
+  "dia": "2026-12-30",
+  "itens": [
+    {
+      "id": "2d6ad3ddeffc",
+      "titulo": "Bears' Ben Johnson calls out Franklin's actions that led to Monangai injury",
+      "descricao": "Bears coach Ben Johnson, addressing the actions of Packers linebacker Zaire Franklin that led to running back Kyle Monangai's knee injury on Christmas Day, said Tuesday, \"When I turned on the tape, I was not happy with what I saw.\"",
+      "link": "https://www.espn.com/nfl/story/_/id/50913686/bears-ben-johnson-addresses-zaire-franklin-post-whistle-actions-injured-kyle-monangai",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T05:50Z",
+      "autor": "Courtney Cronin",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "3124005",
+          "nome": "Zaire Franklin",
+          "abrev": "GB",
+          "posicao": "LB"
+        },
+        {
+          "id": "4608686",
+          "nome": "Kyle Monangai",
+          "abrev": "CHI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0fb7ec944ad6",
+      "titulo": "NFL Network reporter retracts portion of George Pickens report",
+      "descricao": "The reasons for the first-drive benching of Cowboys receiver George Pickens in the Week 15 loss to the Rams became an unexpected topic of discussion, and controversy, on Tuesday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-network-reporter-retracts-portion-of-george-pickens-report",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T03:24Z",
+      "autor": "Mike Florio",
+      "times": [
+        "DAL",
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "4426354",
+          "nome": "George Pickens",
+          "abrev": "DAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    }
+  ]
+}

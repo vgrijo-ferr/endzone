@@ -2,6 +2,610 @@
   "dia": "2026-12-29",
   "itens": [
     {
+      "id": "36ba5b0f86d1",
+      "titulo": "Stefon Diggs, Treylon Burks listed as non-participants Tuesday",
+      "descricao": "The Commanders did not practice Tuesday, but they were required to release an estimated injury report ahead of Saturday's game against the Jaguars.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/stefon-diggs-treylon-burks-listed-as-non-participants-tuesday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T02:31Z",
+      "autor": "Charean Williams",
+      "times": [
+        "JAX",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "2976212",
+          "nome": "Stefon Diggs",
+          "abrev": "WSH",
+          "posicao": "WR"
+        },
+        {
+          "id": "4567156",
+          "nome": "Treylon Burks",
+          "abrev": "WSH",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b11455b189f9",
+      "titulo": "Trevor Lawrence is not on the Jaguars' injury report",
+      "descricao": "Trevor Lawrence is not on the Jaguars' first injury report of the week.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-is-not-on-the-jaguars-injury-report",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T02:07Z",
+      "autor": "Charean Williams",
+      "times": [
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4360310",
+          "nome": "Trevor Lawrence",
+          "abrev": "JAX",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3889c06c10f6",
+      "titulo": "Chargers assistant Dylan Roney to join Brian Kelly's staff at Western Michigan",
+      "descricao": "Chargers outside linebackers coach Dylan Roney is joining Brian Kelly at Western Michigan.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-assistant-dylan-roney-to-join-brian-kellys-staff-at-western-michigan",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T01:40Z",
+      "autor": "Charean Williams",
+      "times": [
+        "LAC"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ea05dd432545",
+      "titulo": "Roger Goodell applauds Chargers and Dolphins for not tanking",
+      "descricao": "The first rule of Tank Club is you do not talk about Tank Club.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/roger-goodell-applauds-chargers-and-dolphins-for-not-tanking",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T01:27Z",
+      "autor": "Mike Florio",
+      "times": [
+        "LAC",
+        "MIA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "caf75eee4d8d",
+      "titulo": "No audience numbers have emerged for Week 16",
+      "descricao": "Much was made about the NFL's first ever five-day stretch of football — Thursday through Monday, with eight standalone games and 49ers-Chiefs leading the 4:25 p.m.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/no-audience-numbers-have-emerged-for-week-16",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T00:55Z",
+      "autor": "Mike Florio",
+      "times": [
+        "KC",
+        "SF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "548e27f97eed",
+      "titulo": "Chiefs second-year DE Ashton Gillotte records two sacks, forced fumble vs. 49ers",
+      "descricao": "If Kansas City wants to continue leaning on its defense in the playoffs, Ashton Gillotte will need to continue his stellar play.",
+      "link": "https://www.espn.com/nfl/story/_/id/50913760/chiefs-defense-gillotte-stars-sacks-win-49ers",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T00:45Z",
+      "autor": "Nate Taylor",
+      "times": [
+        "KC",
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "4684432",
+          "nome": "Ashton Gillotte",
+          "abrev": "KC",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "79c7336d36a7",
+      "titulo": "Former Falcons DE Jonathan Massaquoi dies at 38",
+      "descricao": "Former Falcons defensive end Jonathan Massaquoi died Tuesday at the age of 38, the team announced.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/former-falcons-de-jonathan-massaquoi-dies-at-38",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T00:39Z",
+      "autor": "Charean Williams",
+      "times": [
+        "ATL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2d6ad3ddeffc",
+      "titulo": "Bears' Ben Johnson calls out Franklin's actions that led to Monangai injury",
+      "descricao": "Bears coach Ben Johnson, addressing the actions of Packers linebacker Zaire Franklin that led to running back Kyle Monangai's knee injury on Christmas Day, said Tuesday, \"When I turned on the tape, I was not happy with what I saw.\"",
+      "link": "https://www.espn.com/nfl/story/_/id/50913686/bears-ben-johnson-addresses-zaire-franklin-post-whistle-actions-injured-kyle-monangai",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T00:16Z",
+      "autor": "Courtney Cronin",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "3124005",
+          "nome": "Zaire Franklin",
+          "abrev": "GB",
+          "posicao": "LB"
+        },
+        {
+          "id": "4608686",
+          "nome": "Kyle Monangai",
+          "abrev": "CHI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "15a7f75ec117",
+      "titulo": "Jacory Croskey-Merritt has given Commanders' run game a needed spark",
+      "descricao": "With a host of receivers down, Jacory Croskey-Merritt and the Washington run game are beginning to step up.",
+      "link": "https://www.espn.com/nfl/story/_/id/50912702/croskey-merritt-commanders-rush-jags-playoffs-nfc-east",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T00:14Z",
+      "autor": "John Keim",
+      "times": [
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "4575131",
+          "nome": "Jacory Croskey-Merritt",
+          "abrev": "WSH",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3b48020a3425",
+      "titulo": "Behind the Cards' firing GM Monti Ossenfort",
+      "descricao": "Josh Weinfuss breaks down the Cardinals' firing of GM Monti Ossenfort on Tuesday.",
+      "link": "https://www.espn.com/video/clip/_/id/50914433/behind-cards-firing-gm-monti-ossenfort",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T00:10Z",
+      "autor": "",
+      "times": [
+        "ARI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3afb7b8832b6",
+      "titulo": "5 ways Aaron Glenn has flipped the Jets' narrative, including one about his job security",
+      "descricao": "The Jets have gone 4-1 since Week 11, including a thumping of the Patriots, as Aaron Glenn's future in New York appears stronger.",
+      "link": "https://www.espn.com/nfl/story/_/id/50913417/jets-turnaround-aaron-glenn-david-bailey",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T00:04Z",
+      "autor": "Rich Cimini",
+      "times": [
+        "NYJ",
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4685248",
+          "nome": "David Bailey",
+          "abrev": "NYJ",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0855a56224be",
+      "titulo": "Utah RB Wayshawn Parker says he will declare for the 2027 draft",
+      "descricao": "Utah running back Wayshawn Parker will enter the NFL draft after the Utes' season ends, he said Tuesday during the Fiesta Bowl media day.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/utah-rb-wayshawn-parker-says-he-will-declare-for-the-2027-draft",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T23:54Z",
+      "autor": "Charean Williams",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cec94016eae1",
+      "titulo": "Goodell applauds Fins, Bolts playing to win despite No. 1 pick closer with loss",
+      "descricao": "NFL commissioner Roger Goodell wrote in a memo that \"Week 16 was one of the proudest moments\" of the season for him because of the intensity of the competition.",
+      "link": "https://www.espn.com/nfl/story/_/id/50913905/goodell-applauds-dolphins-chargers-trying-win-game",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T23:47Z",
+      "autor": "",
+      "times": [
+        "MIA",
+        "LAC",
+        "NYJ",
+        "BAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0f1b3d9a1080",
+      "titulo": "Chargers place DL Teair Tart on IR",
+      "descricao": "The Chargers placed defensive lineman Teair Tart on injured reserve Tuesday, the team announced.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-place-dl-teair-tart-on-ir",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T23:41Z",
+      "autor": "Charean Williams",
+      "times": [
+        "LAC"
+      ],
+      "atletas": [
+        {
+          "id": "4374269",
+          "nome": "Teair Tart",
+          "abrev": "LAC",
+          "posicao": "DT"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "63d15626a1fa",
+      "titulo": "Cockcroft: Make sure you start DeMarcco Hellams in Week 17",
+      "descricao": "Cockcroft: Make sure you start DeMarcco Hellams in Week 17",
+      "link": "https://www.espn.com/video/clip/_/id/50914130/make-sure-start-demarcco-hellams-week-17",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T23:25Z",
+      "autor": "",
+      "times": [
+        "ATL"
+      ],
+      "atletas": [
+        {
+          "id": "4567111",
+          "nome": "DeMarcco Hellams",
+          "abrev": "ATL",
+          "posicao": "S"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "075072edcfc4",
+      "titulo": "The Ashton Jeanty fantasy upside in Week 17 vs. Cardinals",
+      "descricao": "The Ashton Jeanty fantasy upside in Week 17 vs. Cardinals",
+      "link": "https://www.espn.com/video/clip/_/id/50914114/the-ashton-jeanty-fantasy-upside-week-17-vs-cardinals",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T23:23Z",
+      "autor": "",
+      "times": [
+        "ARI",
+        "LV"
+      ],
+      "atletas": [
+        {
+          "id": "4890973",
+          "nome": "Ashton Jeanty",
+          "abrev": "LV",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d1204b9d36dd",
+      "titulo": "Why Cockcroft is encouraging fantasy managers to take the Raiders' defense in Week 17",
+      "descricao": "Why Cockcroft is encouraging fantasy managers to take the Raiders' defense in Week 17",
+      "link": "https://www.espn.com/video/clip/_/id/50913980/why-cockcroft-encouraging-fantasy-managers-take-raiders-defense-week-17",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T23:15Z",
+      "autor": "",
+      "times": [
+        "LV"
+      ],
+      "atletas": [
+        {
+          "id": "3916655",
+          "nome": "Maxx Crosby",
+          "abrev": "LV",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "21c17c8e1b8a",
+      "titulo": "Falcons place DB Billy Bowman on IR",
+      "descricao": "The Falcons placed defensive back Billy Bowman on injured reserve, the team announced Tuesday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-place-db-billy-bowman-on-ir",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T23:06Z",
+      "autor": "Charean Williams",
+      "times": [
+        "ATL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a1386b2d2098",
+      "titulo": "Commanders dealing with continued uncertainty at receiver",
+      "descricao": "John Keim reports on Washington's receiver injuries and the addition of Jauan Jennings ahead of Saturday's game.",
+      "link": "https://www.espn.com/video/clip/_/id/50913951/commanders-dealing-continued-uncertainty-receiver",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T23:05Z",
+      "autor": "",
+      "times": [
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8ea20f7b17f0",
+      "titulo": "Cardinals sign LB Cameron Robertson to active roster, place DL Jared Harrison-Hunte on IR",
+      "descricao": "The Cardinals fired General Manager Monti Ossenfort on Tuesday morning.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-sign-lb-cameron-robertson-to-active-roster-place-dl-jared-harrison-hunte-on-ir",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T22:28Z",
+      "autor": "Charean Williams",
+      "times": [
+        "ARI"
+      ],
+      "atletas": [
+        {
+          "id": "4427401",
+          "nome": "Jared Harrison-Hunte",
+          "abrev": "ARI",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8e16c05054f6",
+      "titulo": "George Pickens denies that he was benched for sneaking women into team hotel",
+      "descricao": "Cowboys receiver George Pickens was benched for the first series of the Week 15 loss to the Rams because \"team requirements were not met.\"",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/george-pickens-responds-to-report-that-he-was-benched-for-sneaking-out-of-team-hotel",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T22:25Z",
+      "autor": "Mike Florio",
+      "times": [
+        "DAL",
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "4426354",
+          "nome": "George Pickens",
+          "abrev": "DAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "20d0ba63e4f8",
+      "titulo": "Could Jaxson Dart return this season due to J.J. McCarthy's injury? John Harbaugh addresses QB's future",
+      "descricao": "The team may also look into adding a veteran passer to the mix",
+      "link": "https://www.cbssports.com/nfl/news/could-jaxson-dart-return-for-giants-due-to-j-j-mccarthys-injury-john-harbaugh-speaks/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-29T22:18Z",
+      "autor": "Shanna McCarriston-Zukswert",
+      "times": [
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4689114",
+          "nome": "Jaxson Dart",
+          "abrev": "NYG",
+          "posicao": "QB"
+        },
+        {
+          "id": "4433970",
+          "nome": "J.J. McCarthy",
+          "abrev": "NYG",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "bce6b4e92df6",
+      "titulo": "Bengals' estimated injury report remains the same as Monday",
+      "descricao": "The Bengals' estimated injury report Tuesday didn't change from Monday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-estimated-injury-report-remains-the-same-as-monday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T22:11Z",
+      "autor": "Charean Williams",
+      "times": [
+        "CIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d50e628eaaa4",
+      "titulo": "Kyle Hamilton, Ronnie Stanley, Marlon Humphrey listed as DNPs on Tuesday",
+      "descricao": "Playing the Bengals on Thursday, the Ravens have listed a few veteran players as non-participants on their injury report for the second consecutive day.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-hamilton-ronnie-stanley-marlon-humphrey-listed-as-dnps-on-tuesday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T22:04Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "BAL",
+        "CIN"
+      ],
+      "atletas": [
+        {
+          "id": "4575517",
+          "nome": "Kyle Hamilton",
+          "abrev": "BAL",
+          "posicao": "S"
+        },
+        {
+          "id": "2980153",
+          "nome": "Ronnie Stanley",
+          "abrev": "BAL",
+          "posicao": "OT"
+        },
+        {
+          "id": "3126356",
+          "nome": "Marlon Humphrey",
+          "abrev": "BAL",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "94c579559a95",
+      "titulo": "Ian Rapoport: Giants haven't ruled out Jaxson Dart's return for the playoffs",
+      "descricao": "Ian Rapoport: Giants haven't ruled out Jaxson Dart's return for the playoffs",
+      "link": "https://www.espn.com/video/clip/_/id/50913010/giants-ruled-jaxson-dart-return-playoffs",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-29T21:55Z",
+      "autor": "",
+      "times": [
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4689114",
+          "nome": "Jaxson Dart",
+          "abrev": "NYG",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "241f0802ac6d",
+      "titulo": "John Harbaugh doesn't close door on Jaxson Dart's return this season",
+      "descricao": "The Giants lost their second quarterback of the season and turn back to Jameis Winston to try and secure a playoff spot.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/john-harbaugh-doesnt-close-door-on-jaxson-darts-return-this-season",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T21:55Z",
+      "autor": "Charean Williams",
+      "times": [
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4689114",
+          "nome": "Jaxson Dart",
+          "abrev": "NYG",
+          "posicao": "QB"
+        },
+        {
+          "id": "2969939",
+          "nome": "Jameis Winston",
+          "abrev": "NYG",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "bf2a4673d664",
+      "titulo": "Ben Johnson was \"not happy\" with Zaire Franklin grabbing and holding Kyle Monangai's leg",
+      "descricao": "In the immediate aftermath of Friday's win over the Packers, Bears coach Ben Johnson hadn't seen the maneuver from Green Bay linebacker Zaire Franklin that resulted in a knee injury to Chicago running back Kyle Monangai.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-johnson-was-not-happy-with-zaire-franklin-grabbing-and-holding-kyle-monangais-leg",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-29T21:52Z",
+      "autor": "Mike Florio",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "3124005",
+          "nome": "Zaire Franklin",
+          "abrev": "GB",
+          "posicao": "LB"
+        },
+        {
+          "id": "4608686",
+          "nome": "Kyle Monangai",
+          "abrev": "CHI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "a64165376276",
       "titulo": "Ian Rapoport: It would be too fast Jaxon Dart to return for playoffs",
       "descricao": "Ian Rapoport: It would be too fast Jaxon Dart to return for playoffs",
