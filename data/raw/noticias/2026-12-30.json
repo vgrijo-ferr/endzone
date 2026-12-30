@@ -2,6 +2,1306 @@
   "dia": "2026-12-30",
   "itens": [
     {
+      "id": "9e967c308823",
+      "titulo": "Jaxon Smith-Njigba wins first career NFC offensive player of the week award",
+      "descricao": "Seahawks receiver Jaxon Smith-Njigba continued his terrific season in the Week 16 victory over the Rams.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxon-smith-njigba-wins-first-career-nfc-offensive-player-of-the-week-award",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T17:08Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "LAR",
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "4430878",
+          "nome": "Jaxon Smith-Njigba",
+          "abrev": "SEA",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d12bdada5cb0",
+      "titulo": "Garrett Wilson named the AFC offensive player of the week",
+      "descricao": "The Jets had their biggest win of the season in Week 16 and wide receiver Garrett Wilson was a driving force in their 34-0 rout of the Patriots.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/garrett-wilson-named-the-afc-offensive-player-of-the-week",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T17:06Z",
+      "autor": "Josh Alper",
+      "times": [
+        "NE",
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "4569618",
+          "nome": "Garrett Wilson",
+          "abrev": "NYJ",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ee0854f4b4c3",
+      "titulo": "NFL facing possible nightmare scenario in Week 17 that could kill all playoff drama",
+      "descricao": "The NFL definitely doesn't want this to happen entering the final week of the season",
+      "link": "https://www.cbssports.com/nfl/news/nfl-facing-possible-nightmare-scenario-week-17-playoff-drama/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-30T17:04Z",
+      "autor": "John Breech",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "6c8efdb0a1d4",
+      "titulo": "Falcons sign Daniel Jones to 53-man roster",
+      "descricao": "The roster maneuvering with quarterback Daniel Jones continues.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-sign-daniel-jones-to-53-man-roster",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T16:55Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "ATL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6bc9427a5549",
+      "titulo": "Malik Willis to have surgery next week, team is hopeful he'll be ready for offseason program",
+      "descricao": "With Malik Willis getting shut down for the rest of the season, there is some more clarity on the quarterback's timeline for recovery.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-willis-to-have-surgery-next-week-team-is-hopeful-hell-be-ready-for-offseason-program",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T16:50Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "MIA"
+      ],
+      "atletas": [
+        {
+          "id": "4242512",
+          "nome": "Malik Willis",
+          "abrev": "MIA",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "888cfe49a3dc",
+      "titulo": "Should Jets keep Aaron Glenn as coach in 2027? Pros, cons of sticking with second-year coach",
+      "descricao": "New York has won four of five, but is that enough to give Glenn a third year?",
+      "link": "https://www.cbssports.com/nfl/news/should-jets-keep-aaron-glenn-coach-2027-nfl-coaching-carousel/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-30T16:38Z",
+      "autor": "Zachary Pereles",
+      "times": [
+        "NYJ"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d773b5eb4ddd",
+      "titulo": "Why Mad Dog has more questions about about the Bears than the Lions",
+      "descricao": "Why Mad Dog has more questions about about the Bears than the Lions",
+      "link": "https://www.espn.com/video/clip/_/id/50920497/why-mad-dog-more-questions-bears-lions",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T16:36Z",
+      "autor": "",
+      "times": [
+        "CHI",
+        "DET"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1ccf8477c630",
+      "titulo": "NFL Week 17 latest intel, buzz questions, coaching carousel updates, news, more",
+      "descricao": "Are things getting messier in Pittsburgh? How many coaching and QB1 changes will we see this offseason? And could we see any playoff race surprises?",
+      "link": "https://www.espn.com/nfl/story/_/id/50909936/week-17-buzz-predictions-coaching-graziano-fowler-2026",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T16:30Z",
+      "autor": "Jeremy Fowler and Dan Graziano",
+      "times": [
+        "PIT",
+        "DAL",
+        "GB",
+        "NYJ",
+        "WSH",
+        "PHI",
+        "LAC",
+        "BAL",
+        "SEA",
+        "BUF",
+        "NO",
+        "LAR",
+        "CHI",
+        "DET",
+        "CLE",
+        "NE",
+        "CIN",
+        "NYG"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3740e83a16b9",
+      "titulo": "Gibbs, Hubbard among most common players on rosters of fantasy football finalists",
+      "descricao": "Tristan H. Cockcroft highlights the players found on the highest percentage of teams in ESPN Fantasy championships.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/50911352/most-common-players-fantasy-football-playoff-final-team",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T16:26Z",
+      "autor": "Tristan H. Cockcroft",
+      "times": [
+        "DET",
+        "CAR",
+        "SF",
+        "BUF",
+        "CIN",
+        "ARI",
+        "LV",
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        },
+        {
+          "id": "4241416",
+          "nome": "Chuba Hubbard",
+          "abrev": "CAR",
+          "posicao": "RB"
+        },
+        {
+          "id": "4361741",
+          "nome": "Brock Purdy",
+          "abrev": "SF",
+          "posicao": "QB"
+        },
+        {
+          "id": "3918298",
+          "nome": "Josh Allen",
+          "abrev": "BUF",
+          "posicao": "QB"
+        },
+        {
+          "id": "3915511",
+          "nome": "Joe Burrow",
+          "abrev": "CIN",
+          "posicao": "QB"
+        },
+        {
+          "id": "4685472",
+          "nome": "Tetairoa McMillan",
+          "abrev": "CAR",
+          "posicao": "WR"
+        },
+        {
+          "id": "4361307",
+          "nome": "Trey McBride",
+          "abrev": "ARI",
+          "posicao": "TE"
+        },
+        {
+          "id": "4432665",
+          "nome": "Brock Bowers",
+          "abrev": "LV",
+          "posicao": "TE"
+        },
+        {
+          "id": "4241389",
+          "nome": "CeeDee Lamb",
+          "abrev": "DAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6286e0882229",
+      "titulo": "Facts vs. Feelings: Caleb Williams among seven players giving championship vibes",
+      "descricao": "Liz Loza provides the facts to guide your feelings as you set the most important lineup of your season.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/50919810/facts-feelings-fantasy-advice-week-17",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T16:25Z",
+      "autor": "Liz Loza",
+      "times": [
+        "CHI",
+        "CLE",
+        "ARI",
+        "DEN",
+        "WSH",
+        "IND"
+      ],
+      "atletas": [
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        },
+        {
+          "id": "4432762",
+          "nome": "Shedeur Sanders",
+          "abrev": "CLE",
+          "posicao": "QB"
+        },
+        {
+          "id": "4870808",
+          "nome": "Jeremiyah Love",
+          "abrev": "ARI",
+          "posicao": "RB"
+        },
+        {
+          "id": "4568490",
+          "nome": "RJ Harvey",
+          "abrev": "DEN",
+          "posicao": "RB"
+        },
+        {
+          "id": "5081432",
+          "nome": "Antonio Williams",
+          "abrev": "WSH",
+          "posicao": "WR"
+        },
+        {
+          "id": "4431459",
+          "nome": "Tyler Warren",
+          "abrev": "IND",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "519c80ec79b4",
+      "titulo": "Predicting full NFL playoff bracket heading into Week 17: Seahawks make improbable postseason run",
+      "descricao": "With two weeks remaining in the regular season, our computer model projects all 14 playoff teams, every postseason matchup and the winner of Super Bowl LXI",
+      "link": "https://www.cbssports.com/nfl/news/nfl-playoff-scenarios-predicting-full-playoff-bracket-week-17/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-30T16:22Z",
+      "autor": "John Breech",
+      "times": [
+        "SEA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2ca94d4f136f",
+      "titulo": "Aaron the Giant? New York move would give Rodgers the victory lap -- and final spotlight -- he's craved",
+      "descricao": "With an NFC East title within reach, stepping in for Big Blue offers the 43-year-old QB a dream playoff stage instead of fading out",
+      "link": "https://www.cbssports.com/nfl/news/aaron-the-giant-new-york-move-would-give-rodgers-victory-lap-hes-craved/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-30T16:19Z",
+      "autor": "Bryan DeArdo",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "6450646bf69e",
+      "titulo": "If Vikings and Packers win this week, NFC North has the best record of any division ever",
+      "descricao": "The NFC North is two wins away from the best record for any division in NFL history.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/if-vikings-and-packers-win-this-week-nfc-north-has-the-best-record-of-any-division-ever",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T16:09Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "GB",
+        "MIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b42a4f39fdd9",
+      "titulo": "Sources: Aaron Rodgers among contingency QBs considered by injury-plagued Giants",
+      "descricao": "The New York Giants are considering all options in their pursuit to add another quarterback, with Aaron Rodgers among them, a sources told ESPN and NFL Network.",
+      "link": "https://www.espn.com/nfl/story/_/id/50919778/source-aaron-rodgers-qbs-considered-giants",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T15:57Z",
+      "autor": "Jordan Raanan and Mike Garafolo",
+      "times": [
+        "NYG",
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "2969939",
+          "nome": "Jameis Winston",
+          "abrev": "NYG",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3379c224af87",
+      "titulo": "Jordan Rodgers calls for the Giants to sign his brother Aaron",
+      "descricao": "Jordan Rodgers calls for the Giants to sign his brother Aaron",
+      "link": "https://www.espn.com/video/clip/_/id/50920185/jordan-rodgers-calls-giants-sign-brother-aaron",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T15:45Z",
+      "autor": "",
+      "times": [
+        "NYG"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9fc09a4aa5c0",
+      "titulo": "Micah Parsons on Aaron Rodgers-Steelers drama: 'If Aaron did it the right way, people would apologize more'",
+      "descricao": "McCarthy's former player gives his opinion on the Rodgers-McCarthy breakup",
+      "link": "https://www.cbssports.com/nfl/news/micah-parsons-discusses-aaron-rodgers-steelers-drama-mike-mccarthy/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-30T15:44Z",
+      "autor": "Shanna McCarriston-Zukswert",
+      "times": [
+        "PIT",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4361423",
+          "nome": "Micah Parsons",
+          "abrev": "GB",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "60ed8ef439c4",
+      "titulo": "Who's most to blame for Vikings' offensive struggles?",
+      "descricao": "Who's most to blame for Vikings' offensive struggles?",
+      "link": "https://www.espn.com/video/clip/_/id/50919824/most-blame-vikings-offensive-struggles",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T15:44Z",
+      "autor": "",
+      "times": [
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "14880",
+          "nome": "Kirk Cousins",
+          "abrev": "MIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "f7519dca5da4",
+      "titulo": "Micah Parsons explains his decision to not speak to reporters after loss to Bears",
+      "descricao": "After each of Green Bay's last two losses (to the Bills and the Bears), linebacker Micah Parsons chose not to speak to reporters.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/micah-parsons-explains-his-decision-to-not-speak-to-reporters-after-loss-to-bears",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T15:37Z",
+      "autor": "Mike Florio",
+      "times": [
+        "BUF",
+        "CHI",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4361423",
+          "nome": "Micah Parsons",
+          "abrev": "GB",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f10d1d2402ec",
+      "titulo": "Jordan Rodgers: Cowboys should hire Kirby Smart as head coach",
+      "descricao": "Jordan Rodgers: Cowboys should hire Kirby Smart as head coach",
+      "link": "https://www.espn.com/video/clip/_/id/50920079/cowboys-hire-kirby-smart-head-coach",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T15:25Z",
+      "autor": "",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7bd25d483c9f",
+      "titulo": "Dolphins sign Tyrique Stevenson to 53-man roster",
+      "descricao": "Tyrique Stevenson appears to be heading toward making his Dolphins debut.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-sign-tyrique-stevenson-to-53-man-roster",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T15:18Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "MIA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8fae45fca724",
+      "titulo": "How active NFL players continue to redefine all-time sack list",
+      "descricao": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+      "link": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T15:13Z",
+      "autor": "Sarah Barshop",
+      "times": [
+        "LAR",
+        "PIT",
+        "DAL",
+        "NO",
+        "BAL",
+        "ARI",
+        "ATL",
+        "BUF",
+        "CAR",
+        "CHI",
+        "CIN",
+        "CLE",
+        "DEN",
+        "DET",
+        "GB",
+        "HOU",
+        "IND",
+        "JAX",
+        "KC",
+        "LV",
+        "LAC",
+        "MIA",
+        "MIN",
+        "NE",
+        "NYG",
+        "NYJ",
+        "PHI",
+        "SF",
+        "SEA",
+        "TB",
+        "TEN",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "3122132",
+          "nome": "Myles Garrett",
+          "abrev": "LAR",
+          "posicao": "DE"
+        },
+        {
+          "id": "16716",
+          "nome": "Aaron Donald",
+          "abrev": "LAR",
+          "posicao": "DT"
+        },
+        {
+          "id": "13976",
+          "nome": "Von Miller",
+          "abrev": "NYG",
+          "posicao": "LB"
+        },
+        {
+          "id": "13971",
+          "nome": "Cameron Jordan",
+          "abrev": "NO",
+          "posicao": "DE"
+        },
+        {
+          "id": "11284",
+          "nome": "Calais Campbell",
+          "abrev": "BAL",
+          "posicao": "DE"
+        },
+        {
+          "id": "2976560",
+          "nome": "Danielle Hunter",
+          "abrev": "HOU",
+          "posicao": "DE"
+        },
+        {
+          "id": "16710",
+          "nome": "Khalil Mack",
+          "abrev": "LAC",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "acccba3edb83",
+      "titulo": "Does Eli Manning deserve to be in the Hall of Fame?",
+      "descricao": "Does Eli Manning deserve to be in the Hall of Fame?",
+      "link": "https://www.espn.com/video/clip/_/id/50920049/does-eli-manning-deserve-the-hall-fame",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T15:08Z",
+      "autor": "",
+      "times": [
+        "NYG"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "74a80d3b5600",
+      "titulo": "Week 17 QB Power Rankings: Patrick Mahomes, Sam Darnold climb upwards as playoffs near",
+      "descricao": "Plus, where does Cade Klubnik enter the rankings ahead of what will likely be his first start for the Jets?",
+      "link": "https://www.cbssports.com/nfl/news/nfl-week-17-qb-power-rankings-patrick-mahomes-sam-darnold/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-30T15:02Z",
+      "autor": "Garrett Podell",
+      "times": [
+        "NYJ",
+        "KC",
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        },
+        {
+          "id": "3912547",
+          "nome": "Sam Darnold",
+          "abrev": "SEA",
+          "posicao": "QB"
+        },
+        {
+          "id": "4685413",
+          "nome": "Cade Klubnik",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "69a948e9bc6b",
+      "titulo": "Fantasy football flex and superflex rankings for Week 17",
+      "descricao": "Deciding between a couple of closely-ranked players at different positions this week? Eric Karabell's ranks are here to help.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/50910582/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T15:02Z",
+      "autor": "Eric Karabell",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "61240c5f546d",
+      "titulo": "Upset alert for NFL Week 17: Can Jameis Winston propel Giants over Cowboys? Vikings vulnerable",
+      "descricao": "Plus, more misery for the Mike McCarthy-led Steelers in Nashville",
+      "link": "https://www.cbssports.com/nfl/news/upset-alert-nfl-week-17-can-jameis-winston-propel-giants-vikings-vulnerable/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-30T15:01Z",
+      "autor": "Tyler Sullivan",
+      "times": [
+        "DAL",
+        "MIN",
+        "NYG",
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "2969939",
+          "nome": "Jameis Winston",
+          "abrev": "NYG",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "13bd26546557",
+      "titulo": "Ben Johnson 'not happy' with Zaire Franklin's actions that led to Kyle Monangai's injury",
+      "descricao": "Monangai suffered a sprained MCL and will miss 2-4 weeks, while the Packers linebacker faces a likely fine rather than a suspension for holding on after the whistle",
+      "link": "https://www.cbssports.com/nfl/news/bears-ben-johnson-not-happy-packers-zaire-franklin-kyle-monangai-injury/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-30T15:01Z",
+      "autor": "Bryan DeArdo",
+      "times": [
+        "GB",
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "3124005",
+          "nome": "Zaire Franklin",
+          "abrev": "GB",
+          "posicao": "LB"
+        },
+        {
+          "id": "4608686",
+          "nome": "Kyle Monangai",
+          "abrev": "CHI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "78c73270b889",
+      "titulo": "USPTO \"final refusal\" blocks Caleb Williams from \"Iceman\" trademark",
+      "descricao": "The Iceman continues to be frozen out by the feds.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/uspto-final-refusal-blocks-caleb-williams-from-iceman-trademark",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T14:45Z",
+      "autor": "Mike Florio",
+      "times": [
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3afb7b8832b6",
+      "titulo": "5 ways Aaron Glenn has flipped the Jets' narrative, including one about his job security",
+      "descricao": "The Jets have gone 4-1 since Week 11, including a thumping of the Patriots, as Aaron Glenn's future in New York appears stronger.",
+      "link": "https://www.espn.com/nfl/story/_/id/50913417/jets-turnaround-aaron-glenn-david-bailey",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T14:04Z",
+      "autor": "Rich Cimini",
+      "times": [
+        "NYJ",
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4685248",
+          "nome": "David Bailey",
+          "abrev": "NYJ",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9d738f945366",
+      "titulo": "Reports: Aaron Rodgers is not expected to join the Giants",
+      "descricao": "The Giants could add a QB with J.J. McCarthy injured, but it is unlikely to be Rodgers.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/reports-aaron-rodgers-is-not-expected-to-join-the-giants",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T13:54Z",
+      "autor": "Josh Alper",
+      "times": [
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4433970",
+          "nome": "J.J. McCarthy",
+          "abrev": "NYG",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "6738200c8921",
+      "titulo": "Kirk Cousins' 'critical errors' leave Vikings in tough spot",
+      "descricao": "Cousins' bad plays at critical times are causing the Vikings to search for answers as the postseason nears.",
+      "link": "https://www.espn.com/nfl/story/_/id/50914950/vikings-quarterback-kirk-cousins-turnovers",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T13:40Z",
+      "autor": "Kevin Seifert",
+      "times": [
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "14880",
+          "nome": "Kirk Cousins",
+          "abrev": "MIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "84cf142f973c",
+      "titulo": "NFC playoff picture, wild-card race: Postseason hopes for Packers and Rams all but gone",
+      "descricao": "With two weeks remaining, the NFC wild-card contenders are beginning to see their playoff road maps condense",
+      "link": "https://www.cbssports.com/nfl/news/nfc-playoff-picture-wild-card-race-postseason-hopes-for-packers-and-rams-all-but-gone/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-30T13:31Z",
+      "autor": "Garrett Podell",
+      "times": [
+        "GB",
+        "LAR"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "40bc935ce9a7",
+      "titulo": "Chargers could move Rashawn Slater to a new position in 2027",
+      "descricao": "Rashawn Slater will not be returning to the field for the Chargers this season and his next snap for the team could take place at a new position.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-could-move-rashawn-slater-to-a-new-position-in-2027",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T13:28Z",
+      "autor": "Josh Alper",
+      "times": [
+        "LAC"
+      ],
+      "atletas": [
+        {
+          "id": "4242283",
+          "nome": "Rashawn Slater",
+          "abrev": "LAC",
+          "posicao": "OT"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "c2ae7ef466c1",
+      "titulo": "Should Giants explore QB market? Aaron Rodgers, Tua Tagovailoa among possibilities after J.J. McCarthy injury",
+      "descricao": "Jameis Winston will start New York's Week 17 matchup against Dallas",
+      "link": "https://www.cbssports.com/nfl/news/giants-explore-qb-market-aaron-rodgers-tua-tagovailoa-j-j-mccarthy-injury/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-30T13:16Z",
+      "autor": "Tyler Sullivan",
+      "times": [
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4433970",
+          "nome": "J.J. McCarthy",
+          "abrev": "NYG",
+          "posicao": "QB"
+        },
+        {
+          "id": "2969939",
+          "nome": "Jameis Winston",
+          "abrev": "NYG",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1e7d9f4ffcf8",
+      "titulo": "Ranking NFL MVP candidates into tiers: The seven finalists -- plus a defensive selection",
+      "descricao": "Ranking MVP candidates into tiers: The QB favorites, the offensive juggernauts, plus a defensive surprise",
+      "link": "https://www.cbssports.com/nfl/news/ranking-nfl-mvp-candidates-into-tiers-seven-finalists/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-30T13:10Z",
+      "autor": "Jordan Dajani",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "575f9246a5d3",
+      "titulo": "Eli Manning misses cut as Hall of Fame finalist; Ben Roethlisberger, Bill Belichick one step closer",
+      "descricao": "The two-time Super Bowl MVP fell short for a third straight year, while Adrian Peterson, Rob Gronkowski and Jason Witten advanced to the final round of voting",
+      "link": "https://www.cbssports.com/nfl/news/eli-manning-misses-cut-hall-of-fame-finalist-ben-roethlisberger-bill-belichick/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-30T13:06Z",
+      "autor": "Bryan DeArdo",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b68371779f55",
+      "titulo": "NFL coaches on the hot seat, ranked: Mike McCarthy, Steelers face critical final stretch",
+      "descricao": "Aaron Glenn bought himself breathing room in New York, but several high-profile coaches face uncertain futures as playoff expectations clash with disappointing seasons",
+      "link": "https://www.cbssports.com/nfl/news/nfl-coach-hot-seat-rankings-mike-mccarthy-steelers-2026/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-30T13:05Z",
+      "autor": "Bryan DeArdo",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ae7b80536433",
+      "titulo": "Trevor Lawrence on Parker Washington: We'll be fine, we have a great connection",
+      "descricao": "Last Sunday's game in Dallas was the first time that Jaguars quarterback Trevor Lawrence and wide receiver Parker Washington played together in more than a month and the connection wasn't as productive as it was earlier in the season.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-on-parker-washington-well-be-fine-we-have-a-great-connection",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T13:01Z",
+      "autor": "Josh Alper",
+      "times": [
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4360310",
+          "nome": "Trevor Lawrence",
+          "abrev": "JAX",
+          "posicao": "QB"
+        },
+        {
+          "id": "4432620",
+          "nome": "Parker Washington",
+          "abrev": "JAX",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b2d368a71071",
+      "titulo": "The night Monti Ossenfort traded away the Will Anderson, Jahmyr Gibbs and Sam LaPorta picks",
+      "descricao": "After the 2023 NFL draft, the Cardinals released a video from inside their draft room, showing new General Manager Monti Ossenfort making phone calls, wheeling and dealing while dramatic music played on the soundtrack, as he traded down in the first round, then up again.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-night-monti-ossenfort-traded-away-the-will-anderson-jahmyr-gibbs-and-sam-laporta-picks",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T13:00Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "ARI",
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        },
+        {
+          "id": "4430027",
+          "nome": "Sam LaPorta",
+          "abrev": "DET",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6a28310da1f2",
+      "titulo": "Fantasy football matchup ranks: Burrow, Douglas in good spots; what about Hubbard?",
+      "descricao": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/50913977/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T12:52Z",
+      "autor": "Tristan H. Cockcroft",
+      "times": [
+        "CHI",
+        "MIA",
+        "CIN",
+        "CLE",
+        "ATL",
+        "CAR"
+      ],
+      "atletas": [
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        },
+        {
+          "id": "4869645",
+          "nome": "Caleb Douglas",
+          "abrev": "MIA",
+          "posicao": "WR"
+        },
+        {
+          "id": "3915511",
+          "nome": "Joe Burrow",
+          "abrev": "CIN",
+          "posicao": "QB"
+        },
+        {
+          "id": "4362628",
+          "nome": "Ja'Marr Chase",
+          "abrev": "CIN",
+          "posicao": "WR"
+        },
+        {
+          "id": "5150249",
+          "nome": "Justin Jefferson",
+          "abrev": "CLE",
+          "posicao": "LB"
+        },
+        {
+          "id": "4430807",
+          "nome": "Bijan Robinson",
+          "abrev": "ATL",
+          "posicao": "RB"
+        },
+        {
+          "id": "4241416",
+          "nome": "Chuba Hubbard",
+          "abrev": "CAR",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "45b69e0fb08c",
+      "titulo": "Raiders put TE Michael Mayer on injured reserve",
+      "descricao": "The Raiders will not have tight end Michael Mayer for the final two games of the 2026 season.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/raiders-put-te-michael-mayer-on-injured-reserve",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T12:38Z",
+      "autor": "Josh Alper",
+      "times": [
+        "LV"
+      ],
+      "atletas": [
+        {
+          "id": "4429086",
+          "nome": "Michael Mayer",
+          "abrev": "LV",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a45fe000fa5a",
+      "titulo": "Top 10 NFL storylines of 2026: Aaron Rodgers-Steelers fallout, A.J. Brown trade, plus surprising MVP race",
+      "descricao": "Another year of football brought us tons to talk about -- both on and off the field",
+      "link": "https://www.cbssports.com/nfl/news/top-10-nfl-storylines-2026-aaron-rodgers-steelers-fallout-a-j-brown-trade/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-30T12:00Z",
+      "autor": "Zachary Pereles",
+      "times": [
+        "PIT",
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4047646",
+          "nome": "A.J. Brown",
+          "abrev": "NE",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e8e86ec46ab4",
+      "titulo": "Source: Former All-Pro LB Matt Milano signs with Bears on practice squad",
+      "descricao": "Former All-Pro linebacker Matt Milano has signed with the Bears on their practice squad, a source told ESPN's Adam Schefter on Tuesday.",
+      "link": "https://www.espn.com/nfl/story/_/id/50912996/source-lb-matt-milano-signs-bears-practice-squad",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T11:53Z",
+      "autor": "",
+      "times": [
+        "CHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4c849f97fabf",
+      "titulo": "Cardinals fire GM Monti Ossenfort after going 19-47 in his four seasons",
+      "descricao": "The Cardinals have fired general manager Monti Ossenfort, the team announced Tuesday.",
+      "link": "https://www.espn.com/nfl/story/_/id/50911343/cardinals-fire-gm-monti-ossenfort-four-seasons",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T11:53Z",
+      "autor": "Josh Weinfuss",
+      "times": [
+        "ARI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cec94016eae1",
+      "titulo": "Goodell applauds Fins, Bolts playing to win despite No. 1 pick closer with loss",
+      "descricao": "NFL commissioner Roger Goodell wrote in a memo that \"Week 16 was one of the proudest moments\" of the season for him because of the intensity of the competition.",
+      "link": "https://www.espn.com/nfl/story/_/id/50913905/goodell-applauds-dolphins-chargers-trying-win-game",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T11:52Z",
+      "autor": "",
+      "times": [
+        "MIA",
+        "LAC",
+        "NYJ",
+        "BAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "13f53f1cc24d",
+      "titulo": "One day later, John Harbaugh denied cutting Cam Skattebo's carries over sideline incident",
+      "descricao": "Immediately after Monday night's loss to the Lions, Giants coach John Harbaugh said the limited workload of running back Cam Skattebo was the result of the game circumstances.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/one-day-later-john-harbaugh-denied-cutting-cam-skattebos-carries-over-sideline-incident",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T11:34Z",
+      "autor": "Mike Florio",
+      "times": [
+        "DET",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4696981",
+          "nome": "Cam Skattebo",
+          "abrev": "NYG",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b9ee030b5456",
+      "titulo": "Jahmyr Gibbs has the most TDs ever in a player's first 70 games. He has played 63 games.",
+      "descricao": "Gibbs is scoring touchdowns at a pace never before seen in NFL history.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-has-the-most-tds-ever-in-a-players-first-70-games-he-has-played-63-games",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T11:01Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "89c17067f966",
+      "titulo": "Why the Cowboys' offense isn't as good as you might think",
+      "descricao": "Dallas has piled up a lot of offensive stats, but it hasn't come through when needed most.",
+      "link": "https://www.espn.com/nfl/story/_/id/50915244/cowboys-offense-dak-prescott-brian-schottenheimer",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T11:00Z",
+      "autor": "Todd Archer",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "2577417",
+          "nome": "Dak Prescott",
+          "abrev": "DAL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "37980c80c9bc",
+      "titulo": "Prisco's Week 17 NFL picks: Bengals rout Ravens on Thursday, Jaguars over Commanders",
+      "descricao": "Pete Prisco reveals all of his Week 17 picks, including the Cowboys to beat the Giants",
+      "link": "https://www.cbssports.com/nfl/news/pete-priscos-week-17-nfl-picks-odds-predictions/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-30T11:00Z",
+      "autor": "Pete Prisco",
+      "times": [
+        "BAL",
+        "CIN",
+        "DAL",
+        "JAX",
+        "NYG",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "053c2ebbb23e",
+      "titulo": "Lions are raising ticket prices again",
+      "descricao": "Lions fans have grit.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-are-raising-ticket-prices-again",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T10:59Z",
+      "autor": "Mike Florio",
+      "times": [
+        "DET"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f9a26afaff6f",
+      "titulo": "Randy Moss: I told Al Davis to draft Calvin Johnson and team us up",
+      "descricao": "Randy Moss and Calvin Johnson may be the two most talented wide receivers ever to play the sport.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/randy-moss-i-told-al-davis-to-draft-calvin-johnson-and-team-us-up",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T09:43Z",
+      "autor": "Michael David Smith",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "47852c7ccf2f",
+      "titulo": "Miami Hurricanes QB Darian Mensah says he might wait until 2028 to enter the draft",
+      "descricao": "Mensah reportedly could make $!0 million in NIL money if he stays in college football.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/miami-hurricanes-qb-darian-mensah-says-he-might-wait-until-2028-to-enter-the-draft",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T08:50Z",
+      "autor": "Michael David Smith",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "f5e88a75989e",
+      "titulo": "Will the New York Jets be able to hold onto Enagbare in the NFL offseason?",
+      "descricao": "The New York Jets may be out of postseason contention, but Kingsley Enagbare's stock is only going up after a huge performance in a comfortable win over the New England Patriots.",
+      "link": "https://www.espn.com/espn/story/_/id/50918147/kingsley-enagbare-nfl-week-16-jaxon-smith-njigba-history",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T07:35Z",
+      "autor": "Leonard Solms",
+      "times": [
+        "NYJ",
+        "SEA",
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4362840",
+          "nome": "Kingsley Enagbare",
+          "abrev": "NYJ",
+          "posicao": "LB"
+        },
+        {
+          "id": "4430878",
+          "nome": "Jaxon Smith-Njigba",
+          "abrev": "SEA",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
       "id": "2d6ad3ddeffc",
       "titulo": "Bears' Ben Johnson calls out Franklin's actions that led to Monangai injury",
       "descricao": "Bears coach Ben Johnson, addressing the actions of Packers linebacker Zaire Franklin that led to running back Kyle Monangai's knee injury on Christmas Day, said Tuesday, \"When I turned on the tape, I was not happy with what I saw.\"",
