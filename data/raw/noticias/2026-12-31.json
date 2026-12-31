@@ -2,6 +2,1035 @@
   "dia": "2026-12-31",
   "itens": [
     {
+      "id": "d239c001d674",
+      "titulo": "What to know for NFL's Week 17: Bengals-Ravens picks for New Year's Eve, plus Pro Bowl rosters",
+      "descricao": "Here's everything you need to know about the NFL for Dec. 31",
+      "link": "https://www.cbssports.com/nfl/news/pick-six-bengals-ravens-picks-pro-bowl-rosters-week-17-what-to-know/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-31T17:12Z",
+      "autor": "John Breech",
+      "times": [
+        "BAL",
+        "CIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "645af98f3a53",
+      "titulo": "Pro Bowl roster snubs: Panthers historic trio ignored; Jordan Love, rookies deserved more love",
+      "descricao": "Carolina's high-powered trio got bypassed despite historic numbers, while passing leader Jordan Love was among several stars left off the revamped all-star celebration",
+      "link": "https://www.cbssports.com/nfl/news/nfl-pro-bowl-roster-snubs-panthers-bryce-young-chuba-hubbard-rookies/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-31T17:06Z",
+      "autor": "Jordan Dajani",
+      "times": [
+        "CAR",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4036378",
+          "nome": "Jordan Love",
+          "abrev": "GB",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "687e0a5d3607",
+      "titulo": "Pressure on the Chargers as winless home season looms vs the playoff-seeking Chiefs",
+      "descricao": "— The pressure is on the Los Angeles Chargers in their final home game of the season. Long out of the playoff picture, they'll be trying to avoid an...",
+      "link": "http://www.espn.com/nfl/preview?gameId=401873158",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T16:40Z",
+      "autor": "",
+      "times": [
+        "LAC",
+        "KC"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4a914e5191c0",
+      "titulo": "Byron Murphy II left off Pro Bowl roster despite strong season",
+      "descricao": "Brady Henderson breaks down Murphy's Pro Bowl snub and why the Seahawks defensive tackle still has plenty to play for.",
+      "link": "https://www.espn.com/video/clip/_/id/50930202/byron-murphy-ii-left-pro-bowl-roster-strong-season",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T16:26Z",
+      "autor": "",
+      "times": [
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "4570040",
+          "nome": "Byron Murphy II",
+          "abrev": "SEA",
+          "posicao": "DT"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0f552f2a76c9",
+      "titulo": "49ers-Chiefs racked up 34.165 million viewers for CBS",
+      "descricao": "On the fourth day of football, more than 34 million showed up at the same time to watch a rematch of two recent Super Bowls.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-chiefs-racked-up-34-165-million-viewers-for-cbs",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T16:22Z",
+      "autor": "Mike Florio",
+      "times": [
+        "KC",
+        "SF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "22135b723a1a",
+      "titulo": "Why David Dennis Jr. wants to see Dak on another team besides Cowboys",
+      "descricao": "Why David Dennis Jr. wants to see Dak on another team besides Cowboys",
+      "link": "https://www.espn.com/video/clip/_/id/50930123/why-david-dennis-jr-wants-see-dak-another-team-besides-cowboys",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T16:21Z",
+      "autor": "",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "2577417",
+          "nome": "Dak Prescott",
+          "abrev": "DAL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b7adf658dc5b",
+      "titulo": "Why Gerald McCoy believes Chiefs are Bills 'biggest threat'",
+      "descricao": "Why Gerald McCoy believes Chiefs are Bills 'biggest threat'",
+      "link": "https://www.espn.com/video/clip/_/id/50929775/why-gerald-mccoy-believes-chiefs-bills-biggest-threat",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T16:15Z",
+      "autor": "",
+      "times": [
+        "KC",
+        "BUF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7b979c6dc8e3",
+      "titulo": "Brandon Aiyuk won't play for Commanders Saturday, Treylon Burks is a longshot",
+      "descricao": "Wide receiver Brandon Aiyuk won't be part of the Commanders' bid to keep their playoff hopes alive against the Jaguars on Saturday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brandon-aiyuk-wont-play-for-commanders-saturday-treylon-burks-is-a-longshot",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T16:07Z",
+      "autor": "Josh Alper",
+      "times": [
+        "JAX",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "4567156",
+          "nome": "Treylon Burks",
+          "abrev": "WSH",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7f3c6b964edc",
+      "titulo": "Bengals can clinch AFC North, snap 3-year playoff drought",
+      "descricao": "The Bengals are 10.5-point favorites to beat the Ravens and win the division, which is the first goal on their mission.",
+      "link": "https://www.espn.com/nfl/story/_/id/50922447/bengals-afc-north-clinch-ravens",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T16:04Z",
+      "autor": "Ben Baby",
+      "times": [
+        "CIN",
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "3915511",
+          "nome": "Joe Burrow",
+          "abrev": "CIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f703c0ee9a9e",
+      "titulo": "PFT's Week 17 2026 NFL picks",
+      "descricao": "Last week started well.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-picks",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T15:56Z",
+      "autor": "Mike Florio",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "db4434dc271e",
+      "titulo": "Source: Falcons' Pearce held out of practice for violating team policies",
+      "descricao": "Falcons defensive end James Pearce Jr. was held out of practice Wednesday for disciplinary reasons that are unrelated to his pending criminal case in Florida, a league source told ESPN.",
+      "link": "https://www.espn.com/nfl/story/_/id/50929617/source-discipline-falcons-pearce-unrelated-pending-case",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T15:54Z",
+      "autor": "Marc Raimondi",
+      "times": [
+        "ATL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "93e776961525",
+      "titulo": "Fantasy playbook: Week 17's lineup locks and projected scores for each game",
+      "descricao": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/50902429/fantasy-playbook-projections-lineup-locks-week-17-shadow",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T15:51Z",
+      "autor": "Mike Clay",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "dbd2b0c558e5",
+      "titulo": "Get ready for Texans vs. Packers on Monday Night Football",
+      "descricao": "Get ready for Texans vs. Packers on Monday Night Football",
+      "link": "https://www.espn.com/video/clip/_/id/50929110/get-ready-texans-vs-packers-monday-night-football",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T15:48Z",
+      "autor": "",
+      "times": [
+        "GB",
+        "HOU"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "140ced79a7a6",
+      "titulo": "Kellen Moore says Tyler Shough will remain the starter once he's healthy",
+      "descricao": "Spencer Rattler will be starting the final two games of the season for the Saints, but it won't be a bid to create a competition for the starting quarterback job this spring.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kellen-moore-says-tyler-shough-will-remain-the-starter-once-hes-healthy",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T15:36Z",
+      "autor": "Josh Alper",
+      "times": [
+        "NO"
+      ],
+      "atletas": [
+        {
+          "id": "4360689",
+          "nome": "Tyler Shough",
+          "abrev": "NO",
+          "posicao": "QB"
+        },
+        {
+          "id": "4426339",
+          "nome": "Spencer Rattler",
+          "abrev": "NO",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e522e6571b22",
+      "titulo": "Sean McVay: Ty Simpson has shown growth, consistent work ethic",
+      "descricao": "Stetson Bennett’s two-game suspension means that Ty Simpson will be the Rams’ backup quarterback for the last two weeks of his rookie season.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-mcvay-ty-simpson-has-shown-growth-consistent-work-ethic",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T15:28Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "4685522",
+          "nome": "Ty Simpson",
+          "abrev": "LAR",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "5c651042f744",
+      "titulo": "Texans duo earns Pro Bowl recognition",
+      "descricao": "DJ Bien-Aime breaks down Will Anderson and Derek Stingley earning Pro Bowl honors, with Stingley making his third consecutive appearance.",
+      "link": "https://www.espn.com/video/clip/_/id/50929499/texans-duo-earns-pro-bowl-recognition",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T15:22Z",
+      "autor": "",
+      "times": [
+        "HOU"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8cb483f5ae60",
+      "titulo": "Falcons DE James Pearce didn't practice Wednesday for disciplinary reasons",
+      "descricao": "Falcons defensive end James Pearce missed practice on Wednesday and an injury was not the reason for his absence.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-de-james-pearce-didnt-practice-wednesday-for-disciplinary-reasons",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T15:13Z",
+      "autor": "Josh Alper",
+      "times": [
+        "ATL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d03c37b89175",
+      "titulo": "Commanders-Vikings delivers second-biggest NFL Network audience on record",
+      "descricao": "With the rise of streaming and the persistent dominance of broadcast TV, it's hard for the run-of-the-mill cable networks to stand out.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-vikings-delivers-second-biggest-nfl-network-audience-on-record",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T15:02Z",
+      "autor": "Mike Florio",
+      "times": [
+        "MIN",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4b662bb5dc77",
+      "titulo": "David Bailey becomes lone Jets Pro Bowl selection",
+      "descricao": "Rich Cimini reports on Bailey becoming the Jets' first Pro Bowler in two years and his pursuit of the rookie sack record.",
+      "link": "https://www.espn.com/video/clip/_/id/50929262/david-bailey-becomes-lone-jets-pro-bowl-selection",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T14:55Z",
+      "autor": "",
+      "times": [
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "4685248",
+          "nome": "David Bailey",
+          "abrev": "NYJ",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "283239e999bc",
+      "titulo": "Should the Eagles keep Nick Sirianni?",
+      "descricao": "Should the Eagles keep Nick Sirianni?",
+      "link": "https://www.espn.com/video/clip/_/id/50929126/should-eagles-keep-nick-sirianni",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T14:51Z",
+      "autor": "",
+      "times": [
+        "PHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "a6e0ab694d29",
+      "titulo": "Ravens land only two Pro Bowl nods",
+      "descricao": "Jamison Hensley breaks down the Ravens two Pro Bowl selections, their fewest in 21 years.",
+      "link": "https://www.espn.com/video/clip/_/id/50929189/ravens-land-only-two-pro-bowl-nods",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T14:48Z",
+      "autor": "",
+      "times": [
+        "BAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e37a6972d9b9",
+      "titulo": "Bengals G Dalton Risner had surgery to clean out infection in knee",
+      "descricao": "Bengals right guard Dalton Risner has been ruled out for Thursday night's game against the Ravens with a knee injury and he had surgery on that knee this week.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-g-dalton-risner-had-surgery-to-clean-out-infection-in-knee",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T14:41Z",
+      "autor": "Josh Alper",
+      "times": [
+        "BAL",
+        "CIN"
+      ],
+      "atletas": [
+        {
+          "id": "3125082",
+          "nome": "Dalton Risner",
+          "abrev": "CIN",
+          "posicao": "G"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2e031f208e52",
+      "titulo": "Bengals RG Dalton Risner hospitalized after emergency surgery for knee infection",
+      "descricao": "Bengals right guard Dalton Risner needed emergency surgery ahead of Thursday's game against the Ravens because of a left knee infection.",
+      "link": "https://www.espn.com/nfl/story/_/id/50929118/bengals-rg-dalton-risner-hospitalized-knee-infection",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T14:41Z",
+      "autor": "Ben Baby",
+      "times": [
+        "CIN",
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "3125082",
+          "nome": "Dalton Risner",
+          "abrev": "CIN",
+          "posicao": "G"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b613a69f1571",
+      "titulo": "Jameis Winston: Not my business who Giants bring in, my business is playing my best",
+      "descricao": "There's been a lot of discussion this week about who the Giants might bring in at quarterback, but they haven't actually added a player to the roster since J.J.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jameis-winston-not-my-business-who-giants-bring-in-my-business-is-playing-my-best",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T14:26Z",
+      "autor": "Josh Alper",
+      "times": [
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "2969939",
+          "nome": "Jameis Winston",
+          "abrev": "NYG",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f3bf548d1089",
+      "titulo": "In Week 17, it wouldn't shock me if ... Rams keep playoff hopes alive, David Bailey makes history",
+      "descricao": "From more playoff jockeying to some standout performances, Week 17 has the chance to surprise us",
+      "link": "https://www.cbssports.com/nfl/news/nfl-week-17-wouldnt-shock-me-rams-playoff-hopes-david-bailey-history/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-31T14:19Z",
+      "autor": "Tyler Sullivan",
+      "times": [
+        "LAR",
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "4685248",
+          "nome": "David Bailey",
+          "abrev": "NYJ",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ee0ee40be286",
+      "titulo": "Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026",
+      "descricao": "We're revisiting the moments, milestones and trends that generated buzz across the sports world in 2026.",
+      "link": "https://www.espn.com/espn/story/_/id/50921183/2026-sports-biggest-topics",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T14:14Z",
+      "autor": "ESPN Staff",
+      "times": [
+        "KC",
+        "KC",
+        "IND",
+        "LAR",
+        "NE",
+        "NYJ",
+        "NO",
+        "NE",
+        "WSH",
+        "MIN",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "15847",
+          "nome": "Travis Kelce",
+          "abrev": "KC",
+          "posicao": "TE"
+        },
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        },
+        {
+          "id": "4361423",
+          "nome": "Micah Parsons",
+          "abrev": "GB",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e13b586d4a5c",
+      "titulo": "The biggest sports moments of 2026",
+      "descricao": "The biggest sports moments of 2026",
+      "link": "https://www.espn.com/video/clip/_/id/50923168/the-biggest-sports-moments-2026",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T14:14Z",
+      "autor": "",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "df58701126b9",
+      "titulo": "Do the Giants need to add a veteran QB to back up Jameis Winston?",
+      "descricao": "Do the Giants need to add a veteran QB to back up Jameis Winston?",
+      "link": "https://www.espn.com/video/clip/_/id/50928984/do-giants-need-add-veteran-qb-back-jameis-winston",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T14:09Z",
+      "autor": "",
+      "times": [
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "2969939",
+          "nome": "Jameis Winston",
+          "abrev": "NYG",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "6a18511867ed",
+      "titulo": "Sources: Giants explored reunion with QB Jones, who opted to stay in Atlanta",
+      "descricao": "The Giants explored a reunion with Daniel Jones earlier this week, and while the veteran quarterback nearly made the move, he opted to remain with the Falcons, sources told NFL Network.",
+      "link": "https://www.espn.com/nfl/story/_/id/50928261/sources-giants-explored-reunion-former-qb-daniel-jones",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T14:04Z",
+      "autor": "Ian Rapoport",
+      "times": [
+        "NYG",
+        "ATL"
+      ],
+      "atletas": [
+        {
+          "id": "3917792",
+          "nome": "Daniel Jones",
+          "abrev": "ATL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e2e026c864dd",
+      "titulo": "Giants explored reunion with former starter Daniel Jones after J.J. McCarthy injury, per report",
+      "descricao": "Jones was elevated to Atlanta's 53-man roster on Wednesday",
+      "link": "https://www.cbssports.com/nfl/news/giants-explored-reunion-with-falcons-daniel-jones-j-j-mccarthy-injury/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-31T14:02Z",
+      "autor": "Jared Dubin",
+      "times": [
+        "NYG",
+        "ATL"
+      ],
+      "atletas": [
+        {
+          "id": "3917792",
+          "nome": "Daniel Jones",
+          "abrev": "ATL",
+          "posicao": "QB"
+        },
+        {
+          "id": "4433970",
+          "nome": "J.J. McCarthy",
+          "abrev": "NYG",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ae86927bb7e0",
+      "titulo": "Utah rallies past Miami in Fiesta Bowl to reach CFP semifinals; NFL Week 17 expert picks",
+      "descricao": "Plus, we have CFP quarterfinal previews for New Year's Day",
+      "link": "https://www.cbssports.com/college-football/news/utah-rallies-past-miami-in-fiesta-bowl-to-reach-cfp-semifinals-nfl-week-17-expert-picks/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-31T13:42Z",
+      "autor": "Austin Nivison",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8c1cc8809611",
+      "titulo": "Myles Garrett and Aidan Hutchinson made the NFC Pro Bowl team for playing half a season",
+      "descricao": "Saints defensive end Carl Granderson, who leads the NFC in sacks and has more sacks than Garrett and Hutchinson combined, did not make the Pro Bowl.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-and-aidan-hutchinson-made-the-nfc-pro-bowl-team-for-playing-half-a-season",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T13:26Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "NO",
+        "LAR",
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "3122132",
+          "nome": "Myles Garrett",
+          "abrev": "LAR",
+          "posicao": "DE"
+        },
+        {
+          "id": "4372099",
+          "nome": "Aidan Hutchinson",
+          "abrev": "DET",
+          "posicao": "DE"
+        },
+        {
+          "id": "3918310",
+          "nome": "Carl Granderson",
+          "abrev": "NO",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b42a4f39fdd9",
+      "titulo": "John Harbaugh addresses Aaron Rodgers chatter: Giants open to any QB available",
+      "descricao": "The Giants are considering all options in their pursuit to add another QB, with Aaron Rodgers among them, sources told ESPN and NFL Network.",
+      "link": "https://www.espn.com/nfl/story/_/id/50919778/source-aaron-rodgers-qbs-considered-giants",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T13:01Z",
+      "autor": "Jordan Raanan",
+      "times": [
+        "NYG",
+        "PIT"
+      ],
+      "atletas": [
+        {
+          "id": "2969939",
+          "nome": "Jameis Winston",
+          "abrev": "NYG",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1c475d0728f4",
+      "titulo": "Most important NFL Week 17 games: NFC East, AFC wild card battles take center stage",
+      "descricao": "The Commanders can put pressure on the injured Giants with a win over the Jaguars on Saturday",
+      "link": "https://www.cbssports.com/nfl/news/most-important-nfl-week-17-games-nfc-east-afc-wild-card/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-31T12:49Z",
+      "autor": "Zachary Pereles",
+      "times": [
+        "JAX",
+        "NYG",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3442ebca3155",
+      "titulo": "Week 17 Super Bowl stock report: Chiefs build compelling resume with win over 49ers, Broncos' luck runs out",
+      "descricao": "We assess the NFL title race after Week 16 and identify four upcoming games that could reshape the Super Bowl picture",
+      "link": "https://www.cbssports.com/nfl/news/week-17-super-bowl-stock-report-chiefs-over-49ers-broncos-luck-runs-out/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-31T12:48Z",
+      "autor": "Carter Bahns",
+      "times": [
+        "DEN",
+        "KC",
+        "SF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a06d11caae11",
+      "titulo": "2027 New Year's resolutions for every NFL team: Super Bowl or bust for 49ers, Cowboys need overhaul",
+      "descricao": "The biggest goal for all 32 franchises as they flip the calendar",
+      "link": "https://www.cbssports.com/nfl/news/2027-new-years-resolutions-nfl-team-super-bowl-49ers-cowboys/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-31T12:45Z",
+      "autor": "Carter Bahns",
+      "times": [
+        "DAL",
+        "SF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "194dabea3c66",
+      "titulo": "Jahmyr Gibbs avoids injury report after hurting hip in Week 16",
+      "descricao": "Lions running back Jahmyr Gibbs looked healthy while scoring a pair of touchdowns in a Monday night win over the Giants, but said after the game that he was dealing with \"a little bone bruise\" on his hip.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-avoids-injury-report-after-hurting-hip-in-week-16",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T12:30Z",
+      "autor": "Josh Alper",
+      "times": [
+        "DET",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7c6f331e3929",
+      "titulo": "Report: Giants tried to sign Daniel Jones off Falcons' practice squad",
+      "descricao": "Jones decided instead to stay in Atlanta and sign to the Falcons' 53-player roster.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-giants-tried-to-sign-daniel-jones-off-falcons-practice-squad",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T12:16Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "ATL",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "3917792",
+          "nome": "Daniel Jones",
+          "abrev": "ATL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4cae0feb1d4f",
+      "titulo": "Broncos lead the NFL in missed tackles: Can they fix the issue before playoffs?",
+      "descricao": "The Broncos have missed a lot of tackles this season, often in bunches. And tightening up there will be key for Denver's defense in the postseason.",
+      "link": "https://www.espn.com/nfl/story/_/id/50924602/denver-broncos-defense-most-missed-tackles-nfl-afc-playoffs",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T11:59Z",
+      "autor": "Jeff Legwold",
+      "times": [
+        "DEN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "370e9637e5a3",
+      "titulo": "Dak Prescott won't waive no-trade clause in offseason",
+      "descricao": "Cowboys can't trade Prescott, even if they get a Herschel Walker-style offer.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dak-prescott-wont-waive-no-trade-clause-in-offseason",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T11:41Z",
+      "autor": "Mike Florio",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "2577417",
+          "nome": "Dak Prescott",
+          "abrev": "DAL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "894879331d7c",
+      "titulo": "Four players to start and three to sit in fantasy football championships",
+      "descricao": "Matt Bowen looks at the players he's confident starting in fantasy championship games and who he's avoiding.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/50924328/fantasy-football-playoffs-finals-start-sit-nfl-week-17",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T11:25Z",
+      "autor": "Matt Bowen",
+      "times": [
+        "CHI",
+        "WSH",
+        "BAL",
+        "NO",
+        "LAC",
+        "CAR"
+      ],
+      "atletas": [
+        {
+          "id": "4723086",
+          "nome": "Colston Loveland",
+          "abrev": "CHI",
+          "posicao": "TE"
+        },
+        {
+          "id": "5081432",
+          "nome": "Antonio Williams",
+          "abrev": "WSH",
+          "posicao": "WR"
+        },
+        {
+          "id": "4038441",
+          "nome": "Justice Hill",
+          "abrev": "BAL",
+          "posicao": "RB"
+        },
+        {
+          "id": "4569682",
+          "nome": "Audric Estime",
+          "abrev": "NO",
+          "posicao": "RB"
+        },
+        {
+          "id": "4685382",
+          "nome": "Omarion Hampton",
+          "abrev": "LAC",
+          "posicao": "RB"
+        },
+        {
+          "id": "4695883",
+          "nome": "Jalen Coker",
+          "abrev": "CAR",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f457a89f4b45",
+      "titulo": "Ranking the 2026 NFL season's top 40 most important moments entering Week 17",
+      "descricao": "As 2026 comes to a close, let's count down the most influential moments of the NFL season through Week 16 -- starting and ending with Thanksgiving games.",
+      "link": "https://www.espn.com/nfl/story/_/id/50915240/ranking-top-2026-season-most-important-moments-barnwell",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T11:20Z",
+      "autor": "Bill Barnwell",
+      "times": [
+        "ATL",
+        "BAL",
+        "BUF",
+        "CAR",
+        "CHI",
+        "CIN",
+        "CLE",
+        "DAL",
+        "DEN",
+        "DET",
+        "GB",
+        "HOU",
+        "IND",
+        "JAX",
+        "KC",
+        "LAR",
+        "MIA",
+        "MIN",
+        "NE",
+        "NYG",
+        "PHI",
+        "PIT",
+        "SF",
+        "SEA",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c9d7d1608b10",
+      "titulo": "Lions fans get their wish, with Caleb Williams and Jared Goff both in the Pro Bowl",
+      "descricao": "The Lions wanted Williams to make the Pro Bowl for its negative impact on the Bears' salary cap. They got their wish, and also got to see Jared Goff selected.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-fans-get-their-wish-with-caleb-williams-and-jared-goff-both-in-the-pro-bowl",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T11:03Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "CHI",
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        },
+        {
+          "id": "3046779",
+          "nome": "Jared Goff",
+          "abrev": "DET",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "25753a0ecd6d",
+      "titulo": "Rams-Seahawks on Christmas night averaged 25.592 million viewers",
+      "descricao": "The trio of Christmas games ended with the first of two annual meetings between the Rams and the Seahawks.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-seahawks-on-christmas-night-averaged-25-592-million-viewers",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T10:59Z",
+      "autor": "Mike Florio",
+      "times": [
+        "LAR",
+        "SEA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9fb2dfe9ad9d",
+      "titulo": "Chuba Hubbard a Pro Bowl snub, Panthers have no selections despite winning NFC South",
+      "descricao": "Panthers QB Bryce Young and WR Tetairoa McMillan were also among the snubs.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chuba-hubbard-a-pro-bowl-snub-panthers-have-no-selections-despite-winning-nfc-south",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T09:06Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "CAR"
+      ],
+      "atletas": [
+        {
+          "id": "4241416",
+          "nome": "Chuba Hubbard",
+          "abrev": "CAR",
+          "posicao": "RB"
+        },
+        {
+          "id": "4685720",
+          "nome": "Bryce Young",
+          "abrev": "CAR",
+          "posicao": "QB"
+        },
+        {
+          "id": "4685472",
+          "nome": "Tetairoa McMillan",
+          "abrev": "CAR",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "6abe233c1094",
       "titulo": "Only 3 Cowboys named to Pro Bowl",
       "descricao": "Todd Archer discusses the Cowboys having their fewest Pro Bowl selections since 2013.",
