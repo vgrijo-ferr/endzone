@@ -2,6 +2,306 @@
   "dia": "2026-12-30",
   "itens": [
     {
+      "id": "da5bacba860b",
+      "titulo": "Geno Smith on Milton Williams' low hit: There's no place in the game for that",
+      "descricao": "Patriots defensive tackle Milton Williams insists he isn't a dirty player.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/geno-smith-on-milton-williams-low-hit-theres-no-place-in-the-game-for-that",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T02:47Z",
+      "autor": "Charean Williams",
+      "times": [
+        "NE",
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "15864",
+          "nome": "Geno Smith",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        },
+        {
+          "id": "4239699",
+          "nome": "Milton Williams",
+          "abrev": "NE",
+          "posicao": "DT"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "881fc887584c",
+      "titulo": "Dak Prescott ends speculation about future: 'I'm a Cowboy'",
+      "descricao": "Cowboys quarterback Dak Prescott ended any speculation about where he wants to spend his future by telling the Dallas Morning News that he isn't leaving Dallas.",
+      "link": "https://www.espn.com/nfl/story/_/id/50925593/cowboy",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T02:33Z",
+      "autor": "Todd Archer",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "2577417",
+          "nome": "Dak Prescott",
+          "abrev": "DAL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "44cc4a15aed0",
+      "titulo": "Packers-Bears averaged 30.3 million in early Christmas window",
+      "descricao": "The first game on Christmas Day didn't do as well as the second one.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-bears-averaged-30-3-million-in-early-christmas-window",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T02:22Z",
+      "autor": "Mike Florio",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "79e851312f3f",
+      "titulo": "George Pickens fine gets the attention of Micah Parsons",
+      "descricao": "Parsons relents in his reasoning for not talking to reporters.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/george-pickens-fine-gets-the-attention-of-micah-parsons",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T02:07Z",
+      "autor": "Mike Florio",
+      "times": [
+        "DAL",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4426354",
+          "nome": "George Pickens",
+          "abrev": "DAL",
+          "posicao": "WR"
+        },
+        {
+          "id": "4361423",
+          "nome": "Micah Parsons",
+          "abrev": "GB",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "5277b0a40582",
+      "titulo": "WR CeeDee Lamb did not practice Wednesday; DT Quinnen Williams limited",
+      "descricao": "Wide receiver CeeDee Lamb had a chance to give the Cowboys a 31-30 lead with 3:03 left, but the ball popped out of his arms when he hit his head on the turf.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/wr-ceedee-lamb-did-not-practice-wednesday-dt-quinnen-williams-limited",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T01:57Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "4241389",
+          "nome": "CeeDee Lamb",
+          "abrev": "DAL",
+          "posicao": "WR"
+        },
+        {
+          "id": "4040982",
+          "nome": "Quinnen Williams",
+          "abrev": "DAL",
+          "posicao": "DT"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0573ff2fa4eb",
+      "titulo": "Bill-Broncos Christmas game sets streaming record with 36 million viewers",
+      "descricao": "A strong slate of Christmas games resulted in very strong Christmas audiences.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bill-broncos-christmas-game-sets-streaming-record-with-36-million-viewers",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T01:51Z",
+      "autor": "Mike Florio",
+      "times": [
+        "DEN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "af50991d80ee",
+      "titulo": "Packers place OG Aaron Banks on IR",
+      "descricao": "The Packers placed offensive guard Aaron Banks on injured reserve, the team announced Wednesday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-place-og-aaron-banks-on-ir",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T01:33Z",
+      "autor": "Charean Williams",
+      "times": [
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4242390",
+          "nome": "Aaron Banks",
+          "abrev": "GB",
+          "posicao": "G"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "af792b8a2864",
+      "titulo": "Lions' Jahmyr Gibbs (hip) off injury report, on track for showdown with Bears",
+      "descricao": "Lions RB Jahmyr Gibbs, who said he had a \"little bone bruise\" on his hip, is on track to play in Sunday's NFC North title showdown with the Bears.",
+      "link": "https://www.espn.com/nfl/story/_/id/50924521/lions-jahmyr-gibbs-track-nfc-north-showdown-vs-bears",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T00:53Z",
+      "autor": "Eric Woodyard",
+      "times": [
+        "DET",
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "75b472ae1358",
+      "titulo": "Stetson Bennett suspended for final two games of season",
+      "descricao": "Sarah Barshop discusses Stetson Bennet being suspended for violating the league's performance-enhancing drug policy.",
+      "link": "https://www.espn.com/video/clip/_/id/50924660/stetson-bennett-suspended-final-two-games-season",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T00:49Z",
+      "autor": "",
+      "times": [
+        "LAR"
+      ],
+      "atletas": [
+        {
+          "id": "4259553",
+          "nome": "Stetson Bennett IV",
+          "abrev": "LAR",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "34394fe1d4c1",
+      "titulo": "NFL faces first-of-its-kind scheduling conundrum if these Week 17 scenarios play out",
+      "descricao": "The NFL definitely doesn't want this to happen entering the final week of the season",
+      "link": "https://www.cbssports.com/nfl/news/nfl-could-settle-entire-playoff-field-before-week-18-for-first-time-ever/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-31T00:21Z",
+      "autor": "John Breech",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a1d2c611af7a",
+      "titulo": "NFL Week 17 injuries: Ravens to be short-handed in secondary vs. Bengals, CeeDee Lamb misses practice",
+      "descricao": "A rundown of every team's mid-week injury report, and the final injury report for Ravens at Bengals on Thursday night",
+      "link": "https://www.cbssports.com/nfl/news/nfl-week-17-injuries-ravens-secondary-vs-bengals-ceedee-lamb/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-31T00:20Z",
+      "autor": "Jordan Dajani",
+      "times": [
+        "BAL",
+        "CIN",
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "4241389",
+          "nome": "CeeDee Lamb",
+          "abrev": "DAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b7db91ee0500",
+      "titulo": "49ers eyeing return of rookie WR De'Zhaun Stribling",
+      "descricao": "Nick Wagoner reports on the status of De'Zhaun Stribling and how his potential return would help the injured Niners receiving core.",
+      "link": "https://www.espn.com/video/clip/_/id/50924252/49ers-eyeing-return-rookie-wr-dezhaun-stribling",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T23:59Z",
+      "autor": "",
+      "times": [
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "4710714",
+          "nome": "De'Zhaun Stribling",
+          "abrev": "SF",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "64d24d62cca7",
+      "titulo": "Zach Charbonnet fully participated in Wednesday's practice",
+      "descricao": "The Seahawks got a pair of running backs back on the practice field on Wednesday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-charbonnet-fully-participated-in-wednesdays-practice",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T23:56Z",
+      "autor": "Josh Alper",
+      "times": [
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "4426385",
+          "nome": "Zach Charbonnet",
+          "abrev": "SEA",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "e77e713bb253",
       "titulo": "Zach Ertz disappointed not to set Eagles record at home, frustrated with role",
       "descricao": "TE Zach Ertz on Wednesday expressed disappointment about not getting the chance to break the Eagles receptions record at home last week.",
@@ -22,6 +322,53 @@
       ],
       "tipo_provavel": "noticia_geral",
       "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "025f68fa29b5",
+      "titulo": "Darren Waller returns to Panthers practice",
+      "descricao": "The Panthers welcomed tight end Darren Waller back to practice on Wednesday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/darren-waller-returns-to-panthers-practice",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-30T23:49Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CAR"
+      ],
+      "atletas": [
+        {
+          "id": "2576925",
+          "nome": "Darren Waller",
+          "abrev": "CAR",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "16ddfb9c5df8",
+      "titulo": "Jaycee Horn expected to return to Panthers' lineup",
+      "descricao": "Mike Kaye reports on Panthers CB Jaycee Horn being activated to play against the Seahawks in Week 17.",
+      "link": "https://www.espn.com/video/clip/_/id/50924002/jaycee-horn-expected-return-panthers-lineup",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T23:31Z",
+      "autor": "",
+      "times": [
+        "CAR",
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "4362847",
+          "nome": "Jaycee Horn",
+          "abrev": "CAR",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "RUMOR",
       "idioma": "en"
     },
     {
@@ -85,6 +432,22 @@
         }
       ],
       "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "22e447d549c6",
+      "titulo": "Why Jermaine Johnson has surged coming off of injury",
+      "descricao": "Turron Davenport discusses why Jermaine Johnson has performed so well despite coming off an Achilles injury.",
+      "link": "https://www.espn.com/video/clip/_/id/50923824/why-jermaine-johnson-surged-coming-injury",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T23:05Z",
+      "autor": "",
+      "times": [
+        "TEN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "lesao",
       "sinal_status": "REPORTADO",
       "idioma": "en"
     },
@@ -161,6 +524,38 @@
       ],
       "tipo_provavel": "lesao",
       "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8459564858ea",
+      "titulo": "Ekwonu: 'I do whatever I can to help the team'",
+      "descricao": "Ickey Ekwonu discusses his position switch to left guard with the media.",
+      "link": "https://www.espn.com/video/clip/_/id/50923682/do-help-team",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T22:48Z",
+      "autor": "",
+      "times": [
+        "CAR"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a2d9a8463bd6",
+      "titulo": "Is Sirianni safe in Philly?",
+      "descricao": "Tim McManus on head coach Nick Sirianni's future with Eagles.",
+      "link": "https://www.espn.com/video/clip/_/id/50923591/is-sirianni-safe-philly",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T22:40Z",
+      "autor": "",
+      "times": [
+        "PHI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
       "idioma": "en"
     },
     {
@@ -271,6 +666,30 @@
       ],
       "tipo_provavel": "noticia_geral",
       "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "fa8cae5408c0",
+      "titulo": "Can Commanders defense contain Trevor Lawrence?",
+      "descricao": "John Keim on the Commanders' defense heading into their Week 17 matchup vs. the Jaguars.",
+      "link": "https://www.espn.com/video/clip/_/id/50923383/can-commanders-defense-contain-trevor-lawrence",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-30T22:06Z",
+      "autor": "",
+      "times": [
+        "WSH",
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4360310",
+          "nome": "Trevor Lawrence",
+          "abrev": "JAX",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
       "idioma": "en"
     },
     {

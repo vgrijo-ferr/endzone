@@ -1,0 +1,406 @@
+{
+  "dia": "2026-12-31",
+  "itens": [
+    {
+      "id": "6abe233c1094",
+      "titulo": "Only 3 Cowboys named to Pro Bowl",
+      "descricao": "Todd Archer discusses the Cowboys having their fewest Pro Bowl selections since 2013.",
+      "link": "https://www.espn.com/video/clip/_/id/50927515/only-3-cowboys-named-pro-bowl",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T06:18Z",
+      "autor": "",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "954bf3c83294",
+      "titulo": "Dallas Turner reaches Pro Bowl in third season",
+      "descricao": "Kevin Seifert reports on Dallas Turner earning a spot in the Pro Bowl just three years in.",
+      "link": "https://www.espn.com/video/clip/_/id/50927250/dallas-turner-reaches-pro-bowl-third-season",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T05:45Z",
+      "autor": "",
+      "times": [
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "4565190",
+          "nome": "Dallas Turner",
+          "abrev": "MIN",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "905f0403a2c4",
+      "titulo": "How Caleb Williams' Pro Bowl nod could benefit Lions, complicate Bears' cap",
+      "descricao": "The Bears quarterback's Pro Bowl nod could have costly implications for Chicago's future salary cap -- just as Detroit fans had hoped.",
+      "link": "https://www.espn.com/nfl/story/_/id/50922344/detroit-lions-fans-vote-caleb-williams-pro-bowl",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T05:05Z",
+      "autor": "Eric Woodyard and Courtney Cronin",
+      "times": [
+        "CHI",
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "00d689d05a7a",
+      "titulo": "2027 Pro Bowl rosters for AFC, NFC: Which of the NFL's top players made it?",
+      "descricao": "One team had 10 selections while 7 didn't have any. Here are the picks, including one rookie, and one \"did you know\" nugget for each team.",
+      "link": "https://www.espn.com/nfl/story/_/id/50912722/2027-nfl-pro-bowl-rosters-afc-nfc-top-players",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T04:07Z",
+      "autor": "NFL Nation",
+      "times": [
+        "ARI",
+        "ATL",
+        "BAL",
+        "BUF",
+        "CAR",
+        "CHI",
+        "CIN",
+        "CLE",
+        "DAL",
+        "DEN",
+        "DET",
+        "GB",
+        "HOU",
+        "IND",
+        "JAX",
+        "KC",
+        "LV",
+        "LAC",
+        "LAR",
+        "MIA",
+        "MIN",
+        "NE",
+        "NO",
+        "NYG",
+        "NYJ",
+        "PHI",
+        "PIT",
+        "SF",
+        "SEA",
+        "TB",
+        "TEN",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "f14202f19fb0",
+      "titulo": "Giants' John Harbaugh: No tension with Cam Skattebo, who will be used 'a ton'",
+      "descricao": "Cam Skattebo will be the Giants' starting running back Sunday despite comments he made to coach John Harbaugh on the sideline vs. the Lions.",
+      "link": "https://www.espn.com/nfl/story/_/id/50924807/giants-john-harbaugh-says-no-tension-cam-skattebo",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T04:02Z",
+      "autor": "Jordan Raanan",
+      "times": [
+        "NYG",
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4696981",
+          "nome": "Cam Skattebo",
+          "abrev": "NYG",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "61b9bba7ca70",
+      "titulo": "2027 Pro Bowl rosters: 49ers and Bengals lead the way with a whopping 17 players combined",
+      "descricao": "The full rosters for the 2027 Pro Bowl were revealed Wednesday",
+      "link": "https://www.cbssports.com/nfl/news/2027-pro-bowl-rosters-49ers-bills-lead-the-way-16-players-combined/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-31T04:02Z",
+      "autor": "Jordan Dajani",
+      "times": [
+        "CIN",
+        "SF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "00a8edc5898b",
+      "titulo": "49ers lead NFL with 10 Pro Bowl picks; Panthers among seven teams shut out",
+      "descricao": "Nine of the 49ers' NFL-high 10 Pro Bowl selections were named NFC starters, while seven teams didn't have a player make the rosters, including the Panthers and Patriots.",
+      "link": "https://www.espn.com/nfl/story/_/id/50925986/49ers-lead-nfl-10-pro-bowl-picks-bengals-land-seven",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T03:43Z",
+      "autor": "Michael Dirocco",
+      "times": [
+        "SF",
+        "CIN",
+        "CAR",
+        "CHI",
+        "NE"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "052b9aee7726",
+      "titulo": "2027 Pro Bowl contract incentives: Who will cash in?",
+      "descricao": "ESPN examined the contracts of every Pro Bowl player this season to determine the players who will benefit from being named to the initial roster.",
+      "link": "https://www.espn.com/nfl/story/_/id/50922319/2027-nfl-pro-bowl-contract-incentives-cash-in",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T03:42Z",
+      "autor": "Katherine Terrell",
+      "times": [
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "5c2e8261786b",
+      "titulo": "Pro Bowl rosters announced: 49ers lead with 10 players",
+      "descricao": "Jaguars CB Travis Hunter, Jets OLB David Bailey and Bears QB Caleb Williams are among the first-time Pro Bowlers.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pro-bowl-rosters-announced-49ers-lead-with-10-players",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T03:38Z",
+      "autor": "Charean Williams",
+      "times": [
+        "CHI",
+        "JAX",
+        "NYJ",
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "4685415",
+          "nome": "Travis Hunter",
+          "abrev": "JAX",
+          "posicao": "WR"
+        },
+        {
+          "id": "4685248",
+          "nome": "David Bailey",
+          "abrev": "NYJ",
+          "posicao": "LB"
+        },
+        {
+          "id": "4431611",
+          "nome": "Caleb Williams",
+          "abrev": "CHI",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "be70133626c7",
+      "titulo": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
+      "descricao": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
+      "link": "https://www.espn.com/video/clip/_/id/50926177/dion-dawkins-says-being-selected-sixth-consecutive-pro-bowl-honor",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T03:29Z",
+      "autor": "",
+      "times": [
+        "BUF"
+      ],
+      "atletas": [
+        {
+          "id": "3051324",
+          "nome": "Dion Dawkins",
+          "abrev": "BUF",
+          "posicao": "OT"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "71907c25350e",
+      "titulo": "2027 Pro Bowl roster snubs: 16 NFL players who should, could or would be in",
+      "descricao": "Should Dak Prescott be a Pro Bowler? Do Sonny Styles, Khalil Shakir and Chuba Hubbard have cases? We picked all-star snubs after rosters were announced.",
+      "link": "https://www.espn.com/nfl/story/_/id/50915524/2027-nfl-pro-bowl-roster-snubs-misses-prescott-styles-hubbard",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T03:17Z",
+      "autor": "Ben Solak and Seth Walder",
+      "times": [
+        "DAL",
+        "NYG",
+        "SF",
+        "MIA",
+        "TB",
+        "BUF",
+        "GB",
+        "KC",
+        "PHI",
+        "CAR",
+        "WSH",
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "2577417",
+          "nome": "Dak Prescott",
+          "abrev": "DAL",
+          "posicao": "QB"
+        },
+        {
+          "id": "5081807",
+          "nome": "Sonny Styles",
+          "abrev": "WSH",
+          "posicao": "LB"
+        },
+        {
+          "id": "4373678",
+          "nome": "Khalil Shakir",
+          "abrev": "BUF",
+          "posicao": "WR"
+        },
+        {
+          "id": "4241416",
+          "nome": "Chuba Hubbard",
+          "abrev": "CAR",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "bcdd05d6aaa6",
+      "titulo": "Keys to the Jaguars' playoff run: Lawrence-Washington bond, pass rush, Cam Little",
+      "descricao": "With two weeks until the playoffs, Jacksonville has time to focus on three areas that can make a difference in January.",
+      "link": "https://www.espn.com/nfl/story/_/id/50921516/jaguars-key-playoffs-lawrence-washington-hines-allen",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T03:14Z",
+      "autor": "Michael DiRocco",
+      "times": [
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4360310",
+          "nome": "Trevor Lawrence",
+          "abrev": "JAX",
+          "posicao": "QB"
+        },
+        {
+          "id": "4432620",
+          "nome": "Parker Washington",
+          "abrev": "JAX",
+          "posicao": "WR"
+        },
+        {
+          "id": "3915239",
+          "nome": "Josh Hines-Allen",
+          "abrev": "JAX",
+          "posicao": "DE"
+        },
+        {
+          "id": "4686361",
+          "nome": "Cam Little",
+          "abrev": "JAX",
+          "posicao": "PK"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3a473d0787a0",
+      "titulo": "John Harbaugh: \"Complete BS\" to say Cam Skattebo was benched after sideline incident",
+      "descricao": "Giants coach John Harbaugh continues to deny any connection between a Monday night sideline conversation with running back Cam Skattebo and Skattebo's limited usage over the balance of the game against the Lions.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/john-harbaugh-complete-bs-to-say-cam-skattebo-was-benched-after-sideline-incident",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T03:11Z",
+      "autor": "Mike Florio",
+      "times": [
+        "DET",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4696981",
+          "nome": "Cam Skattebo",
+          "abrev": "NYG",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ef2af8dff958",
+      "titulo": "Travis Hunter, Parker Washington earn Pro Bowl honors",
+      "descricao": "Mike DiRocco details what the first Pro Bowl selections mean for Travis Hunter and Parker Washington.",
+      "link": "https://www.espn.com/video/clip/_/id/50923965/travis-hunter-parker-washington-earn-pro-bowl-honors",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T03:07Z",
+      "autor": "",
+      "times": [
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4432620",
+          "nome": "Parker Washington",
+          "abrev": "JAX",
+          "posicao": "WR"
+        },
+        {
+          "id": "4685415",
+          "nome": "Travis Hunter",
+          "abrev": "JAX",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    }
+  ]
+}
