@@ -2,6 +2,1284 @@
   "dia": "2026-12-31",
   "itens": [
     {
+      "id": "c1ffe30b7451",
+      "titulo": "Dressed for the occasion: Joe Burrow leads best NFL arrivals of Week 17",
+      "descricao": "NFL players set the tone in Week 17 by arriving in style.",
+      "link": "https://www.espn.com/nfl/story/_/id/50932950/nfl-fashion-arrivals-week-17",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T23:26Z",
+      "autor": "ESPN Staff",
+      "times": [
+        "SF",
+        "LAC",
+        "SEA",
+        "PHI",
+        "ARI",
+        "ATL",
+        "BAL",
+        "BUF",
+        "CAR",
+        "CHI",
+        "CIN",
+        "CLE",
+        "DAL",
+        "DEN",
+        "DET",
+        "GB",
+        "HOU",
+        "IND",
+        "JAX",
+        "KC",
+        "LV",
+        "LAR",
+        "MIA",
+        "MIN",
+        "NE",
+        "NO",
+        "NYG",
+        "NYJ",
+        "PIT",
+        "TB",
+        "TEN",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "3915511",
+          "nome": "Joe Burrow",
+          "abrev": "CIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2bd6de08a294",
+      "titulo": "Falcons' Za'Darius Smith on scraps with James Pearce Jr.: In his words",
+      "descricao": "The Falcons released Pearce, a former first-round pick, after incidents with Smith. Here is how Smith described what happened.",
+      "link": "https://www.espn.com/nfl/story/_/id/50932048/falcons-james-pearce-zadarius-smith-fights",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T23:24Z",
+      "autor": "Marc Raimondi",
+      "times": [
+        "ATL"
+      ],
+      "atletas": [
+        {
+          "id": "3043168",
+          "nome": "Za'Darius Smith",
+          "abrev": "ATL",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "50202a79941c",
+      "titulo": "Packers' Franklin hasn't heard from Monangai since reaching out",
+      "descricao": "Zaire Franklin said he reached out to Kyle Monangai shortly after last Friday's game to offer his best wishes and to explain his point of view on the highly scrutinized play where he grabbed the running back's leg.",
+      "link": "https://www.espn.com/nfl/story/_/id/50932518/packers-franklin-monangai-wellness-check",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T23:22Z",
+      "autor": "Rob Demovsky",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "3124005",
+          "nome": "Zaire Franklin",
+          "abrev": "GB",
+          "posicao": "LB"
+        },
+        {
+          "id": "4608686",
+          "nome": "Kyle Monangai",
+          "abrev": "CHI",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "263eec1da6ad",
+      "titulo": "Chuba Hubbard on Pro Bowl snub: I don't play for those things, I play to help my team win",
+      "descricao": "Panthers running back Chuba Hubbard wasn't one of the three NFC Pro Bowl running backs despite being second in the conference in rushing yards, rushing touchdowns, scrimmage yards and total touchdowns.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chuba-hubbard-on-pro-bowl-snub-i-dont-play-for-those-things-i-play-to-help-my-team-win",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T23:20Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "CAR"
+      ],
+      "atletas": [
+        {
+          "id": "4241416",
+          "nome": "Chuba Hubbard",
+          "abrev": "CAR",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6337b3579bf3",
+      "titulo": "Bengals' Dalton Risner hospitalized after emergency knee surgery, ruled out vs. Ravens",
+      "descricao": "The Bengals starter is reportedly on the road to recovery after undergoing emergency surgery",
+      "link": "https://www.cbssports.com/nfl/news/bengals-dalton-risner-hospitalized-knee-surgery-ravens/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-31T23:18Z",
+      "autor": "Carter Bahns",
+      "times": [
+        "BAL",
+        "CIN"
+      ],
+      "atletas": [
+        {
+          "id": "3125082",
+          "nome": "Dalton Risner",
+          "abrev": "CIN",
+          "posicao": "G"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "79929214537a",
+      "titulo": "George Pickens' Cowboys future remains murky after contentious interview about benchings, behavior",
+      "descricao": "After weeks of avoiding reporters, Pickens returned to the microphone with sharp responses, evasive answers and little interest in addressing the controversies surrounding him",
+      "link": "https://www.cbssports.com/nfl/news/george-pickens-cowboys-future-2026-interview/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-31T23:15Z",
+      "autor": "Garrett Podell",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "4426354",
+          "nome": "George Pickens",
+          "abrev": "DAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9e47e16942c6",
+      "titulo": "Panthers' Chuba Hubbard unfazed by Pro Bowl snub, happy to use it as motivation",
+      "descricao": "Pro Bowl snub Chuba Hubbard said Thursday he wasn't fazed by the voting results.",
+      "link": "https://www.espn.com/nfl/story/_/id/50932646/panthers-chuba-hubbard-unfazed-pro-bowl-snub",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T23:12Z",
+      "autor": "Mike Kaye",
+      "times": [
+        "CAR"
+      ],
+      "atletas": [
+        {
+          "id": "4241416",
+          "nome": "Chuba Hubbard",
+          "abrev": "CAR",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1f5af6add1c3",
+      "titulo": "Pickens isn't worried about his issues or future with Dallas",
+      "descricao": "Todd Archer discusses George Pickens' recent issues with the Cowboys and his future with the team.",
+      "link": "https://www.espn.com/video/clip/_/id/50932896/pickens-worried-issues-future-dallas",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T23:02Z",
+      "autor": "",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "4426354",
+          "nome": "George Pickens",
+          "abrev": "DAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ad70fc7fefea",
+      "titulo": "Cowboys place Shavon Revel, Luke Schoonmaker, Jonathan Mingo on IR",
+      "descricao": "The Cowboys placed three players on season-ending injured reserve Wednesday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-place-shavon-revel-luke-schoonmaker-jonathan-mingo-on-ir",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T22:46Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "4372096",
+          "nome": "Luke Schoonmaker",
+          "abrev": "DAL",
+          "posicao": "TE"
+        },
+        {
+          "id": "4426485",
+          "nome": "Jonathan Mingo",
+          "abrev": "DAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1bfc25943792",
+      "titulo": "Christian McCaffrey misses practice with a kidney issue",
+      "descricao": "49ers running back Christian McCaffrey took a rest day on Wednesday, but he remained out of practice on Thursday for a different reason.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-mccaffrey-misses-practice-with-a-kidney-issue",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T22:44Z",
+      "autor": "Josh Alper",
+      "times": [
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "3117251",
+          "nome": "Christian McCaffrey",
+          "abrev": "SF",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e42726011e98",
+      "titulo": "Falcons release James Pearce after 2 fights with teammate Za'Darius Smith",
+      "descricao": "The Falcons have released defensive end James Pearce Jr. after he got into two fights with Za'Darius Smith at the team's facility.",
+      "link": "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T22:38Z",
+      "autor": "Marc Raimondi",
+      "times": [
+        "ATL"
+      ],
+      "atletas": [
+        {
+          "id": "3043168",
+          "nome": "Za'Darius Smith",
+          "abrev": "ATL",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "772b7ec1e701",
+      "titulo": "Why the Dolphins trust Kyle McCord in Week 17",
+      "descricao": "Marcel Louis-Jacques discusses why Kyle McCord is feeling more confident as the Dolphins starting QB.",
+      "link": "https://www.espn.com/video/clip/_/id/50932753/why-dolphins-trust-kyle-mccord-week-17",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T22:38Z",
+      "autor": "",
+      "times": [
+        "MIA"
+      ],
+      "atletas": [
+        {
+          "id": "4433971",
+          "nome": "Kyle McCord",
+          "abrev": "MIA",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f07496873eec",
+      "titulo": "Rhamondre Stevenson downgraded to out of practice Thursday",
+      "descricao": "Patriots running back Rhamondre Stevenson's practice participation took a step in the wrong direction on Thursday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rhamondre-stevenson-downgraded-to-out-of-practice-thursday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T22:34Z",
+      "autor": "Josh Alper",
+      "times": [
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4569173",
+          "nome": "Rhamondre Stevenson",
+          "abrev": "NE",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "69f3f8de9621",
+      "titulo": "Josh Jacobs did not practice on Thursday",
+      "descricao": "The Packers were missing running back Josh Jacobs at their first practice ahead of Monday night's game against the Texans.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-jacobs-did-not-practice-on-thursday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T22:25Z",
+      "autor": "Josh Alper",
+      "times": [
+        "GB",
+        "HOU"
+      ],
+      "atletas": [
+        {
+          "id": "4047365",
+          "nome": "Josh Jacobs",
+          "abrev": "GB",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ce19b797f924",
+      "titulo": "Zaire Franklin: \"Saying I'm dirty is an indictment of my character\"",
+      "descricao": "Christmas Day included an unexpected incident that looked like a pro wrestling script gone haywire.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zaire-franklin-saying-im-dirty-is-an-indictment-of-my-character",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T22:15Z",
+      "autor": "Mike Florio",
+      "times": [
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "3124005",
+          "nome": "Zaire Franklin",
+          "abrev": "GB",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "03fd0fb5bb5c",
+      "titulo": "Jahmyr Gibbs did not practice on Thursday due to ankle injury",
+      "descricao": "There is some more clarity on Jahmyr Gibbs’ absence from Thursday’s practice.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-did-not-practice-on-thursday-due-to-ankle-injury",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T22:15Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "dabb8986226b",
+      "titulo": "49ers wanted more Pro Bowl recognition",
+      "descricao": "Nick Wagoner details the two players that the 49ers thought should've made the Pro Bowl roster.",
+      "link": "https://www.espn.com/video/clip/_/id/50932532/49ers-wanted-more-pro-bowl-recognition",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T22:10Z",
+      "autor": "",
+      "times": [
+        "SF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b41f5aecad5a",
+      "titulo": "Cowboys' George Pickens says punctuality questions to be kept in-house",
+      "descricao": "George Pickens appreciates the support from Dak Prescott and Jerry Jones. But asked about his relationship with Brian Schottenheimer, he said, \"Next question.\"",
+      "link": "https://www.espn.com/nfl/story/_/id/50932344/george-pickens-talks-punctuality-status-cowboys",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T22:07Z",
+      "autor": "Todd Archer",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "4426354",
+          "nome": "George Pickens",
+          "abrev": "DAL",
+          "posicao": "WR"
+        },
+        {
+          "id": "2577417",
+          "nome": "Dak Prescott",
+          "abrev": "DAL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "bf4a40f5d726",
+      "titulo": "DJ Moore, Dawson Knox remain out of Bills' practice",
+      "descricao": "Bills wide receiver DJ Moore (knee) remained a non-participant in Thursday's practice.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dj-moore-dawson-knox-remain-out-of-bills-practice",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T22:04Z",
+      "autor": "Charean Williams",
+      "times": [
+        "BUF"
+      ],
+      "atletas": [
+        {
+          "id": "3915416",
+          "nome": "DJ Moore",
+          "abrev": "BUF",
+          "posicao": "WR"
+        },
+        {
+          "id": "3930086",
+          "nome": "Dawson Knox",
+          "abrev": "BUF",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "129868ab5f06",
+      "titulo": "Sonny Styles making a strong case for Defensive Rookie of the Year",
+      "descricao": "John Keim reports on Styles' impact as a rookie and his emergence as a Defensive Rookie of the Year candidate.",
+      "link": "https://www.espn.com/video/clip/_/id/50932463/sonny-styles-making-strong-case-defensive-rookie-year",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T22:01Z",
+      "autor": "",
+      "times": [
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "5081807",
+          "nome": "Sonny Styles",
+          "abrev": "WSH",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8385dfd9be64",
+      "titulo": "Eagles expected to prioritize Quinyon Mitchell extension",
+      "descricao": "Tim McManus reports on Mitchell's Pro Bowl season and why Philadelphia could look to lock him up with a new contract this offseason.",
+      "link": "https://www.espn.com/video/clip/_/id/50932421/eagles-expected-prioritize-quinyon-mitchell-extension",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T21:55Z",
+      "autor": "",
+      "times": [
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "4686273",
+          "nome": "Quinyon Mitchell",
+          "abrev": "PHI",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "175818b15f66",
+      "titulo": "Bills notch 6 Pro Bowl nods for 2026 season",
+      "descricao": "Nick Suss details the Bills' six Pro Bowl nods for the 2026 season.",
+      "link": "https://www.espn.com/video/clip/_/id/50932389/bills-notch-6-pro-bowl-nods-2026-season",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T21:54Z",
+      "autor": "",
+      "times": [
+        "BUF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "865d64f0f096",
+      "titulo": "Christian Darrisaw added to Vikings injury report as a limited practice participant",
+      "descricao": "The Vikings added left tackle Christian Darrisaw to their injury report on Thursday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-darrisaw-added-to-vikings-injury-report-as-a-limited-practice-participant",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T21:50Z",
+      "autor": "Josh Alper",
+      "times": [
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "4361985",
+          "nome": "Christian Darrisaw",
+          "abrev": "MIN",
+          "posicao": "OT"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "5470accf1335",
+      "titulo": "Jerry Jones: \"I feel the same way as Dak [Prescott], he's a Cowboy\"",
+      "descricao": "With speculation commencing that Dak Prescott could be traded in the offseason, Prescott made it clear on Wednesday that he won't be waiving his no-trade clause.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-i-feel-the-same-way-as-dak-prescott-hes-a-cowboy",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T21:41Z",
+      "autor": "Mike Florio",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "2577417",
+          "nome": "Dak Prescott",
+          "abrev": "DAL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9a2f37497eab",
+      "titulo": "Chiefs WR Worthy (shoulder) out vs. Chargers, missing first game of season",
+      "descricao": "For the first time this season, the Chiefs will be without receiver Xavier Worthy, who was listed Thursday as out for Saturday's game against the Los Angeles Chargers.",
+      "link": "https://www.espn.com/nfl/story/_/id/50931954/chiefs-wr-worthy-shoulder-chargers",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T21:40Z",
+      "autor": "Nate Taylor",
+      "times": [
+        "KC",
+        "LAC"
+      ],
+      "atletas": [
+        {
+          "id": "4683062",
+          "nome": "Xavier Worthy",
+          "abrev": "KC",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4bb59a5bec32",
+      "titulo": "Live tracking 2026 NFL playoff picture in Week 17: Bracket, seeds, draft order",
+      "descricao": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
+      "link": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T21:37Z",
+      "autor": "",
+      "times": [
+        "BUF",
+        "CAR",
+        "CHI",
+        "CIN",
+        "CLE",
+        "DEN",
+        "DET",
+        "GB",
+        "JAX",
+        "KC",
+        "LAR",
+        "MIN",
+        "NE",
+        "NYG",
+        "PIT",
+        "SF",
+        "SEA",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8d094e60218a",
+      "titulo": "CeeDee Lamb remains out of practice with a concussion",
+      "descricao": "Cowboys wide receiver CeeDee Lamb remained out of practice Thursday, which doesn't bode well for his availability for Sunday's game against the Giants.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ceedee-lamb-remains-out-of-practice-with-a-concussion",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T21:31Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DAL",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4241389",
+          "nome": "CeeDee Lamb",
+          "abrev": "DAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "58edab0ea218",
+      "titulo": "NFL Week 17 uniforms: Bengals go all-white, Ravens counter with 'Darkness Falls'",
+      "descricao": "Here's a look at what each NFL team is wearing in Week 17, led by an alternate look from the Cincinnati Bengals.",
+      "link": "https://www.espn.com/nfl/story/_/id/50914016/nfl-week-17-uniforms",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T21:31Z",
+      "autor": "Anthony Gharib",
+      "times": [
+        "ARI",
+        "ATL",
+        "BAL",
+        "BUF",
+        "CAR",
+        "CHI",
+        "CIN",
+        "CLE",
+        "DAL",
+        "DEN",
+        "DET",
+        "GB",
+        "HOU",
+        "IND",
+        "JAX",
+        "KC",
+        "LV",
+        "LAC",
+        "LAR",
+        "MIA",
+        "MIN",
+        "NE",
+        "NO",
+        "NYG",
+        "NYJ",
+        "PHI",
+        "PIT",
+        "SF",
+        "SEA",
+        "TB",
+        "TEN",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d35f9bf76e1b",
+      "titulo": "Jaguars list Travis Hunter, Jessie Bates as questionable to play on Saturday",
+      "descricao": "The Jaguars played without cornerback/wide receiver Travis Hunter in last Sunday's win over the Cowboys and his availability for Saturday's game against the Commanders is uncertain.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-list-travis-hunter-jessie-bates-as-questionable-to-play-on-saturday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T21:27Z",
+      "autor": "Josh Alper",
+      "times": [
+        "DAL",
+        "JAX",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "4685415",
+          "nome": "Travis Hunter",
+          "abrev": "JAX",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "effbf8106fac",
+      "titulo": "Vikings, with glut of QBs, waive veteran Carson Wentz",
+      "descricao": "The Vikings waived veteran quarterback Carson Wentz, clearing a logjam of players at the position on their 53-man roster.",
+      "link": "https://www.espn.com/nfl/story/_/id/50931510/vikings-glut-qbs-waive-veteran-carson-wentz",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T21:24Z",
+      "autor": "Kevin Seifert",
+      "times": [
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "2573079",
+          "nome": "Carson Wentz",
+          "abrev": "MIN",
+          "posicao": "QB"
+        },
+        {
+          "id": "3917315",
+          "nome": "Kyler Murray",
+          "abrev": "MIN",
+          "posicao": "QB"
+        },
+        {
+          "id": "4573398",
+          "nome": "Max Brosmer",
+          "abrev": "MIN",
+          "posicao": "QB"
+        },
+        {
+          "id": "14880",
+          "nome": "Kirk Cousins",
+          "abrev": "MIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e97c5e1cc46a",
+      "titulo": "Panthers shut out of Pro Bowl roster",
+      "descricao": "Mike Kay discusses the Panthers failing to land a single Pro Bowl selection this season.",
+      "link": "https://www.espn.com/video/clip/_/id/50932147/panthers-shut-pro-bowl-roster",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T21:23Z",
+      "autor": "",
+      "times": [
+        "CAR"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1d4049a29ccf",
+      "titulo": "G Francis Mauigoa remains out of Giants practice, CB Paulson Adebo returns to action",
+      "descricao": "The Giants were missing a starting offensive lineman at practice for the second straight day on Thursday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/g-francis-mauigoa-remains-out-of-giants-practice-cb-paulson-adebo-returns-to-action",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T21:21Z",
+      "autor": "Josh Alper",
+      "times": [
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4870914",
+          "nome": "Francis Mauigoa",
+          "abrev": "NYG",
+          "posicao": "OT"
+        },
+        {
+          "id": "4242547",
+          "nome": "Paulson Adebo",
+          "abrev": "NYG",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4a699efe7dee",
+      "titulo": "Geno Smith limited in Jets practice again on Thursday",
+      "descricao": "There was no change in Jets quarterback Geno Smith's practice status on Thursday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/geno-smith-limited-in-jets-practice-again-on-thursday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T21:13Z",
+      "autor": "Josh Alper",
+      "times": [
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "15864",
+          "nome": "Geno Smith",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "15737b290895",
+      "titulo": "Bengals elevate Bud Dupree for Thursday vs. Ravens",
+      "descricao": "Bud Dupree is set to make his Bengals debut on Thursday night.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-elevate-bud-dupree-for-thursday-vs-ravens",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T21:13Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "BAL",
+        "CIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f3e33ae95ddf",
+      "titulo": "George Pickens on relationship with Brian Schottenheimer: Next question",
+      "descricao": "Pickens spoke to the media for the first time in several weeks, but didn't want to talk about his head coach.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/george-pickens-on-relationship-with-brian-schottenheimer-next-question",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T21:07Z",
+      "autor": "Josh Alper",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "4426354",
+          "nome": "George Pickens",
+          "abrev": "DAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "67dc79ca0597",
+      "titulo": "Kyler Gordon, Jonah Jackson miss Thursday's Bears practice",
+      "descricao": "The Bears remained without cornerback Kyler Gordon and right guard Jonah Jackson at practice on Thursday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyler-gordon-jonah-jackson-miss-thursdays-bears-practice",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T20:38Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4361093",
+          "nome": "Kyler Gordon",
+          "abrev": "CHI",
+          "posicao": "CB"
+        },
+        {
+          "id": "3930040",
+          "nome": "Jonah Jackson",
+          "abrev": "CHI",
+          "posicao": "G"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "26d7ccf46ad1",
+      "titulo": "Xavier Worthy ruled out for Saturday vs. Chargers",
+      "descricao": "Looking to clinch a postseason berth with a victory over the Chargers on Saturday, the Chiefs will not have one of their key offensive players.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/xavier-worthy-ruled-out-for-saturday-vs-chargers",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T20:37Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "KC",
+        "LAC"
+      ],
+      "atletas": [
+        {
+          "id": "4683062",
+          "nome": "Xavier Worthy",
+          "abrev": "KC",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9160c1095660",
+      "titulo": "Arch Manning says he'll think about next year after the season",
+      "descricao": "Arch Manning's 2026 season isn't over yet, so the Texas quarterback isn't ready to talk about what 2027 will bring.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/arch-manning-says-hell-think-about-next-year-after-the-season",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T20:21Z",
+      "autor": "Josh Alper",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "8301bfac2738",
+      "titulo": "Jahmyr Gibbs not spotted at Lions practice on Thursday",
+      "descricao": "The Lions may have an injury concern involving a key offensive player.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-not-spotted-at-lions-practice-on-thursday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T20:02Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "61235c5fb7b7",
+      "titulo": "Za'Darius Smith confirms fight with James Pearce, but \"I did not get beat up\"",
+      "descricao": "The Falcons released defensive end James Pearce on Thursday and reports said that a fight with Za'Darius Smith was the impetus for the move.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zadarius-smith-confirms-fight-with-james-pearce-but-i-did-not-get-beat-up",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T19:55Z",
+      "autor": "Josh Alper",
+      "times": [
+        "ATL"
+      ],
+      "atletas": [
+        {
+          "id": "3043168",
+          "nome": "Za'Darius Smith",
+          "abrev": "ATL",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ac4bd594a968",
+      "titulo": "Eagles place S Marcus Epps on IR, sign WR Emmanuel Henderson to 53-man roster",
+      "descricao": "The Eagles have announced some roster moves on Thursday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-place-s-marcus-epps-on-ir-sign-wr-emmanuel-henderson-to-53-man-roster",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T19:45Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "3139368",
+          "nome": "Marcus Epps",
+          "abrev": "PHI",
+          "posicao": "S"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a576e57f6550",
+      "titulo": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 17",
+      "descricao": "Week 17 starts in Cincinnati, where the Bengals can clinch the AFC North with a win.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-17",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T19:32Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "CIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0bba4b7e1717",
+      "titulo": "One thing you need to do when setting your championship fantasy football lineup",
+      "descricao": "Adam Rank catches you up on the vital information and insight before you make your toughest lineup decisions.",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/50930275/week-17-lineup-need-know-tips-advice-players-picks",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T19:14Z",
+      "autor": "Adam Rank",
+      "times": [
+        "JAX",
+        "BUF",
+        "GB",
+        "LV"
+      ],
+      "atletas": [
+        {
+          "id": "4360310",
+          "nome": "Trevor Lawrence",
+          "abrev": "JAX",
+          "posicao": "QB"
+        },
+        {
+          "id": "3918298",
+          "nome": "Josh Allen",
+          "abrev": "BUF",
+          "posicao": "QB"
+        },
+        {
+          "id": "4036378",
+          "nome": "Jordan Love",
+          "abrev": "GB",
+          "posicao": "QB"
+        },
+        {
+          "id": "4837248",
+          "nome": "Fernando Mendoza",
+          "abrev": "LV",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "14ab12a4b9b9",
+      "titulo": "Jerry Jones: Brian Schottenheimer has \"done an outstanding job\"",
+      "descricao": "Cowboys owner and General Manager Jones has said that changes will be coming after the 2026 season ends.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-brian-schottenheimer-has-done-an-outstanding-job",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T19:01Z",
+      "autor": "Mike Florio",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ce6ac70df196",
+      "titulo": "Falcons release former first-round pick James Pearce Jr. after team altercation, per reports",
+      "descricao": "A fight at practice with Za'Darius Smith and an eight-game suspension to start the 2026 season abruptly ended the former first-round pick's tenure in Atlanta",
+      "link": "https://www.cbssports.com/nfl/news/falcons-release-rusher-james-pearce-jr-after-altercation/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-31T19:00Z",
+      "autor": "Jordan Dajani",
+      "times": [
+        "ATL"
+      ],
+      "atletas": [
+        {
+          "id": "3043168",
+          "nome": "Za'Darius Smith",
+          "abrev": "ATL",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "5bb6f9ddfa5e",
+      "titulo": "Vikings release Carson Wentz",
+      "descricao": "Wentz is subject to waivers, but could join Minnesota's practice squad if he clears.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-release-carson-wentz",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T18:51Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "MIN"
+      ],
+      "atletas": [
+        {
+          "id": "2573079",
+          "nome": "Carson Wentz",
+          "abrev": "MIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "338ef5571994",
+      "titulo": "Dan Quinn: Jauan Jennings has \"a chance\" to make his Commanders debut on Saturday",
+      "descricao": "While he just signed with Washington's practice squad a few days ago, Jauan Jennings may make his Commanders debut this weekend.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-quinn-jauan-jennings-has-a-chance-to-make-his-commanders-debut-on-saturday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T18:40Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3465f419695b",
+      "titulo": "Was Mike LaFleur surprised by Monti Ossenfort's firing?",
+      "descricao": "Josh Weinfuss details Cardinals head coach Mike LaFleur's reaction to general manager Monti Ossenfort being fired.",
+      "link": "https://www.espn.com/video/clip/_/id/50930915/was-mike-lafleur-surprised-monti-ossenfort-firing",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T18:29Z",
+      "autor": "",
+      "times": [
+        "ARI"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "7091136872a1",
+      "titulo": "22.3 million watched Jaguars-Cowboys on Sunday night",
+      "descricao": "The Cowboys are gradually losing their grip on the America's Team moniker.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/22-3-million-watched-jaguars-cowboys-on-sunday-night",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T18:28Z",
+      "autor": "Mike Florio",
+      "times": [
+        "DAL",
+        "JAX"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "bb3b557d7395",
+      "titulo": "Treylon Burks among Commanders ruled out for Saturday vs. Jaguars",
+      "descricao": "The Commanders will not have one of their key receivers available for Saturday’s game against the Jaguars.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/treylon-burks-among-commanders-ruled-out-for-saturday-vs-jaguars",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T18:23Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "JAX",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "4567156",
+          "nome": "Treylon Burks",
+          "abrev": "WSH",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "05ca47c00aa1",
+      "titulo": "Giants seem to be hesitant to go all-in with Jameis Winston",
+      "descricao": "The Giants' scramble to find a proven, veteran quarterback following the broken thumb suffered by J.J.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-seem-to-be-hesitant-to-go-all-in-with-jameis-winston",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2026-12-31T18:07Z",
+      "autor": "Mike Florio",
+      "times": [
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "2969939",
+          "nome": "Jameis Winston",
+          "abrev": "NYG",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "66d90ab83ba0",
+      "titulo": "NFL on CBS breaks nearly 20-year-old record: Chiefs-49ers game becomes most-watched Sunday game in NFL history",
+      "descricao": "More than 34 million viewers tuned in to see Kansas City's defense shut down Brock Purdy, eclipsing a regular-season benchmark set by the Patriots and Cowboys in 2007",
+      "link": "https://www.cbssports.com/nfl/news/cbs-breaks-nearly-20-year-old-record-chiefs-49ers-most-watched-sunday-game-history/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2026-12-31T17:23Z",
+      "autor": "Jared Dubin",
+      "times": [
+        "DAL",
+        "KC",
+        "NE",
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "4361741",
+          "nome": "Brock Purdy",
+          "abrev": "SF",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "d239c001d674",
       "titulo": "What to know for NFL's Week 17: Bengals-Ravens picks for New Year's Eve, plus Pro Bowl rosters",
       "descricao": "Here's everything you need to know about the NFL for Dec. 31",
@@ -52,7 +1330,9 @@
       "autor": "",
       "times": [
         "LAC",
-        "KC"
+        "KC",
+        "JAX",
+        "WSH"
       ],
       "atletas": [],
       "tipo_provavel": "noticia_geral",
