@@ -86,7 +86,7 @@
         "idade": 22,
         "universidade": "Oklahoma State",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4362135",
@@ -421,6 +421,16 @@
         "lesao": "Questionable"
       },
       {
+        "id": "4426374",
+        "nome": "Tyrique Stevenson Sr.",
+        "camisa": "29",
+        "posicao": "CB",
+        "idade": 26,
+        "universidade": "Miami",
+        "experiencia": null,
+        "lesao": null
+      },
+      {
         "id": "4880346",
         "nome": "Michael Taaffe",
         "camisa": "16",
@@ -428,7 +438,7 @@
         "idade": 23,
         "universidade": "Texas",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4695607",
@@ -448,7 +458,7 @@
         "idade": 23,
         "universidade": "Maryland",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4046528",
@@ -488,7 +498,7 @@
         "idade": 24,
         "universidade": "UNLV",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "especiais": [

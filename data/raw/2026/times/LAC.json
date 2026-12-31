@@ -448,7 +448,7 @@
         "idade": 25,
         "universidade": "Clemson",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4243328",

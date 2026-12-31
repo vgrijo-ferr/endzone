@@ -16,7 +16,7 @@
         "idade": 37,
         "universidade": "SMU",
         "experiencia": 14,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4241217",
@@ -26,7 +26,7 @@
         "idade": 27,
         "universidade": "Missouri",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4035270",
@@ -76,7 +76,7 @@
         "idade": 24,
         "universidade": "Alabama",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3046779",
@@ -166,7 +166,7 @@
         "idade": 27,
         "universidade": "Rutgers",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4429035",
@@ -226,7 +226,7 @@
         "idade": 25,
         "universidade": "Utah",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4426388",

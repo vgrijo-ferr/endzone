@@ -13,7 +13,7 @@
         "nome": "Salvon Ahmed",
         "camisa": "36",
         "posicao": "RB",
-        "idade": 27,
+        "idade": 28,
         "universidade": "Washington",
         "experiencia": 5,
         "lesao": null
@@ -196,7 +196,7 @@
         "idade": 23,
         "universidade": "Stanford",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4259545",
@@ -256,7 +256,7 @@
         "idade": 25,
         "universidade": "Tennessee",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "defesa": [
@@ -368,7 +368,7 @@
         "idade": 27,
         "universidade": "Utah",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4360203",
@@ -498,7 +498,7 @@
         "idade": 22,
         "universidade": "Oregon",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4879561",

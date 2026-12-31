@@ -66,7 +66,7 @@
         "idade": 28,
         "universidade": "Illinois",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4361432",
@@ -166,7 +166,7 @@
         "idade": 35,
         "universidade": "Virginia",
         "experiencia": 13,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3055886",
@@ -216,7 +216,7 @@
         "idade": 28,
         "universidade": "Oklahoma",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4259646",
@@ -308,7 +308,7 @@
         "idade": 27,
         "universidade": "NC State",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4245273",
@@ -358,7 +358,7 @@
         "idade": 23,
         "universidade": "Morgan State",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4837244",
@@ -418,7 +418,7 @@
         "idade": 24,
         "universidade": "TCU",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4688432",

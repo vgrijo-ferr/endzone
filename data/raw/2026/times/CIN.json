@@ -216,7 +216,7 @@
         "idade": 31,
         "universidade": "Oklahoma",
         "experiencia": 10,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3125082",
@@ -226,7 +226,7 @@
         "idade": 31,
         "universidade": "Kansas State",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4429010",
@@ -246,16 +246,6 @@
         "idade": 30,
         "universidade": "Washington",
         "experiencia": 8,
-        "lesao": null
-      },
-      {
-        "id": "4690070",
-        "nome": "Mitchell Tinsley",
-        "camisa": "82",
-        "posicao": "WR",
-        "idade": 27,
-        "universidade": "Penn State",
-        "experiencia": 3,
         "lesao": null
       },
       {
@@ -298,7 +288,7 @@
         "idade": 28,
         "universidade": "Southern Miss",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "3051746",
@@ -331,6 +321,16 @@
         "lesao": null
       },
       {
+        "id": "3125356",
+        "nome": "Jalen Davis",
+        "camisa": "35",
+        "posicao": "CB",
+        "idade": 30,
+        "universidade": "Utah State",
+        "experiencia": 6,
+        "lesao": null
+      },
+      {
         "id": "4726127",
         "nome": "Tacario Davis",
         "camisa": "20",
@@ -348,7 +348,7 @@
         "idade": 29,
         "universidade": "Duke",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3116748",
@@ -368,7 +368,7 @@
         "idade": 26,
         "universidade": "Michigan",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4362502",
@@ -398,7 +398,7 @@
         "idade": 24,
         "universidade": "Ole Miss",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4429946",
@@ -508,7 +508,7 @@
         "idade": 23,
         "universidade": "Texas A&M",
         "experiencia": 2,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "4572036",

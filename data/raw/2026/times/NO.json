@@ -26,7 +26,7 @@
         "idade": 23,
         "universidade": "LSU",
         "experiencia": 0,
-        "lesao": "Doubtful"
+        "lesao": "Questionable"
       },
       {
         "id": "4702559",
@@ -46,7 +46,7 @@
         "idade": 29,
         "universidade": "Wisconsin",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4569682",
@@ -56,7 +56,7 @@
         "idade": 23,
         "universidade": "Notre Dame",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4239996",
@@ -206,7 +206,7 @@
         "idade": 27,
         "universidade": "Louisville",
         "experiencia": 2,
-        "lesao": "Out"
+        "lesao": "Injured Reserve"
       },
       {
         "id": "4369863",

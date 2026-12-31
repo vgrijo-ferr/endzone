@@ -36,7 +36,7 @@
         "idade": 29,
         "universidade": "Georgia",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Suspension"
       },
       {
         "id": "4429096",
@@ -318,7 +318,7 @@
         "idade": 31,
         "universidade": "Texas A&M",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4431118",

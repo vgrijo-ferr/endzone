@@ -321,6 +321,16 @@
         "lesao": null
       },
       {
+        "id": "5225091",
+        "nome": "Yasir Holmes",
+        "camisa": "57",
+        "posicao": "LB",
+        "idade": 23,
+        "universidade": "Tarleton State",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
         "id": "4427673",
         "nome": "Calijah Kancey",
         "camisa": "94",
@@ -378,7 +388,7 @@
         "idade": 31,
         "universidade": "Miami",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3894856",
@@ -409,6 +419,16 @@
         "universidade": "Kansas State",
         "experiencia": 2,
         "lesao": "Questionable"
+      },
+      {
+        "id": "5084574",
+        "nome": "Bryce Phillips",
+        "camisa": null,
+        "posicao": "CB",
+        "idade": 23,
+        "universidade": "San Diego State",
+        "experiencia": null,
+        "lesao": null
       },
       {
         "id": "4837252",
@@ -491,16 +511,6 @@
         "lesao": null
       },
       {
-        "id": "4870998",
-        "nome": "Josiah Trotter",
-        "camisa": "45",
-        "posicao": "LB",
-        "idade": 21,
-        "universidade": "Missouri",
-        "experiencia": 0,
-        "lesao": "Out"
-      },
-      {
         "id": "5085355",
         "nome": "David Walker",
         "camisa": "51",
@@ -508,17 +518,7 @@
         "idade": 26,
         "universidade": "Central Arkansas",
         "experiencia": 2,
-        "lesao": "Questionable"
-      },
-      {
-        "id": "4034790",
-        "nome": "Antoine Winfield Jr.",
-        "camisa": "31",
-        "posicao": "S",
-        "idade": 28,
-        "universidade": "Minnesota",
-        "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       }
     ],
     "especiais": [
@@ -585,6 +585,16 @@
         "lesao": "Injured Reserve"
       },
       {
+        "id": "4870998",
+        "nome": "Josiah Trotter",
+        "camisa": "45",
+        "posicao": "LB",
+        "idade": 21,
+        "universidade": "Missouri",
+        "experiencia": 0,
+        "lesao": "Injured Reserve"
+      },
+      {
         "id": "3134362",
         "nome": "Vita Vea",
         "camisa": "50",
@@ -592,6 +602,16 @@
         "idade": 31,
         "universidade": "Washington",
         "experiencia": 9,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4034790",
+        "nome": "Antoine Winfield Jr.",
+        "camisa": "31",
+        "posicao": "S",
+        "idade": 28,
+        "universidade": "Minnesota",
+        "experiencia": 7,
         "lesao": "Injured Reserve"
       },
       {

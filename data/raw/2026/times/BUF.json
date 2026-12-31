@@ -196,7 +196,7 @@
         "idade": 30,
         "universidade": "Ole Miss",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4688552",
@@ -288,7 +288,7 @@
         "idade": 27,
         "universidade": "Baylor",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4676004",
@@ -308,7 +308,7 @@
         "idade": 26,
         "universidade": "Duke",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3116733",
@@ -478,7 +478,7 @@
         "idade": 26,
         "universidade": "Miami",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4684527",
@@ -498,7 +498,7 @@
         "idade": 25,
         "universidade": "Troy",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "2978313",

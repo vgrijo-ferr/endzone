@@ -371,16 +371,6 @@
         "lesao": null
       },
       {
-        "id": "4432244",
-        "nome": "Romello Height",
-        "camisa": "94",
-        "posicao": "DE",
-        "idade": 25,
-        "universidade": "Texas Tech",
-        "experiencia": 0,
-        "lesao": "Out"
-      },
-      {
         "id": "4240542",
         "nome": "Nate Hobbs",
         "camisa": "22",
@@ -388,7 +378,7 @@
         "idade": 27,
         "universidade": "Illinois",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4692680",
@@ -428,7 +418,7 @@
         "idade": 32,
         "universidade": "Jacksonville State",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4035840",
@@ -478,7 +468,7 @@
         "idade": 24,
         "universidade": "Western Kentucky",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4693371",
@@ -621,6 +611,16 @@
         "posicao": "DT",
         "idade": 22,
         "universidade": "Oklahoma",
+        "experiencia": 0,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4432244",
+        "nome": "Romello Height",
+        "camisa": "94",
+        "posicao": "DE",
+        "idade": 25,
+        "universidade": "Texas Tech",
         "experiencia": 0,
         "lesao": "Injured Reserve"
       },

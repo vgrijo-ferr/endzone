@@ -16,7 +16,7 @@
         "idade": 24,
         "universidade": "Wisconsin",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "2971281",
@@ -176,7 +176,7 @@
         "idade": 29,
         "universidade": "Central Michigan",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Injured Reserve"
       },
       {
         "id": "4429084",
@@ -468,7 +468,7 @@
         "idade": 23,
         "universidade": "Ohio State",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4682909",

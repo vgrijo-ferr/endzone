@@ -86,7 +86,7 @@
         "idade": 28,
         "universidade": "Miami",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4361985",
@@ -236,7 +236,7 @@
         "idade": 28,
         "universidade": "UConn",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "2573079",
@@ -278,7 +278,7 @@
         "idade": 23,
         "universidade": "Florida",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3728281",
@@ -328,7 +328,7 @@
         "idade": 23,
         "universidade": "Georgia",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4242436",
@@ -398,7 +398,7 @@
         "idade": 27,
         "universidade": "Oklahoma",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4044540",
@@ -488,7 +488,7 @@
         "idade": 24,
         "universidade": "Utah",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4568007",

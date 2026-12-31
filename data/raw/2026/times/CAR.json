@@ -46,7 +46,7 @@
         "idade": 26,
         "universidade": "NC State",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4685350",
@@ -73,7 +73,7 @@
         "nome": "Stone Forsythe",
         "camisa": "73",
         "posicao": "OT",
-        "idade": 28,
+        "idade": 29,
         "universidade": "Florida",
         "experiencia": 6,
         "lesao": null
@@ -206,7 +206,7 @@
         "idade": 24,
         "universidade": "South Carolina",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4360763",

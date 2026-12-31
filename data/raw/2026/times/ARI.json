@@ -89,16 +89,6 @@
         "lesao": null
       },
       {
-        "id": "4367199",
-        "nome": "Jon Gaines II",
-        "camisa": "71",
-        "posicao": "G",
-        "idade": 27,
-        "universidade": "UCLA",
-        "experiencia": 4,
-        "lesao": "Out"
-      },
-      {
         "id": "4426844",
         "nome": "Elijah Higgins",
         "camisa": "84",
@@ -156,7 +146,7 @@
         "idade": 27,
         "universidade": "Colorado State",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4566198",
@@ -166,6 +156,16 @@
         "idade": 24,
         "universidade": "USC",
         "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "4705561",
+        "nome": "Corey Robinson II",
+        "camisa": "76",
+        "posicao": "OT",
+        "idade": 23,
+        "universidade": "Arkansas",
+        "experiencia": null,
         "lesao": null
       },
       {
@@ -236,7 +236,7 @@
         "idade": 27,
         "universidade": "Alabama",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "defesa": [
@@ -268,7 +268,7 @@
         "idade": 24,
         "universidade": "Ohio State",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4240619",
@@ -408,7 +408,7 @@
         "idade": 24,
         "universidade": "Ohio State",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4362225",
@@ -448,6 +448,16 @@
         "idade": 26,
         "universidade": "UAB",
         "experiencia": 4,
+        "lesao": null
+      },
+      {
+        "id": "4685582",
+        "nome": "Damonic Williams",
+        "camisa": "96",
+        "posicao": "DT",
+        "idade": 22,
+        "universidade": "Oklahoma",
+        "experiencia": 0,
         "lesao": null
       },
       {
@@ -498,7 +508,7 @@
         "idade": 30,
         "universidade": "Wyoming",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "especiais": [
@@ -622,6 +632,16 @@
         "idade": 30,
         "universidade": "Arkansas",
         "experiencia": 8,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4367199",
+        "nome": "Jon Gaines II",
+        "camisa": "71",
+        "posicao": "G",
+        "idade": 27,
+        "universidade": "UCLA",
+        "experiencia": 4,
         "lesao": "Injured Reserve"
       },
       {

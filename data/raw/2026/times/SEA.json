@@ -136,7 +136,7 @@
         "idade": 28,
         "universidade": "Washington State",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4427843",
@@ -176,7 +176,7 @@
         "idade": 30,
         "universidade": "Notre Dame",
         "experiencia": 9,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4370807",
@@ -256,7 +256,7 @@
         "idade": 27,
         "universidade": "Fort Valley State",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4693346",
@@ -328,7 +328,7 @@
         "idade": 25,
         "universidade": "Auburn",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4372020",
@@ -368,7 +368,7 @@
         "idade": 34,
         "universidade": "Boise State",
         "experiencia": 13,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4046675",

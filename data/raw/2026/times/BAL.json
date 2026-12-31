@@ -266,7 +266,7 @@
         "idade": 32,
         "universidade": "Notre Dame",
         "experiencia": 11,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "2576399",
@@ -298,7 +298,7 @@
         "idade": 31,
         "universidade": "Colorado",
         "experiencia": 10,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4432661",
@@ -348,7 +348,7 @@
         "idade": 25,
         "universidade": "Notre Dame",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4565350",
@@ -368,7 +368,7 @@
         "idade": 30,
         "universidade": "Alabama",
         "experiencia": 10,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4426372",
@@ -438,7 +438,7 @@
         "idade": 25,
         "universidade": "Louisiana",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "5211114",
@@ -548,7 +548,7 @@
         "idade": 23,
         "universidade": "Clemson",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4839501",

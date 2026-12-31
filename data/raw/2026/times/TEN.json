@@ -498,7 +498,7 @@
         "idade": 31,
         "universidade": "Stanford",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4431426",
@@ -528,7 +528,7 @@
         "idade": 23,
         "universidade": "Penn State",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       }
     ],
     "especiais": [

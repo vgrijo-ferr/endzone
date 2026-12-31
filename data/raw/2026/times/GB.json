@@ -19,16 +19,6 @@
         "lesao": null
       },
       {
-        "id": "4242390",
-        "nome": "Aaron Banks",
-        "camisa": "65",
-        "posicao": "G",
-        "idade": 29,
-        "universidade": "Notre Dame",
-        "experiencia": 6,
-        "lesao": null
-      },
-      {
         "id": "4873706",
         "nome": "Anthony Belton",
         "camisa": "71",
@@ -361,6 +351,16 @@
         "lesao": null
       },
       {
+        "id": "4429097",
+        "nome": "Curtis Jacobs",
+        "camisa": "46",
+        "posicao": "LB",
+        "idade": 24,
+        "universidade": "Penn State",
+        "experiencia": null,
+        "lesao": null
+      },
+      {
         "id": "4820574",
         "nome": "Chris McClellan",
         "camisa": "55",
@@ -418,6 +418,16 @@
         "idade": 26,
         "universidade": "Oregon State",
         "experiencia": 3,
+        "lesao": null
+      },
+      {
+        "id": "4683059",
+        "nome": "Collin Oliver",
+        "camisa": "45",
+        "posicao": "DE",
+        "idade": 24,
+        "universidade": "Oklahoma State",
+        "experiencia": 2,
         "lesao": null
       },
       {
@@ -565,6 +575,16 @@
         "lesao": "Injured Reserve"
       },
       {
+        "id": "4242390",
+        "nome": "Aaron Banks",
+        "camisa": "65",
+        "posicao": "G",
+        "idade": 29,
+        "universidade": "Notre Dame",
+        "experiencia": 6,
+        "lesao": "Injured Reserve"
+      },
+      {
         "id": "4373423",
         "nome": "Karl Brooks",
         "camisa": "94",
@@ -613,16 +633,6 @@
         "universidade": "Oregon State",
         "experiencia": 4,
         "lesao": "Out"
-      },
-      {
-        "id": "4683059",
-        "nome": "Collin Oliver",
-        "camisa": "45",
-        "posicao": "DE",
-        "idade": 24,
-        "universidade": "Oklahoma State",
-        "experiencia": 2,
-        "lesao": "Injured Reserve"
       },
       {
         "id": "4362249",
