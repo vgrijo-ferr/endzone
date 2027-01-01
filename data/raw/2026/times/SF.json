@@ -166,7 +166,7 @@
         "idade": 30,
         "universidade": "Stanford",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Doubtful"
       },
       {
         "id": "4372774",
@@ -358,7 +358,7 @@
         "idade": 26,
         "universidade": "Florida State",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3916903",

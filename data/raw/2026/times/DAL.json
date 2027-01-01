@@ -129,16 +129,6 @@
         "lesao": null
       },
       {
-        "id": "4426485",
-        "nome": "Jonathan Mingo",
-        "camisa": "18",
-        "posicao": "WR",
-        "idade": 25,
-        "universidade": "Ole Miss",
-        "experiencia": 4,
-        "lesao": "Out"
-      },
-      {
         "id": "4361988",
         "nome": "James Mitchell",
         "camisa": "84",
@@ -167,16 +157,6 @@
         "universidade": "Mississippi State",
         "experiencia": 11,
         "lesao": null
-      },
-      {
-        "id": "4372096",
-        "nome": "Luke Schoonmaker",
-        "camisa": "86",
-        "posicao": "TE",
-        "idade": 28,
-        "universidade": "Michigan",
-        "experiencia": 4,
-        "lesao": "Out"
       },
       {
         "id": "4685554",
@@ -216,6 +196,16 @@
         "idade": 29,
         "universidade": "Texas Tech",
         "experiencia": 7,
+        "lesao": null
+      },
+      {
+        "id": "4594749",
+        "nome": "Michael Trigg",
+        "camisa": "46",
+        "posicao": "TE",
+        "idade": 24,
+        "universidade": "Baylor",
+        "experiencia": 0,
         "lesao": null
       },
       {
@@ -311,6 +301,16 @@
         "lesao": null
       },
       {
+        "id": "4689364",
+        "nome": "Tommy Dunn Jr.",
+        "camisa": "95",
+        "posicao": "DT",
+        "idade": 24,
+        "universidade": "Kansas",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
         "id": "4384549",
         "nome": "Cobie Durant",
         "camisa": "2",
@@ -368,7 +368,7 @@
         "idade": 28,
         "universidade": "Jackson State",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4685400",
@@ -398,7 +398,7 @@
         "idade": 25,
         "universidade": "Notre Dame",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3929850",
@@ -461,16 +461,6 @@
         "lesao": null
       },
       {
-        "id": "5095865",
-        "nome": "Shavon Revel Jr.",
-        "camisa": "28",
-        "posicao": "CB",
-        "idade": 25,
-        "universidade": "East Carolina",
-        "experiencia": 2,
-        "lesao": "Out"
-      },
-      {
         "id": "4259546",
         "nome": "Ameer Speed",
         "camisa": "23",
@@ -478,7 +468,7 @@
         "idade": 27,
         "universidade": "Michigan State",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4043089",
@@ -625,6 +615,16 @@
         "lesao": "Injured Reserve"
       },
       {
+        "id": "4426485",
+        "nome": "Jonathan Mingo",
+        "camisa": "18",
+        "posicao": "WR",
+        "idade": 25,
+        "universidade": "Ole Miss",
+        "experiencia": 4,
+        "lesao": "Injured Reserve"
+      },
+      {
         "id": "4870960",
         "nome": "LT Overton",
         "camisa": "99",
@@ -632,6 +632,26 @@
         "idade": 22,
         "universidade": "Alabama",
         "experiencia": 0,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "5095865",
+        "nome": "Shavon Revel Jr.",
+        "camisa": "28",
+        "posicao": "CB",
+        "idade": 25,
+        "universidade": "East Carolina",
+        "experiencia": 2,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4372096",
+        "nome": "Luke Schoonmaker",
+        "camisa": "86",
+        "posicao": "TE",
+        "idade": 28,
+        "universidade": "Michigan",
+        "experiencia": 4,
         "lesao": "Injured Reserve"
       }
     ]

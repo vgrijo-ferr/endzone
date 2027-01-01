@@ -256,7 +256,7 @@
         "idade": 27,
         "universidade": "Fort Valley State",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4693346",
@@ -328,7 +328,7 @@
         "idade": 25,
         "universidade": "Auburn",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4372020",
@@ -425,7 +425,7 @@
         "nome": "Patrick O'Connell",
         "camisa": "52",
         "posicao": "LB",
-        "idade": 27,
+        "idade": 28,
         "universidade": "Montana",
         "experiencia": 3,
         "lesao": null

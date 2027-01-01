@@ -186,7 +186,7 @@
         "idade": 29,
         "universidade": "Tulane",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4595348",
@@ -216,7 +216,7 @@
         "idade": 29,
         "universidade": "Michigan",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4240771",
@@ -358,7 +358,7 @@
         "idade": 31,
         "universidade": "Northern Iowa",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4725996",

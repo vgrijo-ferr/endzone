@@ -16,7 +16,7 @@
         "idade": 24,
         "universidade": "Wisconsin",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "2971281",
@@ -167,16 +167,6 @@
         "universidade": "Youngstown State",
         "experiencia": 5,
         "lesao": null
-      },
-      {
-        "id": "4362580",
-        "nome": "Bernhard Raimann",
-        "camisa": "79",
-        "posicao": "OT",
-        "idade": 29,
-        "universidade": "Central Michigan",
-        "experiencia": 5,
-        "lesao": "Injured Reserve"
       },
       {
         "id": "4429084",
@@ -421,6 +411,16 @@
         "lesao": null
       },
       {
+        "id": "4693205",
+        "nome": "Mitchell Melton",
+        "camisa": "54",
+        "posicao": "DE",
+        "idade": 24,
+        "universidade": "Virginia",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
         "id": "4331768",
         "nome": "Jonathan Owens",
         "camisa": "38",
@@ -468,7 +468,7 @@
         "idade": 23,
         "universidade": "Ohio State",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4682909",
@@ -621,6 +621,16 @@
         "posicao": "WR",
         "idade": 26,
         "universidade": "Cincinnati",
+        "experiencia": 5,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4362580",
+        "nome": "Bernhard Raimann",
+        "camisa": "79",
+        "posicao": "OT",
+        "idade": 29,
+        "universidade": "Central Michigan",
         "experiencia": 5,
         "lesao": "Injured Reserve"
       },

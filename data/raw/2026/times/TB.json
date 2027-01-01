@@ -156,7 +156,7 @@
         "idade": 27,
         "universidade": "North Dakota State",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3052587",
@@ -388,7 +388,7 @@
         "idade": 31,
         "universidade": "Miami",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3894856",

@@ -36,7 +36,7 @@
         "idade": 28,
         "universidade": "Georgia Tech",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3915486",
@@ -76,7 +76,7 @@
         "idade": 24,
         "universidade": "Alabama",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3046779",
@@ -146,7 +146,7 @@
         "idade": 22,
         "universidade": "Clemson",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4046165",
@@ -528,7 +528,7 @@
         "idade": 29,
         "universidade": "South Carolina",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "3910229",

@@ -46,7 +46,7 @@
         "idade": 31,
         "universidade": "NC State",
         "experiencia": 8,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4685278",
@@ -368,7 +368,7 @@
         "idade": 27,
         "universidade": "Utah",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4360203",
@@ -398,7 +398,7 @@
         "idade": 29,
         "universidade": "Buffalo",
         "experiencia": 7,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4877376",

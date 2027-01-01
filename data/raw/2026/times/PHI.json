@@ -119,6 +119,16 @@
         "lesao": null
       },
       {
+        "id": "4685381",
+        "nome": "Emmanuel Henderson Jr.",
+        "camisa": null,
+        "posicao": "WR",
+        "idade": 23,
+        "universidade": "Kansas",
+        "experiencia": null,
+        "lesao": null
+      },
+      {
         "id": "15797",
         "nome": "Lane Johnson",
         "camisa": "65",
@@ -266,7 +276,7 @@
         "idade": 26,
         "universidade": "Alabama",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4431574",
@@ -298,7 +308,7 @@
         "idade": 22,
         "universidade": "Alabama",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4685759",
@@ -359,16 +369,6 @@
         "universidade": "Iowa",
         "experiencia": 7,
         "lesao": null
-      },
-      {
-        "id": "3139368",
-        "nome": "Marcus Epps",
-        "camisa": "29",
-        "posicao": "S",
-        "idade": 30,
-        "universidade": "Wyoming",
-        "experiencia": 8,
-        "lesao": "Questionable"
       },
       {
         "id": "4429731",
@@ -528,7 +528,7 @@
         "idade": 27,
         "universidade": "UTSA",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       }
     ],
     "especiais": [
@@ -579,9 +579,19 @@
         "nome": "Zack Baun",
         "camisa": "53",
         "posicao": "LB",
-        "idade": 29,
+        "idade": 30,
         "universidade": "Wisconsin",
         "experiencia": 7,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "3139368",
+        "nome": "Marcus Epps",
+        "camisa": "29",
+        "posicao": "S",
+        "idade": 30,
+        "universidade": "Wyoming",
+        "experiencia": 8,
         "lesao": "Injured Reserve"
       },
       {

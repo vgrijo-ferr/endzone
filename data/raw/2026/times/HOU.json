@@ -156,7 +156,7 @@
         "idade": 26,
         "universidade": "USC",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4242546",
@@ -216,7 +216,7 @@
         "idade": 27,
         "universidade": "Fresno State",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4839498",
@@ -308,7 +308,7 @@
         "idade": 27,
         "universidade": "Alabama",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4243956",
@@ -368,7 +368,7 @@
         "idade": 26,
         "universidade": "Houston",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4033812",

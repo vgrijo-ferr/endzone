@@ -246,7 +246,7 @@
         "idade": 24,
         "universidade": "Washington State",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4599198",
@@ -308,7 +308,7 @@
         "idade": 27,
         "universidade": "NC State",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4245273",
@@ -348,7 +348,7 @@
         "idade": 26,
         "universidade": "Arkansas",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4890074",

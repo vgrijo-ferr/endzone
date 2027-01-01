@@ -179,6 +179,16 @@
         "lesao": null
       },
       {
+        "id": "4877203",
+        "nome": "Gage Larvadain",
+        "camisa": "82",
+        "posicao": "WR",
+        "idade": 23,
+        "universidade": "South Carolina",
+        "experiencia": 2,
+        "lesao": null
+      },
+      {
         "id": "4686768",
         "nome": "Gerad Lichtenhan",
         "camisa": "78",
@@ -308,7 +318,7 @@
         "idade": 24,
         "universidade": "Michigan",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4698244",
@@ -438,7 +448,7 @@
         "idade": 25,
         "universidade": "Louisiana",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "5211114",
@@ -451,6 +461,16 @@
         "lesao": null
       },
       {
+        "id": "3116175",
+        "nome": "Amani Oruwariye",
+        "camisa": "28",
+        "posicao": "CB",
+        "idade": 30,
+        "universidade": "Penn State",
+        "experiencia": 6,
+        "lesao": null
+      },
+      {
         "id": "4565311",
         "nome": "Aeneas Peebles",
         "camisa": "90",
@@ -458,7 +478,7 @@
         "idade": 25,
         "universidade": "Virginia Tech",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4702918",
@@ -478,7 +498,7 @@
         "idade": 24,
         "universidade": "North Carolina",
         "experiencia": 1,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4430831",
@@ -512,7 +532,7 @@
       },
       {
         "id": "4575483",
-        "nome": "T.J. Tampa",
+        "nome": "T.J. Tampa Jr.",
         "camisa": "27",
         "posicao": "CB",
         "idade": 24,
@@ -548,7 +568,7 @@
         "idade": 23,
         "universidade": "Clemson",
         "experiencia": 3,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4839501",
@@ -904,10 +924,10 @@
       "data_utc": "2027-01-01T01:15Z",
       "em_casa": false,
       "adversario": "CIN",
-      "finalizado": false,
-      "placar_time": null,
-      "placar_adv": null,
-      "resultado": null
+      "finalizado": true,
+      "placar_time": 30,
+      "placar_adv": 37,
+      "resultado": "D"
     },
     {
       "id": "401873183",
@@ -928,28 +948,28 @@
       "nome": "Jacoby Brissett",
       "camisa": "11",
       "posicao": "QB",
-      "valor": "134/211, 1568 jardas, 6 TD, 5 INT"
+      "valor": "157/242, 1896 jardas, 7 TD, 5 INT"
     },
     {
       "categoria": "Corrida",
       "nome": "Derrick Henry",
       "camisa": "22",
       "posicao": "RB",
-      "valor": "260 corridas, 966 jardas, 13 TD"
+      "valor": "276 corridas, 1075 jardas, 15 TD"
     },
     {
       "categoria": "Recepção",
       "nome": "Zay Flowers",
       "camisa": "4",
       "posicao": "WR",
-      "valor": "77 recepções, 1102 jardas, 5 TD"
+      "valor": "84 recepções, 1222 jardas, 5 TD"
     },
     {
       "categoria": "Tackles",
       "nome": "Roquan Smith",
       "camisa": "0",
       "posicao": "LB",
-      "valor": "124"
+      "valor": "133"
     },
     {
       "categoria": "Sacks",

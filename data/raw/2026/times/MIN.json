@@ -96,7 +96,7 @@
         "idade": 27,
         "universidade": "Virginia Tech",
         "experiencia": 6,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4565185",
@@ -239,16 +239,6 @@
         "lesao": "Questionable"
       },
       {
-        "id": "2573079",
-        "nome": "Carson Wentz",
-        "camisa": "11",
-        "posicao": "QB",
-        "idade": 33,
-        "universidade": "North Dakota State",
-        "experiencia": 11,
-        "lesao": null
-      },
-      {
         "id": "4241983",
         "nome": "Cody White",
         "camisa": "14",
@@ -278,7 +268,7 @@
         "idade": 23,
         "universidade": "Florida",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3728281",

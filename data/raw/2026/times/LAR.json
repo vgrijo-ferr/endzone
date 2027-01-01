@@ -156,7 +156,7 @@
         "idade": 36,
         "universidade": "San José State",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4243003",
@@ -428,6 +428,16 @@
         "idade": 24,
         "universidade": "Wofford",
         "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "4258485",
+        "nome": "Jon Rhattigan",
+        "camisa": "58",
+        "posicao": "LB",
+        "idade": 27,
+        "universidade": "Army",
+        "experiencia": 6,
         "lesao": null
       },
       {

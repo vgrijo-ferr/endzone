@@ -308,7 +308,7 @@
         "idade": 24,
         "universidade": "Oklahoma",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4429014",
@@ -431,16 +431,6 @@
         "lesao": null
       },
       {
-        "id": "5081394",
-        "nome": "James Pearce Jr.",
-        "camisa": "27",
-        "posicao": "LB",
-        "idade": 23,
-        "universidade": "Tennessee",
-        "experiencia": 2,
-        "lesao": null
-      },
-      {
         "id": "4685502",
         "nome": "Harold Perkins Jr.",
         "camisa": "56",
@@ -488,7 +478,7 @@
         "idade": 34,
         "universidade": "Kentucky",
         "experiencia": 11,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4870988",
@@ -518,7 +508,7 @@
         "idade": 26,
         "universidade": "San Diego State",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4685597",
