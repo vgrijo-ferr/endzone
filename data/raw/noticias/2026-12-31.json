@@ -234,7 +234,14 @@
       "times": [
         "CIN"
       ],
-      "atletas": [],
+      "atletas": [
+        {
+          "id": "2576702",
+          "nome": "Bud Dupree",
+          "abrev": "CIN",
+          "posicao": "LB"
+        }
+      ],
       "tipo_provavel": "noticia_geral",
       "sinal_status": "CONFIRMADO",
       "idioma": "en"
