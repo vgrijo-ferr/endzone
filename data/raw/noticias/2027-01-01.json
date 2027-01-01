@@ -2,6 +2,1373 @@
   "dia": "2027-01-01",
   "itens": [
     {
+      "id": "6e68c481f255",
+      "titulo": "49ers to take on Eagles without Christian McCaffrey, Mike Evans, Deebo Samuel",
+      "descricao": "The San Francisco 49ers will be without four key offensive players -- running back Christian McCaffrey (kidney), receivers Mike Evans (Achilles) and Deebo Samuel (shoulder) and guard Dominick Puni (knee) -- on Sunday against the Philadelphia Eagles.",
+      "link": "https://www.espn.com/nfl/story/_/id/50941309/49ers-meet-eagles-mccaffrey-evans-samuel",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T23:37Z",
+      "autor": "Nick Wagoner",
+      "times": [
+        "SF",
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "3117251",
+          "nome": "Christian McCaffrey",
+          "abrev": "SF",
+          "posicao": "RB"
+        },
+        {
+          "id": "16737",
+          "nome": "Mike Evans",
+          "abrev": "SF",
+          "posicao": "WR"
+        },
+        {
+          "id": "5092959",
+          "nome": "Dominick Puni",
+          "abrev": "SF",
+          "posicao": "G"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "262485d1d9e9",
+      "titulo": "Seahawks' Zach Charbonnet set to return vs. Panthers",
+      "descricao": "Seattle Seahawks running back Zach Charbonnet is set to return Sunday against the Carolina Panthers after missing last week's game with a concussion.",
+      "link": "https://www.espn.com/nfl/story/_/id/50940991/seahawks-zach-charbonnet-set-return-vs-panthers",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T23:25Z",
+      "autor": "Brady Henderson",
+      "times": [
+        "SEA",
+        "CAR"
+      ],
+      "atletas": [
+        {
+          "id": "4426385",
+          "nome": "Zach Charbonnet",
+          "abrev": "SEA",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a4161bddf33c",
+      "titulo": "Lions' Jack Campbell provides notable update, says he's working to return from neck injury",
+      "descricao": "Campbell is two months removed from a scary in-game injury",
+      "link": "https://www.cbssports.com/nfl/news/lions-jack-campbell-neck-injury-update-full-mobility/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2027-01-01T23:22Z",
+      "autor": "Garrett Podell",
+      "times": [
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4569465",
+          "nome": "Jack Campbell",
+          "abrev": "DET",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2745d8fe1cf7",
+      "titulo": "Jack Campbell says he has full movement and mobility in all extremities",
+      "descricao": "Campbell was hospitalized after being injured in November.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jack-campbell-says-he-has-full-movement-and-mobility-in-all-extremities",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-01T22:56Z",
+      "autor": "Josh Alper",
+      "times": [
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4569465",
+          "nome": "Jack Campbell",
+          "abrev": "DET",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "07e83a872e80",
+      "titulo": "Cowboys looking to play spoiler in disappointing season",
+      "descricao": "Todd Archer details the Cowboys' mindset heading into their Week 17 matchup with the Giants.",
+      "link": "https://www.espn.com/video/clip/_/id/50940989/cowboys-looking-play-spoiler-disappointing-season",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T22:55Z",
+      "autor": "",
+      "times": [
+        "DAL",
+        "NYG"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2a404ae151f5",
+      "titulo": "Lions' Jack Campbell gives positive update on health in wake of neck injury",
+      "descricao": "Jack Campbell, the Lions star who suffered a serious neck injury in a game two months ago, said Friday he has \"full movement and mobility in all extremities.\"",
+      "link": "https://www.espn.com/nfl/story/_/id/50940981/lions-jack-campbell-gives-positive-update-health",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T22:52Z",
+      "autor": "",
+      "times": [
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4569465",
+          "nome": "Jack Campbell",
+          "abrev": "DET",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6116802988e4",
+      "titulo": "Cowboys WR CeeDee Lamb officially doubtful",
+      "descricao": "Cowboys coach Brian Schottenheimer said earlier Friday that they don't expect wide receiver CeeDee Lamb to play in Sunday's game against the Giants.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-wr-ceedee-lamb-officially-doubtful",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-01T22:26Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DAL",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4241389",
+          "nome": "CeeDee Lamb",
+          "abrev": "DAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3c08e5b2caf8",
+      "titulo": "Giants claim QB Carson Wentz off waivers, send J.J. McCarthy to injured reserve",
+      "descricao": "The Giants claimed quarterback Carson Wentz off waivers Friday and sent J.J. McCarthy to IR, meaning he must miss at least four games.",
+      "link": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T22:22Z",
+      "autor": "Jordan Raanan",
+      "times": [
+        "MIN",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4433970",
+          "nome": "J.J. McCarthy",
+          "abrev": "NYG",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c9e2d62bc9d8",
+      "titulo": "49ers rule out five, list five as questionable",
+      "descricao": "The 49ers ruled out five players for Sunday's game against the Eagles.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-rule-out-five-list-five-as-questionable",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-01T22:18Z",
+      "autor": "Charean Williams",
+      "times": [
+        "PHI",
+        "SF"
+      ],
+      "atletas": [],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2f8f1fa7a8c0",
+      "titulo": "Giants get an extra benefit from adding Carson Wentz, if they face Vikings in postseason",
+      "descricao": "After adding quarterback Kirk Cousins following Week 9, the Vikings carried four quarterbacks on the 53-man roster for seven weeks.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-get-an-extra-benefit-from-adding-carson-wentz-if-they-face-vikings-in-postseason",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-01T22:15Z",
+      "autor": "Mike Florio",
+      "times": [
+        "MIN",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "14880",
+          "nome": "Kirk Cousins",
+          "abrev": "MIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ea6c5c6640e7",
+      "titulo": "49ers call Christian McCaffrey week-to-week, aren't considering injured reserve",
+      "descricao": "McCaffrey is dealing with a kidney injury.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-call-christian-mccaffrey-week-to-week-arent-considering-injured-reserve",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-01T22:07Z",
+      "autor": "Josh Alper",
+      "times": [
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "3117251",
+          "nome": "Christian McCaffrey",
+          "abrev": "SF",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "4e50091d99fa",
+      "titulo": "Lions RB Gibbs will play, safeties Branch, Joseph ruled out vs. Bears",
+      "descricao": "Lions star RB Jahmyr Gibbs will play Sunday against the Bears, but starting safeties Brian Branch and Kerby Joseph have been ruled out for the NFC North clash.",
+      "link": "https://www.espn.com/nfl/story/_/id/50939357/lions-rb-jahmyr-gibbs-good-go-vs-bears-says-campbell",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T22:05Z",
+      "autor": "Eric Woodyard",
+      "times": [
+        "DET",
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        },
+        {
+          "id": "4692025",
+          "nome": "Brian Branch",
+          "abrev": "DET",
+          "posicao": "S"
+        },
+        {
+          "id": "4360383",
+          "nome": "Kerby Joseph",
+          "abrev": "DET",
+          "posicao": "S"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6f3e7a85067c",
+      "titulo": "Zach Charbonnet cleared to play, but Josh Jobe, DeMarcus Lawrence ruled out",
+      "descricao": "Seahawks running back Zach Charbonnet has cleared concussion protocol.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-charbonnet-cleared-to-play-but-josh-jobe-demarcus-lawrence-ruled-out",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-01T21:59Z",
+      "autor": "Charean Williams",
+      "times": [
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "4426385",
+          "nome": "Zach Charbonnet",
+          "abrev": "SEA",
+          "posicao": "RB"
+        },
+        {
+          "id": "4372020",
+          "nome": "Josh Jobe",
+          "abrev": "SEA",
+          "posicao": "CB"
+        },
+        {
+          "id": "16802",
+          "nome": "DeMarcus Lawrence",
+          "abrev": "SEA",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1b6b0c49a09f",
+      "titulo": "Giants place J.J. McCarthy on injured reserve",
+      "descricao": "The Giants are going to have to go on an extended playoff run in order for J.J.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-place-j-j-mccarthy-on-injured-reserve",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-01T21:56Z",
+      "autor": "Josh Alper",
+      "times": [
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4433970",
+          "nome": "J.J. McCarthy",
+          "abrev": "NYG",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "48316968f3b8",
+      "titulo": "Raiders place CB Taron Johnson on injured reserve",
+      "descricao": "The Raiders will not have one of their veteran defensive players for the rest of the season.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/raiders-place-cb-taron-johnson-on-injured-reserve",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-01T21:55Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "LV"
+      ],
+      "atletas": [
+        {
+          "id": "3121003",
+          "nome": "Taron Johnson",
+          "abrev": "LV",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9c3be7bb9d22",
+      "titulo": "James Pearce goes unclaimed on waivers",
+      "descricao": "James Pearce is now a free agent.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-pearce-goes-unclaimed-on-waivers",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-01T21:50Z",
+      "autor": "Josh Alper",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "84a485f3e976",
+      "titulo": "Panthers rule out Darren Waller",
+      "descricao": "Panthers tight end Darren Waller was able to practice this week, but his return to game action will take a little longer.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-rule-out-darren-waller",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-01T21:40Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CAR"
+      ],
+      "atletas": [
+        {
+          "id": "2576925",
+          "nome": "Darren Waller",
+          "abrev": "CAR",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4b3858c52bfe",
+      "titulo": "Giants claim Carson Wentz off waivers: New York adds QB depth behind Jameis Winston",
+      "descricao": "The Giants chose Wentz over Aaron Rodgers as their depth chart option behind Jameis Winston after injuries to Jaxon Dart, J.J. McCarthy",
+      "link": "https://www.cbssports.com/nfl/news/giants-claims-carson-wentz-off-waivers-new-york-qb-depth-jameis-winston/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2027-01-01T21:35Z",
+      "autor": "Garrett Podell",
+      "times": [
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "2969939",
+          "nome": "Jameis Winston",
+          "abrev": "NYG",
+          "posicao": "QB"
+        },
+        {
+          "id": "4433970",
+          "nome": "J.J. McCarthy",
+          "abrev": "NYG",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b53529581bad",
+      "titulo": "Latest injury update on linebacker Christian Elliss",
+      "descricao": "Mike Reiss reports the latest on linebacker Christian Elliss' injury status ahead of the Patriots matchup vs. the Broncos.",
+      "link": "https://www.espn.com/video/clip/_/id/50940372/latest-injury-update-linebacker-christian-elliss",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T21:29Z",
+      "autor": "",
+      "times": [
+        "NE",
+        "DEN"
+      ],
+      "atletas": [
+        {
+          "id": "4245273",
+          "nome": "Christian Elliss",
+          "abrev": "NE",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d3b71a459199",
+      "titulo": "Cowboys DBs coach Derrick Ansley headed to Auburn",
+      "descricao": "Cowboys coach Brian Schottenheimer confirmed defensive pass game coordinator/defensive backs coach Derrick Ansley has accepted a job with Auburn.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-dbs-coach-derrick-ansley-headed-to-auburn",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-01T21:24Z",
+      "autor": "Charean Williams",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d46da61e51c6",
+      "titulo": "Giants list Deonte Banks, Greg Newsome as questionable",
+      "descricao": "The Giants are looking healthier at cornerback than they were in their Week 16 loss to the Lions.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-list-deonte-banks-greg-newsome-as-questionable",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-01T21:20Z",
+      "autor": "Josh Alper",
+      "times": [
+        "DET",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4428328",
+          "nome": "Deonte Banks",
+          "abrev": "NYG",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f4e834984793",
+      "titulo": "Injuries piling up on the Vikings' O-Line",
+      "descricao": "Kevin Seifert reports on the holes the Vikings are trying to fill in their offensive live for their game against the Jets.",
+      "link": "https://www.espn.com/video/clip/_/id/50940292/injuries-piling-vikings-o-line",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T21:18Z",
+      "autor": "",
+      "times": [
+        "MIN",
+        "NYJ"
+      ],
+      "atletas": [],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "926b5bda89a7",
+      "titulo": "Giants add Carson Wentz off waivers",
+      "descricao": "Wentz will reunite with OC Matt Nagy, who coached him with the Chiefs in 2024.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-add-carson-wentz-off-waivers",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-01T21:15Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "KC",
+        "NYG"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b62898e1b52a",
+      "titulo": "Bills won't have DJ Moore, Dawson Knox vs. Dolphins with No. 1 seed in reach",
+      "descricao": "The Bills will be without DJ Moore and Dawson Knox against the Dolphins.",
+      "link": "https://www.espn.com/nfl/story/_/id/50939377/bills-pass-game-doubt-no-1-seed-reach",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T21:09Z",
+      "autor": "Nick Suss",
+      "times": [
+        "BUF",
+        "MIA"
+      ],
+      "atletas": [
+        {
+          "id": "3915416",
+          "nome": "DJ Moore",
+          "abrev": "BUF",
+          "posicao": "WR"
+        },
+        {
+          "id": "3930086",
+          "nome": "Dawson Knox",
+          "abrev": "BUF",
+          "posicao": "TE"
+        },
+        {
+          "id": "4688552",
+          "nome": "Keleki Latu",
+          "abrev": "BUF",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2f6607e21274",
+      "titulo": "Eagles rule out Jordan Mailata, DeVonta Smith, Quinyon Mitchell",
+      "descricao": "The Eagles have seen their roster thinned by injuries over the course of their 4-11 season and three more players will miss this Sunday's game against the 49ers.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-rule-out-jordan-mailata-devonta-smith-quinyon-mitchell",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-01T21:09Z",
+      "autor": "Josh Alper",
+      "times": [
+        "PHI",
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "4334215",
+          "nome": "Jordan Mailata",
+          "abrev": "PHI",
+          "posicao": "OT"
+        },
+        {
+          "id": "4241478",
+          "nome": "DeVonta Smith",
+          "abrev": "PHI",
+          "posicao": "WR"
+        },
+        {
+          "id": "4686273",
+          "nome": "Quinyon Mitchell",
+          "abrev": "PHI",
+          "posicao": "CB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "687e0a5d3607",
+      "titulo": "Rams are still clinging to slim playoff hopes entering Sunday's game at Tampa Bay",
+      "descricao": "— The Los Angeles Rams are clinging to slim playoff hopes after starting the season as prohibitive favorites to win the Super Bowl.",
+      "link": "http://www.espn.com/nfl/preview?gameId=401873159",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T21:06Z",
+      "autor": "",
+      "times": [
+        "TB",
+        "LAR"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4e0b5215006b",
+      "titulo": "Lions list Jahmyr Gibbs as questionable, rule out Brian Branch and Kerby Joseph",
+      "descricao": "Head coach Dan Campbell said on Friday that Gibbs will play against the Bears.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-list-jahmyr-gibbs-as-questionable-rule-out-brian-branch-and-kerby-joseph",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-01T21:01Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CHI",
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        },
+        {
+          "id": "4692025",
+          "nome": "Brian Branch",
+          "abrev": "DET",
+          "posicao": "S"
+        },
+        {
+          "id": "4360383",
+          "nome": "Kerby Joseph",
+          "abrev": "DET",
+          "posicao": "S"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "36fa19541619",
+      "titulo": "Texans place DT Tommy Togiai, KR Nikko Remigio on IR",
+      "descricao": "The Texans placed two players on injured reserve Friday, the team announced.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-place-dt-tommy-togiai-kr-nikko-remigio",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-01T21:00Z",
+      "autor": "Charean Williams",
+      "times": [
+        "HOU"
+      ],
+      "atletas": [
+        {
+          "id": "4361366",
+          "nome": "Tommy Togiai",
+          "abrev": "HOU",
+          "posicao": "DT"
+        },
+        {
+          "id": "4372716",
+          "nome": "Nikko Remigio",
+          "abrev": "HOU",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0801b6830fb2",
+      "titulo": "Seahawks hoping to ride their end-of-season hot streak into the playoffs",
+      "descricao": "Seattle has a 14-game win streak in the months of December, January and February dating to 2024.",
+      "link": "https://www.espn.com/nfl/story/_/id/50938679/seattle-seahawks-playoffs-week-17-carolina-panthers",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T21:00Z",
+      "autor": "Brady Henderson",
+      "times": [
+        "SEA"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f0689ac0fa29",
+      "titulo": "Rams defensive star Myles Garrett (knee) will not play Sunday vs. Bucs",
+      "descricao": "Rams defensive star Myles Garrett will not play Sunday against the Buccaneers, coach Sean McVay announced Friday.",
+      "link": "https://www.espn.com/nfl/story/_/id/50939693/rams-star-myles-garrett-knee-not-play-sunday-vs-bucs",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T20:29Z",
+      "autor": "Sarah Barshop",
+      "times": [
+        "LAR",
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "3122132",
+          "nome": "Myles Garrett",
+          "abrev": "LAR",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "287c7c938924",
+      "titulo": "Bears TE Sam Roush played with lacerated kidney vs. Packers in Week 16, placed on injured reserve",
+      "descricao": "Chicago's rookie third-round tight end powered through a serious injury before being placed on injured reserve",
+      "link": "https://www.cbssports.com/nfl/news/bears-te-sam-roush-lacerated-kidney-packers-week-16-injured-reserve/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2027-01-01T20:10Z",
+      "autor": "Garrett Podell",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4685504",
+          "nome": "Sam Roush",
+          "abrev": "CHI",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "83799ccf924b",
+      "titulo": "If Drew Sample had gone down immediately, Bengals may have had time for a field goal try to end regulation",
+      "descricao": "The fact that so many NFL coaches seem to be making questionable late-game decisions results in even more scrutiny being applied to those decisions.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/if-drew-sample-had-gone-down-immediately-bengals-may-have-had-time-for-a-field-goal-try-to-end-regulation",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-01T19:55Z",
+      "autor": "Mike Florio",
+      "times": [
+        "CIN"
+      ],
+      "atletas": [
+        {
+          "id": "3127310",
+          "nome": "Drew Sample",
+          "abrev": "CIN",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6a32e31c5bc3",
+      "titulo": "How can the Bears' defense slow down Jahmyr Gibbs?",
+      "descricao": "Courtney Cronin details the Bears' defensive mindset ahead of their matchup vs. Jahmyr Gibbs and the Lions.",
+      "link": "https://www.espn.com/video/clip/_/id/50939650/how-bears-defense-slow-jahmyr-gibbs",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T19:49Z",
+      "autor": "",
+      "times": [
+        "CHI",
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "58edab0ea218",
+      "titulo": "NFL Week 17 uniforms: Bengals go all-white, Ravens counter with 'Darkness Falls'",
+      "descricao": "Here's a look at what each NFL team is wearing in Week 17, led by an alternate look from the Cincinnati Bengals.",
+      "link": "https://www.espn.com/nfl/story/_/id/50914016/nfl-week-17-uniforms",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T19:47Z",
+      "autor": "Anthony Gharib",
+      "times": [
+        "ARI",
+        "ATL",
+        "BAL",
+        "BUF",
+        "CAR",
+        "CHI",
+        "CIN",
+        "CLE",
+        "DAL",
+        "DEN",
+        "DET",
+        "GB",
+        "HOU",
+        "IND",
+        "JAX",
+        "KC",
+        "LV",
+        "LAC",
+        "LAR",
+        "MIA",
+        "MIN",
+        "NE",
+        "NO",
+        "NYG",
+        "NYJ",
+        "PHI",
+        "PIT",
+        "SF",
+        "SEA",
+        "TB",
+        "TEN",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4c25263243a9",
+      "titulo": "Tyson Campbell out, Grant Delpit questionable for Sunday vs. Colts",
+      "descricao": "The Browns will be down one of their top defensive players and another may not be able to play in Week 17.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyson-campbell-out-grant-delpit-questionable-for-sunday-vs-colts",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-01T19:47Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "CLE",
+        "IND"
+      ],
+      "atletas": [
+        {
+          "id": "4379397",
+          "nome": "Tyson Campbell",
+          "abrev": "CLE",
+          "posicao": "CB"
+        },
+        {
+          "id": "4242208",
+          "nome": "Grant Delpit",
+          "abrev": "CLE",
+          "posicao": "S"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f1d2fc167d0e",
+      "titulo": "Chiefs put DT Omarr Norman-Lott on IR, rule out Harrison Butker for personal reasons",
+      "descricao": "The Chiefs have announced a couple of roster moves and a couple of changes to their injury report for Saturday's game.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-put-dt-omarr-norman-lott-on-ir-rule-out-harrison-butker-for-personal-reasons",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-01T19:40Z",
+      "autor": "Josh Alper",
+      "times": [
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "4591008",
+          "nome": "Omarr Norman-Lott",
+          "abrev": "KC",
+          "posicao": "DT"
+        },
+        {
+          "id": "3055899",
+          "nome": "Harrison Butker",
+          "abrev": "KC",
+          "posicao": "PK"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d87f58eac872",
+      "titulo": "Myles Garrett ruled out for Week 17 vs. Buccaneers",
+      "descricao": "With their slim postseason hopes still alive, the Rams will not have edge rusher Myles Garrett for Sunday's game against the Buccaneers.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-ruled-out-for-week-17-vs-buccaneers",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-01T19:34Z",
+      "autor": "Myles Simmons",
+      "times": [
+        "LAR",
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "3122132",
+          "nome": "Myles Garrett",
+          "abrev": "LAR",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2e76f7709fd1",
+      "titulo": "Bears list RT Darnell Wright as questionable, RG Jonah Jackson set to play",
+      "descricao": "The Bears got right guard Jonah Jackson back at practice on Friday, but another starting offensive lineman remained off the field.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-list-rt-darnell-wright-as-questionable-rg-jonah-jackson-set-to-play",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-01T19:32Z",
+      "autor": "Josh Alper",
+      "times": [
+        "CHI"
+      ],
+      "atletas": [
+        {
+          "id": "4426358",
+          "nome": "Darnell Wright",
+          "abrev": "CHI",
+          "posicao": "OT"
+        },
+        {
+          "id": "3930040",
+          "nome": "Jonah Jackson",
+          "abrev": "CHI",
+          "posicao": "G"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "da4c17b0bab7",
+      "titulo": "Bears rookie TE Sam Roush out rest of regular season with lacerated kidney",
+      "descricao": "Bears rookie tight end Sam Roush will miss the remainder of the regular season after suffering and playing through a kidney laceration last week against the Packers.",
+      "link": "https://www.espn.com/nfl/story/_/id/50939292/lacerated-kidney-knocks-bears-rookie-te-roush-season",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T19:21Z",
+      "autor": "Courtney Cronin",
+      "times": [
+        "CHI",
+        "GB"
+      ],
+      "atletas": [
+        {
+          "id": "4685504",
+          "nome": "Sam Roush",
+          "abrev": "CHI",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "29b903ae6348",
+      "titulo": "How the Titans match up against the Steelers",
+      "descricao": "Turron Davenport discusses the keys for the Titans in their last game at Nissan Stadium.",
+      "link": "https://www.espn.com/video/clip/_/id/50939546/how-titans-match-steelers",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T19:19Z",
+      "autor": "",
+      "times": [
+        "TEN",
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c84ca2fd6b58",
+      "titulo": "Bills rule DJ Moore out for Sunday",
+      "descricao": "DJ Moore had the game-winning touchdown for the Bills on Christmas, but he won't be making any plays against the Dolphins on Sunday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-rule-dj-moore-out-for-sunday",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-01T19:15Z",
+      "autor": "Josh Alper",
+      "times": [
+        "BUF",
+        "MIA"
+      ],
+      "atletas": [
+        {
+          "id": "3915416",
+          "nome": "DJ Moore",
+          "abrev": "BUF",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "fc00a98bb538",
+      "titulo": "Ravens emerge from AFC North tour with three overtime games, 1-1-1 record against playoff contenders",
+      "descricao": "After a 4-1 start, 2026 became a nightmare for the Ravens.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-emerge-from-afc-north-tour-with-three-overtime-games-1-1-1-record-against-playoff-contenders",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-01T19:14Z",
+      "autor": "Mike Florio",
+      "times": [
+        "BAL"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "9ca55c32027d",
+      "titulo": "Lions coach Dan Campbell says Jahmyr Gibbs is 'good to go' for NFC North showdown vs. Bears",
+      "descricao": "Gibbs sat out Thursday's practice but Detroit's head coach said it was just precautionary",
+      "link": "https://www.cbssports.com/nfl/news/lions-coach-dan-campbell-jahmyr-gibbs-good-to-go-nfc-north-bears/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2027-01-01T19:13Z",
+      "autor": "Jared Dubin",
+      "times": [
+        "CHI",
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "886dced29144",
+      "titulo": "Why Cam Skattebo is poised for a big game vs. Cowboys",
+      "descricao": "Jordan Raanan details the Giants' run-heavy game plan for their Week 17 matchup vs. the Cowboys.",
+      "link": "https://www.espn.com/video/clip/_/id/50939509/why-cam-skattebo-poised-big-game-vs-cowboys",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T19:13Z",
+      "autor": "",
+      "times": [
+        "NYG",
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "4696981",
+          "nome": "Cam Skattebo",
+          "abrev": "NYG",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f73af7814905",
+      "titulo": "Rose Bowl will be moved to Saturday, due to weather",
+      "descricao": "El Niño strikes again.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rose-bowl-is-moved-to-saturday-due-to-weather",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-01T18:59Z",
+      "autor": "Mike Florio",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "73651e1a2b76",
+      "titulo": "Falcons RB Robinson, WR London to play; no injury designation for DE Smith",
+      "descricao": "Bijan Robinson and Drake London will both play for the Falcons on Sunday against the Saints. Za'Darius Smith has no injury designation following the fights with James Pearce Jr. earlier this week.",
+      "link": "https://www.espn.com/nfl/story/_/id/50939346/falcons-rb-robinson-wr-london-de-smith-play-vs-saints",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T18:59Z",
+      "autor": "Marc Raimondi",
+      "times": [
+        "ATL",
+        "NO"
+      ],
+      "atletas": [
+        {
+          "id": "4430807",
+          "nome": "Bijan Robinson",
+          "abrev": "ATL",
+          "posicao": "RB"
+        },
+        {
+          "id": "4426502",
+          "nome": "Drake London",
+          "abrev": "ATL",
+          "posicao": "WR"
+        },
+        {
+          "id": "3043168",
+          "nome": "Za'Darius Smith",
+          "abrev": "ATL",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6293a24f320a",
+      "titulo": "Source: WR Jennings to make Commanders debut vs. Jaguars",
+      "descricao": "Commanders receiver Jauan Jennings will make his debut at Jacksonville on Saturday, four days after signing to the practice squad.",
+      "link": "https://www.espn.com/nfl/story/_/id/50939231/source-wr-jennings-make-commanders-debut-vs-jaguars",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T18:49Z",
+      "autor": "John Keim",
+      "times": [
+        "WSH",
+        "JAX"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d3ab421565f5",
+      "titulo": "Titans without Carnell Tate, Cor'Dale Flott vs. Steelers",
+      "descricao": "The Tennessee Titans will be without rookie wide receiver Carnell Tate and starting cornerback Cor'Dale Flott for Sunday's game against the Pittsburgh Steelers.",
+      "link": "https://www.espn.com/nfl/story/_/id/50939233/titans-carnell-tate-cordale-flott-vs-steelers",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T18:38Z",
+      "autor": "Turron Davenport",
+      "times": [
+        "TEN",
+        "PIT",
+        "LV",
+        "WSH"
+      ],
+      "atletas": [
+        {
+          "id": "4871023",
+          "nome": "Carnell Tate",
+          "abrev": "TEN",
+          "posicao": "WR"
+        },
+        {
+          "id": "4429607",
+          "nome": "Cor'Dale Flott",
+          "abrev": "TEN",
+          "posicao": "CB"
+        },
+        {
+          "id": "4883647",
+          "nome": "Elic Ayomanor",
+          "abrev": "TEN",
+          "posicao": "WR"
+        },
+        {
+          "id": "4695280",
+          "nome": "Micah Robinson",
+          "abrev": "TEN",
+          "posicao": "CB"
+        },
+        {
+          "id": "3915398",
+          "nome": "Tommy Townsend",
+          "abrev": "TEN",
+          "posicao": "P"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "b41f5aecad5a",
+      "titulo": "Cowboys' George Pickens says punctuality questions to be kept in-house",
+      "descricao": "George Pickens appreciates the support from Dak Prescott and Jerry Jones. But when asked about his relationship with Brian Schottenheimer, he said, \"Next question.\"",
+      "link": "https://www.espn.com/nfl/story/_/id/50932344/george-pickens-talks-punctuality-status-cowboys",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T18:09Z",
+      "autor": "Todd Archer",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "4426354",
+          "nome": "George Pickens",
+          "abrev": "DAL",
+          "posicao": "WR"
+        },
+        {
+          "id": "2577417",
+          "nome": "Dak Prescott",
+          "abrev": "DAL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ab8912237e30",
+      "titulo": "Will Cowboys' CeeDee Lamb play vs. Giants? An update on WR's status in concussion protocol",
+      "descricao": "On Friday, Cowboys head coach Brian Schottenheimer gave an update on Lamb",
+      "link": "https://www.cbssports.com/nfl/news/will-cowboys-ceedee-lamb-play-vs-giants-status-update/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2027-01-01T18:07Z",
+      "autor": "Shanna McCarriston-Zukswert",
+      "times": [
+        "DAL",
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4241389",
+          "nome": "CeeDee Lamb",
+          "abrev": "DAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0ed489c76aec",
+      "titulo": "Saints disappointed in Olave Pro Bowl snub",
+      "descricao": "Katherine Terrell explains the contract implications of Chris Olave not making the Pro Bowl.",
+      "link": "https://www.espn.com/video/clip/_/id/50939208/saints-disappointed-olave-pro-bowl-snub",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T18:04Z",
+      "autor": "",
+      "times": [
+        "NO"
+      ],
+      "atletas": [
+        {
+          "id": "4361370",
+          "nome": "Chris Olave",
+          "abrev": "NO",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "90ea8864e228",
+      "titulo": "Aaron Glenn quiet on Geno Smith amid injury status. Should Cade Klubnik start Week 17 regardless?",
+      "descricao": "The Jets know Smith isn't their long-term answer at quarterback. They should get more information about how Klubnik factors into their plans at the position",
+      "link": "https://www.cbssports.com/nfl/news/aaron-glenn-geno-smith-injury-status-cade-klubnik-start/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2027-01-01T17:53Z",
+      "autor": "Jared Dubin",
+      "times": [
+        "NYJ"
+      ],
+      "atletas": [
+        {
+          "id": "15864",
+          "nome": "Geno Smith",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        },
+        {
+          "id": "4685413",
+          "nome": "Cade Klubnik",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "40b26f41fa42",
+      "titulo": "Who is Jake Haener? A look at the Giants backup quarterback behind Jameis Winston",
+      "descricao": "The Giants are in a tight NFC East race as their quarterback room continues to take hits.",
+      "link": "https://www.cbssports.com/nfl/news/who-is-jake-haener-giants-backup-quarterback-jameis-winston/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2027-01-01T17:40Z",
+      "autor": "Shanna McCarriston-Zukswert",
+      "times": [
+        "NYG"
+      ],
+      "atletas": [
+        {
+          "id": "4243322",
+          "nome": "Jake Haener",
+          "abrev": "NYG",
+          "posicao": "QB"
+        },
+        {
+          "id": "2969939",
+          "nome": "Jameis Winston",
+          "abrev": "NYG",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "aa8d92ac1c41",
+      "titulo": "Carnell Tate to miss another game for Titans",
+      "descricao": "The Steelers will not have to contend with Titans wide receiver Carnell Tate on Sunday.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carnell-tate-to-miss-another-game-for-titans",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-01T17:38Z",
+      "autor": "Josh Alper",
+      "times": [
+        "PIT",
+        "TEN"
+      ],
+      "atletas": [
+        {
+          "id": "4871023",
+          "nome": "Carnell Tate",
+          "abrev": "TEN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "a73ad22d95c8",
       "titulo": "Cowboys do not expect to have CeeDee Lamb on Sunday",
       "descricao": "Lamb is in the concussion protocol.",
