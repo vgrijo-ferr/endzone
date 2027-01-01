@@ -1,0 +1,621 @@
+{
+  "id": "401873156",
+  "fonte": "ESPN",
+  "temporada": 2026,
+  "tipo_temporada": 2,
+  "semana": 17,
+  "data_utc": "2027-01-01T01:15Z",
+  "status": "STATUS_FINAL",
+  "finalizado": true,
+  "detalhe": "Final/OT",
+  "campo_neutro": false,
+  "local": {
+    "estadio": "Paycor Stadium",
+    "cidade": "Cincinnati",
+    "estado": "OH",
+    "publico": 67504
+  },
+  "casa": {
+    "id": "4",
+    "abrev": "CIN",
+    "nome": "Cincinnati Bengals",
+    "nome_curto": "Bengals",
+    "cor": "#fb4f14",
+    "cor_alt": "#000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+    "placar": 37,
+    "vencedor": true,
+    "parciais": [
+      7,
+      10,
+      6,
+      7,
+      7
+    ],
+    "recorde": "11-5"
+  },
+  "visitante": {
+    "id": "33",
+    "abrev": "BAL",
+    "nome": "Baltimore Ravens",
+    "nome_curto": "Ravens",
+    "cor": "#29126f",
+    "cor_alt": "#000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
+    "placar": 30,
+    "vencedor": false,
+    "parciais": [
+      0,
+      17,
+      7,
+      6,
+      0
+    ],
+    "recorde": "5-10-1"
+  },
+  "pontuacoes": [
+    {
+      "quarto": 1,
+      "relogio": "6:33",
+      "time": "CIN",
+      "tipo": "TD",
+      "texto": "Ja'Marr Chase 13 Yd pass from Joe Burrow (Evan McPherson Kick)",
+      "placar_casa": 7,
+      "placar_visitante": 0
+    },
+    {
+      "quarto": 2,
+      "relogio": "14:57",
+      "time": "BAL",
+      "tipo": "TD",
+      "texto": "Derrick Henry 9 Yd Rush (Tyler Loop Kick)",
+      "placar_casa": 7,
+      "placar_visitante": 7
+    },
+    {
+      "quarto": 2,
+      "relogio": "7:56",
+      "time": "BAL",
+      "tipo": "FG",
+      "texto": "Tyler Loop 31 Yd Field Goal ",
+      "placar_casa": 7,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 2,
+      "relogio": "4:43",
+      "time": "CIN",
+      "tipo": "FG",
+      "texto": "Evan McPherson 53 Yd Field Goal",
+      "placar_casa": 10,
+      "placar_visitante": 10
+    },
+    {
+      "quarto": 2,
+      "relogio": "1:48",
+      "time": "BAL",
+      "tipo": "TD",
+      "texto": "Derrick Henry 17 Yd Rush (Tyler Loop Kick)",
+      "placar_casa": 10,
+      "placar_visitante": 17
+    },
+    {
+      "quarto": 2,
+      "relogio": "0:25",
+      "time": "CIN",
+      "tipo": "TD",
+      "texto": "Ja'Marr Chase 7 Yd pass from Joe Burrow (Evan McPherson Kick)",
+      "placar_casa": 17,
+      "placar_visitante": 17
+    },
+    {
+      "quarto": 3,
+      "relogio": "10:18",
+      "time": "CIN",
+      "tipo": "FG",
+      "texto": "Evan McPherson 45 Yd Field Goal ",
+      "placar_casa": 20,
+      "placar_visitante": 17
+    },
+    {
+      "quarto": 3,
+      "relogio": "7:22",
+      "time": "BAL",
+      "tipo": "TD",
+      "texto": "Gage Larvadain 22 Yd pass from Jacoby Brissett (Tyler Loop Kick)",
+      "placar_casa": 20,
+      "placar_visitante": 24
+    },
+    {
+      "quarto": 3,
+      "relogio": "2:11",
+      "time": "CIN",
+      "tipo": "FG",
+      "texto": "Evan McPherson 54 Yd Field Goal",
+      "placar_casa": 23,
+      "placar_visitante": 24
+    },
+    {
+      "quarto": 4,
+      "relogio": "11:45",
+      "time": "BAL",
+      "tipo": "FG",
+      "texto": "Tyler Loop 49 Yd Field Goal",
+      "placar_casa": 23,
+      "placar_visitante": 27
+    },
+    {
+      "quarto": 4,
+      "relogio": "5:32",
+      "time": "BAL",
+      "tipo": "FG",
+      "texto": "Tyler Loop 45 Yd Field Goal ",
+      "placar_casa": 23,
+      "placar_visitante": 30
+    },
+    {
+      "quarto": 4,
+      "relogio": "3:00",
+      "time": "CIN",
+      "tipo": "TD",
+      "texto": "Ja'Marr Chase 5 Yd pass from Joe Burrow (Evan McPherson Kick)",
+      "placar_casa": 30,
+      "placar_visitante": 30
+    },
+    {
+      "quarto": 5,
+      "relogio": "7:07",
+      "time": "CIN",
+      "tipo": "TD",
+      "texto": "Andrei Iosivas 8 Yd pass from Joe Burrow (Evan McPherson Kick)",
+      "placar_casa": 37,
+      "placar_visitante": 30
+    }
+  ],
+  "jogadores": {
+    "BAL": {
+      "passe": [
+        {
+          "id": "2578570",
+          "nome": "Jacoby Brissett",
+          "camisa": "11",
+          "stats": {
+            "C/ATT": "23/31",
+            "YDS": "328",
+            "AVG": "10.6",
+            "TD": "1",
+            "INT": "0",
+            "SACKS": "4-28",
+            "QBR": "38.1",
+            "RTG": "118.8"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "id": "3043078",
+          "nome": "Derrick Henry",
+          "camisa": "22",
+          "stats": {
+            "CAR": "16",
+            "YDS": "109",
+            "AVG": "6.8",
+            "TD": "2",
+            "LONG": "17"
+          }
+        },
+        {
+          "id": "4429615",
+          "nome": "Zay Flowers",
+          "camisa": "4",
+          "stats": {
+            "CAR": "1",
+            "YDS": "39",
+            "AVG": "39.0",
+            "TD": "0",
+            "LONG": "39"
+          }
+        },
+        {
+          "id": "4038441",
+          "nome": "Justice Hill",
+          "camisa": "43",
+          "stats": {
+            "CAR": "10",
+            "YDS": "37",
+            "AVG": "3.7",
+            "TD": "0",
+            "LONG": "13"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "id": "4429615",
+          "nome": "Zay Flowers",
+          "camisa": "4",
+          "stats": {
+            "REC": "7",
+            "YDS": "120",
+            "AVG": "17.1",
+            "TD": "0",
+            "LONG": "25",
+            "TGTS": "11"
+          }
+        },
+        {
+          "id": "4432260",
+          "nome": "Matt Hibner",
+          "camisa": "88",
+          "stats": {
+            "REC": "3",
+            "YDS": "66",
+            "AVG": "22.0",
+            "TD": "0",
+            "LONG": "28",
+            "TGTS": "3"
+          }
+        },
+        {
+          "id": "4038441",
+          "nome": "Justice Hill",
+          "camisa": "43",
+          "stats": {
+            "REC": "6",
+            "YDS": "53",
+            "AVG": "8.8",
+            "TD": "0",
+            "LONG": "19",
+            "TGTS": "6"
+          }
+        },
+        {
+          "id": "4870847",
+          "nome": "Ja'Kobi Lane",
+          "camisa": "6",
+          "stats": {
+            "REC": "2",
+            "YDS": "26",
+            "AVG": "13.0",
+            "TD": "0",
+            "LONG": "17",
+            "TGTS": "3"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "id": "3915189",
+          "nome": "Roquan Smith",
+          "camisa": "0",
+          "stats": {
+            "TOT": "9",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4035463",
+          "nome": "K'Von Wallace",
+          "camisa": "25",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "6",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4575483",
+          "nome": "T.J. Tampa Jr.",
+          "camisa": "27",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "7",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4685530",
+          "nome": "Malaki Starks",
+          "camisa": "24",
+          "stats": {
+            "TOT": "8",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4698244",
+          "nome": "Teddye Buchanan",
+          "camisa": "40",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4702918",
+          "nome": "Chandler Rivers",
+          "camisa": "29",
+          "stats": {
+            "TOT": "4",
+            "SOLO": "4",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [],
+      "chutes": [
+        {
+          "id": "4697745",
+          "nome": "Tyler Loop",
+          "camisa": "33",
+          "stats": {
+            "FG": "3/3",
+            "PCT": "100.0",
+            "LONG": "49",
+            "XP": "3/3",
+            "PTS": "12"
+          }
+        }
+      ]
+    },
+    "CIN": {
+      "passe": [
+        {
+          "id": "3915511",
+          "nome": "Joe Burrow",
+          "camisa": "9",
+          "stats": {
+            "C/ATT": "36/59",
+            "YDS": "410",
+            "AVG": "6.9",
+            "TD": "4",
+            "INT": "0",
+            "SACKS": "2-27",
+            "QBR": "82.0",
+            "RTG": "104.5"
+          }
+        }
+      ],
+      "corrida": [
+        {
+          "id": "3116389",
+          "nome": "Samaje Perine",
+          "camisa": "34",
+          "stats": {
+            "CAR": "8",
+            "YDS": "22",
+            "AVG": "2.8",
+            "TD": "0",
+            "LONG": "6"
+          }
+        },
+        {
+          "id": "4362238",
+          "nome": "Chase Brown",
+          "camisa": "30",
+          "stats": {
+            "CAR": "4",
+            "YDS": "12",
+            "AVG": "3.0",
+            "TD": "0",
+            "LONG": "4"
+          }
+        },
+        {
+          "id": "5092508",
+          "nome": "Colbie Young",
+          "camisa": "86",
+          "stats": {
+            "CAR": "1",
+            "YDS": "10",
+            "AVG": "10.0",
+            "TD": "0",
+            "LONG": "10"
+          }
+        }
+      ],
+      "recepcao": [
+        {
+          "id": "4362628",
+          "nome": "Ja'Marr Chase",
+          "camisa": "1",
+          "stats": {
+            "REC": "12",
+            "YDS": "185",
+            "AVG": "15.4",
+            "TD": "3",
+            "LONG": "47",
+            "TGTS": "20"
+          }
+        },
+        {
+          "id": "4239993",
+          "nome": "Tee Higgins",
+          "camisa": "5",
+          "stats": {
+            "REC": "7",
+            "YDS": "106",
+            "AVG": "15.1",
+            "TD": "0",
+            "LONG": "38",
+            "TGTS": "13"
+          }
+        },
+        {
+          "id": "4362238",
+          "nome": "Chase Brown",
+          "camisa": "30",
+          "stats": {
+            "REC": "5",
+            "YDS": "30",
+            "AVG": "6.0",
+            "TD": "0",
+            "LONG": "9",
+            "TGTS": "6"
+          }
+        },
+        {
+          "id": "3116164",
+          "nome": "Mike Gesicki",
+          "camisa": "88",
+          "stats": {
+            "REC": "3",
+            "YDS": "25",
+            "AVG": "8.3",
+            "TD": "0",
+            "LONG": "12",
+            "TGTS": "4"
+          }
+        }
+      ],
+      "defesa": [
+        {
+          "id": "4362502",
+          "nome": "DJ Ivey",
+          "camisa": "38",
+          "stats": {
+            "TOT": "11",
+            "SOLO": "7",
+            "SACKS": "0",
+            "TFL": "2",
+            "PD": "1",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4240071",
+          "nome": "Russ Yeast",
+          "camisa": "22",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "6",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4567098",
+          "nome": "Jordan Battle",
+          "camisa": "27",
+          "stats": {
+            "TOT": "7",
+            "SOLO": "2",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4035483",
+          "nome": "Dexter Lawrence II",
+          "camisa": "97",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "4",
+            "SACKS": "2",
+            "TFL": "2",
+            "PD": "0",
+            "QB HTS": "3",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4427729",
+          "nome": "Demetrius Knight Jr.",
+          "camisa": "44",
+          "stats": {
+            "TOT": "6",
+            "SOLO": "3",
+            "SACKS": "0",
+            "TFL": "0",
+            "PD": "0",
+            "QB HTS": "0",
+            "TD": "0"
+          }
+        },
+        {
+          "id": "4240754",
+          "nome": "Boye Mafe",
+          "camisa": "53",
+          "stats": {
+            "TOT": "5",
+            "SOLO": "3",
+            "SACKS": "1",
+            "TFL": "1",
+            "PD": "0",
+            "QB HTS": "1",
+            "TD": "0"
+          }
+        }
+      ],
+      "interceptacoes": [],
+      "chutes": [
+        {
+          "id": "4360234",
+          "nome": "Evan McPherson",
+          "camisa": "2",
+          "stats": {
+            "FG": "3/4",
+            "PCT": "75.0",
+            "LONG": "54",
+            "XP": "4/4",
+            "PTS": "13"
+          }
+        }
+      ]
+    }
+  },
+  "estatisticas_time": {
+    "BAL": {
+      "firstDowns": "24",
+      "thirdDownEff": "3-9",
+      "totalYards": "485",
+      "netPassingYards": "300",
+      "rushingYards": "185",
+      "turnovers": "1",
+      "possessionTime": "31:53"
+    },
+    "CIN": {
+      "firstDowns": "25",
+      "thirdDownEff": "10-17",
+      "totalYards": "429",
+      "netPassingYards": "383",
+      "rushingYards": "46",
+      "turnovers": "0",
+      "possessionTime": "33:25"
+    }
+  }
+}
