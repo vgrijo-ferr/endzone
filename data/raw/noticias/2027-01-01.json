@@ -1,0 +1,322 @@
+{
+  "dia": "2027-01-01",
+  "itens": [
+    {
+      "id": "7979dc8e9920",
+      "titulo": "Bengals pull off OT stunner against Ravens to clinch AFC North",
+      "descricao": "Cincinnati beats Baltimore and clinches the team's first playoff berth since 2022. Here's what we learned.﻿",
+      "link": "https://www.espn.com/nfl/story/_/id/50931670/2026-nfl-baltimore-ravens-cincinnati-bengals-week-17",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T06:26Z",
+      "autor": "Jamison Hensley and Ben Baby",
+      "times": [
+        "BAL",
+        "CIN"
+      ],
+      "atletas": [
+        {
+          "id": "3915511",
+          "nome": "Joe Burrow",
+          "abrev": "CIN",
+          "posicao": "QB"
+        },
+        {
+          "id": "3043078",
+          "nome": "Derrick Henry",
+          "abrev": "BAL",
+          "posicao": "RB"
+        },
+        {
+          "id": "4362628",
+          "nome": "Ja'Marr Chase",
+          "abrev": "CIN",
+          "posicao": "WR"
+        },
+        {
+          "id": "2578570",
+          "nome": "Jacoby Brissett",
+          "abrev": "BAL",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "23c1750871fa",
+      "titulo": "Derrick Henry's electric 'TNF' performance helps Ravens RB rewrite franchise, NFL record books",
+      "descricao": "The numbers say that Henry stands among the greatest running backs of all time.",
+      "link": "https://www.cbssports.com/nfl/news/derrick-henry-ravens-tnf-performance-franchise-nfl-record-books/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2027-01-01T05:31Z",
+      "autor": "Carter Bahns",
+      "times": [
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "3043078",
+          "nome": "Derrick Henry",
+          "abrev": "BAL",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0df51aacc07d",
+      "titulo": "Bengals clinch AFC North title with 37-30 victory over Ravens",
+      "descricao": "— Joe Burrow passed for 410 yards and four touchdowns, including an 8-yard score to Andrei Iosivas with 7:07 remaining in overtime, and the Cincinnati Bengals rallied for a 37-30 victory over the Baltimore Ravens Thursday night to clinch the AFC North...",
+      "link": "http://www.espn.com/nfl/recap?gameId=401873156",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T05:10Z",
+      "autor": "",
+      "times": [
+        "CIN",
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "3915511",
+          "nome": "Joe Burrow",
+          "abrev": "CIN",
+          "posicao": "QB"
+        },
+        {
+          "id": "4368003",
+          "nome": "Andrei Iosivas",
+          "abrev": "CIN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "ad9b5bfc1129",
+      "titulo": "Bengals beat Ravens in OT to clinch AFC North title",
+      "descricao": "Bengals beat Ravens in OT to clinch AFC North title",
+      "link": "https://www.espn.com/video/clip/_/id/50935551/bengals-beat-ravens-ot-clinch-afc-north-title",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T04:56Z",
+      "autor": "",
+      "times": [
+        "CIN",
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "2578570",
+          "nome": "Jacoby Brissett",
+          "abrev": "BAL",
+          "posicao": "QB"
+        },
+        {
+          "id": "4368003",
+          "nome": "Andrei Iosivas",
+          "abrev": "CIN",
+          "posicao": "WR"
+        },
+        {
+          "id": "3915511",
+          "nome": "Joe Burrow",
+          "abrev": "CIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4bb59a5bec32",
+      "titulo": "Live tracking 2026 NFL playoff picture in Week 17: Bracket, seeds, draft order",
+      "descricao": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
+      "link": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T04:53Z",
+      "autor": "",
+      "times": [
+        "BUF",
+        "CAR",
+        "CHI",
+        "CIN",
+        "CLE",
+        "DEN",
+        "DET",
+        "GB",
+        "JAX",
+        "KC",
+        "LAR",
+        "MIN",
+        "NE",
+        "NYG",
+        "PIT",
+        "SF",
+        "SEA",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "94fda271b250",
+      "titulo": "Week 17 TNF highlights: Bengals pull out OT win over Ravens",
+      "descricao": "Take a look back at the biggest plays and touchdowns from Thursday night's Cincinnati win against Baltimore.",
+      "link": "https://www.espn.com/nfl/story/_/id/50931762/nfl-thursday-night-football-ravens-bengals-week-17",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T04:51Z",
+      "autor": "Jamison Hensley and Ben Baby",
+      "times": [
+        "CIN",
+        "BAL"
+      ],
+      "atletas": [
+        {
+          "id": "3915511",
+          "nome": "Joe Burrow",
+          "abrev": "CIN",
+          "posicao": "QB"
+        },
+        {
+          "id": "3043078",
+          "nome": "Derrick Henry",
+          "abrev": "BAL",
+          "posicao": "RB"
+        },
+        {
+          "id": "4362628",
+          "nome": "Ja'Marr Chase",
+          "abrev": "CIN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0fd76a386243",
+      "titulo": "Thursday Night Football: Bengals clinch AFC North with 37-30 overtime win",
+      "descricao": "Ja'Marr Chase caught 12 passes for 185 yards and three TDs, and Joe Burrow threw for 410 yards and four TDs.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-bengals-clinch-afc-north-with-37-30-overtime-win",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-01T04:51Z",
+      "autor": "Charean Williams",
+      "times": [
+        "CIN"
+      ],
+      "atletas": [
+        {
+          "id": "4362628",
+          "nome": "Ja'Marr Chase",
+          "abrev": "CIN",
+          "posicao": "WR"
+        },
+        {
+          "id": "3915511",
+          "nome": "Joe Burrow",
+          "abrev": "CIN",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7a0dd46b6082",
+      "titulo": "Seahawks' Byron Murphy II 'mad as hell' over Pro Bowl snub, vows to make foes pay",
+      "descricao": "Seahawks defensive tackle Byron Murphy II said he was \"mad as hell\" after being passed over for the Pro Bowl despite a career-high nine sacks.",
+      "link": "https://www.espn.com/nfl/story/_/id/50934281/seahawks-dt-byron-murphy-mad-hell-pro-bowl-snub",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T04:00Z",
+      "autor": "Brady Henderson",
+      "times": [
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "4570040",
+          "nome": "Byron Murphy II",
+          "abrev": "SEA",
+          "posicao": "DT"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cef00fe4b254",
+      "titulo": "23.2 million watched Giants-Lions on Monday night",
+      "descricao": "Too much is never enough.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/23-2-million-watched-giants-lions-on-monday-night",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-01T03:39Z",
+      "autor": "Mike Florio",
+      "times": [
+        "DET",
+        "NYG"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "efbc111dd660",
+      "titulo": "Ravens take 24-20 lead on Bengals",
+      "descricao": "The Bengals opened the second half with a field goal after Andrei Iosivas' 27-yard touchdown was overturned by replay.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-take-24-20-lead-on-bengals",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-01T03:20Z",
+      "autor": "Charean Williams",
+      "times": [
+        "BAL",
+        "CIN"
+      ],
+      "atletas": [
+        {
+          "id": "4368003",
+          "nome": "Andrei Iosivas",
+          "abrev": "CIN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "690006b16eab",
+      "titulo": "Sources: 49ers expected to be without Christian McCaffrey (kidney) vs. Eagles",
+      "descricao": "Sources told NFL Network's Ian Rapoport that Christian McCaffrey is expected to sit out Sunday's game against the Eagles.",
+      "link": "https://www.espn.com/nfl/story/_/id/50933338/sources-49ers-christian-mccaffrey-likely-vs-eagles",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T03:01Z",
+      "autor": "Nick Wagoner",
+      "times": [
+        "SF",
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "3117251",
+          "nome": "Christian McCaffrey",
+          "abrev": "SF",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    }
+  ]
+}
