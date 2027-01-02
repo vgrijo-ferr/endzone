@@ -1,0 +1,51 @@
+{
+  "dia": "2027-01-02",
+  "itens": [
+    {
+      "id": "2a404ae151f5",
+      "titulo": "Lions' Jack Campbell gives positive update on health in wake of neck injury",
+      "descricao": "Jack Campbell, the Lions star who suffered a serious neck injury in a game two months ago, said Friday he has \"full movement and mobility in all extremities.\"",
+      "link": "https://www.espn.com/nfl/story/_/id/50940981/lions-jack-campbell-gives-positive-update-health",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-02T06:16Z",
+      "autor": "",
+      "times": [
+        "DET"
+      ],
+      "atletas": [
+        {
+          "id": "4569465",
+          "nome": "Jack Campbell",
+          "abrev": "DET",
+          "posicao": "LB"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e504d250280d",
+      "titulo": "Travis Kelce goes for his eighth 1,000-yard season, twice as many as any tight end",
+      "descricao": "Chiefs tight end Travis Kelce has already cemented his first-ballot, no-brainer Hall of Fame enshrinement.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-kelce-goes-for-his-eighth-1-000-yard-season-twice-as-many-as-any-tight-end",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-02T04:13Z",
+      "autor": "Mike Florio",
+      "times": [
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "15847",
+          "nome": "Travis Kelce",
+          "abrev": "KC",
+          "posicao": "TE"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    }
+  ]
+}

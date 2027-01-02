@@ -2,6 +2,280 @@
   "dia": "2027-01-01",
   "itens": [
     {
+      "id": "021f130fab88",
+      "titulo": "Week 17 injury report: 49ers' Christian McCaffrey ruled out with kidney injury, Rams' Myles Garrett also out",
+      "descricao": "Here's a full breakdown of what players are out and who's questionable for the Week 17 slate",
+      "link": "https://www.cbssports.com/nfl/news/nfl-week-17-injury-report-inactives-49ers-christian-mccaffrey-myles-garrett/",
+      "fonte": "CBS Sports",
+      "publicado_utc": "2027-01-02T02:55Z",
+      "autor": "Garrett Podell",
+      "times": [
+        "LAR",
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "3117251",
+          "nome": "Christian McCaffrey",
+          "abrev": "SF",
+          "posicao": "RB"
+        },
+        {
+          "id": "3122132",
+          "nome": "Myles Garrett",
+          "abrev": "LAR",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "e0fd9ce876bd",
+      "titulo": "Here's an idea for making Week 18 more relevant",
+      "descricao": "It's the next level of flex scheduling.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/heres-an-idea-for-making-week-18-more-relevant",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-02T01:44Z",
+      "autor": "Mike Florio",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "5babd2fd799b",
+      "titulo": "Commanders could be sixth team to make playoffs after one win in first six weeks of season",
+      "descricao": "The Commanders remain very much alive in the race for the NFC East crown.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-could-be-sixth-team-to-make-playoffs-after-one-win-in-first-six-weeks-of-season",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-02T01:12Z",
+      "autor": "Mike Florio",
+      "times": [
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "67bda9509133",
+      "titulo": "Fantasy football Week 17 inactives: Who is playing, who is out?",
+      "descricao": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50928747/fantasy-football-injuries-nfl-week-17-inactive-active",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-02T00:43Z",
+      "autor": "Michael F. Florio",
+      "times": [
+        "WSH",
+        "ATL",
+        "BUF",
+        "CLE",
+        "DAL",
+        "NO",
+        "NYJ",
+        "PIT",
+        "SEA",
+        "ARI",
+        "DET",
+        "GB",
+        "HOU",
+        "CAR",
+        "LV",
+        "LAR",
+        "MIA",
+        "PHI",
+        "SF",
+        "TEN"
+      ],
+      "atletas": [
+        {
+          "id": "2976212",
+          "nome": "Stefon Diggs",
+          "abrev": "WSH",
+          "posicao": "WR"
+        },
+        {
+          "id": "4430807",
+          "nome": "Bijan Robinson",
+          "abrev": "ATL",
+          "posicao": "RB"
+        },
+        {
+          "id": "4426502",
+          "nome": "Drake London",
+          "abrev": "ATL",
+          "posicao": "WR"
+        },
+        {
+          "id": "4385690",
+          "nome": "Dalton Kincaid",
+          "abrev": "BUF",
+          "posicao": "TE"
+        },
+        {
+          "id": "4832800",
+          "nome": "Denzel Boston",
+          "abrev": "CLE",
+          "posicao": "WR"
+        },
+        {
+          "id": "4241389",
+          "nome": "CeeDee Lamb",
+          "abrev": "DAL",
+          "posicao": "WR"
+        },
+        {
+          "id": "4569682",
+          "nome": "Audric Estime",
+          "abrev": "NO",
+          "posicao": "RB"
+        },
+        {
+          "id": "15864",
+          "nome": "Geno Smith",
+          "abrev": "NYJ",
+          "posicao": "QB"
+        },
+        {
+          "id": "4361411",
+          "nome": "Pat Freiermuth",
+          "abrev": "PIT",
+          "posicao": "TE"
+        },
+        {
+          "id": "4426385",
+          "nome": "Zach Charbonnet",
+          "abrev": "SEA",
+          "posicao": "RB"
+        },
+        {
+          "id": "4361307",
+          "nome": "Trey McBride",
+          "abrev": "ARI",
+          "posicao": "TE"
+        },
+        {
+          "id": "4429795",
+          "nome": "Jahmyr Gibbs",
+          "abrev": "DET",
+          "posicao": "RB"
+        },
+        {
+          "id": "4047365",
+          "nome": "Josh Jacobs",
+          "abrev": "GB",
+          "posicao": "RB"
+        },
+        {
+          "id": "4429059",
+          "nome": "Woody Marks",
+          "abrev": "HOU",
+          "posicao": "RB"
+        },
+        {
+          "id": "3915416",
+          "nome": "DJ Moore",
+          "abrev": "BUF",
+          "posicao": "WR"
+        },
+        {
+          "id": "2576925",
+          "nome": "Darren Waller",
+          "abrev": "CAR",
+          "posicao": "TE"
+        },
+        {
+          "id": "4429086",
+          "nome": "Michael Mayer",
+          "abrev": "LV",
+          "posicao": "TE"
+        },
+        {
+          "id": "16800",
+          "nome": "Davante Adams",
+          "abrev": "LAR",
+          "posicao": "WR"
+        },
+        {
+          "id": "4242512",
+          "nome": "Malik Willis",
+          "abrev": "MIA",
+          "posicao": "QB"
+        },
+        {
+          "id": "4241478",
+          "nome": "DeVonta Smith",
+          "abrev": "PHI",
+          "posicao": "WR"
+        },
+        {
+          "id": "3117251",
+          "nome": "Christian McCaffrey",
+          "abrev": "SF",
+          "posicao": "RB"
+        },
+        {
+          "id": "16737",
+          "nome": "Mike Evans",
+          "abrev": "SF",
+          "posicao": "WR"
+        },
+        {
+          "id": "4871023",
+          "nome": "Carnell Tate",
+          "abrev": "TEN",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "e86e2fe85a23",
+      "titulo": "Mike Macdonald on Byron Murphy II Pro Bowl snub: \"He's deserving\"",
+      "descricao": "Seahawks defensive tackle Byron Murphy II was \"pissed off\" that he didn't make the NFC Pro Bowl roster.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-macdonald-on-byron-murphy-ii-pro-bowl-snub-hes-deserving",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-02T00:41Z",
+      "autor": "Mike Florio",
+      "times": [
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "4570040",
+          "nome": "Byron Murphy II",
+          "abrev": "SEA",
+          "posicao": "DT"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "1f92e7fbf307",
+      "titulo": "Can the Jets handle the Vikings' blitz?",
+      "descricao": "Rich Cimini discusses whether the Jets will be able to handle the Vikings' blitz on Sunday.",
+      "link": "https://www.espn.com/video/clip/_/id/50941506/can-jets-handle-vikings-blitz",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T23:56Z",
+      "autor": "",
+      "times": [
+        "NYJ",
+        "MIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
       "id": "6e68c481f255",
       "titulo": "49ers to take on Eagles without Christian McCaffrey, Mike Evans, Deebo Samuel",
       "descricao": "The San Francisco 49ers will be without four key offensive players -- running back Christian McCaffrey (kidney), receivers Mike Evans (Achilles) and Deebo Samuel (shoulder) and guard Dominick Puni (knee) -- on Sunday against the Philadelphia Eagles.",
@@ -34,6 +308,36 @@
         }
       ],
       "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "516265539bff",
+      "titulo": "Cardinals-Raiders set for 2026 CFP playoff rematch",
+      "descricao": "Josh Weinfuss previews the Cardinals-Raiders matchup featuring Carson Beck and Fernando Mendoza.",
+      "link": "https://www.espn.com/video/clip/_/id/50941360/cardinals-raiders-set-2026-cfp-playoff-rematch",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T23:37Z",
+      "autor": "",
+      "times": [
+        "ARI",
+        "LV"
+      ],
+      "atletas": [
+        {
+          "id": "4430841",
+          "nome": "Carson Beck",
+          "abrev": "ARI",
+          "posicao": "QB"
+        },
+        {
+          "id": "4837248",
+          "nome": "Fernando Mendoza",
+          "abrev": "LV",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
       "sinal_status": "REPORTADO",
       "idioma": "en"
     },
@@ -82,6 +386,30 @@
       ],
       "tipo_provavel": "lesao",
       "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "7adf1b1eb612",
+      "titulo": "Can the Broncos get to DeVito in Week 17?",
+      "descricao": "Jeff Legwold discusses how the Broncos must pressure Tommy DeVito in Week 17.",
+      "link": "https://www.espn.com/video/clip/_/id/50941060/can-broncos-get-devito-week-17",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T23:03Z",
+      "autor": "",
+      "times": [
+        "DEN",
+        "NE"
+      ],
+      "atletas": [
+        {
+          "id": "4240391",
+          "nome": "Tommy DeVito",
+          "abrev": "NE",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
       "idioma": "en"
     },
     {
@@ -144,6 +472,30 @@
         }
       ],
       "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "529d7a05e8da",
+      "titulo": "Chuba Hubbard is on the verge of franchise history",
+      "descricao": "Mike Kaye details what is on the line for Chuba Hubbard vs. the Seahawks.",
+      "link": "https://www.espn.com/video/clip/_/id/50940960/chuba-hubbard-verge-franchise-history",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T22:49Z",
+      "autor": "",
+      "times": [
+        "CAR",
+        "SEA"
+      ],
+      "atletas": [
+        {
+          "id": "4241416",
+          "nome": "Chuba Hubbard",
+          "abrev": "CAR",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
       "sinal_status": "REPORTADO",
       "idioma": "en"
     },
@@ -293,6 +645,30 @@
       ],
       "tipo_provavel": "lesao",
       "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "623facbfdc36",
+      "titulo": "Khalil Shakir poised to clinch first 1,000-yard season",
+      "descricao": "Nick Suss previews Khalil Shakir's expanded role vs. the Dolphins with other Bills weapons out.",
+      "link": "https://www.espn.com/video/clip/_/id/50940602/khalil-shakir-poised-clinch-first-1000-yard-season",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-01T22:04Z",
+      "autor": "",
+      "times": [
+        "BUF",
+        "MIA"
+      ],
+      "atletas": [
+        {
+          "id": "4373678",
+          "nome": "Khalil Shakir",
+          "abrev": "BUF",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
       "idioma": "en"
     },
     {
