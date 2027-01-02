@@ -1051,7 +1051,8 @@
       "publicado_utc": "2026-12-31T21:24Z",
       "autor": "Kevin Seifert",
       "times": [
-        "MIN"
+        "MIN",
+        "NYG"
       ],
       "atletas": [
         {
@@ -1076,6 +1077,12 @@
           "id": "14880",
           "nome": "Kirk Cousins",
           "abrev": "MIN",
+          "posicao": "QB"
+        },
+        {
+          "id": "2573079",
+          "nome": "Carson Wentz",
+          "abrev": "NYG",
           "posicao": "QB"
         }
       ],
@@ -2546,6 +2553,23 @@
           "posicao": "QB"
         }
       ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c106e10b7036",
+      "titulo": "As one Nissan Stadium closes, another opens: Titans' 5 best moments in Nashville",
+      "descricao": "The end of an era is upon us as Nissan Stadium closes its doors after the Tennessee Titans host the Pittsburgh Steelers on Sunday.",
+      "link": "https://www.espn.com/nfl/story/_/id/50920081/titans-5-best-moments-nissan-stadium-closes",
+      "fonte": "ESPN",
+      "publicado_utc": "2026-12-31T11:00Z",
+      "autor": "Turron Davenport",
+      "times": [
+        "TEN",
+        "PIT"
+      ],
+      "atletas": [],
       "tipo_provavel": "noticia_geral",
       "sinal_status": "REPORTADO",
       "idioma": "en"

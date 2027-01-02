@@ -2,6 +2,463 @@
   "dia": "2027-01-02",
   "itens": [
     {
+      "id": "cd94115211c2",
+      "titulo": "Why the NFLPA is filing a grievance for Rodgers' guaranteed money",
+      "descricao": "Why the NFLPA is filing a grievance for Rodgers' guaranteed money",
+      "link": "https://www.espn.com/video/clip/_/id/50945425/why-nflpa-filing-grievance-rodgers-guaranteed-money",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-02T16:13Z",
+      "autor": "",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "d1c50d65b217",
+      "titulo": "NFL players chasing millions in incentives over next 2 weeks",
+      "descricao": "The playoffs might be out of reach for some players, but contract bonuses can still provide inspiration.",
+      "link": "https://www.espn.com/nfl/story/_/id/50938666/incentives-bonuses-contract-sam-darnold-travis-kelce",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-02T16:08Z",
+      "autor": "Marc Raimondi",
+      "times": [
+        "CIN",
+        "JAX",
+        "KC",
+        "LAR",
+        "SEA",
+        "WSH",
+        "GB",
+        "NE",
+        "NYG",
+        "NYJ",
+        "MIN",
+        "TEN",
+        "ARI",
+        "SF"
+      ],
+      "atletas": [
+        {
+          "id": "15847",
+          "nome": "Travis Kelce",
+          "abrev": "KC",
+          "posicao": "TE"
+        },
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        },
+        {
+          "id": "4373626",
+          "nome": "Tyler Allgeier",
+          "abrev": "ARI",
+          "posicao": "RB"
+        },
+        {
+          "id": "4361050",
+          "nome": "Isaiah Likely",
+          "abrev": "NYG",
+          "posicao": "TE"
+        },
+        {
+          "id": "4569173",
+          "nome": "Rhamondre Stevenson",
+          "abrev": "NE",
+          "posicao": "RB"
+        },
+        {
+          "id": "4248528",
+          "nome": "Christian Watson",
+          "abrev": "GB",
+          "posicao": "WR"
+        },
+        {
+          "id": "3916903",
+          "nome": "Dre Greenlaw",
+          "abrev": "SF",
+          "posicao": "LB"
+        },
+        {
+          "id": "15818",
+          "nome": "Keenan Allen",
+          "abrev": "SF",
+          "posicao": "WR"
+        },
+        {
+          "id": "2976212",
+          "nome": "Stefon Diggs",
+          "abrev": "WSH",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f0689ac0fa29",
+      "titulo": "Rams defensive star Myles Garrett (knee) will not play Sunday vs. Bucs",
+      "descricao": "Rams defensive star Myles Garrett will not play Sunday against the Buccaneers, coach Sean McVay announced Friday.",
+      "link": "https://www.espn.com/nfl/story/_/id/50939693/rams-star-myles-garrett-knee-not-play-sunday-vs-bucs",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-02T15:56Z",
+      "autor": "Sarah Barshop",
+      "times": [
+        "LAR",
+        "TB"
+      ],
+      "atletas": [
+        {
+          "id": "3122132",
+          "nome": "Myles Garrett",
+          "abrev": "LAR",
+          "posicao": "DE"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "CONFIRMADO",
+      "idioma": "en"
+    },
+    {
+      "id": "a75f5de35cbb",
+      "titulo": "Miami QB Darian Mensah declaring for NFL draft, sources say",
+      "descricao": "Miami's Darian Mensah is declaring for the NFL draft, where he is considered likely to be one of the top quarterbacks taken, sources told ESPN.",
+      "link": "https://www.espn.com/college-football/story/_/id/50945063/sources-miami-qb-mensah-declaring-nfl-draft",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-02T15:45Z",
+      "autor": "Pete Thamel and Adam Schefter",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4bb59a5bec32",
+      "titulo": "Live tracking 2026 NFL playoff picture in Week 17: Bracket, seeds, draft order",
+      "descricao": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
+      "link": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-02T15:39Z",
+      "autor": "",
+      "times": [
+        "BUF",
+        "CAR",
+        "CHI",
+        "CIN",
+        "CLE",
+        "DEN",
+        "DET",
+        "GB",
+        "JAX",
+        "KC",
+        "LAR",
+        "MIN",
+        "NE",
+        "NYG",
+        "PIT",
+        "SF",
+        "SEA",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "f0f1664ce536",
+      "titulo": "Steelers, NFLPA will do battle over Aaron Rodgers's guaranteed salary",
+      "descricao": "Grievance over salary could be moot, given Rodgers's entitlement to termination pay.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-nflpa-will-do-battle-over-aaron-rodgerss-guaranteed-salary",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-02T15:29Z",
+      "autor": "Mike Florio",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "56901b7f5f38",
+      "titulo": "Sources: NFLPA files grievance, wants Steelers to pay Aaron Rodgers' salary",
+      "descricao": "The NFLPA says the Steelers are violating the CBA by not paying Aaron Rodgers the approximately $7 million he was still owed for this season when they cut him, sources confirmed to ESPN.",
+      "link": "https://www.espn.com/nfl/story/_/id/50944960/sources-nflpa-files-grievance-unpaid-rodgers-salary",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-02T15:04Z",
+      "autor": "",
+      "times": [
+        "PIT"
+      ],
+      "atletas": [],
+      "tipo_provavel": "transacao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "c43443ea2dd0",
+      "titulo": "Miami QB Darian Mensah declares for the 2027 NFL Draft",
+      "descricao": "Word last week was that Darian Mensah was weighing whether to enter the 2027 NFL Draft or remain in college and Mensah has made up his mind.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/miami-qb-darian-mensah-declares-for-the-2027-nfl-draft",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-02T14:53Z",
+      "autor": "Josh Alper",
+      "times": [],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "4f987942ecdc",
+      "titulo": "After nine strong games, Trevor Lawrence's numbers have dipped",
+      "descricao": "Generally speaking, the vibes are strong to quite strong in Duval.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/after-nine-strong-games-trevor-lawrences-numbers-have-dipped",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-02T14:37Z",
+      "autor": "Mike Florio",
+      "times": [
+        "JAX"
+      ],
+      "atletas": [
+        {
+          "id": "4360310",
+          "nome": "Trevor Lawrence",
+          "abrev": "JAX",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "cf567fc0b768",
+      "titulo": "Meet Alex Ward: The long-snapper who opens his kitchen to teammates for pizza",
+      "descricao": "We spoke to Raiders long-snapper Alex Ward about his love for pizza-making and helping the team bond.",
+      "link": "https://www.espn.com/nfl/story/_/id/50930442/las-vegas-raiders-alex-ward-pizza-maker-teammates",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-02T13:44Z",
+      "autor": "Ryan McFadden",
+      "times": [
+        "LV"
+      ],
+      "atletas": [
+        {
+          "id": "4243545",
+          "nome": "Alex Ward",
+          "abrev": "LV",
+          "posicao": "LS"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "bab87c6b3fb5",
+      "titulo": "Kenneth Walker III closes in on a Chiefs' top-10 rushing season",
+      "descricao": "The Chiefs reshaped their offense in 2026 by making an aggressive play for running back Kenneth Walker III in free agency.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kenneth-walker-iii-closes-in-on-a-chiefs-top-10-rushing-season",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-02T13:41Z",
+      "autor": "Mike Florio",
+      "times": [
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "4567048",
+          "nome": "Kenneth Walker III",
+          "abrev": "KC",
+          "posicao": "RB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "6e68c481f255",
+      "titulo": "49ers to take on Eagles without Christian McCaffrey, Mike Evans, Deebo Samuel",
+      "descricao": "The San Francisco 49ers will be without four key offensive players -- running back Christian McCaffrey (kidney), receivers Mike Evans (Achilles) and Deebo Samuel (shoulder), and guard Dominick Puni (knee) -- on Sunday against the Philadelphia Eagles.",
+      "link": "https://www.espn.com/nfl/story/_/id/50941309/49ers-meet-eagles-mccaffrey-evans-samuel",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-02T13:15Z",
+      "autor": "Nick Wagoner",
+      "times": [
+        "SF",
+        "PHI"
+      ],
+      "atletas": [
+        {
+          "id": "3117251",
+          "nome": "Christian McCaffrey",
+          "abrev": "SF",
+          "posicao": "RB"
+        },
+        {
+          "id": "16737",
+          "nome": "Mike Evans",
+          "abrev": "SF",
+          "posicao": "WR"
+        },
+        {
+          "id": "5092959",
+          "nome": "Dominick Puni",
+          "abrev": "SF",
+          "posicao": "G"
+        }
+      ],
+      "tipo_provavel": "lesao",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "bf8bb9bd684a",
+      "titulo": "Answering big questions on 49ers' path to NFC's No. 1 seed in the NFL playoffs",
+      "descricao": "The 49ers' easiest path to the No. 1 seed would be winning out. But how else could they clinch over the Bears and Lions? And will they rest anyone in Week 18?",
+      "link": "https://www.espn.com/nfl/story/_/id/50920799/san-francisco-49ers-one-seed-nfc-playoff-race",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-02T11:00Z",
+      "autor": "Nick Wagoner",
+      "times": [
+        "SF",
+        "CHI",
+        "DET"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "3b76c90b9a4b",
+      "titulo": "Rams still alive, but playoff fate belongs to other teams",
+      "descricao": "The Rams, who are in a three-way tie with the Vikings and Packers at 10-7, need help to make the playoffs as the NFC's No. 7 seed.",
+      "link": "https://www.espn.com/nfl/story/_/id/50937614/los-angeles-rams-playoff-future-hands-seahawks-vikings",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-02T11:00Z",
+      "autor": "Sarah Barshop",
+      "times": [
+        "LAR",
+        "GB",
+        "MIN"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "2362a105055c",
+      "titulo": "Meet the face of the 'Angry Run': Browns' Harold Fannin Jr.",
+      "descricao": "Here's how Cleveland's second-year star went from a high school safety to \"stories about Harold are like those Bo Jackson stories.\"",
+      "link": "https://www.espn.com/nfl/story/_/id/50939512/cleveland-browns-harold-fannin-jr-nfl-face-angry-run",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-02T11:00Z",
+      "autor": "Daniel Oyefusi",
+      "times": [
+        "CLE"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "0b56c1632255",
+      "titulo": "What's next for George Pickens and the Cowboys: Tag, payday or exit?",
+      "descricao": "Pickens' talent is undeniable, but so too is the complicated nature of his future in Dallas.",
+      "link": "https://www.espn.com/nfl/story/_/id/50932537/dallas-cowboys-george-pickens-franchise-tag-free-agent",
+      "fonte": "ESPN",
+      "publicado_utc": "2027-01-02T11:00Z",
+      "autor": "Todd Archer",
+      "times": [
+        "DAL"
+      ],
+      "atletas": [
+        {
+          "id": "4426354",
+          "nome": "George Pickens",
+          "abrev": "DAL",
+          "posicao": "WR"
+        },
+        {
+          "id": "2577417",
+          "nome": "Dak Prescott",
+          "abrev": "DAL",
+          "posicao": "QB"
+        },
+        {
+          "id": "4241389",
+          "nome": "CeeDee Lamb",
+          "abrev": "DAL",
+          "posicao": "WR"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "RUMOR",
+      "idioma": "en"
+    },
+    {
+      "id": "40000b73f5d7",
+      "titulo": "Commanders play up or down to the level of their opponent like no other NFL team",
+      "descricao": "The Commanders have beaten the 11-5 Bengals, 10-5 Vikings, 10-5 Seahawks, and 8-6-1 Giants, and lost to the 3-12 Titans, 4-11 Falcons, 4-11 Eagles, 4-11 Colts, and 5-10 Cowboys.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-play-up-or-down-to-the-level-of-their-opponent-like-no-other-nfl-team",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-02T10:16Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "ATL",
+        "CIN",
+        "DAL",
+        "IND",
+        "MIN",
+        "NYG",
+        "PHI",
+        "SEA",
+        "TEN",
+        "WSH"
+      ],
+      "atletas": [],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
+      "id": "81178880bf46",
+      "titulo": "Patrick Mahomes set to surpass Peyton Manning for most passing yards in first 10 years",
+      "descricao": "Counting the playoffs, Mahomes has 45,499 passing yards in his 10-year career. Manning had 45,524 yards in his first 10 years.",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patrick-mahomes-set-to-surpass-peyton-manning-for-most-passing-yards-in-first-10-years",
+      "fonte": "ProFootballTalk",
+      "publicado_utc": "2027-01-02T09:11Z",
+      "autor": "Michael David Smith",
+      "times": [
+        "KC"
+      ],
+      "atletas": [
+        {
+          "id": "3139477",
+          "nome": "Patrick Mahomes",
+          "abrev": "KC",
+          "posicao": "QB"
+        }
+      ],
+      "tipo_provavel": "noticia_geral",
+      "sinal_status": "REPORTADO",
+      "idioma": "en"
+    },
+    {
       "id": "2a404ae151f5",
       "titulo": "Lions' Jack Campbell gives positive update on health in wake of neck injury",
       "descricao": "Jack Campbell, the Lions star who suffered a serious neck injury in a game two months ago, said Friday he has \"full movement and mobility in all extremities.\"",

@@ -541,6 +541,12 @@
           "nome": "J.J. McCarthy",
           "abrev": "NYG",
           "posicao": "QB"
+        },
+        {
+          "id": "2573079",
+          "nome": "Carson Wentz",
+          "abrev": "NYG",
+          "posicao": "QB"
         }
       ],
       "tipo_provavel": "lesao",
@@ -581,6 +587,12 @@
           "id": "14880",
           "nome": "Kirk Cousins",
           "abrev": "MIN",
+          "posicao": "QB"
+        },
+        {
+          "id": "2573079",
+          "nome": "Carson Wentz",
+          "abrev": "NYG",
           "posicao": "QB"
         }
       ],
@@ -812,6 +824,12 @@
           "nome": "J.J. McCarthy",
           "abrev": "NYG",
           "posicao": "QB"
+        },
+        {
+          "id": "2573079",
+          "nome": "Carson Wentz",
+          "abrev": "NYG",
+          "posicao": "QB"
         }
       ],
       "tipo_provavel": "transacao",
@@ -911,7 +929,14 @@
         "KC",
         "NYG"
       ],
-      "atletas": [],
+      "atletas": [
+        {
+          "id": "2573079",
+          "nome": "Carson Wentz",
+          "abrev": "NYG",
+          "posicao": "QB"
+        }
+      ],
       "tipo_provavel": "noticia_geral",
       "sinal_status": "REPORTADO",
       "idioma": "en"
@@ -1531,7 +1556,14 @@
         "WSH",
         "JAX"
       ],
-      "atletas": [],
+      "atletas": [
+        {
+          "id": "3886598",
+          "nome": "Jauan Jennings",
+          "abrev": "WSH",
+          "posicao": "WR"
+        }
+      ],
       "tipo_provavel": "transacao",
       "sinal_status": "REPORTADO",
       "idioma": "en"
