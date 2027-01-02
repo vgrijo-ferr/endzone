@@ -209,16 +209,6 @@
         "lesao": null
       },
       {
-        "id": "4372716",
-        "nome": "Nikko Remigio",
-        "camisa": "88",
-        "posicao": "WR",
-        "idade": 27,
-        "universidade": "Fresno State",
-        "experiencia": 2,
-        "lesao": "Questionable"
-      },
-      {
         "id": "4839498",
         "nome": "Keylan Rutledge",
         "camisa": "66",
@@ -551,16 +541,6 @@
         "lesao": "Questionable"
       },
       {
-        "id": "4361366",
-        "nome": "Tommy Togiai",
-        "camisa": "72",
-        "posicao": "DT",
-        "idade": 27,
-        "universidade": "Ohio State",
-        "experiencia": 5,
-        "lesao": "Out"
-      },
-      {
         "id": "4837286",
         "nome": "Wade Woodaz",
         "camisa": "30",
@@ -735,6 +715,16 @@
         "lesao": "Injured Reserve"
       },
       {
+        "id": "4372716",
+        "nome": "Nikko Remigio",
+        "camisa": "88",
+        "posicao": "WR",
+        "idade": 27,
+        "universidade": "Fresno State",
+        "experiencia": 2,
+        "lesao": "Injured Reserve"
+      },
+      {
         "id": "4244300",
         "nome": "Dominique Robinson",
         "camisa": "94",
@@ -753,6 +743,16 @@
         "universidade": "Tarleton State",
         "experiencia": 8,
         "lesao": "Out"
+      },
+      {
+        "id": "4361366",
+        "nome": "Tommy Togiai",
+        "camisa": "72",
+        "posicao": "DT",
+        "idade": 27,
+        "universidade": "Ohio State",
+        "experiencia": 5,
+        "lesao": "Injured Reserve"
       }
     ]
   },

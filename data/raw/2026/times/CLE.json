@@ -56,7 +56,7 @@
         "idade": 23,
         "universidade": "Washington",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4816090",
@@ -146,7 +146,7 @@
         "idade": 30,
         "universidade": "Alabama State",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3115485",
@@ -156,7 +156,7 @@
         "idade": 31,
         "universidade": "Mississippi State",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4241463",
@@ -266,7 +266,7 @@
         "idade": 26,
         "universidade": "Wake Forest",
         "experiencia": 4,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4430806",
@@ -318,7 +318,7 @@
         "idade": 27,
         "universidade": "USC",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4379397",
@@ -328,7 +328,7 @@
         "idade": 26,
         "universidade": "Georgia",
         "experiencia": 6,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "4242208",
@@ -348,7 +348,7 @@
         "idade": 23,
         "universidade": "Michigan",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4600415",
@@ -358,7 +358,7 @@
         "idade": 23,
         "universidade": "Ohio State",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4695783",
@@ -368,7 +368,7 @@
         "idade": 25,
         "universidade": "South Dakota",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4569620",
@@ -378,7 +378,7 @@
         "idade": 25,
         "universidade": "Ohio State",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4605792",
@@ -458,7 +458,7 @@
         "idade": 22,
         "universidade": "Toledo",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4698598",
@@ -498,7 +498,7 @@
         "idade": 26,
         "universidade": "Florida State",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3915535",

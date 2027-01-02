@@ -328,7 +328,7 @@
         "idade": 24,
         "universidade": "Tennessee",
         "experiencia": 0,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4035433",
@@ -411,22 +411,22 @@
         "lesao": null
       },
       {
-        "id": "4591008",
-        "nome": "Omarr Norman-Lott",
-        "camisa": "55",
-        "posicao": "DT",
-        "idade": 24,
-        "universidade": "Tennessee",
-        "experiencia": 2,
-        "lesao": "Out"
-      },
-      {
         "id": "4685491",
         "nome": "Xavier Nwankpa",
         "camisa": "29",
         "posicao": "S",
         "idade": 23,
         "universidade": "Iowa",
+        "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "4880312",
+        "nome": "D'Arco Perkins-McAllister",
+        "camisa": "19",
+        "posicao": "CB",
+        "idade": 24,
+        "universidade": "UL Monroe",
         "experiencia": 0,
         "lesao": null
       },
@@ -520,7 +520,7 @@
         "idade": 31,
         "universidade": "Georgia Tech",
         "experiencia": 10,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "15683",
@@ -582,6 +582,16 @@
         "idade": 25,
         "universidade": "Louisiana Tech",
         "experiencia": 1,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4591008",
+        "nome": "Omarr Norman-Lott",
+        "camisa": "55",
+        "posicao": "DT",
+        "idade": 24,
+        "universidade": "Tennessee",
+        "experiencia": 2,
         "lesao": "Injured Reserve"
       },
       {

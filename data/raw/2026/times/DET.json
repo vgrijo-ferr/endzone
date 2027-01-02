@@ -16,7 +16,7 @@
         "idade": 37,
         "universidade": "SMU",
         "experiencia": 14,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4241217",
@@ -278,7 +278,7 @@
         "idade": 25,
         "universidade": "Alabama",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4242521",
@@ -358,7 +358,7 @@
         "idade": 26,
         "universidade": "Illinois",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4361861",

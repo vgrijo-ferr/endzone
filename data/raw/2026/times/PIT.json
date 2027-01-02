@@ -96,7 +96,7 @@
         "idade": 28,
         "universidade": "Penn State",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "5081508",
@@ -236,7 +236,7 @@
         "idade": 32,
         "universidade": "Indiana State",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4569987",
@@ -348,7 +348,7 @@
         "idade": 25,
         "universidade": "Wisconsin",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "13977",
@@ -520,7 +520,7 @@
         "idade": 35,
         "universidade": "Rice",
         "experiencia": 12,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "3051397",

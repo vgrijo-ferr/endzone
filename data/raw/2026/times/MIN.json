@@ -86,7 +86,7 @@
         "idade": 28,
         "universidade": "Miami",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4361985",
@@ -136,7 +136,7 @@
         "idade": 24,
         "universidade": "Wisconsin",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4262921",
@@ -173,7 +173,7 @@
         "nome": "Michael Jurgens",
         "camisa": "65",
         "posicao": "C",
-        "idade": 26,
+        "idade": 27,
         "universidade": "Wake Forest",
         "experiencia": 3,
         "lesao": null
@@ -318,7 +318,7 @@
         "idade": 23,
         "universidade": "Georgia",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4242436",
@@ -378,7 +378,7 @@
         "idade": 30,
         "universidade": "Florida Atlantic",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4360277",
@@ -388,7 +388,7 @@
         "idade": 27,
         "universidade": "Oklahoma",
         "experiencia": 3,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4044540",
@@ -468,7 +468,7 @@
         "idade": 35,
         "universidade": "BYU",
         "experiencia": 13,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4695609",

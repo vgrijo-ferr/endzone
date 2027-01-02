@@ -133,7 +133,7 @@
         "nome": "Robert Henry Jr.",
         "camisa": "34",
         "posicao": "RB",
-        "idade": 24,
+        "idade": 25,
         "universidade": "UTSA",
         "experiencia": 0,
         "lesao": null
@@ -146,6 +146,16 @@
         "idade": 30,
         "universidade": "Florida",
         "experiencia": 7,
+        "lesao": null
+      },
+      {
+        "id": "3886598",
+        "nome": "Jauan Jennings",
+        "camisa": "89",
+        "posicao": "WR",
+        "idade": 29,
+        "universidade": "Tennessee",
+        "experiencia": 6,
         "lesao": null
       },
       {
@@ -518,6 +528,16 @@
         "idade": 22,
         "universidade": "Ohio State",
         "experiencia": 0,
+        "lesao": null
+      },
+      {
+        "id": "3863182",
+        "nome": "Jerry Tillery",
+        "camisa": "79",
+        "posicao": "DT",
+        "idade": 30,
+        "universidade": "Notre Dame",
+        "experiencia": 8,
         "lesao": null
       },
       {

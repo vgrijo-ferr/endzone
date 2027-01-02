@@ -156,7 +156,7 @@
         "idade": 21,
         "universidade": "Miami",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4686362",
@@ -169,16 +169,6 @@
         "lesao": null
       },
       {
-        "id": "4433970",
-        "nome": "J.J. McCarthy",
-        "camisa": "18",
-        "posicao": "QB",
-        "idade": 23,
-        "universidade": "Michigan",
-        "experiencia": 3,
-        "lesao": "Out"
-      },
-      {
         "id": "4040655",
         "nome": "Darnell Mooney",
         "camisa": "17",
@@ -186,7 +176,7 @@
         "idade": 29,
         "universidade": "Tulane",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4595348",
@@ -216,7 +206,7 @@
         "idade": 29,
         "universidade": "Michigan",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4240771",
@@ -289,6 +279,16 @@
         "lesao": null
       },
       {
+        "id": "2573079",
+        "nome": "Carson Wentz",
+        "camisa": "11",
+        "posicao": "QB",
+        "idade": 34,
+        "universidade": "North Dakota State",
+        "experiencia": 11,
+        "lesao": null
+      },
+      {
         "id": "2969939",
         "nome": "Jameis Winston",
         "camisa": "19",
@@ -308,7 +308,7 @@
         "idade": 27,
         "universidade": "Stanford",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4426542",
@@ -348,7 +348,7 @@
         "idade": 24,
         "universidade": "Oklahoma State",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "3932901",
@@ -358,7 +358,7 @@
         "idade": 31,
         "universidade": "Northern Iowa",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": "Doubtful"
       },
       {
         "id": "4725996",
@@ -548,7 +548,7 @@
         "idade": 31,
         "universidade": "Illinois",
         "experiencia": 10,
-        "lesao": "Questionable"
+        "lesao": "Doubtful"
       },
       {
         "id": "4426326",
@@ -683,6 +683,16 @@
         "universidade": "Auburn",
         "experiencia": 1,
         "lesao": "Questionable"
+      },
+      {
+        "id": "4433970",
+        "nome": "J.J. McCarthy",
+        "camisa": "18",
+        "posicao": "QB",
+        "idade": 23,
+        "universidade": "Michigan",
+        "experiencia": 3,
+        "lesao": "Injured Reserve"
       },
       {
         "id": "4361266",

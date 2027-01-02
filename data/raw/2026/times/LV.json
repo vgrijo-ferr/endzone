@@ -166,7 +166,7 @@
         "idade": 27,
         "universidade": "Michigan State",
         "experiencia": 5,
-        "lesao": null
+        "lesao": "Questionable"
       },
       {
         "id": "4260394",
@@ -206,7 +206,7 @@
         "idade": 30,
         "universidade": "Indiana",
         "experiencia": 9,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4432775",
@@ -216,7 +216,7 @@
         "idade": 24,
         "universidade": "Tennessee",
         "experiencia": 2,
-        "lesao": null
+        "lesao": "Out"
       },
       {
         "id": "4428718",
@@ -236,7 +236,7 @@
         "idade": 23,
         "universidade": "Arkansas",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4401805",
@@ -328,7 +328,7 @@
         "idade": 31,
         "universidade": "UConn",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4372378",
@@ -369,16 +369,6 @@
         "universidade": "Tulane",
         "experiencia": 6,
         "lesao": null
-      },
-      {
-        "id": "3121003",
-        "nome": "Taron Johnson",
-        "camisa": "3",
-        "posicao": "CB",
-        "idade": 30,
-        "universidade": "Weber State",
-        "experiencia": 9,
-        "lesao": "Questionable"
       },
       {
         "id": "4239719",
@@ -592,6 +582,16 @@
         "idade": 26,
         "universidade": "Washington State",
         "experiencia": 3,
+        "lesao": "Injured Reserve"
+      },
+      {
+        "id": "3121003",
+        "nome": "Taron Johnson",
+        "camisa": "3",
+        "posicao": "CB",
+        "idade": 30,
+        "universidade": "Weber State",
+        "experiencia": 9,
         "lesao": "Injured Reserve"
       },
       {

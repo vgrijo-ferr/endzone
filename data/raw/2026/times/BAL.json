@@ -179,16 +179,6 @@
         "lesao": null
       },
       {
-        "id": "4877203",
-        "nome": "Gage Larvadain",
-        "camisa": "82",
-        "posicao": "WR",
-        "idade": 23,
-        "universidade": "South Carolina",
-        "experiencia": 2,
-        "lesao": null
-      },
-      {
         "id": "4686768",
         "nome": "Gerad Lichtenhan",
         "camisa": "78",
@@ -458,16 +448,6 @@
         "idade": 29,
         "universidade": "Central Missouri",
         "experiencia": 1,
-        "lesao": null
-      },
-      {
-        "id": "3116175",
-        "nome": "Amani Oruwariye",
-        "camisa": "28",
-        "posicao": "CB",
-        "idade": 30,
-        "universidade": "Penn State",
-        "experiencia": 6,
         "lesao": null
       },
       {

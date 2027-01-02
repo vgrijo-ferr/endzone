@@ -146,7 +146,7 @@
         "idade": 27,
         "universidade": "Colorado State",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4566198",
@@ -186,7 +186,7 @@
         "idade": 25,
         "universidade": "BYU",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4869132",
@@ -236,7 +236,7 @@
         "idade": 27,
         "universidade": "Alabama",
         "experiencia": 6,
-        "lesao": "Questionable"
+        "lesao": "Out"
       }
     ],
     "defesa": [
@@ -268,7 +268,7 @@
         "idade": 24,
         "universidade": "Ohio State",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4240619",
@@ -305,7 +305,7 @@
         "nome": "Kitan Crawford",
         "camisa": "36",
         "posicao": "S",
-        "idade": 24,
+        "idade": 25,
         "universidade": "Nevada",
         "experiencia": 2,
         "lesao": null
@@ -398,7 +398,7 @@
         "idade": 23,
         "universidade": "Iowa",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4429071",
@@ -408,7 +408,7 @@
         "idade": 24,
         "universidade": "Ohio State",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4362225",
@@ -478,7 +478,7 @@
         "idade": 23,
         "universidade": "Ole Miss",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4613029",

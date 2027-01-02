@@ -46,7 +46,7 @@
         "idade": 26,
         "universidade": "Iowa",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4609048",
@@ -96,7 +96,7 @@
         "idade": 27,
         "universidade": "Oklahoma",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": "Doubtful"
       },
       {
         "id": "3920591",
@@ -358,7 +358,7 @@
         "idade": 30,
         "universidade": "Ohio State",
         "experiencia": 10,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4240608",
@@ -428,7 +428,7 @@
         "idade": 26,
         "universidade": "UCLA",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4362088",
@@ -488,7 +488,7 @@
         "idade": 29,
         "universidade": "Alabama",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4428914",

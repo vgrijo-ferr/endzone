@@ -46,7 +46,7 @@
         "idade": 31,
         "universidade": "NC State",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4685278",
@@ -86,7 +86,7 @@
         "idade": 29,
         "universidade": "Ohio State",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4426386",
@@ -187,16 +187,6 @@
         "universidade": "Holy Cross",
         "experiencia": 10,
         "lesao": null
-      },
-      {
-        "id": "4685504",
-        "nome": "Sam Roush",
-        "camisa": "87",
-        "posicao": "TE",
-        "idade": 23,
-        "universidade": "Stanford",
-        "experiencia": 0,
-        "lesao": "Questionable"
       },
       {
         "id": "4259545",
@@ -318,7 +308,7 @@
         "idade": 27,
         "universidade": "Washington",
         "experiencia": 5,
-        "lesao": "Doubtful"
+        "lesao": "Out"
       },
       {
         "id": "4365629",
@@ -358,7 +348,7 @@
         "idade": 27,
         "universidade": "Texas A&M",
         "experiencia": 5,
-        "lesao": "Questionable"
+        "lesao": "Out"
       },
       {
         "id": "4243253",
@@ -398,7 +388,7 @@
         "idade": 29,
         "universidade": "Buffalo",
         "experiencia": 7,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4877376",
@@ -438,7 +428,7 @@
         "idade": 25,
         "universidade": "Utah",
         "experiencia": 4,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4372576",
@@ -498,7 +488,7 @@
         "idade": 22,
         "universidade": "Oregon",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4879561",
@@ -703,6 +693,16 @@
         "universidade": "Vanderbilt",
         "experiencia": 6,
         "lesao": "Injured Reserve"
+      },
+      {
+        "id": "4685504",
+        "nome": "Sam Roush",
+        "camisa": "87",
+        "posicao": "TE",
+        "idade": 23,
+        "universidade": "Stanford",
+        "experiencia": 0,
+        "lesao": "Out"
       },
       {
         "id": "4257364",

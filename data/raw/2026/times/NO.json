@@ -26,7 +26,7 @@
         "idade": 23,
         "universidade": "LSU",
         "experiencia": 0,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4702559",
@@ -46,7 +46,7 @@
         "idade": 29,
         "universidade": "Wisconsin",
         "experiencia": 8,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4569682",

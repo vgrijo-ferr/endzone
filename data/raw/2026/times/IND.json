@@ -395,7 +395,7 @@
         "nome": "Laiatu Latu",
         "camisa": "97",
         "posicao": "DE",
-        "idade": 25,
+        "idade": 26,
         "universidade": "UCLA",
         "experiencia": 3,
         "lesao": null
@@ -478,7 +478,7 @@
         "idade": 24,
         "universidade": "Minnesota",
         "experiencia": 2,
-        "lesao": "Questionable"
+        "lesao": null
       },
       {
         "id": "4037361",

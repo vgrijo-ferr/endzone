@@ -229,6 +229,16 @@
         "lesao": "Out"
       },
       {
+        "id": "4244856",
+        "nome": "Austin Trammell",
+        "camisa": "81",
+        "posicao": "WR",
+        "idade": 28,
+        "universidade": "Rice",
+        "experiencia": 4,
+        "lesao": null
+      },
+      {
         "id": "4882093",
         "nome": "Bhayshul Tuten",
         "camisa": "33",
@@ -478,6 +488,16 @@
         "idade": 30,
         "universidade": "Hawai'i",
         "experiencia": 9,
+        "lesao": null
+      },
+      {
+        "id": "4243332",
+        "nome": "Keith Taylor",
+        "camisa": "32",
+        "posicao": "CB",
+        "idade": 27,
+        "universidade": "Washington",
+        "experiencia": 4,
         "lesao": null
       },
       {
